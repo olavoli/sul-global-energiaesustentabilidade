@@ -1,0 +1,78 @@
+{
+  "articleSha256": "a3a5177bc49d4200d64261cdd3fa2a538eb9473a41b8f785cd91490903f919d3",
+  "noteSha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+  "noteMatches": true,
+  "images": [
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+      "sha256": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+      "matches": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+      "sha256": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+      "matches": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+      "sha256": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+      "matches": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+      "sha256": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+      "matches": true
+    }
+  ],
+  "status": "draft",
+  "draftStage": "writing",
+  "trackedChangedFiles": [
+    "src/components/navigation/science-menu.test.ts",
+    "src/content/generated/articles.ts",
+    "src/content/generated/loaders.ts"
+  ],
+  "baselineUnchanged": [
+    {
+      "file": "scripts/i18n-operations/editorial-policy.test.ts",
+      "current": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb",
+      "base": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb",
+      "same": true
+    },
+    {
+      "file": "scripts/i18n-operations/meaning.test.ts",
+      "current": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07",
+      "base": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07",
+      "same": true
+    },
+    {
+      "file": "scripts/i18n-operations/operations.test.ts",
+      "current": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5",
+      "base": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5",
+      "same": true
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "current": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "base": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "same": true
+    },
+    {
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "current": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "base": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "same": true
+    },
+    {
+      "file": "package.json",
+      "current": "f4da94ae7abf3879523b15b842b81389d3189f75a02e2d6e99eed7db85fd2b52",
+      "base": "f4da94ae7abf3879523b15b842b81389d3189f75a02e2d6e99eed7db85fd2b52",
+      "same": true
+    },
+    {
+      "file": "bun.lock",
+      "current": "69772e9b0529d205cfcc2b7c821ec997b56d8a197c95a182b2bdf5fb06f694c1",
+      "base": "69772e9b0529d205cfcc2b7c821ec997b56d8a197c95a182b2bdf5fb06f694c1",
+      "same": true
+    }
+  ]
+}

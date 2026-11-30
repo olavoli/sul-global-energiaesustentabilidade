@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-29",
+  "branch": "codex/art-040-integracao",
+  "integrity": {
+    "articleSha256": "a3a5177bc49d4200d64261cdd3fa2a538eb9473a41b8f785cd91490903f919d3",
+    "articleUnchanged": true,
+    "aiDisclosureSha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+    "aiDisclosureLiteralPreserved": true,
+    "status": "draft",
+    "draftStage": "writing",
+    "author": "olavo-oliveira",
+    "images": [
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+        "sha256": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+        "sha256": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+        "sha256": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+        "sha256": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+        "same": true
+      }
+    ],
+    "briefBeforeSha256": "7d8ba467b5e817b7c5fdb14a703c3f330a3535dbd3e9439ec66c78bb956c4d6a",
+    "briefAfterSha256": "bb5b7d062f5051576bde71cda56721dcba04c5d5bf86aed1c5c69f5d6176e6cf",
+    "otherArticleChanges": "",
+    "unchangedI18nCode": true
+  },
+  "briefSchema": true,
+  "briefStatus": "fact-checking",
+  "targeted": {
+    "pass": 32,
+    "fail": 0,
+    "assertions": 573
+  },
+  "typescript": 0,
+  "eslint": 0,
+  "productionMdxBuild": 0,
+  "newComparableBranch": {
+    "pass": 80,
+    "fail": 8,
+    "tests": 88
+  },
+  "newComparableBase": {
+    "pass": 81,
+    "fail": 7,
+    "tests": 88
+  },
+  "original12PassedBoth": true,
+  "authIsolated": {
+    "branch": "1 pass, 0 fail, 8 filtered out",
+    "base": "1 pass, 0 fail, 8 filtered out",
+    "note": "Filtro diagnóstico não substitui a seleção equivalente nem dispensa testes."
+  },
+  "stateIsolated": {
+    "branch": "2 pass, 1 fail",
+    "base": "2 pass, 1 fail",
+    "error": "EPERM ao criar symlink"
+  },
+  "productionActions": false,
+  "manuscriptChanges": false,
+  "readiness": "WEO e atribuições documentados; publicação ainda bloqueada por gates técnicos e declarações humanas do briefing não registradas."
+}

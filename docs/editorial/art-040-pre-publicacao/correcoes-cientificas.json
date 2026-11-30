@@ -1,0 +1,509 @@
+{
+  "date": "2026-11-29",
+  "status": "draft/writing",
+  "map": {
+    "1": 1,
+    "2": 4,
+    "3": 3,
+    "4": 6,
+    "5": 7,
+    "6": 5,
+    "7": 9,
+    "8": 10,
+    "9": 11,
+    "10": 8,
+    "11": 12,
+    "12": 13,
+    "13": 14,
+    "14": 15,
+    "15": 16,
+    "16": 17,
+    "17": 19,
+    "18": 20,
+    "19": 21,
+    "20": 22,
+    "21": 23,
+    "22": 24,
+    "23": 25,
+    "24": 2,
+    "25": 18
+  },
+  "changes": [
+    {
+      "id": "P01",
+      "before": "aproximadamente 950 TWh para 2030 no cenário central [2]",
+      "after": "aproximadamente 950 TWh para 2030 no cenário central [2]",
+      "why": "Key Questions fornece o par 485/950; os valores foram preservados.",
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+      "type": "bibliográfica"
+    },
+    {
+      "id": "P05",
+      "before": "conforme a sistematização metodológica da área de recursos hídricos [6]",
+      "after": "conforme as definições e os limites de contabilização discutidos pela IEA e pelo USGS [4,5]",
+      "why": "Powering, p. 30, complementa a fonte industrial do USGS.",
+      "url": "https://www.iea.org/reports/powering-artificial-intelligence",
+      "type": "bibliográfica"
+    },
+    {
+      "id": "P06",
+      "before": "conforme registrado no acompanhamento do Sabin Center for Climate Change Law, da Universidade de Columbia [15], e na imprensa especializada [16]",
+      "after": "conforme a sentença de 26 de fevereiro de 2024, nos processos R-271-2020 e R-270-2020 [16], também noticiada pela imprensa especializada [17]",
+      "why": "Substituição da fonte secundária com cronologia divergente pela sentença original.",
+      "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "type": "bibliográfica"
+    },
+    {
+      "id": "P07",
+      "before": "O episódio ganhou um novo capítulo em outubro de 2026, quando o Serviço de Avaliação Ambiental chileno concluiu que a configuração reformulada não exigia ingresso no sistema de avaliação de impacto ambiental.",
+      "after": "Em 16 de outubro de 2026, o Serviço de Avaliação Ambiental chileno emitiu um pronunciamento de pertinência para o projeto “Data Center Cerrillos”, apresentado pela Inversiones y Servicios Dataluna Ltda., titular identificado também na sentença de 2024. Com base nas informações apresentadas, o ato concluiu pela não obrigatoriedade de ingresso prévio no sistema de avaliação de impacto ambiental [18].",
+      "why": "Distinguir o ato administrativo de pertinência da sentença e da situação operacional; SEA pp. 1 e 7. Não certifica implantação nem autorização irrestrita.",
+      "url": "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947",
+      "type": "factual"
+    },
+    {
+      "id": "P08",
+      "before": "no morador do Arizona que vê o reservatório encolher antes do verão [9]",
+      "after": "nas comunidades do Arizona que debatem a expansão dos data centers e seus efeitos sobre água e eletricidade [10]",
+      "why": "A manifestação institucional documenta debate coletivo; não uma entrevista ou um reservatório específico. FERC não sustenta a cena.",
+      "url": "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall",
+      "type": "editorial"
+    },
+    {
+      "id": "P09",
+      "before": "no vizinho de Cerrillos que se organizou para defender o aquífero de seus pomares [15,16]",
+      "after": "na participação de moradores de Cerrillos na contestação da avaliação ambiental e de seus efeitos sobre o aquífero [16,17]",
+      "why": "Remover detalhe dos pomares não documentado; preservar dimensão comunitária.",
+      "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "type": "editorial"
+    },
+    {
+      "id": "P10",
+      "before": "na família de Canelones que espera empregos sem perder água [17,18]",
+      "after": "no debate sobre os benefícios econômicos e as exigências de recursos naturais do projeto de Canelones [19,20]",
+      "why": "Documentos institucionais descrevem projeto e anúncio, não depoimento familiar.",
+      "url": "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/",
+      "type": "editorial"
+    },
+    {
+      "id": "P11",
+      "before": "A IEA documenta um consumo elétrico em expansão acelerada [1,3]",
+      "after": "A IEA documenta um consumo elétrico em expansão acelerada [1,2]",
+      "why": "Microsoft não sustenta atribuição à IEA.",
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+      "type": "bibliográfica"
+    },
+    {
+      "id": "P11b",
+      "before": "tribunais e reguladores demonstram que a participação pública redesenha projetos sem destruí-los [12,15,22]",
+      "after": "decisões judiciais, regras de conexão e questionamentos institucionais mostram que projetos e seus requisitos podem ser revistos [13,16,24]",
+      "why": "Distinguir decisão, regulação e ação judicial; evitar conclusão absoluta sobre o destino de empreendimentos.",
+      "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "type": "editorial"
+    },
+    {
+      "id": "P02",
+      "before": "Microsoft. Arquitetura de data centers para IA com resfriamento sem evaporação de água [Internet]. Redmond: Microsoft; 2026. Disponível em: [https://cdn-dynmedia-1.microsoft.com](https://cdn-dynmedia-1.microsoft.com)",
+      "after": "Solomon S. Sustainable by design: Next-generation datacenters consume zero water for cooling [Internet]. Microsoft; 2024 dez 9 [citado 2026 nov 29]. Disponível em: [https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/](https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/)",
+      "why": "Publicação específica com autoria, data e ressalva de anúncio empresarial.",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/",
+      "type": "bibliográfica",
+      "oldReference": 3
+    },
+    {
+      "id": "P04",
+      "before": "Li P, Yang J, Islam MA, Ren S. Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models. ACM; 2025. Disponível em: [https://doi.org/10.1145/3724499](https://doi.org/10.1145/3724499)",
+      "after": "Li P, Yang J, Islam MA, Ren S. Making AI Less 'Thirsty'. Commun ACM. 2025;68(7):54-61. doi:10.1145/3724499. Disponível em: [https://doi.org/10.1145/3724499](https://doi.org/10.1145/3724499)",
+      "why": "Registro primário Crossref; separar título da revista e título longo do preprint.",
+      "url": "https://api.crossref.org/works/10.1145/3724499",
+      "type": "bibliográfica",
+      "oldReference": 5
+    },
+    {
+      "id": "P06-ref",
+      "before": "Sabin Center for Climate Change Law, Columbia University. October 2024 Updates to the Climate Case Charts. Nova York: Columbia University; 2024. Disponível em: [https://climate.law.columbia.edu/news/october-2024-updates-climate-case-charts](https://climate.law.columbia.edu/news/october-2024-updates-climate-case-charts)",
+      "after": "Chile. Segundo Tribunal Ambiental. Sentencia de 26 de febrero de 2024, R-271-2020 y R-270-2020 [Internet]. Santiago: Segundo Tribunal Ambiental; 2024 [citado 2026 nov 29]. Disponível em: [https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf](https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf)",
+      "why": "Fonte primária substitui acompanhamento secundário; original permanece no dossiê.",
+      "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "type": "bibliográfica",
+      "oldReference": 15
+    },
+    {
+      "id": "P03-url",
+      "before": "International Energy Agency. World Energy Outlook 2026. Paris: IEA; 2026. Disponível em: [https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf](https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf)",
+      "after": "International Energy Agency. World Energy Outlook 2026 [Internet]. Paris: IEA; 2026 [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/world-energy-outlook-2026](https://www.iea.org/reports/world-energy-outlook-2026)",
+      "why": "Ficha estável confirmada; isto não certifica o trecho quantitativo.",
+      "url": "https://www.iea.org/reports/world-energy-outlook-2026",
+      "type": "bibliográfica",
+      "oldReference": 4
+    },
+    {
+      "id": "P07-ref",
+      "after": "Chile. Servicio de Evaluación Ambiental, Dirección Región Metropolitana. Resuelve consulta de pertinencia de ingreso al SEIA del proyecto “Data Center Cerrillos” (PERTI-2026-7923) [Internet]. Santiago: SEA; 2026 out 16 [citado 2026 nov 29]. Disponível em: [https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947](https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947)",
+      "why": "Ato de 2026 separado da sentença; sem inferir estado operacional.",
+      "url": "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947",
+      "type": "bibliográfica",
+      "oldReference": 25
+    },
+    {
+      "id": "B1",
+      "before": "International Energy Agency. Energy and AI. Paris: IEA; 2025. Disponível em: [https://www.iea.org/reports/energy-and-ai](https://www.iea.org/reports/energy-and-ai)",
+      "after": "International Energy Agency. Energy and AI. Paris: IEA; 2025. [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/energy-and-ai](https://www.iea.org/reports/energy-and-ai)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+      "type": "bibliográfica",
+      "oldReference": 1
+    },
+    {
+      "id": "B2",
+      "before": "International Energy Agency. Powering Artificial Intelligence. Paris: IEA; 2026. Disponível em: [https://www.iea.org/reports/powering-artificial-intelligence/](https://www.iea.org/reports/powering-artificial-intelligence/)",
+      "after": "International Energy Agency. Powering Artificial Intelligence: Strategies for integrating data centres into electricity systems. Paris: IEA; 2026. [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/powering-artificial-intelligence/](https://www.iea.org/reports/powering-artificial-intelligence/)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.iea.org/files/cd360a30-aaef-43cd-84e6-a125c3a0bc67/PoweringArtificialIntelligence.pdf",
+      "type": "bibliográfica",
+      "oldReference": 2
+    },
+    {
+      "id": "B6",
+      "before": "U.S. Geological Survey. Industrial Water Use [Internet]. Reston: USGS. Disponível em: [https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use](https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use)",
+      "after": "U.S. Geological Survey. Industrial Water Use [Internet]. Reston: USGS. [citado 2026 nov 29]. Disponível em: [https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use](https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use",
+      "type": "bibliográfica",
+      "oldReference": 6
+    },
+    {
+      "id": "B7",
+      "before": "Interstate Commission on the Potomac River Basin. Data Centers and Water Use in the Potomac River Basin. 2026. Disponível em: [https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/](https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/)",
+      "after": "Interstate Commission on the Potomac River Basin. Data Centers and Water Use in the Potomac River Basin. 2026. [citado 2026 nov 29]. Disponível em: [https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/](https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/",
+      "type": "bibliográfica",
+      "oldReference": 7
+    },
+    {
+      "id": "B8",
+      "before": "Arizona Attorney General's Office. Attorney General Mayes Calls for Statewide Pause on Data Centers. 2026. Disponível em: [https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall](https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall)",
+      "after": "Arizona Attorney General's Office. Attorney General Mayes Calls for Statewide Pause on Data Centers, Announces Town Hall on Ahwatukee Data Center Project. 2026. [citado 2026 nov 29]. Disponível em: [https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall](https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall",
+      "type": "bibliográfica",
+      "oldReference": 8
+    },
+    {
+      "id": "B9",
+      "before": "Federal Energy Regulatory Commission. FERC Launches Aggressive Targeted Action to Speed Large Load Integration. 2026. Disponível em: [https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration](https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration)",
+      "after": "Federal Energy Regulatory Commission. FERC Launches Aggressive Targeted Action to Speed Large Load Integration. 2026. [citado 2026 nov 29]. Disponível em: [https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration](https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration",
+      "type": "bibliográfica",
+      "oldReference": 9
+    },
+    {
+      "id": "B10",
+      "before": "Lawrence Berkeley National Laboratory. 2024 United States Data Center Energy Usage Report. Berkeley: LBNL; 2024. Disponível em: [https://escholarship.org/uc/item/32d6m0d1](https://escholarship.org/uc/item/32d6m0d1)",
+      "after": "Lawrence Berkeley National Laboratory. 2024 United States Data Center Energy Usage Report. Berkeley: LBNL; 2024. [citado 2026 nov 29]. Disponível em: [https://escholarship.org/uc/item/32d6m0d1](https://escholarship.org/uc/item/32d6m0d1)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+      "type": "bibliográfica",
+      "oldReference": 10
+    },
+    {
+      "id": "B11",
+      "before": "Central Statistics Office. Data Centres Metered Electricity Consumption 2025. Irlanda: CSO; 2026. Disponível em: [https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/](https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/)",
+      "after": "Central Statistics Office. Data Centres Metered Electricity Consumption 2025. Irlanda: CSO; 2026. [citado 2026 nov 29]. Disponível em: [https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/](https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/",
+      "type": "bibliográfica",
+      "oldReference": 11
+    },
+    {
+      "id": "B12",
+      "before": "Commission for Regulation of Utilities. Decision on New Electricity Connection Policy for Data Centres. Irlanda: CRU; 2025. Disponível em: [https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/](https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/)",
+      "after": "Commission for Regulation of Utilities. Decision on New Electricity Connection Policy for Data Centres. Irlanda: CRU; 2025. [citado 2026 nov 29]. Disponível em: [https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/](https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+      "type": "bibliográfica",
+      "oldReference": 12
+    },
+    {
+      "id": "B13",
+      "before": "Comissão Europeia. Regulamento Delegado (UE) 2024/1364. Bruxelas: EUR-Lex; 2024. Disponível em: [https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj](https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj)",
+      "after": "Comissão Europeia. Regulamento Delegado (UE) 2024/1364. Bruxelas: EUR-Lex; 2024. [citado 2026 nov 29]. Disponível em: [https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj](https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
+      "type": "bibliográfica",
+      "oldReference": 13
+    },
+    {
+      "id": "B14",
+      "before": "Comissão Europeia. Data centres: an energy-hungry challenge. 2025. Disponível em: [https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en](https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en)",
+      "after": "Comissão Europeia. In focus: Data centres – an energy-hungry challenge. 2025. [citado 2026 nov 29]. Disponível em: [https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en](https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en",
+      "type": "bibliográfica",
+      "oldReference": 14
+    },
+    {
+      "id": "B16",
+      "before": "Diario Financiero. Tribunal ambiental anula aprobación del proyecto de Google Cerrillos. Santiago: DF; 2024. Disponível em: https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos",
+      "after": "Guzmán L. Tribunal ambiental anula aprobación del proyecto de Google “Cerrillos Data Center” y ordena incorporar efectos del cambio climático en la evaluación. Diario Financiero [Internet]. 2024 fev 27 [citado 2026 nov 29]. Disponível em: [https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos](https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos",
+      "type": "bibliográfica",
+      "oldReference": 16
+    },
+    {
+      "id": "B17",
+      "before": "Ministerio de Ambiente del Uruguay. Proyecto Google Datacenter [Internet]. Montevidéu: MA. Disponível em: [https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/](https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/)",
+      "after": "Ministerio de Ambiente del Uruguay. Proyecto Google Datacenter [Internet]. Montevidéu: MA. [citado 2026 nov 29]. Disponível em: [https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/](https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/",
+      "type": "bibliográfica",
+      "oldReference": 17
+    },
+    {
+      "id": "B18",
+      "before": "Intendencia de Canelones. Google inicia construcción de su centro de datos en el Parque de las Ciencias. 2024. Disponível em: [https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones](https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones)",
+      "after": "Intendencia de Canelones. Google inicia construcción de su centro de datos en el Parque de las Ciencias de Canelones. 2024. [citado 2026 nov 29]. Disponível em: [https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones](https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones",
+      "type": "bibliográfica",
+      "oldReference": 18
+    },
+    {
+      "id": "B19",
+      "before": "Empresa de Pesquisa Energética. PDE projeta avanço da demanda de energia e ganho de espaço da eletricidade até 2036. Rio de Janeiro: EPE; 2026. Disponível em: [https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036](https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036)",
+      "after": "Empresa de Pesquisa Energética. PDE projeta avanço da demanda de energia e ganho de espaço da eletricidade até 2036. Rio de Janeiro: EPE; 2026. [citado 2026 nov 29]. Disponível em: [https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036](https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036",
+      "type": "bibliográfica",
+      "oldReference": 19
+    },
+    {
+      "id": "B20",
+      "before": "Brasil. Lei nº 15.504, de 15 de setembro de 2026. Institui o Regime Especial de Tributação para Serviços de Datacenter. Diário Oficial da União. Disponível em: [https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html)",
+      "after": "Brasil. Lei nº 15.504, de 15 de setembro de 2026. Institui o Regime Especial de Tributação para Serviços de Datacenter. Diário Oficial da União. [citado 2026 nov 29]. Disponível em: [https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-norma-pl.html",
+      "type": "bibliográfica",
+      "oldReference": 20
+    },
+    {
+      "id": "B21",
+      "before": "Ministério da Fazenda. Regime Especial de Tributação para Serviços de Datacenter é sancionado. Brasília: MF; 2026. Disponível em: [https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado)",
+      "after": "Ministério da Fazenda. Regime Especial de Tributação para Serviços de Datacenter é sancionado. Brasília: MF; 2026. [citado 2026 nov 29]. Disponível em: [https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
+      "type": "bibliográfica",
+      "oldReference": 21
+    },
+    {
+      "id": "B22",
+      "before": "Ministério Público Federal. MPF e DPU vão à Justiça para impedir operação de data center no Complexo do Pecém. Fortaleza: MPF; 2026. Disponível em: https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce",
+      "after": "Ministério Público Federal. MPF e DPU vão à Justiça para impedir operação de data center no Complexo do Pecém. Fortaleza: MPF; 2026. [citado 2026 nov 29]. Disponível em: https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce",
+      "type": "bibliográfica",
+      "oldReference": 22
+    },
+    {
+      "id": "B23",
+      "before": "UNESCO. United Nations World Water Development Report 2024: Water for Prosperity and Peace. Paris: UNESCO; 2024. Disponível em: [https://www.unesco.org/en/reports/wwdr/2024](https://www.unesco.org/en/reports/wwdr/2024)",
+      "after": "UNESCO. United Nations World Water Development Report 2024: Water for Prosperity and Peace. Paris: UNESCO; 2024. [citado 2026 nov 29]. Disponível em: [https://www.unesco.org/en/reports/wwdr/2024](https://www.unesco.org/en/reports/wwdr/2024)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.unesco.org/en/reports/wwdr/2024",
+      "type": "bibliográfica",
+      "oldReference": 23
+    },
+    {
+      "id": "B24",
+      "before": "International Energy Agency. Key Questions on Energy and AI. Paris: IEA; 2026. Disponível em: [https://www.iea.org/reports/key-questions-on-energy-and-ai](https://www.iea.org/reports/key-questions-on-energy-and-ai)",
+      "after": "International Energy Agency. Key Questions on Energy and AI. Paris: IEA; 2026. [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/key-questions-on-energy-and-ai](https://www.iea.org/reports/key-questions-on-energy-and-ai)",
+      "why": "Padronização bibliográfica e metadados comprovados na auditoria individual; data de consulta não significa acesso integral a fontes limitadas.",
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+      "type": "bibliográfica",
+      "oldReference": 24
+    },
+    {
+      "id": "Conclusao-Irlanda",
+      "before": "no cidadão irlandês que descobre a economia digital disputando os elétrons de sua casa [11]",
+      "after": "na sociedade irlandesa, onde os data centers já representam uma parcela expressiva da eletricidade medida [12]",
+      "why": "Generalizar personagem retórico; CSO documenta eletricidade medida nacional, não experiência de indivíduo específico.",
+      "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/",
+      "type": "editorial"
+    }
+  ],
+  "finalRefs": [
+    {
+      "originalNumber": 1,
+      "number": 1,
+      "text": "International Energy Agency. Energy and AI. Paris: IEA; 2025. [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/energy-and-ai](https://www.iea.org/reports/energy-and-ai)",
+      "verification": "Direto; resumo e ficha oficiais"
+    },
+    {
+      "originalNumber": 24,
+      "number": 2,
+      "text": "International Energy Agency. Key Questions on Energy and AI. Paris: IEA; 2026. [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/key-questions-on-energy-and-ai](https://www.iea.org/reports/key-questions-on-energy-and-ai)",
+      "verification": "Ficha/resumo e PDF oficiais acessíveis na etapa anterior; resumo reconferido"
+    },
+    {
+      "originalNumber": 3,
+      "number": 3,
+      "text": "Solomon S. Sustainable by design: Next-generation datacenters consume zero water for cooling [Internet]. Microsoft; 2024 dez 9 [citado 2026 nov 29]. Disponível em: [https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/](https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/)",
+      "verification": "URL original é uma raiz de CDN; documento direto alternativo consultado"
+    },
+    {
+      "originalNumber": 2,
+      "number": 4,
+      "text": "International Energy Agency. Powering Artificial Intelligence: Strategies for integrating data centres into electricity systems. Paris: IEA; 2026. [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/powering-artificial-intelligence/](https://www.iea.org/reports/powering-artificial-intelligence/)",
+      "verification": "Direto; PDF de 80 páginas"
+    },
+    {
+      "originalNumber": 6,
+      "number": 5,
+      "text": "U.S. Geological Survey. Industrial Water Use [Internet]. Reston: USGS. [citado 2026 nov 29]. Disponível em: [https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use](https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use)",
+      "verification": "Página direta acessível; Chapter 11B não recuperado nesta rodada"
+    },
+    {
+      "originalNumber": 4,
+      "number": 6,
+      "text": "International Energy Agency. World Energy Outlook 2026 [Internet]. Paris: IEA; 2026 [citado 2026 nov 29]. Disponível em: [https://www.iea.org/reports/world-energy-outlook-2026](https://www.iea.org/reports/world-energy-outlook-2026)",
+      "verification": "Ficha oficial acessível; PDF original 404; download atual excede leitor e acesso local recebeu desafio",
+      "limitations": "Valores 885/240 não certificados; pendência P03."
+    },
+    {
+      "originalNumber": 5,
+      "number": 7,
+      "text": "Li P, Yang J, Islam MA, Ren S. Making AI Less 'Thirsty'. Commun ACM. 2025;68(7):54-61. doi:10.1145/3724499. Disponível em: [https://doi.org/10.1145/3724499](https://doi.org/10.1145/3724499)",
+      "verification": "DOI/editora 403; Crossref acessível; preprint dos autores acessível"
+    },
+    {
+      "originalNumber": 10,
+      "number": 8,
+      "text": "Lawrence Berkeley National Laboratory. 2024 United States Data Center Energy Usage Report. Berkeley: LBNL; 2024. [citado 2026 nov 29]. Disponível em: [https://escholarship.org/uc/item/32d6m0d1](https://escholarship.org/uc/item/32d6m0d1)",
+      "verification": "Catálogo oficial acessível; registro original exige JavaScript"
+    },
+    {
+      "originalNumber": 7,
+      "number": 9,
+      "text": "Interstate Commission on the Potomac River Basin. Data Centers and Water Use in the Potomac River Basin. 2026. [citado 2026 nov 29]. Disponível em: [https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/](https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 8,
+      "number": 10,
+      "text": "Arizona Attorney General's Office. Attorney General Mayes Calls for Statewide Pause on Data Centers, Announces Town Hall on Ahwatukee Data Center Project. 2026. [citado 2026 nov 29]. Disponível em: [https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall](https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 9,
+      "number": 11,
+      "text": "Federal Energy Regulatory Commission. FERC Launches Aggressive Targeted Action to Speed Large Load Integration. 2026. [citado 2026 nov 29]. Disponível em: [https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration](https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 11,
+      "number": 12,
+      "text": "Central Statistics Office. Data Centres Metered Electricity Consumption 2025. Irlanda: CSO; 2026. [citado 2026 nov 29]. Disponível em: [https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/](https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 12,
+      "number": 13,
+      "text": "Commission for Regulation of Utilities. Decision on New Electricity Connection Policy for Data Centres. Irlanda: CRU; 2025. [citado 2026 nov 29]. Disponível em: [https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/](https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 13,
+      "number": 14,
+      "text": "Comissão Europeia. Regulamento Delegado (UE) 2024/1364. Bruxelas: EUR-Lex; 2024. [citado 2026 nov 29]. Disponível em: [https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj](https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj)",
+      "verification": "ELI e alternativas diretas bloqueadas por verificação JavaScript; índice oficial e referência 14 corroboram"
+    },
+    {
+      "originalNumber": 14,
+      "number": 15,
+      "text": "Comissão Europeia. In focus: Data centres – an energy-hungry challenge. 2025. [citado 2026 nov 29]. Disponível em: [https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en](https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 15,
+      "number": 16,
+      "text": "Chile. Segundo Tribunal Ambiental. Sentencia de 26 de febrero de 2024, R-271-2020 y R-270-2020 [Internet]. Santiago: Segundo Tribunal Ambiental; 2024 [citado 2026 nov 29]. Disponível em: [https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf](https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf)",
+      "verification": "Direto; resumo secundário"
+    },
+    {
+      "originalNumber": 16,
+      "number": 17,
+      "text": "Guzmán L. Tribunal ambiental anula aprobación del proyecto de Google “Cerrillos Data Center” y ordena incorporar efectos del cambio climático en la evaluación. Diario Financiero [Internet]. 2024 fev 27 [citado 2026 nov 29]. Disponível em: [https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos](https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos)",
+      "verification": "Trecho disponível, título, autoria e data acessíveis"
+    },
+    {
+      "originalNumber": 25,
+      "number": 18,
+      "text": "Chile. Servicio de Evaluación Ambiental, Dirección Región Metropolitana. Resuelve consulta de pertinencia de ingreso al SEIA del proyecto “Data Center Cerrillos” (PERTI-2026-7923) [Internet]. Santiago: SEA; 2026 out 16 [citado 2026 nov 29]. Disponível em: [https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947](https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947)",
+      "verification": "Ato primário consultado"
+    },
+    {
+      "originalNumber": 17,
+      "number": 19,
+      "text": "Ministerio de Ambiente del Uruguay. Proyecto Google Datacenter [Internet]. Montevidéu: MA. [citado 2026 nov 29]. Disponível em: [https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/](https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 18,
+      "number": 20,
+      "text": "Intendencia de Canelones. Google inicia construcción de su centro de datos en el Parque de las Ciencias de Canelones. 2024. [citado 2026 nov 29]. Disponível em: [https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones](https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones)",
+      "verification": "Notícia direta teve timeout; índice/vídeo institucionais localizados"
+    },
+    {
+      "originalNumber": 19,
+      "number": 21,
+      "text": "Empresa de Pesquisa Energética. PDE projeta avanço da demanda de energia e ganho de espaço da eletricidade até 2036. Rio de Janeiro: EPE; 2026. [citado 2026 nov 29]. Disponível em: [https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036](https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 20,
+      "number": 22,
+      "text": "Brasil. Lei nº 15.504, de 15 de setembro de 2026. Institui o Regime Especial de Tributação para Serviços de Datacenter. Diário Oficial da União. [citado 2026 nov 29]. Disponível em: [https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html](https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html)",
+      "verification": "Texto original e dados da norma acessíveis"
+    },
+    {
+      "originalNumber": 21,
+      "number": 23,
+      "text": "Ministério da Fazenda. Regime Especial de Tributação para Serviços de Datacenter é sancionado. Brasília: MF; 2026. [citado 2026 nov 29]. Disponível em: [https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado)",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 22,
+      "number": 24,
+      "text": "Ministério Público Federal. MPF e DPU vão à Justiça para impedir operação de data center no Complexo do Pecém. Fortaleza: MPF; 2026. [citado 2026 nov 29]. Disponível em: https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce",
+      "verification": "Direto"
+    },
+    {
+      "originalNumber": 23,
+      "number": 25,
+      "text": "UNESCO. United Nations World Water Development Report 2024: Water for Prosperity and Peace. Paris: UNESCO; 2024. [citado 2026 nov 29]. Disponível em: [https://www.unesco.org/en/reports/wwdr/2024](https://www.unesco.org/en/reports/wwdr/2024)",
+      "verification": "Página institucional direta acessível"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "P03",
+      "edition": "World Energy Outlook 2026",
+      "indicator": "Consumo hídrico associado a data centers (direto e cadeia de valor)",
+      "unit": "bilhões de litros",
+      "period": "2025",
+      "geography": "global",
+      "originalValues": [
+        885,
+        240
+      ],
+      "verification": "Escopo alegado no manuscrito; ficha e edição confirmadas, mas página/figura e metodologia quantitativa não recuperadas. Não tratado como conferência integral.",
+      "newAttempt": "Ficha e capítulo público Setting the scene consultados em 2026-11-29; capítulo não fornece os números. Não repetidos downloads já bloqueados.",
+      "proposedText": "A análise também precisa estabelecer seus limites: considerará apenas a operação local ou incluirá a eletricidade, os semicondutores e os demais equipamentos? O consumo direto de água e aquele associado à geração elétrica e às cadeias industriais são parcelas distintas; sua contabilização exige fronteiras explícitas e não pode ser atribuída exclusivamente à IA.",
+      "proposalApplied": false,
+      "reason": "Apresentar alternativa para decisão editorial, sem suprimir silenciosamente valores do manuscrito."
+    }
+  ]
+}

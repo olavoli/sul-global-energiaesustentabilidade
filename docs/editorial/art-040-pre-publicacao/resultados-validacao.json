@@ -1,0 +1,59 @@
+{
+  "branch": "codex/art-040-integracao",
+  "base": "070364bdd25d72938f001091d131da27b57d4882",
+  "editorial": "draft/writing",
+  "research": "fact-checking",
+  "deploy": false,
+  "merge": false,
+  "paidServices": false,
+  "socialActions": false,
+  "articleControl": {
+    "errors": 0,
+    "warnings": 0,
+    "structuredSources": 14
+  },
+  "targeted": {
+    "pass": 32,
+    "fail": 0,
+    "assertions": 568
+  },
+  "typecheck": true,
+  "lint": true,
+  "mdxBuild": true,
+  "fullSuite": {
+    "passed": 1213,
+    "failed": 6,
+    "unhandledErrors": 1,
+    "assertions": 10796
+  },
+  "visual": {
+    "widths": [
+      1440,
+      768,
+      390
+    ],
+    "images": 4,
+    "tables": 2,
+    "pageOverflow": false,
+    "noteLiteral": true,
+    "consoleErrors": 0
+  },
+  "accessibility": {
+    "minimumMeasuredContrast": 6.598059270675118,
+    "checkedElementsPerViewport": 161,
+    "keyboardTables": true,
+    "keyboardLinks": true,
+    "scope": "Contraste computado, semântica, foco e tabelas; não equivale a auditoria integral WCAG."
+  },
+  "publicVisibility": {
+    "repository": false,
+    "sitemap": false,
+    "rss": false
+  },
+  "aiDisclosure": {
+    "exact": true,
+    "characters": 895,
+    "sha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339"
+  },
+  "remainingApproval": "Saneamento científico e bibliográfico, gates de pesquisa e autorização editorial de publicação."
+}

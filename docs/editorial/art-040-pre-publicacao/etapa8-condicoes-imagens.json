@@ -1,0 +1,37 @@
+{
+  "consultedAt": "2026-11-29",
+  "provenance": {
+    "hero": "ChatGPT (OpenAI)",
+    "infographics": "Três: ChatGPT (OpenAI)",
+    "heroLogo": "Inserido posteriormente no Microsoft PowerPoint (PPTX)",
+    "destination": "ART-040 do Sul Global"
+  },
+  "sources": [
+    {
+      "url": "https://openai.com/policies/row-terms-of-use/",
+      "effective": "2026-01-01",
+      "clauses": "Content; Using our Services",
+      "finding": "Entre usuário e OpenAI, o usuário recebe os direitos da OpenAI sobre Output, na extensão permitida; mantém responsabilidade por direitos dos Inputs, avaliação do conteúdo e não representação como criação humana. Output pode ser semelhante ao de outros usuários."
+    },
+    {
+      "url": "https://openai.com/policies/services-agreement/",
+      "effective": "2026-01-01",
+      "clauses": "4.1,4.3,4.4",
+      "finding": "Para serviços empresariais abrangidos, direitos sobre Output são atribuídos ao Customer; Inputs e uso permanecem sob sua responsabilidade. Não se presume qual tipo de conta foi usado."
+    },
+    {
+      "url": "https://openai.com/policies/service-terms/",
+      "updated": "2026-11-13",
+      "finding": "Termos adicionais integram o contrato aplicável; a identificação ChatGPT não substitui direitos sobre material fornecido nem autorização editorial."
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/servicesagreement",
+      "effective": "2026-09-30",
+      "clauses": "2. Your Content; Microsoft 365 Apps and Services",
+      "finding": "Microsoft não reivindica propriedade de Your Content; direitos necessários continuam responsabilidade do usuário. O uso do aplicativo também está sujeito à licença aplicável; edição no PowerPoint não é licença adicional do logotipo."
+    }
+  ],
+  "concreteRestrictions": "Respeitar direitos de insumos e logotipo, termos aplicáveis e transparência da origem artificial. Não afirmar exclusividade, autoria humana integral ou endosso das plataformas. Não foi identificada proibição específica do uso editorial proposto nem exigência demonstrada de novo serviço pago.",
+  "limits": "Não foram auditados conta/plano, termos históricos exatos de criação ou contrato do aplicativo instalado. Não foi detectado conflito concreto que exija uma nova contratação; esta leitura não é uma certificação de titularidade sobre todo elemento. Não foram inferidas licenças de bancos de imagens ou outros serviços.",
+  "proposedOnly": true
+}

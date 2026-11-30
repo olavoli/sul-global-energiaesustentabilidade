@@ -1,0 +1,2966 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A inteligência artificial tem sede? A disputa por água e energia na nova geografia dos data centers",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "A inteligência artificial tem sede? A disputa por água e energia na nova geografia dos data centers"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "**REPORTAGEM ESPECIAL · TECNOLOGIA, RECURSOS NATURAIS E JUSTIÇA AMBIENTAL**",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "**REPORTAGEM ESPECIAL · TECNOLOGIA, RECURSOS NATURAIS E JUSTIÇA AMBIENTAL**"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "*Sul Global Energia e Sustentabilidade | ART-040*",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "*Sul Global Energia e Sustentabilidade | ART-040*"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "*Nos Estados Unidos, comunidades questionam o avanço das instalações digitais. Na Europa, as redes elétricas enfrentam pressões inéditas. No Sul Global, a promessa de investimentos tecnológicos esbarra em uma pergunta fundamental: quem controla os recursos naturais que sustentam a inteligência artificial?*",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "*Nos Estados Unidos, comunidades questionam o avanço das instalações digitais. Na Europa, as redes elétricas enfrentam pressões inéditas. No Sul Global, a promessa de investimentos tecnológicos esbarra em uma pergunta fundamental: quem controla os recursos naturais que sustentam a inteligência artificial?*"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "pontos-chave",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "pontos-chave"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A nuvem tem endereço.",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " A inteligência artificial depende de servidores, sistemas de refrigeração, eletricidade e uma extensa cadeia de materiais industriais.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A nuvem tem endereço.  A inteligência artificial depende de servidores, sistemas de refrigeração, eletricidade e uma extensa cadeia de materiais industriais."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Água e energia formam um par indissociável",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": ".",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Reduzir o consumo hídrico de um sistema de resfriamento pode elevar sua demanda elétrica, conforme a tecnologia e o clima.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Água e energia formam um par indissociável.  Reduzir o consumo hídrico de um sistema de resfriamento pode elevar sua demanda elétrica, conforme a tecnologia e o clima."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Os conflitos já possuem mapa.",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Estados Unidos e Europa registram disputas por água, conexão elétrica e distribuição de custos, com estudos, restrições e novas exigências regulatórias.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Os conflitos já possuem mapa. Estados Unidos e Europa registram disputas por água, conexão elétrica e distribuição de custos, com estudos, restrições e novas exigências regulatórias."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O Sul Global não precisa escolher entre desenvolvimento e proteção",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": ". Chile, Uruguai e Brasil demonstram que decisões técnicas, licenciamento e participação pública podem redesenhar projetos.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "O Sul Global não precisa escolher entre desenvolvimento e proteção. Chile, Uruguai e Brasil demonstram que decisões técnicas, licenciamento e participação pública podem redesenhar projetos."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A soberania digital começa pela transparência",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": ".",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Antes de conceder incentivos e autorizar grandes instalações, é necessário conhecer a origem da água, os impactos energéticos e os benefícios efetivos para a sociedade.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A soberania digital começa pela transparência. Antes de conceder incentivos e autorizar grandes instalações, é necessário conhecer a origem da água, os impactos energéticos e os benefícios efetivos para a sociedade."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Bloco de destaque",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Bloco de destaque"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "**ÁGUA, ENERGIA E JUSTIÇA AMBIENTAL**",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "**ÁGUA, ENERGIA E JUSTIÇA AMBIENTAL**"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O progresso digital não pode ter uma conta ambiental invisível. A instalação de um data center deve ser analisada como qualquer grande empreendimento industrial: com estudo de impactos, transparência, responsabilidade econômica e participação das comunidades. O verdadeiro avanço tecnológico não está apenas em processar mais informações, mas em utilizar melhor os recursos e distribuir de maneira justa os benefícios do desenvolvimento.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "O progresso digital não pode ter uma conta ambiental invisível. A instalação de um data center deve ser analisada como qualquer grande empreendimento industrial: com estudo de impactos, transparência, responsabilidade econômica e participação das comunidades. O verdadeiro avanço tecnológico não está apenas em processar mais informações, mas em utilizar melhor os recursos e distribuir de maneira justa os benefícios do desenvolvimento."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A nuvem tem endereço, temperatura e conta de água",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "A nuvem tem endereço, temperatura e conta de água"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Quando alguém pede a uma inteligência artificial que escreva uma mensagem, interprete uma imagem ou examine milhares de documentos, a resposta parece nascer de um espaço sem paredes. Alguns segundos depois, o resultado surge na tela, sem revelar o território necessário para produzi-lo. Entretanto, por trás dessa aparente imaterialidade existe uma infraestrutura de escala industrial: processadores executam bilhões de operações, transformadores alimentam circuitos, sistemas de ventilação movimentam enormes volumes de ar e equipamentos de refrigeração removem calor continuamente. Do lado de fora, linhas de transmissão, reservatórios e redes de abastecimento sustentam o funcionamento. A chamada nuvem não flutua, pois ocupa terrenos, consome recursos naturais e participa da economia física dos lugares onde se instala.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Quando alguém pede a uma inteligência artificial que escreva uma mensagem, interprete uma imagem ou examine milhares de documentos, a resposta parece nascer de um espaço sem paredes. Alguns segundos depois, o resultado surge na tela, sem revelar o território necessário para produzi-lo. Entretanto, por trás dessa aparente imaterialidade existe uma infraestrutura de escala industrial: processadores executam bilhões de operações, transformadores alimentam circuitos, sistemas de ventilação movimentam enormes volumes de ar e equipamentos de refrigeração removem calor continuamente. Do lado de fora, linhas de transmissão, reservatórios e redes de abastecimento sustentam o funcionamento. A chamada nuvem não flutua, pois ocupa terrenos, consome recursos naturais e participa da economia física dos lugares onde se instala."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Durante muito tempo, a expansão dos serviços digitais foi narrada como uma história de inovação: computadores menores, conexões mais rápidas, ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "armazenamento remoto. A inteligência artificial acrescentou outra dimensão a esse processo, porque treinar e operar modelos avançados requer capacidade computacional concentrada em instalações equipadas com processadores especializados. Essa concentração cria oportunidades econômicas, mas também conflitos que não se resolvem apenas com computadores mais eficientes.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Durante muito tempo, a expansão dos serviços digitais foi narrada como uma história de inovação: computadores menores, conexões mais rápidas, armazenamento remoto. A inteligência artificial acrescentou outra dimensão a esse processo, porque treinar e operar modelos avançados requer capacidade computacional concentrada em instalações equipadas com processadores especializados. Essa concentração cria oportunidades econômicas, mas também conflitos que não se resolvem apenas com computadores mais eficientes."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Segundo a Agência Internacional de Energia (IEA), os data centers consumiram aproximadamente 415 ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "TWh",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " de eletricidade em 2024, o equivalente a cerca de 1,5% da demanda elétrica mundial [1]. Em sua atualização de 2026, a agência estimou 485 ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "TWh",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " em 2025 e projetou aproximadamente 950 ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "TWh",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " para 2030 no cenário central [2]. Convém registrar que essas estatísticas abrangem diferentes serviços de processamento, armazenamento e comunicação, de modo que a inteligência artificial, isoladamente, não responde por todo esse consumo. A escala global impressiona, contudo pode ocultar o problema mais delicado: um consumo pequeno na média planetária pode representar uma carga extraordinária para uma cidade, uma subestação ou uma bacia hidrográfica. É nesse encontro entre uma indústria mundial e recursos locais que começa a investigação.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Segundo a Agência Internacional de Energia (IEA), os data centers consumiram aproximadamente 415 TWh de eletricidade em 2024, o equivalente a cerca de 1,5% da demanda elétrica mundial [1]. Em sua atualização de 2026, a agência estimou 485 TWh em 2025 e projetou aproximadamente 950 TWh para 2030 no cenário central [2]. Convém registrar que essas estatísticas abrangem diferentes serviços de processamento, armazenamento e comunicação, de modo que a inteligência artificial, isoladamente, não responde por todo esse consumo. A escala global impressiona, contudo pode ocultar o problema mais delicado: um consumo pequeno na média planetária pode representar uma carga extraordinária para uma cidade, uma subestação ou uma bacia hidrográfica. É nesse encontro entre uma indústria mundial e recursos locais que começa a investigação."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Uma fábrica de cálculos: por que os servidores precisam ser resfriados?",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Uma fábrica de cálculos: por que os servidores precisam ser resfriados?"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O princípio físico é simples: equipamentos eletrônicos consomem eletricidade e praticamente toda essa energia termina convertida em calor dentro da instalação. Se esse calor não for removido, a temperatura dos componentes sobe, comprometendo desempenho, confiabilidade e vida útil. Os data centers tradicionais utilizam arranjos de ventilação, água gelada e sistemas de rejeição térmica, enquanto equipamentos de inteligência artificial podem concentrar potências elevadas em um único conjunto de servidores, exigindo soluções mais intensivas de remoção de calor.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "O princípio físico é simples: equipamentos eletrônicos consomem eletricidade e praticamente toda essa energia termina convertida em calor dentro da instalação. Se esse calor não for removido, a temperatura dos componentes sobe, comprometendo desempenho, confiabilidade e vida útil. Os data centers tradicionais utilizam arranjos de ventilação, água gelada e sistemas de rejeição térmica, enquanto equipamentos de inteligência artificial podem concentrar potências elevadas em um único conjunto de servidores, exigindo soluções mais intensivas de remoção de calor."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Uma alternativa é o resfriamento líquido, no qual um fluido transporta energia térmica de componentes ou trocadores de calor. Outra possibilidade envolve circuitos de água gelada ligados a equipamentos externos, e determinadas instalações empregam torres de resfriamento que usam evaporação para rejeitar calor à atmosfera. Aqui aparece uma distinção essencial: resfriamento líquido não significa necessariamente desperdício elevado de água. Um circuito fechado pode recircular o fluido por longos períodos, porém, se o calor for finalmente rejeitado por uma torre evaporativa, haverá necessidade de reposição hídrica. Sistemas que dissipam calor diretamente no ar tendem a reduzir essa parcela do consumo, mas podem exigir mais eletricidade, ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "especialmente em condições climáticas desfavoráveis. A eficiência ambiental depende do conjunto, não do nome comercial da tecnologia.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Uma alternativa é o resfriamento líquido, no qual um fluido transporta energia térmica de componentes ou trocadores de calor. Outra possibilidade envolve circuitos de água gelada ligados a equipamentos externos, e determinadas instalações empregam torres de resfriamento que usam evaporação para rejeitar calor à atmosfera. Aqui aparece uma distinção essencial: resfriamento líquido não significa necessariamente desperdício elevado de água. Um circuito fechado pode recircular o fluido por longos períodos, porém, se o calor for finalmente rejeitado por uma torre evaporativa, haverá necessidade de reposição hídrica. Sistemas que dissipam calor diretamente no ar tendem a reduzir essa parcela do consumo, mas podem exigir mais eletricidade, especialmente em condições climáticas desfavoráveis. A eficiência ambiental depende do conjunto, não do nome comercial da tecnologia."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A Microsoft informou ter desenvolvido uma arquitetura para data centers voltados à IA que evita a evaporação de água durante o resfriamento, embora isso não elimine os demais usos hídricos da instalação ou de sua cadeia de suprimentos [3]. Trata-se de uma solução anunciada pela própria empresa, cujos resultados reais dependem da implantação e das condições operacionais. Os engenheiros enfrentam, portanto, um problema de otimização: diminuir o consumo de água, controlar a demanda elétrica, assegurar confiabilidade e administrar custos, metas que nem sempre melhoram simultaneamente.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A Microsoft informou ter desenvolvido uma arquitetura para data centers voltados à IA que evita a evaporação de água durante o resfriamento, embora isso não elimine os demais usos hídricos da instalação ou de sua cadeia de suprimentos [3]. Trata-se de uma solução anunciada pela própria empresa, cujos resultados reais dependem da implantação e das condições operacionais. Os engenheiros enfrentam, portanto, um problema de otimização: diminuir o consumo de água, controlar a demanda elétrica, assegurar confiabilidade e administrar custos, metas que nem sempre melhoram simultaneamente."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A pegada hídrica que não aparece na fachada",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "A pegada hídrica que não aparece na fachada"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Afirmar que uma instalação utiliza milhões de litros de água pode despertar preocupação imediata, contudo, sem conhecer a metodologia, o número informa menos do que parece. Captação é a retirada de água de uma fonte. Consumo hídrico corresponde à parcela que não retorna ao sistema de origem em condições e prazos equivalentes, frequentemente por evaporação. Descarte é o retorno de água ou efluentes, sujeito a características de qualidade e temperatura. Essas grandezas não são intercambiáveis, conforme a sistematização metodológica da área de recursos hídricos [6]. Uma instalação pode captar água, utilizá-la em um circuito e devolver parte do volume, enquanto outra apresenta menor captação, mas perde fração proporcionalmente maior por evaporação.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Afirmar que uma instalação utiliza milhões de litros de água pode despertar preocupação imediata, contudo, sem conhecer a metodologia, o número informa menos do que parece. Captação é a retirada de água de uma fonte. Consumo hídrico corresponde à parcela que não retorna ao sistema de origem em condições e prazos equivalentes, frequentemente por evaporação. Descarte é o retorno de água ou efluentes, sujeito a características de qualidade e temperatura. Essas grandezas não são intercambiáveis, conforme a sistematização metodológica da área de recursos hídricos [6]. Uma instalação pode captar água, utilizá-la em um circuito e devolver parte do volume, enquanto outra apresenta menor captação, mas perde fração proporcionalmente maior por evaporação."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A análise também precisa estabelecer seus limites: considerará apenas a operação local ou incluirá a eletricidade, os semicondutores e os demais equipamentos? No World Energy Outlook 2026, a IEA estimou uma pegada de consumo hídrico associada aos data centers de aproximadamente 885 bilhões de litros em 2025, considerando a operação direta e componentes da cadeia energética e industrial, dos quais cerca de 240 bilhões de litros corresponderiam ao uso direto nas instalações [4]. São estimativas globais com escopo definido, e não medições individuais de cada empreendimento ou do consumo exclusivo de IA.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A análise também precisa estabelecer seus limites: considerará apenas a operação local ou incluirá a eletricidade, os semicondutores e os demais equipamentos? No World Energy Outlook 2026, a IEA estimou uma pegada de consumo hídrico associada aos data centers de aproximadamente 885 bilhões de litros em 2025, considerando a operação direta e componentes da cadeia energética e industrial, dos quais cerca de 240 bilhões de litros corresponderiam ao uso direto nas instalações [4]. São estimativas globais com escopo definido, e não medições individuais de cada empreendimento ou do consumo exclusivo de IA."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Esse cuidado explica por que algumas comparações populares sobre litros consumidos por pergunta feita a um ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "chatbot",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " são frágeis, pois a quantidade varia conforme o modelo, a infraestrutura, a localização, o clima, a matriz elétrica e a metodologia empregada. A pesquisa Making AI ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Less",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " \"",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Thirsty",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "\", de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Pengfei",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Li e colaboradores, mostrou a importância de considerar essas diferenças espaciais e temporais, e seu mérito não está em fornecer uma medida definitiva para toda interação, mas em evidenciar recursos que raramente aparecem na interface dos serviços digitais [5]. Há ainda uma questão geográfica incontornável: retirar determinado volume de uma região úmida não produz os mesmos efeitos que retirar o mesmo volume de uma bacia submetida a secas recorrentes. A água tem geografia, e os conflitos surgem quando o planejamento digital ignora essa evidência.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Esse cuidado explica por que algumas comparações populares sobre litros consumidos por pergunta feita a um chatbot são frágeis, pois a quantidade varia conforme o modelo, a infraestrutura, a localização, o clima, a matriz elétrica e a metodologia empregada. A pesquisa Making AI Less \"Thirsty\", de Pengfei Li e colaboradores, mostrou a importância de considerar essas diferenças espaciais e temporais, e seu mérito não está em fornecer uma medida definitiva para toda interação, mas em evidenciar recursos que raramente aparecem na interface dos serviços digitais [5]. Há ainda uma questão geográfica incontornável: retirar determinado volume de uma região úmida não produz os mesmos efeitos que retirar o mesmo volume de uma bacia submetida a secas recorrentes. A água tem geografia, e os conflitos surgem quando o planejamento digital ignora essa evidência."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Estados Unidos: quando a expansão chega às comunidades",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Estados Unidos: quando a expansão chega às comunidades"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Nos Estados Unidos, o crescimento dos data centers tornou-se uma questão de infraestrutura e planejamento territorial, tanto que o país já concentrava 45% do consumo elétrico mundial dessas instalações em 2024, segundo a IEA [1]. Séries históricas nacionais também foram consolidadas pelo Lawrence Berkeley ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "National",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Laboratory",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ", que documenta a trajetória energética do setor [10]. No norte da Virgínia, um dos principais polos de processamento de dados do mundo, a expansão industrial levou instituições responsáveis pelos recursos hídricos a investigar possíveis impactos sobre o abastecimento. A Comissão Interestadual da Bacia do Rio Potomac (ICPRB) examinou o consumo direto de água dos data centers e seus cenários de crescimento como parte dos estudos de oferta e demanda da região metropolitana de Washington [7]. É fundamental não transformar projeções em fatos consumados: o estudo não significa que todos os empreendimentos causem desabastecimento, mas demonstra que a expansão precisa entrar no planejamento de longo prazo.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Nos Estados Unidos, o crescimento dos data centers tornou-se uma questão de infraestrutura e planejamento territorial, tanto que o país já concentrava 45% do consumo elétrico mundial dessas instalações em 2024, segundo a IEA [1]. Séries históricas nacionais também foram consolidadas pelo Lawrence Berkeley National Laboratory, que documenta a trajetória energética do setor [10]. No norte da Virgínia, um dos principais polos de processamento de dados do mundo, a expansão industrial levou instituições responsáveis pelos recursos hídricos a investigar possíveis impactos sobre o abastecimento. A Comissão Interestadual da Bacia do Rio Potomac (ICPRB) examinou o consumo direto de água dos data centers e seus cenários de crescimento como parte dos estudos de oferta e demanda da região metropolitana de Washington [7]. É fundamental não transformar projeções em fatos consumados: o estudo não significa que todos os empreendimentos causem desabastecimento, mas demonstra que a expansão precisa entrar no planejamento de longo prazo."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "No Arizona, a discussão assumiu uma dimensão política explícita. Em agosto de 2026, a procuradora-geral Kris ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Mayes",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " defendeu uma pausa estadual na aprovação e construção de novos data centers, particularmente projetos de grande escala destinados à IA, até que fossem estabelecidas condições adequadas para administrar o crescimento do setor [8]. A manifestação foi uma proposta de moratória, não uma comprovação de danos generalizados. Contudo, a água não é a única preocupação, porque data centers precisam de fornecimento elétrico confiável, e o crescimento rápido pode exigir novas linhas, subestações e geração. Em junho de 2026, a Comissão Federal Reguladora de Energia dos Estados Unidos (FERC) determinou que operadores regionais justificassem ou revisassem regras de conexão de grandes consumidores, com o objetivo de fortalecer salvaguardas de confiabilidade e proteção dos consumidores [9].",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "No Arizona, a discussão assumiu uma dimensão política explícita. Em agosto de 2026, a procuradora-geral Kris Mayes defendeu uma pausa estadual na aprovação e construção de novos data centers, particularmente projetos de grande escala destinados à IA, até que fossem estabelecidas condições adequadas para administrar o crescimento do setor [8]. A manifestação foi uma proposta de moratória, não uma comprovação de danos generalizados. Contudo, a água não é a única preocupação, porque data centers precisam de fornecimento elétrico confiável, e o crescimento rápido pode exigir novas linhas, subestações e geração. Em junho de 2026, a Comissão Federal Reguladora de Energia dos Estados Unidos (FERC) determinou que operadores regionais justificassem ou revisassem regras de conexão de grandes consumidores, com o objetivo de fortalecer salvaguardas de confiabilidade e proteção dos consumidores [9]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O ponto econômico é decisivo: se uma instalação demanda investimentos adicionais na rede, alguém precisa financiá-los, e, dependendo das regras tarifárias, parte desse custo pode ser compartilhada com consumidores que não utilizam diretamente os serviços digitais. Isso não acontece necessariamente em todos os projetos, pois uma instalação também pode diluir custos fixos de uma rede existente, desde que pague adequadamente por sua utilização. A pergunta correta, portanto, não é se todo data center encarece a eletricidade, mas quais investimentos sua chegada exige e como esses custos serão distribuídos.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "O ponto econômico é decisivo: se uma instalação demanda investimentos adicionais na rede, alguém precisa financiá-los, e, dependendo das regras tarifárias, parte desse custo pode ser compartilhada com consumidores que não utilizam diretamente os serviços digitais. Isso não acontece necessariamente em todos os projetos, pois uma instalação também pode diluir custos fixos de uma rede existente, desde que pague adequadamente por sua utilização. A pergunta correta, portanto, não é se todo data center encarece a eletricidade, mas quais investimentos sua chegada exige e como esses custos serão distribuídos."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Irlanda e Europa: o limite da rede e a era da transparência",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Irlanda e Europa: o limite da rede e a era da transparência"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Do outro lado do Atlântico, a experiência irlandesa revela como a expansão da economia digital pode alterar o perfil de consumo de um país. Em 2015, os data centers representavam aproximadamente 5% da eletricidade medida na Irlanda, e, em 2025, essa participação atingiu 23%, conforme dados publicados em julho de 2026 pelo Central ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Statistics",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Office (CSO) [11]. O indicador não corresponde a 23% de toda a energia utilizada pela economia, mas da eletricidade medida segundo a metodologia do levantamento, e, ainda assim, sua evolução é expressiva. A Irlanda tornou-se um exemplo de como uma estratégia de atração de investimentos tecnológicos pode gerar desafios de planejamento elétrico, pois o crescimento dos empreendimentos precisa ser compatibilizado com geração, transmissão, estabilidade e metas de descarbonização.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Do outro lado do Atlântico, a experiência irlandesa revela como a expansão da economia digital pode alterar o perfil de consumo de um país. Em 2015, os data centers representavam aproximadamente 5% da eletricidade medida na Irlanda, e, em 2025, essa participação atingiu 23%, conforme dados publicados em julho de 2026 pelo Central Statistics Office (CSO) [11]. O indicador não corresponde a 23% de toda a energia utilizada pela economia, mas da eletricidade medida segundo a metodologia do levantamento, e, ainda assim, sua evolução é expressiva. A Irlanda tornou-se um exemplo de como uma estratégia de atração de investimentos tecnológicos pode gerar desafios de planejamento elétrico, pois o crescimento dos empreendimentos precisa ser compatibilizado com geração, transmissão, estabilidade e metas de descarbonização."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Em dezembro de 2025, a Comissão de Regulação de Serviços Públicos da Irlanda (CRU) publicou novas regras para conexões elétricas de data centers, exigindo que novos empreendimentos prevejam capacidade de geração ou armazenamento, no local ou nas proximidades, compatível com sua demanda máxima de importação [12]. Essa resposta institucional não significa rejeitar a indústria digital, e sim reconhecer que novas cargas não podem ser tratadas como consumidores comuns quando suas características alteram a operação e a expansão do sistema.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Em dezembro de 2025, a Comissão de Regulação de Serviços Públicos da Irlanda (CRU) publicou novas regras para conexões elétricas de data centers, exigindo que novos empreendimentos prevejam capacidade de geração ou armazenamento, no local ou nas proximidades, compatível com sua demanda máxima de importação [12]. Essa resposta institucional não significa rejeitar a indústria digital, e sim reconhecer que novas cargas não podem ser tratadas como consumidores comuns quando suas características alteram a operação e a expansão do sistema."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A União Europeia também adotou uma iniciativa de transparência: o Regulamento Delegado (UE) 2024/1364 estabelece indicadores para o reporte de desempenho energético e ambiental de data centers, incluindo consumo de eletricidade, uso de água e reaproveitamento de calor [13]. Dois indicadores ajudam a compreender esse esforço. O Power ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Usage",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Effectiveness",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " (PUE) ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "relaciona a energia total consumida pela instalação à energia utilizada por seus equipamentos de tecnologia da informação, e, quanto mais próximo de 1, menor é a parcela adicional associada à infraestrutura. O Water ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Usage",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Effectiveness",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " (WUE) relaciona a água utilizada à energia consumida pelos equipamentos de TI, e sua interpretação exige conhecer o método de medição e o limite adotado. Um data center pode apresentar desempenho energético eficiente e ainda demandar muita água em uma bacia vulnerável, assim como uma instalação com baixo consumo hídrico direto pode depender de eletricidade cuja geração consome água ou produz emissões significativas. A Comissão Europeia sintetiza esse desafio em suas análises setoriais [14]. Os indicadores são instrumentos de comparação, não certificados automáticos de sustentabilidade, e a discussão europeia acrescenta uma lição essencial: não basta anunciar eficiência, é necessário medi-la, divulgá-la e contextualizá-la.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A União Europeia também adotou uma iniciativa de transparência: o Regulamento Delegado (UE) 2024/1364 estabelece indicadores para o reporte de desempenho energético e ambiental de data centers, incluindo consumo de eletricidade, uso de água e reaproveitamento de calor [13]. Dois indicadores ajudam a compreender esse esforço. O Power Usage Effectiveness (PUE) relaciona a energia total consumida pela instalação à energia utilizada por seus equipamentos de tecnologia da informação, e, quanto mais próximo de 1, menor é a parcela adicional associada à infraestrutura. O Water Usage Effectiveness (WUE) relaciona a água utilizada à energia consumida pelos equipamentos de TI, e sua interpretação exige conhecer o método de medição e o limite adotado. Um data center pode apresentar desempenho energético eficiente e ainda demandar muita água em uma bacia vulnerável, assim como uma instalação com baixo consumo hídrico direto pode depender de eletricidade cuja geração consome água ou produz emissões significativas. A Comissão Europeia sintetiza esse desafio em suas análises setoriais [14]. Os indicadores são instrumentos de comparação, não certificados automáticos de sustentabilidade, e a discussão europeia acrescenta uma lição essencial: não basta anunciar eficiência, é necessário medi-la, divulgá-la e contextualizá-la."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Chile e Uruguai: quando a participação pública redesenha o projeto",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Chile e Uruguai: quando a participação pública redesenha o projeto"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Na América Latina, o caso de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Cerrillos",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ", na região metropolitana de Santiago, mostra que a participação pública pode influenciar decisões de engenharia. A proposta de um data center do Google enfrentou questionamentos sobre o uso de recursos do aquífero Santiago Central, e moradores e autoridades contestaram aspectos da avaliação ambiental, particularmente diante da vulnerabilidade hídrica da região. Em fevereiro de 2024, o Segundo Tribunal Ambiental do Chile acolheu parcialmente uma reclamação e determinou que a análise ambiental incorporasse os efeitos das mudanças climáticas sobre a disponibilidade de água, conforme registrado no acompanhamento do Sabin Center for ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Climate",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Change",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Law, da Universidade de Columbia [15], e na imprensa especializada [16]. O histórico do empreendimento incluiu uma reformulação destinada a substituir torres de resfriamento com uso de água por equipamentos resfriados a ar.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Na América Latina, o caso de Cerrillos, na região metropolitana de Santiago, mostra que a participação pública pode influenciar decisões de engenharia. A proposta de um data center do Google enfrentou questionamentos sobre o uso de recursos do aquífero Santiago Central, e moradores e autoridades contestaram aspectos da avaliação ambiental, particularmente diante da vulnerabilidade hídrica da região. Em fevereiro de 2024, o Segundo Tribunal Ambiental do Chile acolheu parcialmente uma reclamação e determinou que a análise ambiental incorporasse os efeitos das mudanças climáticas sobre a disponibilidade de água, conforme registrado no acompanhamento do Sabin Center for Climate Change Law, da Universidade de Columbia [15], e na imprensa especializada [16]. O histórico do empreendimento incluiu uma reformulação destinada a substituir torres de resfriamento com uso de água por equipamentos resfriados a ar."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O episódio ganhou um novo capítulo em outubro de 2026, quando o Serviço de Avaliação Ambiental chileno concluiu que a configuração reformulada não exigia ingresso no sistema de avaliação de impacto ambiental. Essa decisão não equivale a uma autorização irrestrita para construir e operar, nem elimina as demais obrigações regulatórias. A trajetória evidencia algo importante: o questionamento de um empreendimento não precisa terminar em sua proibição, pois pode provocar a revisão do projeto, a substituição de tecnologias e a redefinição de requisitos ambientais. Não seria cientificamente correto afirmar que o novo sistema elimina toda a pegada hídrica, porque mesmo uma instalação resfriada a ar depende de eletricidade, equipamentos, manutenção e cadeias industriais. Entretanto, o caso demonstra que decisões ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "sobre recursos naturais podem alterar escolhas técnicas que inicialmente pareciam determinadas apenas por critérios econômicos.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "O episódio ganhou um novo capítulo em outubro de 2026, quando o Serviço de Avaliação Ambiental chileno concluiu que a configuração reformulada não exigia ingresso no sistema de avaliação de impacto ambiental. Essa decisão não equivale a uma autorização irrestrita para construir e operar, nem elimina as demais obrigações regulatórias. A trajetória evidencia algo importante: o questionamento de um empreendimento não precisa terminar em sua proibição, pois pode provocar a revisão do projeto, a substituição de tecnologias e a redefinição de requisitos ambientais. Não seria cientificamente correto afirmar que o novo sistema elimina toda a pegada hídrica, porque mesmo uma instalação resfriada a ar depende de eletricidade, equipamentos, manutenção e cadeias industriais. Entretanto, o caso demonstra que decisões sobre recursos naturais podem alterar escolhas técnicas que inicialmente pareciam determinadas apenas por critérios econômicos."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "No Uruguai, o projeto de data center do Google em Canelones passou por reformulações que incluíram o uso de resfriamento a ar. O Ministério do Ambiente uruguaio registra o empreendimento no Parque de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "las",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Ciencias",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ", em ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Ciudad",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "la",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Costa, e informa que a instalação foi concebida para operar continuamente, com fornecimento elétrico pela rede da UTE e geradores a diesel para emergências [17]. A administração de Canelones anunciou o início da construção em agosto de 2024 e apresentou o investimento como oportunidade de desenvolvimento tecnológico regional, destacando a substituição da alternativa anterior de refrigeração por uma solução a ar [18]. Há uma diferença entre reconhecer uma mudança tecnológica e concluir que o empreendimento não apresenta impactos relevantes, pois a segunda afirmação exigiria uma avaliação abrangente, incluindo energia, emissões, uso do solo e cadeia de suprimentos. A experiência uruguaia sugere que a negociação de investimentos pode envolver critérios concretos de tecnologia e abastecimento, caminho mais produtivo do que reduzir o debate à oposição entre receber empresas estrangeiras ou perder oportunidades econômicas.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "No Uruguai, o projeto de data center do Google em Canelones passou por reformulações que incluíram o uso de resfriamento a ar. O Ministério do Ambiente uruguaio registra o empreendimento no Parque de las Ciencias, em Ciudad de la Costa, e informa que a instalação foi concebida para operar continuamente, com fornecimento elétrico pela rede da UTE e geradores a diesel para emergências [17]. A administração de Canelones anunciou o início da construção em agosto de 2024 e apresentou o investimento como oportunidade de desenvolvimento tecnológico regional, destacando a substituição da alternativa anterior de refrigeração por uma solução a ar [18]. Há uma diferença entre reconhecer uma mudança tecnológica e concluir que o empreendimento não apresenta impactos relevantes, pois a segunda afirmação exigiria uma avaliação abrangente, incluindo energia, emissões, uso do solo e cadeia de suprimentos. A experiência uruguaia sugere que a negociação de investimentos pode envolver critérios concretos de tecnologia e abastecimento, caminho mais produtivo do que reduzir o debate à oposição entre receber empresas estrangeiras ou perder oportunidades econômicas."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Brasil: o Nordeste entre a ambição digital e o licenciamento",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Brasil: o Nordeste entre a ambição digital e o licenciamento"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O Brasil entrou de maneira mais explícita nessa disputa internacional. O planejamento energético nacional já considera o avanço dos grandes centros de processamento de dados: no Caderno de Demanda de Energia do Plano Decenal de Expansão de Energia 2036, divulgado em outubro de 2026, a Empresa de Pesquisa Energética (EPE) projetou que o consumo elétrico dos data centers brasileiros poderá atingir aproximadamente 30 ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "TWh",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " em 2036, uma projeção de planejamento sujeita a mudanças econômicas, tecnológicas e regulatórias [19]. O governo federal também sancionou, em setembro de 2026, a Lei nº 15.504, que instituiu o Regime Especial de Tributação para Serviços de Datacenter, conhecido como ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Redata",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " [20]. O mecanismo procura estimular investimentos e estabelece compromissos associados ao fornecimento de serviços, à sustentabilidade, à eletricidade e à eficiência hídrica.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "O Brasil entrou de maneira mais explícita nessa disputa internacional. O planejamento energético nacional já considera o avanço dos grandes centros de processamento de dados: no Caderno de Demanda de Energia do Plano Decenal de Expansão de Energia 2036, divulgado em outubro de 2026, a Empresa de Pesquisa Energética (EPE) projetou que o consumo elétrico dos data centers brasileiros poderá atingir aproximadamente 30 TWh em 2036, uma projeção de planejamento sujeita a mudanças econômicas, tecnológicas e regulatórias [19]. O governo federal também sancionou, em setembro de 2026, a Lei nº 15.504, que instituiu o Regime Especial de Tributação para Serviços de Datacenter, conhecido como Redata [20]. O mecanismo procura estimular investimentos e estabelece compromissos associados ao fornecimento de serviços, à sustentabilidade, à eletricidade e à eficiência hídrica."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Entre os critérios divulgados pelo Ministério da Fazenda estão a contratação de energia de fontes limpas ou renováveis, exigências de atendimento ao mercado interno e um índice de eficiência hídrica para resfriamento igual ou inferior a 0,05 litro por kWh, medido anualmente, nas condições legais aplicáveis [21]. O indicador representa uma exigência para o regime de incentivos, não uma garantia de impacto ambiental nulo, e sua efetividade dependerá da regulamentação, dos métodos de verificação e da fiscalização. Ao mesmo ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "tempo, a política industrial precisa responder a uma pergunta mais ampla: os incentivos públicos resultarão em capacidade tecnológica brasileira, serviços disponíveis à sociedade e formação profissional, ou beneficiarão principalmente a expansão da infraestrutura de empresas já dominantes?",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Entre os critérios divulgados pelo Ministério da Fazenda estão a contratação de energia de fontes limpas ou renováveis, exigências de atendimento ao mercado interno e um índice de eficiência hídrica para resfriamento igual ou inferior a 0,05 litro por kWh, medido anualmente, nas condições legais aplicáveis [21]. O indicador representa uma exigência para o regime de incentivos, não uma garantia de impacto ambiental nulo, e sua efetividade dependerá da regulamentação, dos métodos de verificação e da fiscalização. Ao mesmo tempo, a política industrial precisa responder a uma pergunta mais ampla: os incentivos públicos resultarão em capacidade tecnológica brasileira, serviços disponíveis à sociedade e formação profissional, ou beneficiarão principalmente a expansão da infraestrutura de empresas já dominantes?"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "No Ceará, o projeto Data Center Pecém passou a concentrar parte dessas tensões. Em maio de 2026, o Ministério Público Federal (MPF) e a Defensoria Pública da União (DPU) recomendaram adequações no licenciamento ambiental do empreendimento, incluindo questões relacionadas à participação de comunidades tradicionais, e, em setembro, ajuizaram ação civil pública buscando impedir o início da operação antes da consulta livre, prévia e informada ao povo indígena Anacé e da elaboração do EIA/Rima [22]. Essas medidas são iniciativas institucionais documentadas, e não devem ser descritas como sentença definitiva de irregularidade, nem como prova de que todos os impactos alegados já ocorreram. O ponto fundamental é outro: projetos de grande porte precisam enfrentar suas implicações territoriais antes de se tornarem fatos consumados. No Nordeste, a disponibilidade de geração renovável, conexões internacionais e infraestrutura logística pode favorecer a atração de investimentos digitais, entretanto cada local apresenta condições próprias de abastecimento, ecossistemas, usos tradicionais do território e capacidade elétrica. Uma região não se torna automaticamente adequada para qualquer atividade apenas por apresentar abundância de sol ou vento, e também é necessário distinguir energia renovável contratada da eletricidade efetivamente disponível durante todas as horas do ano.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "No Ceará, o projeto Data Center Pecém passou a concentrar parte dessas tensões. Em maio de 2026, o Ministério Público Federal (MPF) e a Defensoria Pública da União (DPU) recomendaram adequações no licenciamento ambiental do empreendimento, incluindo questões relacionadas à participação de comunidades tradicionais, e, em setembro, ajuizaram ação civil pública buscando impedir o início da operação antes da consulta livre, prévia e informada ao povo indígena Anacé e da elaboração do EIA/Rima [22]. Essas medidas são iniciativas institucionais documentadas, e não devem ser descritas como sentença definitiva de irregularidade, nem como prova de que todos os impactos alegados já ocorreram. O ponto fundamental é outro: projetos de grande porte precisam enfrentar suas implicações territoriais antes de se tornarem fatos consumados. No Nordeste, a disponibilidade de geração renovável, conexões internacionais e infraestrutura logística pode favorecer a atração de investimentos digitais, entretanto cada local apresenta condições próprias de abastecimento, ecossistemas, usos tradicionais do território e capacidade elétrica. Uma região não se torna automaticamente adequada para qualquer atividade apenas por apresentar abundância de sol ou vento, e também é necessário distinguir energia renovável contratada da eletricidade efetivamente disponível durante todas as horas do ano."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O Sul Global pode construir uma economia digital diferente?",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "O Sul Global pode construir uma economia digital diferente?"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A expressão Sul Global reúne países com trajetórias históricas, estruturas econômicas e condições ambientais muito diversas, e não constitui uma categoria climática nem uma fronteira tecnológica uniforme. Brasil, Chile e Uruguai oferecem exemplos distintos: há países com elevada participação renovável na matriz elétrica, outros com sistemas dependentes de combustíveis fósseis, regiões com disponibilidade hídrica e territórios submetidos a escassez severa. Por isso, não faz sentido estabelecer uma única regra de localização para toda a infraestrutura digital. A questão mais relevante envolve a capacidade institucional de negociar investimentos com base no interesse público.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A expressão Sul Global reúne países com trajetórias históricas, estruturas econômicas e condições ambientais muito diversas, e não constitui uma categoria climática nem uma fronteira tecnológica uniforme. Brasil, Chile e Uruguai oferecem exemplos distintos: há países com elevada participação renovável na matriz elétrica, outros com sistemas dependentes de combustíveis fósseis, regiões com disponibilidade hídrica e territórios submetidos a escassez severa. Por isso, não faz sentido estabelecer uma única regra de localização para toda a infraestrutura digital. A questão mais relevante envolve a capacidade institucional de negociar investimentos com base no interesse público."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Um empreendimento pode gerar empregos qualificados, ampliar a conectividade, fortalecer serviços digitais e estimular atividades industriais, mas também pode receber benefícios fiscais, utilizar recursos locais e exigir ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "expansão de infraestrutura financiada parcialmente pela coletividade. Nenhum desses resultados é automático. A avaliação deve examinar a qualidade e a quantidade dos empregos, as compras locais, a formação profissional, o acesso aos serviços de processamento, a arrecadação e o custo das contrapartidas públicas, incluindo uma dimensão frequentemente esquecida: a distribuição geográfica dos benefícios. Uma cidade pode hospedar os equipamentos enquanto grande parte dos serviços prestados, das receitas e das decisões empresariais permanece concentrada em outros territórios. Construir soberania digital envolve muito mais do que possuir edifícios com servidores, pois requer formação técnica, capacidade de pesquisa, redes confiáveis, proteção de dados e instituições públicas capazes de desenvolver aplicações e serviços próprios. A UNESCO lembra que a água está relacionada à prosperidade, à paz e à distribuição dos benefícios sociais e econômicos, perspectiva que reforça a necessidade de tratar a governança hídrica como parte do planejamento de qualquer setor que dependa continuamente do recurso [23].",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Um empreendimento pode gerar empregos qualificados, ampliar a conectividade, fortalecer serviços digitais e estimular atividades industriais, mas também pode receber benefícios fiscais, utilizar recursos locais e exigir expansão de infraestrutura financiada parcialmente pela coletividade. Nenhum desses resultados é automático. A avaliação deve examinar a qualidade e a quantidade dos empregos, as compras locais, a formação profissional, o acesso aos serviços de processamento, a arrecadação e o custo das contrapartidas públicas, incluindo uma dimensão frequentemente esquecida: a distribuição geográfica dos benefícios. Uma cidade pode hospedar os equipamentos enquanto grande parte dos serviços prestados, das receitas e das decisões empresariais permanece concentrada em outros territórios. Construir soberania digital envolve muito mais do que possuir edifícios com servidores, pois requer formação técnica, capacidade de pesquisa, redes confiáveis, proteção de dados e instituições públicas capazes de desenvolver aplicações e serviços próprios. A UNESCO lembra que a água está relacionada à prosperidade, à paz e à distribuição dos benefícios sociais e econômicos, perspectiva que reforça a necessidade de tratar a governança hídrica como parte do planejamento de qualquer setor que dependa continuamente do recurso [23]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Tabela 1. Onde os conflitos e as respostas institucionais aparecem",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Tabela 1. Onde os conflitos e as respostas institucionais aparecem"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            "Local"
+          ],
+          [
+            "Questão principal"
+          ],
+          [
+            "Evidência ou resposta documentada"
+          ]
+        ],
+        [
+          [
+            "Virgínia, EUA"
+          ],
+          [
+            "Disponibilidade hídrica"
+          ],
+          [
+            "Estudo regional sobre demanda e consumo de água dos data centers"
+          ]
+        ],
+        [
+          [
+            "Arizona, EUA"
+          ],
+          [
+            "Água e infraestrutura"
+          ],
+          [
+            "Proposta de pausa na aprovação de novos empreendimentos, em agosto de 2026"
+          ]
+        ],
+        [
+          [
+            "Irlanda"
+          ],
+          [
+            "Capacidade elétrica"
+          ],
+          [
+            "Data centers alcançaram 23% da eletricidade medida em 2025; novas regras de conexão"
+          ]
+        ],
+        [
+          [
+            "União Europeia"
+          ],
+          [
+            "Transparência ambiental"
+          ],
+          [
+            "Indicadores obrigatórios de reporte energético e hídrico para instalações abrangidas"
+          ]
+        ],
+        [
+          [
+            "Chile"
+          ],
+          [
+            "Aquíferos e clima"
+          ],
+          [
+            "Reavaliação ambiental e reformulação do resfriamento em Cerrillos"
+          ]
+        ],
+        [
+          [
+            "Uruguai"
+          ],
+          [
+            "Projeto e refrigeração"
+          ],
+          [
+            "Empreendimento de Canelones redesenhado com resfriamento a ar"
+          ]
+        ],
+        [
+          [
+            "Brasil"
+          ],
+          [
+            "Incentivos e licenciamento"
+          ],
+          [
+            "Redata e questionamentos institucionais sobre o Data Center Pecém"
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Fontes: ICPRB, Procuradoria do Arizona, CSO, CRU, EUR-Lex, documentação chilena, Ministério do Ambiente do Uruguai, Ministério da Fazenda e MPF. Situações distintas, sem ranking de gravidade. ",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Fontes: ICPRB, Procuradoria do Arizona, CSO, CRU, EUR-Lex, documentação chilena, Ministério do Ambiente do Uruguai, Ministério da Fazenda e MPF. Situações distintas, sem ranking de gravidade. "
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O paradoxo da eficiência: gastar menos por cálculo e consumir mais no total",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "O paradoxo da eficiência: gastar menos por cálculo e consumir mais no total"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Uma das grandes promessas da indústria tecnológica é produzir processadores mais eficientes, aperfeiçoar algoritmos e melhorar os sistemas de refrigeração. Esses avanços são relevantes, porque uma mesma tarefa computacional pode exigir menos energia à medida que equipamentos e programas evoluem. Entretanto, a eficiência por unidade de serviço não determina, sozinha, o consumo agregado. Se executar uma tarefa se torna mais barato, ela pode ser utilizada com maior frequência, novas aplicações passam a ser economicamente possíveis e a demanda total pode crescer mesmo quando cada operação individual se torna mais eficiente. Esse fenômeno está associado ao chamado efeito rebote, discutido nos estudos de energia e economia e revisitado pela IEA em seu conjunto de questões-chave sobre energia e IA [24].",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Uma das grandes promessas da indústria tecnológica é produzir processadores mais eficientes, aperfeiçoar algoritmos e melhorar os sistemas de refrigeração. Esses avanços são relevantes, porque uma mesma tarefa computacional pode exigir menos energia à medida que equipamentos e programas evoluem. Entretanto, a eficiência por unidade de serviço não determina, sozinha, o consumo agregado. Se executar uma tarefa se torna mais barato, ela pode ser utilizada com maior frequência, novas aplicações passam a ser economicamente possíveis e a demanda total pode crescer mesmo quando cada operação individual se torna mais eficiente. Esse fenômeno está associado ao chamado efeito rebote, discutido nos estudos de energia e economia e revisitado pela IEA em seu conjunto de questões-chave sobre energia e IA [24]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Para compreender a trajetória dos data centers, precisamos acompanhar simultaneamente a eficiência dos equipamentos, o volume de processamento realizado e a expansão da infraestrutura. Também devemos evitar outro equívoco: considerar que comprar eletricidade renovável elimina instantaneamente os impactos do consumo. Contratos de energia limpa podem ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "financiar novos projetos e melhorar indicadores ambientais, contudo seu efeito depende de adicionalidade, localização, coincidência temporal entre geração e consumo e condições do sistema elétrico. Um data center alimentado por eletricidade de baixa emissão ainda utiliza materiais, ocupa território e precisa dissipar calor, da mesma forma que uma instalação com baixo consumo de água pode ter demanda energética maior do que outra com resfriamento evaporativo. A sustentabilidade está no balanço completo e nas condições reais de operação.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Para compreender a trajetória dos data centers, precisamos acompanhar simultaneamente a eficiência dos equipamentos, o volume de processamento realizado e a expansão da infraestrutura. Também devemos evitar outro equívoco: considerar que comprar eletricidade renovável elimina instantaneamente os impactos do consumo. Contratos de energia limpa podem financiar novos projetos e melhorar indicadores ambientais, contudo seu efeito depende de adicionalidade, localização, coincidência temporal entre geração e consumo e condições do sistema elétrico. Um data center alimentado por eletricidade de baixa emissão ainda utiliza materiais, ocupa território e precisa dissipar calor, da mesma forma que uma instalação com baixo consumo de água pode ter demanda energética maior do que outra com resfriamento evaporativo. A sustentabilidade está no balanço completo e nas condições reais de operação."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Tabela 2. Como avaliar as tecnologias de resfriamento",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Tabela 2. Como avaliar as tecnologias de resfriamento"
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            "Tecnologia"
+          ],
+          [
+            "Vantagem potencial"
+          ],
+          [
+            "Limitação importante"
+          ]
+        ],
+        [
+          [
+            "Resfriamento evaporativo"
+          ],
+          [
+            "Rejeição eficiente de calor em muitas condições"
+          ],
+          [
+            "Consumo de água por evaporação"
+          ]
+        ],
+        [
+          [
+            "Resfriamento a ar"
+          ],
+          [
+            "Menor necessidade de reposição hídrica direta"
+          ],
+          [
+            "Maior demanda energética em certas condições"
+          ]
+        ],
+        [
+          [
+            "Resfriamento líquido em circuito fechado"
+          ],
+          [
+            "Transporte eficiente do calor dos equipamentos"
+          ],
+          [
+            "Depende da etapa final de rejeição térmica"
+          ]
+        ],
+        [
+          [
+            "Recuperação de calor"
+          ],
+          [
+            "Aproveitamento energético externo"
+          ],
+          [
+            "Exige demanda útil, proximidade e infraestrutura"
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "*A comparação é qualitativa. Uma escolha adequada depende do clima, das temperaturas de operação, do sistema elétrico e do projeto completo.*",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "*A comparação é qualitativa. Uma escolha adequada depende do clima, das temperaturas de operação, do sistema elétrico e do projeto completo.*"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O que deveria ser exigido antes de aprovar um novo data center?",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "O que deveria ser exigido antes de aprovar um novo data center?"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A experiência internacional permite construir um conjunto de perguntas para orientar licenciamento, fiscalização e participação pública. A primeira diz respeito à água: qual será a fonte de abastecimento, quanto será captado, consumido e devolvido, como esses volumes variam nas estações secas, haverá uso de água de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "reúso",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " e qual é o efeito acumulado de empreendimentos próximos? A segunda envolve a eletricidade: qual será a demanda máxima, o consumo anual esperado e o perfil horário, a rede possui capacidade ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "disponível, será necessário construir novas instalações e quem financiará sua expansão? A terceira refere-se à tecnologia: qual método de resfriamento será empregado, quais refrigerantes serão utilizados, existem alternativas menos intensivas em recursos e há previsão de reaproveitamento de calor?",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A experiência internacional permite construir um conjunto de perguntas para orientar licenciamento, fiscalização e participação pública. A primeira diz respeito à água: qual será a fonte de abastecimento, quanto será captado, consumido e devolvido, como esses volumes variam nas estações secas, haverá uso de água de reúso e qual é o efeito acumulado de empreendimentos próximos? A segunda envolve a eletricidade: qual será a demanda máxima, o consumo anual esperado e o perfil horário, a rede possui capacidade disponível, será necessário construir novas instalações e quem financiará sua expansão? A terceira refere-se à tecnologia: qual método de resfriamento será empregado, quais refrigerantes serão utilizados, existem alternativas menos intensivas em recursos e há previsão de reaproveitamento de calor?"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "A quarta trata dos benefícios sociais: quantos empregos permanentes serão criados, qual será a participação de fornecedores locais, haverá programas de qualificação e os incentivos fiscais possuem contrapartidas mensuráveis? Por fim, existe a pergunta sobre transparência e governança: quem terá acesso às medições ambientais, como serão verificados os compromissos e quais mecanismos permitirão corrigir problemas identificados durante a operação? A resposta não pode depender exclusivamente de relatórios voluntários das próprias empresas, pois informações empresariais são importantes, mas precisam ser acompanhadas de critérios públicos, métodos consistentes e verificação independente. O desafio consiste em desenvolver uma infraestrutura digital eficiente sem transformar riscos ambientais em custos invisíveis para as comunidades.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "A quarta trata dos benefícios sociais: quantos empregos permanentes serão criados, qual será a participação de fornecedores locais, haverá programas de qualificação e os incentivos fiscais possuem contrapartidas mensuráveis? Por fim, existe a pergunta sobre transparência e governança: quem terá acesso às medições ambientais, como serão verificados os compromissos e quais mecanismos permitirão corrigir problemas identificados durante a operação? A resposta não pode depender exclusivamente de relatórios voluntários das próprias empresas, pois informações empresariais são importantes, mas precisam ser acompanhadas de critérios públicos, métodos consistentes e verificação independente. O desafio consiste em desenvolver uma infraestrutura digital eficiente sem transformar riscos ambientais em custos invisíveis para as comunidades."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Conclusão: por trás de cada servidor, existe uma comunidade que abre a torneira",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Conclusão: por trás de cada servidor, existe uma comunidade que abre a torneira"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Os números das fontes oficiais descrevem apenas metade do fenômeno [1,11]. A outra metade vive em corpos e territórios concretos: no morador do Arizona que vê o reservatório encolher antes do verão [9]; no cidadão irlandês que descobre a economia digital disputando os elétrons de sua casa [11]; no vizinho de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Cerrillos",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " que se organizou para defender o aquífero de seus pomares [15,16]; no povo Anacé que exige ser consultado antes de novas estruturas sobre seu território [22]; na família de Canelones que espera empregos sem perder água [17,18].",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "Os números das fontes oficiais descrevem apenas metade do fenômeno [1,11]. A outra metade vive em corpos e territórios concretos: no morador do Arizona que vê o reservatório encolher antes do verão [9]; no cidadão irlandês que descobre a economia digital disputando os elétrons de sua casa [11]; no vizinho de Cerrillos que se organizou para defender o aquífero de seus pomares [15,16]; no povo Anacé que exige ser consultado antes de novas estruturas sobre seu território [22]; na família de Canelones que espera empregos sem perder água [17,18]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": " Cada litro captado, cada megawatt contratado e cada incentivo concedido possuem nome, endereço e história. Por isso esta conclusão não celebra heróis nem vilaniza tecnologias. A inteligência artificial já ajuda a diagnosticar doenças, prever eventos extremos e ampliar o acesso ao conhecimento. Ignorar seus benefícios seria tão injusto quanto ignorar sua conta. A nuvem, convém lembrar, tem vizinhos.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": " Cada litro captado, cada megawatt contratado e cada incentivo concedido possuem nome, endereço e história. Por isso esta conclusão não celebra heróis nem vilaniza tecnologias. A inteligência artificial já ajuda a diagnosticar doenças, prever eventos extremos e ampliar o acesso ao conhecimento. Ignorar seus benefícios seria tão injusto quanto ignorar sua conta. A nuvem, convém lembrar, tem vizinhos."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "As referências apontam um caminho simples e exigente: decidir com dados transparentes, verificação independente e escuta prévia. A IEA documenta um consumo elétrico em expansão acelerada [1,3]; a UNESCO recorda que a água sustenta prosperidade e paz [23]; tribunais e reguladores demonstram que a participação pública redesenha projetos sem destruí-los [12,15,22].",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "As referências apontam um caminho simples e exigente: decidir com dados transparentes, verificação independente e escuta prévia. A IEA documenta um consumo elétrico em expansão acelerada [1,3]; a UNESCO recorda que a água sustenta prosperidade e paz [23]; tribunais e reguladores demonstram que a participação pública redesenha projetos sem destruí-los [12,15,22]."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "O futuro digital não será medido em ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "terawatts",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " nem em bilhões prometidos, mas no que permanece de pé em cada território quando os servidores silenciam: água limpa no copo, eletricidade justa na tomada, trabalho digno na rua e a certeza de que ninguém decidiu à revelia de quem vive ali. Porque atrás de cada resposta gerada em segundos existe uma pessoa que abre a torneira e confia que a água ainda estará lá. Essa confiança é o único recurso não renovável que nenhuma tecnologia pode substituir.",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "O futuro digital não será medido em terawatts nem em bilhões prometidos, mas no que permanece de pé em cada território quando os servidores silenciam: água limpa no copo, eletricidade justa na tomada, trabalho digno na rua e a certeza de que ninguém decidiu à revelia de quem vive ali. Porque atrás de cada resposta gerada em segundos existe uma pessoa que abre a torneira e confia que a água ainda estará lá. Essa confiança é o único recurso não renovável que nenhuma tecnologia pode substituir."
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "Referências biográficas ",
+          "bold": true,
+          "italic": false
+        }
+      ],
+      "text": "Referências biográficas "
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [],
+      "text": ""
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "1. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "International",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Agency",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " AI. Paris: IEA; 2025. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.iea.org/reports/energy-and-ai",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        }
+      ],
+      "text": "1. International Energy Agency. Energy and AI. Paris: IEA; 2025. Disponível em: https://www.iea.org/reports/energy-and-ai"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "2. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "International",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Agency",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Powering",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Artificial ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Intelligence",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Paris: IEA; 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.iea.org/reports/powering-artificial-intelligence/",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence/"
+        }
+      ],
+      "text": "2. International Energy Agency. Powering Artificial Intelligence. Paris: IEA; 2026. Disponível em: https://www.iea.org/reports/powering-artificial-intelligence/"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "3. Microsoft. Arquitetura de data centers para IA com resfriamento sem evaporação de água [Internet]. Redmond: Microsoft; 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://cdn-dynmedia-1.microsoft.com",
+          "bold": false,
+          "italic": false,
+          "url": "https://cdn-dynmedia-1.microsoft.com"
+        }
+      ],
+      "text": "3. Microsoft. Arquitetura de data centers para IA com resfriamento sem evaporação de água [Internet]. Redmond: Microsoft; 2026. Disponível em: https://cdn-dynmedia-1.microsoft.com"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "4. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "International",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Agency",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". World Energy Outlook 2026. Paris: IEA; 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf"
+        }
+      ],
+      "text": "4. International Energy Agency. World Energy Outlook 2026. Paris: IEA; 2026. Disponível em: https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "5. Li P, Yang J, Islam MA, ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Ren",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " S. Making AI ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Less",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " \"",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Thirsty",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "\": ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Uncovering",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Addressing",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "the",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Secret",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Water ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Footprint",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "of",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " AI Models. ACM; 2025. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://doi.org/10.1145/3724499",
+          "bold": false,
+          "italic": false,
+          "url": "https://doi.org/10.1145/3724499"
+        }
+      ],
+      "text": "5. Li P, Yang J, Islam MA, Ren S. Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models. ACM; 2025. Disponível em: https://doi.org/10.1145/3724499"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "6. U.S. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Geological",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Survey",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Industrial Water Use [Internet]. Reston: USGS. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use"
+        }
+      ],
+      "text": "6. U.S. Geological Survey. Industrial Water Use [Internet]. Reston: USGS. Disponível em: https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "7. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Interstate",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Commission ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "on",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "the",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Potomac River ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Basin",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Data Centers ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Water Use in ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "the",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Potomac River ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Basin",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.potomacriver.org/focus-areas/water-resources-and-drinking-",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/"
+        },
+        {
+          "text": "water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/"
+        }
+      ],
+      "text": "7. Interstate Commission on the Potomac River Basin. Data Centers and Water Use in the Potomac River Basin. 2026. Disponível em: https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "8. Arizona ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Attorney",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "General's",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Office. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Attorney",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " General ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Mayes",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Calls",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " for ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Statewide",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Pause ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "on",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Data Centers. 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall"
+        }
+      ],
+      "text": "8. Arizona Attorney General's Office. Attorney General Mayes Calls for Statewide Pause on Data Centers. 2026. Disponível em: https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "9. Federal Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Regulatory",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Commission. FERC ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Launches",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Aggressive",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Targeted",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Action",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "to",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Speed",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Large ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Load",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Integration",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration"
+        }
+      ],
+      "text": "9. Federal Energy Regulatory Commission. FERC Launches Aggressive Targeted Action to Speed Large Load Integration. 2026. Disponível em: https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "10. Lawrence Berkeley ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "National",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Laboratory",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". 2024 United States Data Center Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Usage",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Report. Berkeley: LBNL; 2024. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://escholarship.org/uc/item/32d6m0d1",
+          "bold": false,
+          "italic": false,
+          "url": "https://escholarship.org/uc/item/32d6m0d1"
+        }
+      ],
+      "text": "10. Lawrence Berkeley National Laboratory. 2024 United States Data Center Energy Usage Report. Berkeley: LBNL; 2024. Disponível em: https://escholarship.org/uc/item/32d6m0d1"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "11. Central ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Statistics",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Office. Data Centres ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Metered",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Electricity",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Consumption",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " 2025. Irlanda: CSO; 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/"
+        }
+      ],
+      "text": "11. Central Statistics Office. Data Centres Metered Electricity Consumption 2025. Irlanda: CSO; 2026. Disponível em: https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "12. Commission for ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Regulation",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "of",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Utilities",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Decision ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "on",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " New ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Electricity",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Connection ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Policy",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " for Data Centres. Irlanda: CRU; 2025. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+        }
+      ],
+      "text": "12. Commission for Regulation of Utilities. Decision on New Electricity Connection Policy for Data Centres. Irlanda: CRU; 2025. Disponível em: https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "13. Comissão Europeia. Regulamento Delegado (UE) 2024/1364. Bruxelas: EUR-Lex; 2024. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
+          "bold": false,
+          "italic": false,
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj"
+        }
+      ],
+      "text": "13. Comissão Europeia. Regulamento Delegado (UE) 2024/1364. Bruxelas: EUR-Lex; 2024. Disponível em: https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "14. Comissão Europeia. Data centres: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "an",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "energy-hungry",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "challenge",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". 2025. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en",
+          "bold": false,
+          "italic": false,
+          "url": "https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en"
+        }
+      ],
+      "text": "14. Comissão Europeia. Data centres: an energy-hungry challenge. 2025. Disponível em: https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "15. Sabin Center for ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Climate",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Change",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Law, Columbia ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "University",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "October",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " 2024 Updates ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "to",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "the",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Climate",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Case ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Charts",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Nova York: Columbia ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "University",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "; 2024. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://climate.law.columbia.edu/news/october-2024-updates-climate-case-charts",
+          "bold": false,
+          "italic": false,
+          "url": "https://climate.law.columbia.edu/news/october-2024-updates-climate-case-charts"
+        }
+      ],
+      "text": "15. Sabin Center for Climate Change Law, Columbia University. October 2024 Updates to the Climate Case Charts. Nova York: Columbia University; 2024. Disponível em: https://climate.law.columbia.edu/news/october-2024-updates-climate-case-charts"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "16. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Diario",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Financiero",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Tribunal ambiental anula ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "aprobación",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "del",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "proyecto",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " de Google ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Cerrillos",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Santiago: DF; 2024. Disponível em: https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "16. Diario Financiero. Tribunal ambiental anula aprobación del proyecto de Google Cerrillos. Santiago: DF; 2024. Disponível em: https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "17. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Ministerio",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " de Ambiente ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "del",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Uruguay. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Proyecto",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Google Datacenter [Internet]. Montevidéu: MA. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/"
+        }
+      ],
+      "text": "17. Ministerio de Ambiente del Uruguay. Proyecto Google Datacenter [Internet]. Montevidéu: MA. Disponível em: https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "18. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Intendencia",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " de Canelones. Google inicia ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "construcción",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "su",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " centro de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "datos",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "en",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "el",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Parque de ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "las",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Ciencias",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". 2024. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones"
+        }
+      ],
+      "text": "18. Intendencia de Canelones. Google inicia construcción de su centro de datos en el Parque de las Ciencias. 2024. Disponível em: https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "19. Empresa de Pesquisa Energética. PDE projeta avanço da demanda de energia e ganho de espaço da eletricidade até 2036. Rio de Janeiro: EPE; 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036"
+        }
+      ],
+      "text": "19. Empresa de Pesquisa Energética. PDE projeta avanço da demanda de energia e ganho de espaço da eletricidade até 2036. Rio de Janeiro: EPE; 2026. Disponível em: https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "20. Brasil. Lei nº 15.504, de 15 de setembro de 2026. Institui o Regime Especial de Tributação para Serviços de Datacenter. Diário Oficial da União. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html",
+          "bold": false,
+          "italic": false,
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html"
+        }
+      ],
+      "text": "20. Brasil. Lei nº 15.504, de 15 de setembro de 2026. Institui o Regime Especial de Tributação para Serviços de Datacenter. Diário Oficial da União. Disponível em: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "21. Ministério da Fazenda. Regime Especial de Tributação para Serviços de Datacenter é sancionado. Brasília: MF; 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado"
+        }
+      ],
+      "text": "21. Ministério da Fazenda. Regime Especial de Tributação para Serviços de Datacenter é sancionado. Brasília: MF; 2026. Disponível em: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "22. Ministério Público Federal. MPF e DPU vão à Justiça para impedir operação de data center no Complexo do Pecém. Fortaleza: MPF; 2026. Disponível em: https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "text": "22. Ministério Público Federal. MPF e DPU vão à Justiça para impedir operação de data center no Complexo do Pecém. Fortaleza: MPF; 2026. Disponível em: https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "23. UNESCO. United ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Nations",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " World Water Development Report 2024: Water for ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Prosperity",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Peace. Paris: UNESCO; 2024. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.unesco.org/en/reports/wwdr/2024",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.unesco.org/en/reports/wwdr/2024"
+        }
+      ],
+      "text": "23. UNESCO. United Nations World Water Development Report 2024: Water for Prosperity and Peace. Paris: UNESCO; 2024. Disponível em: https://www.unesco.org/en/reports/wwdr/2024"
+    },
+    {
+      "type": "paragraph",
+      "style": null,
+      "runs": [
+        {
+          "text": "24. ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "International",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Agency",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": ". Key ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Questions",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "on",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " Energy ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": " AI. Paris: IEA; 2026. Disponível em: ",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+          "bold": false,
+          "italic": false,
+          "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+        }
+      ],
+      "text": "24. International Energy Agency. Key Questions on Energy and AI. Paris: IEA; 2026. Disponível em: https://www.iea.org/reports/key-questions-on-energy-and-ai"
+    }
+  ],
+  "documentSha256": "f1b83332217821da3eb2d39ba95ac0338aa30622c6e05e4da5562b850f731e47",
+  "extrasPresent": [
+    "docProps/core.xml"
+  ]
+}

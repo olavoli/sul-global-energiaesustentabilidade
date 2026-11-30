@@ -1,0 +1,570 @@
+{
+  "date": "2026-11-29",
+  "literalHumanQuotes": 0,
+  "entries": [
+    {
+      "id": "D01",
+      "original": "Segundo a Agência Internacional de Energia (IEA), os data centers consumiram aproximadamente 415 TWh de eletricidade em 2024, o equivalente a cerca de 1,5% da demanda elétrica mundial [1].",
+      "attributedTo": "IEA",
+      "nature": "Paráfrase",
+      "references": [
+        1
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        }
+      ],
+      "evidence": "Energy and AI: estimativa global de 2024.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D02",
+      "original": "Em sua atualização de 2026, a agência estimou 485 TWh em 2025 e projetou aproximadamente 950 TWh para 2030 no cenário central [2].",
+      "attributedTo": "IEA",
+      "nature": "Paráfrase",
+      "references": [
+        2
+      ],
+      "sources": [
+        {
+          "number": 2,
+          "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+        }
+      ],
+      "evidence": "Key Questions on Energy and AI: 485 TWh em 2025 e cenário central de 950 TWh para 2030.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D03",
+      "original": "A Microsoft informou ter desenvolvido uma arquitetura para data centers voltados à IA que evita a evaporação de água durante o resfriamento, embora isso não elimine os demais usos hídricos da instalação ou de sua cadeia de suprimentos [3].",
+      "attributedTo": "Microsoft; publicação assinada por Steve Solomon",
+      "nature": "Paráfrase de comunicação empresarial",
+      "references": [
+        3
+      ],
+      "sources": [
+        {
+          "number": 3,
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/"
+        }
+      ],
+      "evidence": "Anúncio de 09/12/2024 descreve circuito sem evaporação; distingue outros usos e implantação futura.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D04",
+      "original": "Essas grandezas não são intercambiáveis, conforme as definições e os limites de contabilização discutidos pela IEA e pelo USGS [4,5].",
+      "attributedTo": "IEA e USGS",
+      "nature": "Paráfrase",
+      "references": [
+        4,
+        5
+      ],
+      "sources": [
+        {
+          "number": 4,
+          "url": "https://www.iea.org/reports/powering-artificial-intelligence/"
+        },
+        {
+          "number": 5,
+          "url": "https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use"
+        }
+      ],
+      "evidence": "Definições de consumo/captação e limites de contabilização; Powering, p. 30.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D05",
+      "original": "A análise também precisa estabelecer seus limites: considerará apenas a operação local ou incluirá a eletricidade, os semicondutores e os demais equipamentos? No World Energy Outlook 2026, a IEA estimou uma pegada de consumo hídrico associada aos data centers de aproximadamente 885 bilhões de litros em 2025, considerando a operação direta e componentes da cadeia energética e industrial, dos quais cerca de 240 bilhões de litros corresponderiam ao uso direto nas instalações [6].",
+      "attributedTo": "IEA",
+      "nature": "Paráfrase",
+      "references": [
+        6
+      ],
+      "sources": [
+        {
+          "number": 6,
+          "url": "https://www.iea.org/reports/world-energy-outlook-2026"
+        }
+      ],
+      "evidence": "Box 1.10, p. 86, nota 5 e Figura 1.39, p. 87. Valores preservados conforme etapa6-weo.json.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D06",
+      "original": "A pesquisa Making AI Less \"Thirsty\", de Pengfei Li e colaboradores, mostrou a importância de considerar essas diferenças espaciais e temporais, e seu mérito não está em fornecer uma medida definitiva para toda interação, mas em evidenciar recursos que raramente aparecem na interface dos serviços digitais [7].",
+      "attributedTo": "Pengfei Li, Jianyi Yang, Mohammad A. Islam e Shaolei Ren",
+      "nature": "Paráfrase de pesquisa",
+      "references": [
+        7
+      ],
+      "sources": [
+        {
+          "number": 7,
+          "url": "https://doi.org/10.1145/3724499"
+        }
+      ],
+      "evidence": "Preprint dos próprios autores descreve variação espacial e temporal; metadados da publicação ACM conferidos anteriormente no Crossref.",
+      "access": "Fonte primária dos autores acessível; texto da editora não foi integralmente acessado.",
+      "correction": "Nenhuma. Making AI Less Thirsty é título da pesquisa, não uma fala literal."
+    },
+    {
+      "id": "D07",
+      "original": "Nos Estados Unidos, o crescimento dos data centers tornou-se uma questão de infraestrutura e planejamento territorial, tanto que o país já concentrava 45% do consumo elétrico mundial dessas instalações em 2024, segundo a IEA [1].",
+      "attributedTo": "IEA",
+      "nature": "Paráfrase",
+      "references": [
+        1
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        }
+      ],
+      "evidence": "Distribuição geográfica de 2024; não é só demanda de IA.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D08",
+      "original": "Séries históricas nacionais também foram consolidadas pelo Lawrence Berkeley National Laboratory, que documenta a trajetória energética do setor [8].",
+      "attributedTo": "Lawrence Berkeley National Laboratory",
+      "nature": "Paráfrase",
+      "references": [
+        8
+      ],
+      "sources": [
+        {
+          "number": 8,
+          "url": "https://escholarship.org/uc/item/32d6m0d1"
+        }
+      ],
+      "evidence": "Catálogo institucional do relatório de 2024; síntese histórica, sem introdução de valores adicionais.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D09",
+      "original": "A Comissão Interestadual da Bacia do Rio Potomac (ICPRB) examinou o consumo direto de água dos data centers e seus cenários de crescimento como parte dos estudos de oferta e demanda da região metropolitana de Washington [9].",
+      "attributedTo": "ICPRB",
+      "nature": "Paráfrase",
+      "references": [
+        9
+      ],
+      "sources": [
+        {
+          "number": 9,
+          "url": "https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/"
+        }
+      ],
+      "evidence": "Estudo regional de demanda e planejamento, sem comprovação de desabastecimento generalizado.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D10",
+      "original": "Em agosto de 2026, a procuradora-geral Kris Mayes defendeu uma pausa estadual na aprovação e construção de novos data centers, particularmente projetos de grande escala destinados à IA, até que fossem estabelecidas condições adequadas para administrar o crescimento do setor [10].",
+      "attributedTo": "Kris Mayes, procuradora-geral do Arizona",
+      "nature": "Paráfrase de declaração pessoal em fonte primária",
+      "references": [
+        10
+      ],
+      "sources": [
+        {
+          "number": 10,
+          "url": "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall"
+        }
+      ],
+      "evidence": "Comunicado de 31/08/2026 solicita pausa; não estabelece uma moratória em vigor.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D11",
+      "original": "Em junho de 2026, a Comissão Federal Reguladora de Energia dos Estados Unidos (FERC) determinou que operadores regionais justificassem ou revisassem regras de conexão de grandes consumidores, com o objetivo de fortalecer salvaguardas de confiabilidade e proteção dos consumidores [11].",
+      "attributedTo": "FERC",
+      "nature": "Paráfrase",
+      "references": [
+        11
+      ],
+      "sources": [
+        {
+          "number": 11,
+          "url": "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration"
+        }
+      ],
+      "evidence": "Comunicado de 18/06/2026: operadores devem justificar ou reformar regras de conexão.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D12",
+      "original": "Em 2015, os data centers representavam aproximadamente 5% da eletricidade medida na Irlanda, e, em 2025, essa participação atingiu 23%, conforme dados publicados em julho de 2026 pelo Central Statistics Office (CSO) [12].",
+      "attributedTo": "CSO",
+      "nature": "Paráfrase",
+      "references": [
+        12
+      ],
+      "sources": [
+        {
+          "number": 12,
+          "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/"
+        }
+      ],
+      "evidence": "Publicação de 07/07/2026: 5% da eletricidade medida em 2015 e 23% em 2025.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D13",
+      "original": "Em dezembro de 2025, a Comissão de Regulação de Serviços Públicos da Irlanda (CRU) publicou novas regras para conexões elétricas de data centers, exigindo que novos empreendimentos prevejam capacidade de geração ou armazenamento, no local ou nas proximidades, compatível com sua demanda máxima de importação [13].",
+      "attributedTo": "CRU",
+      "nature": "Paráfrase",
+      "references": [
+        13
+      ],
+      "sources": [
+        {
+          "number": 13,
+          "url": "https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+        }
+      ],
+      "evidence": "Comunicado de 12/12/2025 descreve geração e/ou armazenamento local ou próximo e máxima demanda de importação.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D14",
+      "original": "A União Europeia também adotou uma iniciativa de transparência: o Regulamento Delegado (UE) 2024/1364 estabelece indicadores para o reporte de desempenho energético e ambiental de data centers, incluindo consumo de eletricidade, uso de água e reaproveitamento de calor [14].",
+      "attributedTo": "Comissão Europeia",
+      "nature": "Paráfrase normativa",
+      "references": [
+        14
+      ],
+      "sources": [
+        {
+          "number": 14,
+          "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj"
+        }
+      ],
+      "evidence": "Regulamento e análise institucional delimitam reporte ambiental; não significam certificado de sustentabilidade.",
+      "access": "Metadados e correspondência institucional conferidos na auditoria anterior; acesso integral ao EUR-Lex sofreu limitação.",
+      "correction": "Nenhuma."
+    },
+    {
+      "id": "D15",
+      "original": "A Comissão Europeia sintetiza esse desafio em suas análises setoriais [15].",
+      "attributedTo": "Comissão Europeia",
+      "nature": "Paráfrase",
+      "references": [
+        15
+      ],
+      "sources": [
+        {
+          "number": 15,
+          "url": "https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en"
+        }
+      ],
+      "evidence": "Análise institucional de desafios energéticos; síntese editorial separada das obrigações legais.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D16",
+      "original": "Em fevereiro de 2024, o Segundo Tribunal Ambiental do Chile acolheu parcialmente uma reclamação e determinou que a análise ambiental incorporasse os efeitos das mudanças climáticas sobre a disponibilidade de água, conforme a sentença de 26 de fevereiro de 2024, nos processos R-271-2020 e R-270-2020 [16], também noticiada pela imprensa especializada [17].",
+      "attributedTo": "Segundo Tribunal Ambiental do Chile; imprensa especializada",
+      "nature": "Paráfrase judicial",
+      "references": [
+        16,
+        17
+      ],
+      "sources": [
+        {
+          "number": 16,
+          "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf"
+        },
+        {
+          "number": 17,
+          "url": "https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos"
+        }
+      ],
+      "evidence": "Sentença de 26/02/2024 é fonte primária para acolhimento parcial e reavaliação; Diario Financiero é fonte secundária.",
+      "access": "Sentença primária consultada. Notícia secundária tem limitação de acesso ao texto integral.",
+      "correction": "Nenhuma; não inferir proibição geral ou operação atual."
+    },
+    {
+      "id": "D17",
+      "original": "Com base nas informações apresentadas, o ato concluiu pela não obrigatoriedade de ingresso prévio no sistema de avaliação de impacto ambiental [18].",
+      "attributedTo": "SEA, Dirección Región Metropolitana",
+      "nature": "Paráfrase",
+      "references": [
+        18
+      ],
+      "sources": [
+        {
+          "number": 18,
+          "url": "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947"
+        }
+      ],
+      "evidence": "Ato de pertinência de 16/10/2026, pp. 1 e 7: decisão condicionada aos elementos apresentados, sem licença irrestrita.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D18",
+      "original": "O Ministério do Ambiente uruguaio registra o empreendimento no Parque de las Ciencias, em Ciudad de la Costa, e informa que a instalação foi concebida para operar continuamente, com fornecimento elétrico pela rede da UTE e geradores a diesel para emergências [19].",
+      "attributedTo": "Ministério do Ambiente do Uruguai",
+      "nature": "Paráfrase",
+      "references": [
+        19
+      ],
+      "sources": [
+        {
+          "number": 19,
+          "url": "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/"
+        }
+      ],
+      "evidence": "Página do projeto descreve concepção de operação contínua, resfriamento a ar, UTE e contingência a diesel; não prova operação comercial atual.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D19",
+      "original": "A administração de Canelones anunciou o início da construção em agosto de 2024 e apresentou o investimento como oportunidade de desenvolvimento tecnológico regional, destacando a substituição da alternativa anterior de refrigeração por uma solução a ar [20].",
+      "attributedTo": "Intendencia de Canelones",
+      "nature": "Paráfrase institucional",
+      "references": [
+        20
+      ],
+      "sources": [
+        {
+          "number": 20,
+          "url": "https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones"
+        }
+      ],
+      "evidence": "Texto institucional recuperado pelo índice registra anúncio de 30/08/2024 e alteração para resfriamento a ar.",
+      "access": "Acesso direto voltou a expirar; texto indexado institucional e página da agência de investimentos corroboram data e anúncio. Não registrar acesso HTTP integral bem-sucedido.",
+      "correction": "Nenhuma; preservar como anúncio histórico."
+    },
+    {
+      "id": "D20",
+      "original": "O planejamento energético nacional já considera o avanço dos grandes centros de processamento de dados: no Caderno de Demanda de Energia do Plano Decenal de Expansão de Energia 2036, divulgado em outubro de 2026, a Empresa de Pesquisa Energética (EPE) projetou que o consumo elétrico dos data centers brasileiros poderá atingir aproximadamente 30 TWh em 2036, uma projeção de planejamento sujeita a mudanças econômicas, tecnológicas e regulatórias [21].",
+      "attributedTo": "EPE",
+      "nature": "Paráfrase",
+      "references": [
+        21
+      ],
+      "sources": [
+        {
+          "number": 21,
+          "url": "https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036"
+        }
+      ],
+      "evidence": "Projeção do PDE 2036, divulgação de outubro de 2026; não resultado futuro garantido.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D21",
+      "original": "O governo federal também sancionou, em setembro de 2026, a Lei nº 15.504, que instituiu o Regime Especial de Tributação para Serviços de Datacenter, conhecido como Redata [22].",
+      "attributedTo": "Brasil",
+      "nature": "Paráfrase",
+      "references": [
+        22
+      ],
+      "sources": [
+        {
+          "number": 22,
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html"
+        }
+      ],
+      "evidence": "Lei 15.504/2026, data e criação do regime registradas na fonte legislativa.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D22",
+      "original": "Entre os critérios divulgados pelo Ministério da Fazenda estão a contratação de energia de fontes limpas ou renováveis, exigências de atendimento ao mercado interno e um índice de eficiência hídrica para resfriamento igual ou inferior a 0,05 litro por kWh, medido anualmente, nas condições legais aplicáveis [23].",
+      "attributedTo": "Ministério da Fazenda",
+      "nature": "Paráfrase",
+      "references": [
+        23
+      ],
+      "sources": [
+        {
+          "number": 23,
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado"
+        }
+      ],
+      "evidence": "Comunicação ministerial sobre critérios; artigo distingue indicadores, condicionantes e fiscalização.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D23",
+      "original": "Em maio de 2026, o Ministério Público Federal (MPF) e a Defensoria Pública da União (DPU) recomendaram adequações no licenciamento ambiental do empreendimento, incluindo questões relacionadas à participação de comunidades tradicionais, e, em setembro, ajuizaram ação civil pública buscando impedir o início da operação antes da consulta livre, prévia e informada ao povo indígena Anacé e da elaboração do EIA/Rima [24].",
+      "attributedTo": "MPF e DPU",
+      "nature": "Paráfrase",
+      "references": [
+        24
+      ],
+      "sources": [
+        {
+          "number": 24,
+          "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce"
+        }
+      ],
+      "evidence": "Notícia institucional de 10/09/2026 relata recomendação anterior e ajuizamento. Ação não equivale a sentença final.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D24",
+      "original": "A UNESCO lembra que a água está relacionada à prosperidade, à paz e à distribuição dos benefícios sociais e econômicos, perspectiva que reforça a necessidade de tratar a governança hídrica como parte do planejamento de qualquer setor que dependa continuamente do recurso [25].",
+      "attributedTo": "UNESCO",
+      "nature": "Paráfrase",
+      "references": [
+        25
+      ],
+      "sources": [
+        {
+          "number": 25,
+          "url": "https://www.unesco.org/en/reports/wwdr/2024"
+        }
+      ],
+      "evidence": "Relatório de 2024 associa água à prosperidade, paz e benefícios sociais; aplicação ao planejamento é síntese editorial.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D25",
+      "original": "Esse fenômeno está associado ao chamado efeito rebote, discutido nos estudos de energia e economia e revisitado pela IEA em seu conjunto de questões-chave sobre energia e IA [2].",
+      "attributedTo": "IEA",
+      "nature": "Paráfrase",
+      "references": [
+        2
+      ],
+      "sources": [
+        {
+          "number": 2,
+          "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+        }
+      ],
+      "evidence": "Discussão sobre eficiência e efeito rebote; não se atribui uma taxa universal de crescimento.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D26",
+      "original": "A outra metade vive em corpos e territórios concretos: nas comunidades do Arizona que debatem a expansão dos data centers e seus efeitos sobre água e eletricidade [10]; na sociedade irlandesa, onde os data centers já representam uma parcela expressiva da eletricidade medida [12]; na participação de moradores de Cerrillos na contestação da avaliação ambiental e de seus efeitos sobre o aquífero [16,17]; no povo Anacé que exige ser consultado antes de novas estruturas sobre seu território [24]; no debate sobre os benefícios econômicos e as exigências de recursos naturais do projeto de Canelones [19,20].",
+      "attributedTo": "Olavo Oliveira — interpretação editorial sobre comunidades",
+      "nature": "Interpretação editorial",
+      "references": [
+        10,
+        12,
+        16,
+        17,
+        19,
+        20,
+        24
+      ],
+      "sources": [
+        {
+          "number": 10,
+          "url": "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall"
+        },
+        {
+          "number": 12,
+          "url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/"
+        },
+        {
+          "number": 16,
+          "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf"
+        },
+        {
+          "number": 17,
+          "url": "https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos"
+        },
+        {
+          "number": 19,
+          "url": "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/"
+        },
+        {
+          "number": 20,
+          "url": "https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones"
+        },
+        {
+          "number": 24,
+          "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce"
+        }
+      ],
+      "evidence": "Parágrafo coletivo já corrigido na etapa anterior. Não há depoimento de morador, família ou entrevista atribuída.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Não usar como depoimento literal; a defesa de consulta Anacé é documentada aqui por MPF/DPU, não por entrevista direta com representante indígena."
+    },
+    {
+      "id": "D27",
+      "original": "As referências apontam um caminho simples e exigente: decidir com dados transparentes, verificação independente e escuta prévia.",
+      "attributedTo": "Olavo Oliveira — síntese editorial",
+      "nature": "Interpretação editorial",
+      "references": [
+        1,
+        2,
+        13,
+        16,
+        24,
+        25
+      ],
+      "sources": [
+        {
+          "number": 1,
+          "url": "https://www.iea.org/reports/energy-and-ai"
+        },
+        {
+          "number": 2,
+          "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+        },
+        {
+          "number": 13,
+          "url": "https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/"
+        },
+        {
+          "number": 16,
+          "url": "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf"
+        },
+        {
+          "number": 24,
+          "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce"
+        },
+        {
+          "number": 25,
+          "url": "https://www.unesco.org/en/reports/wwdr/2024"
+        }
+      ],
+      "evidence": "Integra resultados de instituições; não apresenta frase entre aspas atribuída a porta-voz.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    },
+    {
+      "id": "D28",
+      "original": "Essa confiança é o único recurso não renovável que nenhuma tecnologia pode substituir.",
+      "attributedTo": "Olavo Oliveira — encerramento literário",
+      "nature": "Ilustração narrativa / metáfora editorial",
+      "references": [],
+      "sources": [],
+      "evidence": "Metáfora de confiança, não classificação científica dos recursos naturais nem depoimento de pessoa identificada.",
+      "access": "Fonte primária institucional; conferência delimitada à afirmação.",
+      "correction": "Nenhuma; não apresentar como transcrição literal."
+    }
+  ],
+  "documentaryDistinction": "Condições de uso das imagens e avaliação humana de conflitos são campos do briefing, não declarações citadas no manuscrito. Permanecem sem declaração específica; não resolvidos automaticamente pela checagem das falas.",
+  "changesToArticle": false
+}

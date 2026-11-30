@@ -1,0 +1,56 @@
+{
+  "baseCommit": "070364bdd25d72938f001091d131da27b57d4882",
+  "runtime": "Bun 1.3.14, Windows, mesmas dependências via junction local",
+  "finalSuite": {
+    "passed": 1213,
+    "failed": 6,
+    "unhandledErrors": 1,
+    "assertions": 10796
+  },
+  "baselineSelection": {
+    "passed": 86,
+    "failed": 9,
+    "files": 7
+  },
+  "failures": [
+    {
+      "file": "scripts/i18n-operations/editorial-policy.test.ts",
+      "test": "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+      "reproducedInBase": true
+    },
+    {
+      "file": "scripts/i18n-operations/meaning.test.ts",
+      "test": "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+      "reproducedInBase": true
+    },
+    {
+      "file": "scripts/i18n-operations/operations.test.ts",
+      "test": "complete simulated calls persist usage and only create nonpublic pending drafts",
+      "reproducedInBase": true
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "test": "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+      "reproducedInBase": true
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "test": "standalone offline simulation and cost planner initialize without import cycles or credentials",
+      "reproducedInBase": true
+    },
+    {
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "test": "symlink state is rejected and no unrelated target history is deleted",
+      "reproducedInBase": true
+    }
+  ],
+  "extraError": {
+    "file": "scripts/i18n-operations/policy-cycle.test.ts:44",
+    "error": "EPERM em symlink de node_modules após timeout; teste e dependências não alterados. A base também apresenta EPERM no teste de symlink state-copy e falha no mesmo teste de policy-cycle."
+  },
+  "correctionsRelatedToArticle": [
+    "Substituído o campo legado sourceUrls por 14 fontes estruturadas efetivamente consultadas, mantendo as 24 referências originais no corpo.",
+    "Atualizada a expectativa exata de referencesInBody em science-menu.test.ts para incluir apenas o novo rascunho ART-040."
+  ],
+  "testOrTimeoutWorkarounds": false
+}

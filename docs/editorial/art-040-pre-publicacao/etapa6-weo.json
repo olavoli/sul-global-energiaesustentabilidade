@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-29",
+  "result": "Confirmado no texto extraído do PDF oficial disponibilizado pelo mecanismo de consulta; não somente por título ou fragmento curto de busca.",
+  "edition": "World Energy Outlook 2026",
+  "location": "Capítulo 1, Box 1.10, página impressa 86; Figura 1.39 e notas, página 87; nota 5, página 86.",
+  "source": "https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf",
+  "stableSource": "https://www.iea.org/reports/world-energy-outlook-2026",
+  "alternativeExtract": "https://www.iea.org/files/1027b259-ce5a-4f0d-8d03-3ba0338eaa18/WorldEnergyOutlook2026.pdf",
+  "exactExcerpts": [
+    "885 billion litres in 2025",
+    "240 billion litres was directly used within data centres",
+    "In this section, water use refers to consumption."
+  ],
+  "data": {
+    "total": 885,
+    "direct": 240,
+    "unit": "bilhões de litros",
+    "period": 2025,
+    "scope": "mundial, todos os data centers abrangidos pela estimativa; não exclusivamente IA",
+    "indicator": "consumo hídrico, distinto de captação",
+    "included": "resfriamento direto, geração de eletricidade, fabricação de semicondutores/microchips e fornecimento de energia primária"
+  },
+  "figureCaveat": "A figura reúne indicadores de anos distintos. O consumo é de 2025; o painel de capacidade/estresse hídrico é de 2026. Simulações PUE/WUE não representam todas as tecnologias.",
+  "accessLimits": "Consulta do texto extraído completo recuperou o Box e as notas. O endereço antigo respondeu 404 na tentativa de captura visual. O download atual é de 18,9 MB, excedeu o leitor e falhou na tentativa HTTP local. Não foi obtido PDF binário nem captura visual das páginas. A conclusão se limita à correspondência textual documentada, não a uma reprodução independente do modelo da IEA.",
+  "articleAction": "Preservar integralmente o parágrafo e os números. Alternativa de remoção proposta na etapa anterior não é necessária com esta evidência.",
+  "articleSha256": "a3a5177bc49d4200d64261cdd3fa2a538eb9473a41b8f785cd91490903f919d3"
+}

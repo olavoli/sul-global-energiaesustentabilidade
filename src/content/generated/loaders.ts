@@ -10,6 +10,9 @@ export const articleLoaders: Record<string, MdxModuleLoader> = {
     import("../../../content/articles/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo.mdx"),
   "a-energia-nuclear-esta-voltando": () =>
     import("../../../content/articles/a-energia-nuclear-esta-voltando.mdx"),
+  "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers":
+    () =>
+      import("../../../content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx"),
   "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico": () =>
     import("../../../content/articles/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico.mdx"),
   "a-maquina-que-transforma-calor-desperdicado-em-eletricidade": () =>

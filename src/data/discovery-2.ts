@@ -362,4 +362,23 @@ export default [
         "Costos, contratos, financiación, amoníaco y escenarios ilustrativos hasta 2030: condiciones para avanzar con el hidrógeno verde en Santa Catarina.",
     },
   },
+  {
+    slug: "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    sourceTitle:
+      "A inteligência artificial tem sede? A disputa por água e energia na nova geografia dos data centers",
+    sourceExcerpt:
+      "A expansão dos data centers conecta inteligência artificial, consumo de água e eletricidade, planejamento territorial e justiça ambiental.",
+    en: {
+      title:
+        "Is artificial intelligence thirsty? The struggle for water and energy in the new geography of data centers",
+      excerpt:
+        "Data center expansion connects artificial intelligence, water and electricity use, territorial planning and environmental justice.",
+    },
+    es: {
+      title:
+        "¿La inteligencia artificial tiene sed? La disputa por agua y energía en la nueva geografía de los centros de datos",
+      excerpt:
+        "La expansión de los centros de datos conecta inteligencia artificial, consumo de agua y electricidad, planificación territorial y justicia ambiental.",
+    },
+  },
 ];

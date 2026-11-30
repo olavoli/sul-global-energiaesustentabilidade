@@ -1,0 +1,193 @@
+articleSlug: a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers
+researchQuestion: Como a expansão dos data centers articula água, eletricidade,
+  planejamento territorial e justiça ambiental?
+scope: Integração fiel do Word ART-040, auditoria local e preparação para
+  revisão. Sem publicação nesta etapa.
+audience: Leitores do Sul Global Energia e Sustentabilidade.
+keyQuestions:
+  - Quais números são medições, estimativas e projeções?
+  - Como distinguir captação, consumo e descarte de água?
+  - Qual o alcance efetivo das decisões e propostas regulatórias?
+requiredData:
+  - "IEA, CSO e EPE: consumo de eletricidade, anos e cenários"
+  - Pegada hídrica e limites de contabilização
+  - Casos territoriais, normas e decisões documentadas
+requiredSourceTypes:
+  - Documentos oficiais e legislação
+  - Publicações acadêmicas
+  - Comunicados empresariais identificados como tais
+candidateSources:
+  - title: "2. International Energy Agency. Powering Artificial Intelligence. Paris:
+      IEA; 2026."
+    url: https://www.iea.org/reports/powering-artificial-intelligence/
+    note: O relatório existe (14/10/2026), mas os 485/950 TWh estão no resumo de Key
+      Questions on Energy and AI, referência 24. Propor correção da citação [2]
+      para [24], seguida de renumeração Vancouver.
+  - title: "3. Microsoft. Arquitetura de data centers para IA com resfriamento sem
+      evaporação de água [Internet]. Redmond: Microsoft; 2026."
+    url: https://cdn-dynmedia-1.microsoft.com
+    note: URL é apenas a raiz do CDN e retornou 404. Fonte empresarial direta
+      localizada em publicação de 09/12/2024 e atualização de 24/06/2026;
+      selecionar a fonte e ajustar título/data, sem presumir publicação em 2026
+      da URL incompleta.
+  - title: "4. International Energy Agency. World Energy Outlook 2026. Paris: IEA;
+      2026."
+    url: https://www.iea.org/files/9bd739f6-e4c8-4d09-902b-4e1eb7eb083f/WorldEnergyOutlook2026.pdf
+    note: Relatório WEO 2026 existe. PDF fornecido retornou 404; índices da IEA
+      apresentam 885/240 bilhões de litros em 2025, mas PDF integral não foi
+      recuperado. Não declarar verificação integral da metodologia.
+  - title: '5. Li P, Yang J, Islam MA, Ren S. Making AI Less "Thirsty": Uncovering
+      and Addressing the Secret Water Footprint of AI Models. ACM; 2025.'
+    url: https://doi.org/10.1145/3724499
+    note: DOI original retornou 403; preprint dos próprios autores no arXiv foi
+      consultado e confirma método e variação espacial/temporal. Conferir título
+      da versão publicada, periódico, volume e páginas Vancouver.
+  - title: "6. U.S. Geological Survey. Industrial Water Use [Internet]. Reston: USGS."
+    url: https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use
+    note: Página USGS Industrial Water Use consultada; apresenta usos/retiradas
+      industriais, mas não sustenta sozinha todas as definições de
+      consumo/descarte. Documento metodológico USGS Chapter 11B localizado como
+      complemento.
+  - title: "10. Lawrence Berkeley National Laboratory. 2024 United States Data
+      Center Energy Usage Report. Berkeley: LBNL; 2024."
+    url: https://escholarship.org/uc/item/32d6m0d1
+    note: Registro eScholarship exigiu verificação JavaScript. A publicação foi
+      localizada no catálogo oficial LBL e no PDF institucional, sem auditoria
+      numérica integral adicional.
+  - title: "13. Comissão Europeia. Regulamento Delegado (UE) 2024/1364. Bruxelas:
+      EUR-Lex; 2024."
+    url: https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj
+    note: "Acesso direto EUR-Lex bloqueado por desafio JavaScript; índices oficiais
+      e página da Comissão corroboram norma e indicadores. Escopo: instalações
+      abrangidas, não qualquer data center."
+  - title: "16. Diario Financiero. Tribunal ambiental anula aprobación del proyecto
+      de Google Cerrillos. Santiago: DF; 2024."
+    url: https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos
+    note: Notícia e trecho disponíveis de 27/02/2024 corroboram acolhimento parcial;
+      conferir autoria Laura Guzmán, título exato e data na bibliografia,
+      mantendo distinção da fonte judicial primária.
+  - title: 18. Intendencia de Canelones. Google inicia construcción de su centro de
+      datos en el Parque de las Ciencias. 2024.
+    url: https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones
+    note: Acesso direto à notícia teve timeout. Índice oficial de Canelones e vídeo
+      institucional identificam o anúncio em 30/08/2024; conteúdo integral da
+      notícia não foi conferido.
+confirmedSources:
+  - title: "International Energy Agency. Energy and AI. Paris: IEA; 2025."
+    url: https://www.iea.org/reports/energy-and-ai
+    organization: International Energy Agency
+    verifiedAt: 2026-11-29
+  - title: Interstate Commission on the Potomac River Basin. Data Centers and Water
+      Use in the Potomac River Basin. 2026.
+    url: https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/
+    organization: Interstate Commission on the Potomac River Basin
+    verifiedAt: 2026-11-29
+  - title: Arizona Attorney General's Office. Attorney General Mayes Calls for
+      Statewide Pause on Data Centers. 2026.
+    url: https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall
+    organization: Arizona Attorney General's Office
+    verifiedAt: 2026-11-29
+  - title: Federal Energy Regulatory Commission. FERC Launches Aggressive Targeted
+      Action to Speed Large Load Integration. 2026.
+    url: https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration
+    organization: Federal Energy Regulatory Commission
+    verifiedAt: 2026-11-29
+  - title: "Central Statistics Office. Data Centres Metered Electricity Consumption
+      2025. Irlanda: CSO; 2026."
+    url: https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/
+    organization: Central Statistics Office
+    verifiedAt: 2026-11-29
+  - title: "Commission for Regulation of Utilities. Decision on New Electricity
+      Connection Policy for Data Centres. Irlanda: CRU; 2025."
+    url: https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/
+    organization: Commission for Regulation of Utilities
+    verifiedAt: 2026-11-29
+  - title: "Comissão Europeia. Data centres: an energy-hungry challenge. 2025."
+    url: https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en
+    organization: Comissão Europeia
+    verifiedAt: 2026-11-29
+  - title: "Ministerio de Ambiente del Uruguay. Proyecto Google Datacenter
+      [Internet]. Montevidéu: MA."
+    url: https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/
+    organization: Ministerio de Ambiente del Uruguay
+    verifiedAt: 2026-11-29
+  - title: "Empresa de Pesquisa Energética. PDE projeta avanço da demanda de energia
+      e ganho de espaço da eletricidade até 2036. Rio de Janeiro: EPE; 2026."
+    url: https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036
+    organization: Empresa de Pesquisa Energética
+    verifiedAt: 2026-11-29
+  - title: Brasil. Lei nº 15.504, de 15 de setembro de 2026. Institui o Regime
+      Especial de Tributação para Serviços de Datacenter. Diário Oficial da
+      União.
+    url: https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html
+    organization: Brasil
+    verifiedAt: 2026-11-29
+  - title: "Ministério da Fazenda. Regime Especial de Tributação para Serviços de
+      Datacenter é sancionado. Brasília: MF; 2026."
+    url: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado
+    organization: Ministério da Fazenda
+    verifiedAt: 2026-11-29
+  - title: "Ministério Público Federal. MPF e DPU vão à Justiça para impedir
+      operação de data center no Complexo do Pecém. Fortaleza: MPF; 2026."
+    url: https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce
+    organization: Ministério Público Federal
+    verifiedAt: 2026-11-29
+  - title: "UNESCO. United Nations World Water Development Report 2024: Water for
+      Prosperity and Peace. Paris: UNESCO; 2024."
+    url: https://www.unesco.org/en/reports/wwdr/2024
+    organization: UNESCO
+    verifiedAt: 2026-11-29
+  - title: "International Energy Agency. Key Questions on Energy and AI. Paris: IEA;
+      2026."
+    url: https://www.iea.org/reports/key-questions-on-energy-and-ai
+    organization: International Energy Agency
+    verifiedAt: 2026-11-29
+rejectedSources: []
+openQuestions: []
+factChecks:
+  - statement: CSO informa 23% da eletricidade medida em 2025.
+    status: confirmed
+    sourceUrls:
+      - https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/
+  - statement: Lei 15.504/2026 estabelece WUE <=0,05 L/kWh, aferição anual.
+    status: confirmed
+    sourceUrls:
+      - https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html
+  - statement: A atualização 485/950 TWh deve ser vinculada a Key Questions on
+      Energy and AI.
+    status: confirmed
+    sourceUrls:
+      - https://www.iea.org/reports/key-questions-on-energy-and-ai
+  - statement: A sentença de 2024 e a pertinência SEA de 2026 identificam a Dataluna como titular ou proponente em Cerrillos; isso não comprova implantação.
+    status: confirmed
+    sourceUrls:
+      - https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947
+  - statement: WEO 2026, Box 1.10, p. 86, identifica 885 bilhões de litros de consumo hídrico global associado a data centers em 2025, dos quais 240 bilhões diretamente nas instalações; nota 5 distingue consumo de captação.
+    status: confirmed
+    sourceUrls:
+      - https://www.iea.org/reports/world-energy-outlook-2026
+imageRequirements:
+  origin: Quatro arquivos fornecidos pelo responsável; geração com ChatGPT
+    (OpenAI), logotipo da Hero inserido posteriormente no Microsoft PowerPoint
+    (PPTX), conforme declaração expressa nesta conversa.
+  license: "Uso editorial das quatro imagens no ART-040 autorizado expressamente pelo responsável editorial. Hero e três infográficos criados com ChatGPT (OpenAI); logotipo da Hero inserido no Microsoft PowerPoint (PPTX). Não foram informadas restrições adicionais de uso. Condições aplicáveis e direitos de terceiros preservados; não se atribui licença CC ou exclusividade."
+  authorization: "O responsável editorial autorizou expressamente a publicação editorial das quatro imagens do ART-040 (Hero e infográficos 1, 2 e 3), incluindo o logotipo inserido posteriormente na Hero, preservando os arquivos, créditos e a Nota de Transparência."
+  credit: "Hero e três infográficos: ChatGPT (OpenAI); logotipo da Hero: Microsoft
+    PowerPoint (PPTX)."
+  alt: Hero conceitual de profissionais e sistemas de água, refrigeração e
+    eletricidade em um data center.
+  width: 1998
+  height: 1125
+  aspectRatio: 1998:1125
+  socialVersion: Não preparada; nenhuma rede social autorizada.
+  usageRisk: Ilustrações conceituais, não registros documentais. Conferência
+    técnica e limites dos indicadores registrados na auditoria.
+  isDemoConfirmed: true
+conflictsOfInterestEvaluated: true
+editorialRisks:
+  - "CI obrigatório quality e visual aprovados no commit b09460143b1f752c122d03af42b54e4a495b5d82 (run 46339527950), antes das transições formais. As falhas Windows permanecem documentadas; não foram mascaradas nem convertidas em ausência de falhas locais. O commit administrativo resultante será validado novamente no mesmo PR, sem autorização de publicação."
+  - Correções autorizadas e renumeração Vancouver registradas individualmente em correcoes-cientificas.json; WEO confirmado textualmente, com limites de acesso registrados em etapa6-weo.json.
+  - "O responsável editorial aprovou expressamente a versão revisada do manuscrito ART-040, com 25 referências, tabelas, cinco pontos-chave, destaque e Nota de Transparência. O registro e as transições elegíveis foram autorizados; não há autorização de merge, deploy ou publicação em produção nesta etapa."
+  - "O responsável editorial confirmou expressamente ter realizado a avaliação de conflitos de interesse do ART-040 e não ter identificado conflitos de interesse a declarar. Registro da declaração humana nesta conversa; não constitui auditoria independente."
+researchStatus: ready-for-writing
+concreteImpediments: []

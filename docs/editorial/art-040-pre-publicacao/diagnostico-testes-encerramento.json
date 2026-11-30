@@ -1,0 +1,235 @@
+{
+  "baseCommit": "070364bdd25d72938f001091d131da27b57d4882",
+  "branch": "codex/art-040-integracao",
+  "comparison": "Logs da suíte completa ART-040 e seleção de 95 testes/7 arquivos da base; a base não teve uma nova execução integral de 1219 testes.",
+  "previousArticleRun": {
+    "passed": 1213,
+    "failed": 6,
+    "unhandledErrors": 1,
+    "assertions": 10796
+  },
+  "previousBaseSelection": {
+    "passed": 86,
+    "failed": 9,
+    "files": 7
+  },
+  "tests": [
+    {
+      "file": "scripts/i18n-operations/editorial-policy.test.ts",
+      "test": "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+      "reproducedInBase": true,
+      "sourceSha256": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb",
+      "baseSha256": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb",
+      "sourceUnchanged": true,
+      "articleEvidence": {
+        "line": 666,
+        "entry": "(fail) end-to-end: candidates, build validation, local installation, idempotence and exact rollback [884.96ms]"
+      },
+      "baseEvidence": {
+        "line": 73,
+        "entry": "(fail) end-to-end: candidates, build validation, local installation, idempotence and exact rollback [1444.02ms]"
+      },
+      "diagnosis": "Asserção literal usa separador / em caminho nativo Windows com barra inversa. Erro determinístico de portabilidade do teste, não do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/meaning.test.ts",
+      "test": "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+      "reproducedInBase": true,
+      "sourceSha256": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07",
+      "baseSha256": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07",
+      "sourceUnchanged": true,
+      "articleEvidence": {
+        "line": 739,
+        "entry": "(fail) complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy [5000.91ms]"
+      },
+      "baseEvidence": {
+        "line": 90,
+        "entry": "(fail) complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy [5003.46ms]"
+      },
+      "diagnosis": "Timeout padrão de 5000 ms durante ciclo simulado com 18 chamadas fictícias e persistência. Causa de desempenho exata não isolada; não é prova de falha de autenticação ou tradução real."
+    },
+    {
+      "file": "scripts/i18n-operations/operations.test.ts",
+      "test": "complete simulated calls persist usage and only create nonpublic pending drafts",
+      "reproducedInBase": true,
+      "sourceSha256": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5",
+      "baseSha256": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5",
+      "sourceUnchanged": true,
+      "articleEvidence": {
+        "line": 767,
+        "entry": "(fail) complete simulated calls persist usage and only create nonpublic pending drafts [2326.68ms]"
+      },
+      "baseEvidence": {
+        "line": 134,
+        "entry": "(fail) complete simulated calls persist usage and only create nonpublic pending drafts [3398.53ms]"
+      },
+      "diagnosis": "Mesmo problema de separadores: espera i18n/storage/review/ em caminho Windows. Comportamento de gravação não é invalidado pela asserção textual."
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "test": "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+      "reproducedInBase": true,
+      "sourceSha256": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "baseSha256": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "sourceUnchanged": true,
+      "articleEvidence": {
+        "line": 785,
+        "entry": "(fail) actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout [5005.96ms]"
+      },
+      "baseEvidence": {
+        "line": 164,
+        "entry": "(fail) actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout [5012.34ms]"
+      },
+      "diagnosis": "Timeout na preparação do checkout temporário; log global mostra rejeição tardia em publicCheckout:44, symlink de node_modules. Medições isoladas variam entre timeout e erro de fixture, portanto nem todo atraso foi atribuído ao symlink."
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "test": "standalone offline simulation and cost planner initialize without import cycles or credentials",
+      "reproducedInBase": true,
+      "sourceSha256": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "baseSha256": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "sourceUnchanged": true,
+      "articleEvidence": {
+        "line": 835,
+        "entry": "(fail) standalone offline simulation and cost planner initialize without import cycles or credentials [3636.18ms]"
+      },
+      "baseEvidence": {
+        "line": 168,
+        "entry": "(fail) standalone offline simulation and cost planner initialize without import cycles or credentials [5012.21ms]"
+      },
+      "diagnosis": "Log global da branch falha em publicCheckout:44 com EPERM antes de executar as duas CLIs; base falhou no mesmo caso com timeout. Não demonstra import cycle das CLIs."
+    },
+    {
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "test": "symlink state is rejected and no unrelated target history is deleted",
+      "reproducedInBase": true,
+      "sourceSha256": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "baseSha256": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "sourceUnchanged": true,
+      "articleEvidence": {
+        "line": 859,
+        "entry": "(fail) symlink state is rejected and no unrelated target history is deleted [7.05ms]"
+      },
+      "baseEvidence": {
+        "line": 190,
+        "entry": "(fail) symlink state is rejected and no unrelated target history is deleted [35.86ms]"
+      },
+      "diagnosis": "Fixture falha na própria criação do symlink de arquivo, antes de chegar à função copyStateChecked cuja proteção deveria exercitar. EPERM reproduzido isoladamente em ambas as árvores."
+    }
+  ],
+  "unchanged": [
+    {
+      "path": "package.json",
+      "branch": "f4da94ae7abf3879523b15b842b81389d3189f75a02e2d6e99eed7db85fd2b52",
+      "base": "f4da94ae7abf3879523b15b842b81389d3189f75a02e2d6e99eed7db85fd2b52",
+      "equal": true
+    },
+    {
+      "path": "bun.lock",
+      "branch": "69772e9b0529d205cfcc2b7c821ec997b56d8a197c95a182b2bdf5fb06f694c1",
+      "base": "69772e9b0529d205cfcc2b7c821ec997b56d8a197c95a182b2bdf5fb06f694c1",
+      "equal": true
+    },
+    {
+      "path": "scripts/i18n-operations/policy-cycle.test.ts",
+      "branch": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "base": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "equal": true
+    },
+    {
+      "path": "scripts/i18n-operations/automatic-fixtures.test.ts",
+      "branch": "7e83837334dbc998b996a379c6d136037a13618a2769003e6032f955122cfd46",
+      "base": "7e83837334dbc998b996a379c6d136037a13618a2769003e6032f955122cfd46",
+      "equal": true
+    },
+    {
+      "path": "scripts/i18n-operations/meaning-fixtures.test.ts",
+      "branch": "524ce4ba19aabef437b2b07cfa49d4062629df6e64b7b64214461286fef9b76b",
+      "base": "524ce4ba19aabef437b2b07cfa49d4062629df6e64b7b64214461286fef9b76b",
+      "equal": true
+    },
+    {
+      "path": "scripts/i18n-operations/editorial-policy.test.ts",
+      "branch": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb",
+      "base": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb",
+      "equal": true
+    },
+    {
+      "path": "scripts/i18n-operations/meaning.test.ts",
+      "branch": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07",
+      "base": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07",
+      "equal": true
+    },
+    {
+      "path": "scripts/i18n-operations/operations.test.ts",
+      "branch": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5",
+      "base": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5",
+      "equal": true
+    },
+    {
+      "path": "scripts/i18n-operations/state-copy.test.ts",
+      "branch": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "base": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "equal": true
+    }
+  ],
+  "isolated": {
+    "stateBranch": ".git/art040-encerramento/symlink-branch.log: EPERM, 14,52 ms",
+    "stateBase": ".git/art040-encerramento/symlink-base.log: EPERM, 14,26 ms",
+    "policyBranchSandbox": ".git/art040-encerramento/policy-isolated-branch.log: ENOENT na cópia da fixture, 659,65 ms",
+    "policyBaseSandbox": ".git/art040-encerramento/policy-isolated-base.log: timeout, 5003,15 ms",
+    "policyBranchSameRequestContext": ".git/art040-encerramento/policy-same-context-branch.log: timeout, 5008,33 ms",
+    "note": "O ENOENT adicional da fixture não foi ocultado nem declarado resolvido; é evidência de variabilidade do ambiente de teste, sem atribuição causal ao manuscrito."
+  },
+  "primitiveProbe": {
+    "node": {
+      "runtime": "node v24.18.1",
+      "results": [
+        {
+          "kind": "file",
+          "ok": false,
+          "code": "EPERM",
+          "syscall": "symlink"
+        },
+        {
+          "kind": "directory",
+          "ok": false,
+          "code": "EPERM",
+          "syscall": "symlink"
+        }
+      ]
+    },
+    "bun": {
+      "runtime": "bun 1.3.14",
+      "results": [
+        {
+          "kind": "file",
+          "ok": false,
+          "code": "EPERM",
+          "syscall": "symlink"
+        },
+        {
+          "kind": "directory",
+          "ok": false,
+          "code": "EPERM",
+          "syscall": "symlink"
+        }
+      ]
+    },
+    "scope": "Somente arquivo/diretório de fixture em mkdtemp; não houve alteração de permissão ou habilitação de recurso Windows."
+  },
+  "asynchronous": {
+    "exactSite": "scripts/i18n-operations/policy-cycle.test.ts:44",
+    "observed": "EPERM de symlink de node_modules surge depois de timeout, sob Unhandled error between tests.",
+    "mechanism": "Rejeição tardia após prazo do runner: ensaio sintético ignorado reproduziu 1 teste falho, 1 aprovado e 1 erro assíncrono. Não foi um novo resultado da suíte real.",
+    "syntheticFile": ".git/art040-encerramento/late-rejection.test.ts",
+    "syntheticOutput": ".git/art040-encerramento/late-rejection.log",
+    "limits": "Privilégio, política ou proteção específica que causa EPERM não identificados. O ensaio demonstra o mecanismo compatível, não mede todas as tarefas internas do teste real."
+  },
+  "logHashes": {
+    "branch": "9f741fa087745a438577048a8c4501a470f7216aa9322f71856a38eccd72e3c4",
+    "base": "cf639e108de45437cb3e1237201b3889681c3847b53934bd78ff46ae59f422e4"
+  },
+  "changesToTestsTimeoutsPermissions": false,
+  "recommendation": "Não desabilitar testes nem ampliar timeouts para obter verde. Propor correção de caminhos usando path.join/relative em etapa autorizada; homologar os testes reais no CI Linux já existente. Não inferir conformidade de produção a partir de teste que falhou na montagem da fixture."
+}
