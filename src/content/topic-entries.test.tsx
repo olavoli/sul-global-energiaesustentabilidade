@@ -10,7 +10,8 @@ import { TopicEntryContent } from "../components/article/TopicEntryContent";
 const entry = getTopicEntry("hidrogenio-verde")!;
 
 test("verbetes aprovados usam os IDs existentes, sem criar taxonomia", () => {
-  expect(topicEntries).toHaveLength(4);
+  expect(topicEntries.filter((e) => e.status === "approved")).toHaveLength(5);
+  expect(topicEntries).toHaveLength(5);
   expect(entry.termId).toBe(sourceTerm("tag", "hidrogênio verde").id);
   expect(entry.status).toBe("approved");
   expect(getTopicEntry("cobre")?.termId).toBe("tag:cobre");

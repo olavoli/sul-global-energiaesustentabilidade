@@ -1,0 +1,36 @@
+{
+  "changes": [
+    {
+      "section": "O nexo água-energia",
+      "before": "Nexo é o nome dado a essa interdependência. Uma dificuldade de abastecimento hídrico pode limitar a produção de energia; uma interrupção elétrica pode comprometer serviços de água. Planejar os dois sistemas separadamente pode ocultar vulnerabilidades e transferir problemas de um setor para o outro.",
+      "after": "Quando falta água, determinadas atividades energéticas podem enfrentar restrições. Quando falta eletricidade, sistemas de captação, tratamento e distribuição de água também podem ser comprometidos. Essa dependência mútua exige planejamento integrado, pois decisões tomadas isoladamente podem transferir vulnerabilidades entre setores.",
+      "sourceIds": [
+        "iea-nexo-2020",
+        "unesco-agua-energia"
+      ]
+    },
+    {
+      "section": "Hidrelétricas",
+      "before": "Nas hidrelétricas, a água que atravessa turbinas participa da conversão de energia em eletricidade. Esse uso é classificado como não consuntivo, mas isso não significa ausência de impacto: a operação de reservatórios interfere na disponibilidade para outros usos. Avaliações do consumo associado à hidroeletricidade dependem das condições locais e da metodologia adotada.",
+      "after": "Nas hidrelétricas, a água que atravessa turbinas participa da conversão de energia em eletricidade. Esse uso é classificado como não consuntivo, mas isso não significa ausência de impacto: a operação de reservatórios interfere na disponibilidade para outros usos. A presença de reservatórios também pode modificar o balanço hídrico pela evaporação. A parcela atribuível à geração elétrica depende das condições locais e da metodologia utilizada. Não se deve atribuir automaticamente toda a evaporação à geração elétrica, sobretudo em reservatórios de usos múltiplos.",
+      "sourceIds": [
+        "ana-outros-usos",
+        "iea-weo-nexo",
+        "ana-evaporacao-reservatorios"
+      ]
+    },
+    {
+      "section": "Termelétricas",
+      "before": "Em muitas termelétricas, a água participa da produção de vapor e da remoção de calor. Sistemas de passagem única captam água, transferem calor e a devolvem mais aquecida. Sistemas com recirculação reutilizam água, mas podem perder parte dela por evaporação em torres. Retirar menos não equivale necessariamente a consumir menos; tecnologia e condições de operação precisam ser identificadas.",
+      "after": "Em muitas termelétricas, a água participa da produção de vapor e da remoção de calor. Sistemas de passagem única captam água, transferem calor e a devolvem mais aquecida. Sistemas com recirculação reutilizam água, mas podem perder parte dela por evaporação em torres. Uma instalação que capta menos água não necessariamente consome menos: a quantidade evaporada e a parcela devolvida dependem da tecnologia de resfriamento e das condições de operação.",
+      "sourceIds": [
+        "usgs-termeletricas"
+      ]
+    }
+  ],
+  "newSource": {
+    "id": "ana-evaporacao-reservatorios",
+    "citation": "Agência Nacional de Águas e Saneamento Básico. ANA aprimora base técnica sobre evaporação de água de reservatórios no Brasil [Internet]. Brasília: ANA; 2021 nov 8 [atualizado 2022 nov 18].",
+    "url": "https://www.gov.br/ana/pt-br/assuntos/noticias-e-eventos/noticias/ana-aprimora-base-tecnica-sobre-evaporacao-de-agua-de-reservatorios-no-brasil/"
+  }
+}

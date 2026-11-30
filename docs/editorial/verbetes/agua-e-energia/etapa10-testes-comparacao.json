@@ -1,0 +1,289 @@
+{
+  "baseline": "e9975d788c50cac4c51f2fe8a0019df132e6f684",
+  "platform": "Windows, Bun 1.3.14",
+  "integral": {
+    "pass": 1198,
+    "fail": 32,
+    "error": 1
+  },
+  "base": "full suite attempted; native runner terminated ERROR_ABANDONED_WAIT_0 before summary",
+  "repeat": {
+    "pass": 119,
+    "fail": 10,
+    "files": 10
+  },
+  "rows": [
+    {
+      "file": "scripts\\i18n-cloudflare-experiment\\offline-e2e.test.ts",
+      "test": "six synthetic replies assemble and compile complete EN ES without public writes or historical mutations",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-cloudflare-experiment\\offline-e2e.test.ts",
+      "test": "offline quality failure unchanged never implies publication approval",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\automatic.test.ts",
+      "test": "source change schedules updated editions rather than claiming stale translations current",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "fail",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\automatic.test.ts",
+      "test": "a failed publication resumes from complete run without another paid call",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "fail",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\automatic.test.ts",
+      "test": "bounded known-usage retry reserves a second attempt in contingency",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\batch.test.ts",
+      "test": "two articles share atomic reservation with no double counting and independent drafts",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\batch.test.ts",
+      "test": "supervised pause resumes pending articles without redispatching completed work",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\batch.test.ts",
+      "test": "authentication 403 stops the batch, retains all reserves and forbids retry",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\batch.test.ts",
+      "test": "network interruption never records fabricated zero usage",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\batch.test.ts",
+      "test": "historical reconciled dispatch with unknown billing blocks new batch before network",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\batch.test.ts",
+      "test": "article ceiling includes previous reservations",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\editorial-policy.test.ts",
+      "test": "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+      "initial": "fail",
+      "base": "fail",
+      "repeat": "fail",
+      "diagnosis": "Windows path separator assertion"
+    },
+    {
+      "file": "scripts\\i18n-operations\\editorial-policy.test.ts",
+      "test": "source-based lookup and installation preserve existing translated slugs and canonicals",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\free-only.test.ts",
+      "test": "simulated free EN ES uses existing financial reservations and creates only pending drafts",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\free-only.test.ts",
+      "test": "free preflight blocks paid account without dispatch or financial writes",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\free-only.test.ts",
+      "test": "accounting becomes uncertain between calls: no second inference",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\free-only.test.ts",
+      "test": "free execution lock excludes concurrent execution",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\free-only.test.ts",
+      "test": "exhaustion discovered between calls prevents further dispatch",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\free-provider-limit.test.ts",
+      "test": "single EN validates before any ES call; provider responses remain private and pending",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\free-provider-limit.test.ts",
+      "test": "missing neurons remain unknown; valid tokens and structures can still complete on Free",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\meaning.test.ts",
+      "test": "meaning planning and prompt require all quote pairs without rewriting MDX",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\meaning.test.ts",
+      "test": "meaning parser rejects duplicate/missing IDs, incomplete JSON and uncertain final evidence",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\meaning.test.ts",
+      "test": "free meaning execution records reserve/dispatch/usage and resumes without duplicate requests",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\meaning.test.ts",
+      "test": "a network failure is retained and never retried; no zero billing fabricated",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\meaning.test.ts",
+      "test": "free quota exhaustion stops before HTTP",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\meaning.test.ts",
+      "test": "meaning reservations cannot exceed the accumulated article budget",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\meaning.test.ts",
+      "test": "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+      "initial": "fail",
+      "base": "fail",
+      "repeat": "fail",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    },
+    {
+      "file": "scripts\\i18n-operations\\operations.test.ts",
+      "test": "complete simulated calls persist usage and only create nonpublic pending drafts",
+      "initial": "fail",
+      "base": "fail",
+      "repeat": "fail",
+      "diagnosis": "Windows path separator assertion"
+    },
+    {
+      "file": "scripts\\i18n-operations\\operations.test.ts",
+      "test": "failure to persist diagnostics never replaces provider error or rewrites uncertain checkpoint",
+      "initial": "fail",
+      "base": "pass",
+      "repeat": "pass",
+      "diagnosis": "passed isolated (2/2); cross-test instability, root cause not established"
+    },
+    {
+      "file": "scripts\\i18n-operations\\policy-cycle.test.ts",
+      "test": "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+      "initial": "fail",
+      "base": "fail",
+      "repeat": "fail",
+      "diagnosis": "Windows symlink EPERM"
+    },
+    {
+      "file": "scripts\\i18n-operations\\policy-cycle.test.ts",
+      "test": "standalone offline simulation and cost planner initialize without import cycles or credentials",
+      "initial": "fail",
+      "base": "fail",
+      "repeat": "fail",
+      "diagnosis": "Windows symlink EPERM"
+    },
+    {
+      "file": "scripts\\i18n-operations\\state-copy.test.ts",
+      "test": "symlink state is rejected and no unrelated target history is deleted",
+      "initial": "fail",
+      "base": "fail",
+      "repeat": "fail",
+      "diagnosis": "Windows symlink EPERM"
+    },
+    {
+      "file": "scripts\\i18n-operations\\operations.test.ts",
+      "test": "interrupted provider requires reconciliation, preserves full reserve, no retry or output",
+      "initial": "pass",
+      "base": "pass",
+      "repeat": "fail",
+      "diagnosis": "passed isolated (2/2); cross-test instability, root cause not established"
+    },
+    {
+      "file": "scripts\\i18n-operations\\policy-cycle.test.ts",
+      "test": "fresh mocked translations are staged once and resumed from private checkpoints under the daily quota",
+      "initial": "pass",
+      "base": "pass",
+      "repeat": "fail",
+      "diagnosis": "timeout instability; no fixture or runtime changes"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "termId": "tag:hidrogenio-verde",
+    "status": "approved",
+    "editorialReviewedAt": "2026-11-27",
+    "words": 392,
+    "sections": 5,
+    "sources": 3,
+    "articles": 4
+  },
+  {
+    "termId": "tag:cobre",
+    "status": "approved",
+    "editorialReviewedAt": "2026-11-27",
+    "words": 280,
+    "sections": 4,
+    "sources": 2,
+    "articles": 1
+  },
+  {
+    "termId": "tag:armazenamento-de-energia",
+    "status": "approved",
+    "editorialReviewedAt": "2026-11-27",
+    "words": 294,
+    "sections": 4,
+    "sources": 3,
+    "articles": 7
+  },
+  {
+    "termId": "tag:transicao-energetica",
+    "status": "approved",
+    "editorialReviewedAt": "2026-11-27",
+    "words": 287,
+    "sections": 4,
+    "sources": 3,
+    "articles": 3
+  },
+  {
+    "termId": "tag:agua-e-energia",
+    "status": "approved",
+    "editorialReviewedAt": "2026-11-30",
+    "words": 576,
+    "sections": 5,
+    "sources": 7,
+    "articles": 2
+  }
+]

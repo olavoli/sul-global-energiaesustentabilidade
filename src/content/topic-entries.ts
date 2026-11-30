@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { waterEnergyDraft } from "./topic-entry-water-energy";
 import { stage3TopicEntries } from "./topic-entries-stage3";
 import { taxonomyCatalog } from "./taxonomy-catalog";
 
@@ -66,7 +67,7 @@ export const topicEntrySchema = z
   });
 export type TopicEntry = z.infer<typeof topicEntrySchema>;
 
-/** Four entries approved by the editorial owner in this conversation on 2026-11-27. */
+/** Four entries approved on 2026-11-27; Água e energia approved after its integral check on 2026-11-30. */
 export const topicEntries: readonly TopicEntry[] = [
   topicEntrySchema.parse({
     termId: "tag:hidrogenio-verde",
@@ -160,6 +161,7 @@ export const topicEntries: readonly TopicEntry[] = [
     ],
   }),
   ...stage3TopicEntries.map((entry) => topicEntrySchema.parse(entry)),
+  topicEntrySchema.parse(waterEnergyDraft),
 ];
 export function getTopicEntry(slug: string): TopicEntry | undefined {
   return topicEntries.find((entry) => entry.termId === "tag:" + slug);

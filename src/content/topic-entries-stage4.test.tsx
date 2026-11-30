@@ -18,14 +18,16 @@ test("classificação é apresentação configurável, não identidade de taxono
     expect(() => topicEntrySchema.parse({ ...entry, editorialClassification: " " })).toThrow();
   }
   expect(taxonomyCatalog.map((t) => t.id)).toEqual(ids);
-  expect(new Set(topicEntries.map((e) => e.editorialClassification)).size).toBe(4);
+  expect(new Set(topicEntries.map((e) => e.editorialClassification)).size).toBe(5);
 });
 
 test("as referências cadastradas são efetivamente utilizadas, sem citações soltas", () => {
   for (const entry of topicEntries) {
     const used = new Set([entry.definition, ...entry.sections].flatMap((block) => block.sourceIds));
     expect([...used].sort()).toEqual(entry.sources.map((source) => source.id).sort());
-    expect(entry.editorialReviewedAt).toBe("2026-11-27");
+    expect(entry.editorialReviewedAt).toBe(
+      entry.termId === "tag:agua-e-energia" ? "2026-11-30" : "2026-11-27",
+    );
   }
 });
 
@@ -57,7 +59,14 @@ const approvedHashes = [
 ];
 
 test("os quatro textos aprovados permanecem idênticos, incluindo fontes e classificação", () => {
-  for (const entry of topicEntries) {
+  expect(approvedHashes.map((h) => h.termId).sort()).toEqual(
+    topicEntries
+      .filter((e) => e.status === "approved" && e.termId !== "tag:agua-e-energia")
+      .map((e) => e.termId)
+      .sort(),
+  );
+  for (const approved of approvedHashes) {
+    const entry = topicEntries.find((e) => e.termId === approved.termId)!;
     const { status, editorialReviewedAt, ...content } = entry;
     expect(status).toBe("approved");
     expect(editorialReviewedAt).toBe("2026-11-27");
