@@ -1,0 +1,1384 @@
+{
+  "base": "9fd39c2e97d711a53ca4ac4e7f6bc0e1277740c5",
+  "environment": "production / https://sulglobalenergia.com.br",
+  "rows": [
+    {
+      "slug": "agricultura",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "381cc805cabaad776fbbf996787e148e0e67b693ea03126be146165c4e9851f0",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "e67ed29ebcd8cc580a1525c004ea5a0b573102575fdff5e675cb219df61c568c",
+        "en": "8c0400f598582b8f2cc888fc80077225ad76dd4cc3350a36d83ba5018b6c6dc8",
+        "es": "4116cdd34f53f20b3af92effa31dc39d32edd7c76c8884f0b98fd13197103e3b"
+      }
+    },
+    {
+      "slug": "agrivoltaica",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "d928eeeaa1cd69299a0e71b4290abd3f11bf380b04bc506e4f1f5d7fdfb2d780",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "ef86f1ccfd9ddc4b67439e1c462f5d72a2c7ac2f24e65cf617312b9231091bfb",
+        "en": "340a586aa0671e5a19f787a71c87e58819b199aa1c82a4be1a3738031dcfb16c",
+        "es": "8b7641f0f570bfca815c7191824cf767d392d6357818c79ebc8b478062d3d1fb"
+      }
+    },
+    {
+      "slug": "agua-e-energia",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "0602ef5e004847b15c248557beca5d3ee341d7b2c041bb8cd231fd32a3191718",
+      "taxonomyAlternatesHash": "1b66c4214a9de36977316aa87acdb387935ed34fe48ab591ad05d62c94ed15b7",
+      "taxonomyHeadHashes": {
+        "pt-BR": "ebeee4caad30e8d33623077df744be61c3b0ecea4fbaa55d2f7eb4296dd8f91a",
+        "en": "7264ec4efcec2ad66dd86bff8c376ca48a3d8152b744bd9c2ae44523bbd2f3fd",
+        "es": "aefffab0f89199b200d9116d691b1da307d12ef6fa6cee653ef340e8eaf2d5d7"
+      }
+    },
+    {
+      "slug": "amonia",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "93c0eaaeb86c78d90266223e27a02958bcbda12b7c5430d7fa3d68419d0df1a5",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "ecafd5869f149fe9cb27a1b03cea68d5dc0212c45906b8ed9e1c409f1851a0d7",
+        "en": "ecd8eb3b0f971ef72bb4df415f218acc2a2e2ee2c480d92e7c50d15fcf3b43eb",
+        "es": "84176d557405f0e793c385ab1c78cd27a46eeeae8d69ae2517eec98af6faccc7"
+      }
+    },
+    {
+      "slug": "amonia-verde",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "f08685d6dfe1ad28bb7909734ca6a12aba437dc970403eb002106e0dd5995212",
+      "taxonomyAlternatesHash": "d0ca0e97f3a8550c46ab6d99e09be32d9535f8ac6f322a78a293a2c2f548c138",
+      "taxonomyHeadHashes": {
+        "pt-BR": "aeeeefb0421bf5efe862c52292d17e4f2ddad79de79f9cb2b1f2f23c9a1d8eb8",
+        "en": "30916628e27838b8acf2016fd3f006509259ca117ae6d71ec2c791ada115c270",
+        "es": "e7e52c50baa671225e247ca0b7c2f935e9f78e7d33f24a51116a5a25b08f0f68"
+      }
+    },
+    {
+      "slug": "armazenamento",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "0f557729ec7bce1a1ad8b20e90016e4f0024d243e80d5e522c049e5ab2f668a1",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "7089ac44db6ea1c51ef6cb1cd98c099956fa78ed116b9cf74aeee0c77ff2a272",
+        "en": "136e19df52d5e484301916b4d1f0a9f5469a75aa3ddd7d0f6732b5bbc5c0ee22",
+        "es": "ea6bb81aba56ace2eb2af8768df2ef63678b91762dab2d46dff66bf29e098ef6"
+      }
+    },
+    {
+      "slug": "armazenamento-de-energia",
+      "articleCount": 7,
+      "sitemap": true,
+      "headHash": "4d763de6cb64a197ddd86f7a8a71d3c9f7a4fe63bb720578092b7de9a817a37f",
+      "taxonomyAlternatesHash": "4f323747d78b66ba71df300bbc986599aa2d16494e34e78c05e7fddf67d3d367",
+      "taxonomyHeadHashes": {
+        "pt-BR": "00eab3c7641facdf48df59570632e0acbe6b213e268bb99521f288b10eff9fb9",
+        "en": "fbae5fe931d04ba6de80e594faf9b22809d11350a7d9d54f62eb58411d4aa4ef",
+        "es": "1226514549767385fe4c155c946c81e9b53243424386da3d69b9cf73463a225b"
+      }
+    },
+    {
+      "slug": "armazenamento-de-longa-duracao-ldes",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "e1a9f4eda2d71d44339ba538e6860d01d175d10fb3667ecccb66d42d4764d294",
+      "taxonomyAlternatesHash": "00849f79e63cd3c1aea2de7bd6a3437ee7455b42318312490a020aa7931c9bd7",
+      "taxonomyHeadHashes": {
+        "pt-BR": "66feab1848a471b5747ac6c3b185ded4f4a742de50bd95d23bf95f353c2051ed",
+        "en": "84f03af82cbe5facac5326101896696422a4c1533f60066fb5b74083371c0807",
+        "es": "e4e4b2461509685e1c04889c4d3ceba59b1af1d9f3c27d198b2c1a6ad028e52a"
+      }
+    },
+    {
+      "slug": "armazenamento-termico",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "5ad0f6bb22d9ce827957466a9b1e005cacc9ef218250731a4b54e61161765e1d",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "493f0575e0ac0f241ff00970e9aeab6c072e36139e74e4cdeaa223f24e1a6b59",
+        "en": "d609ed6d0539d9c9aa89f9e4dc4c5b54fec5277a5af53609daae419fbeda1fcf",
+        "es": "ed3b34ec07103bfeb1205118c398a20140f9b6013f430e00c9aa5f9784f8f26e"
+      }
+    },
+    {
+      "slug": "arquitetura-bioclimatica",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "d8af00660592fe83d1641fe89f30d71ab9f6ed5434314593832d832bd45f7913",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "70c56b7eb1db038b8458913a7acfec00484ec9fd84fc70556a7091d1d2fdabfc",
+        "en": "8f8c3a04bee920419e56c4d748983c86dd617bd85c92bf00f86226b48ba5f15e",
+        "es": "390ef140364199832f13a0e1393726f0e8dd7456b35b247926bd339565d5664b"
+      }
+    },
+    {
+      "slug": "atencao-primaria-a-saude",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "a82c8b96e3a52761a2cb6a6d02d3cad365c523656420e5a7408a475bc3f54bbf",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "c57aab1fb408d6299c4a44f2dfb92705216db227ca60a645bd09e6cacebfb100",
+        "en": "5cf249371212e8d03dc3a45935ede1e99a5b74181752e8f6b326510d602161af",
+        "es": "38fb20e40138c3c1c6f5f9a3ce3c4ac26fab5a3fc58cc85c580d0a7932e531c4"
+      }
+    },
+    {
+      "slug": "baterias",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "ddcf7d0b17a1209860426c70909ed503e317d3ff0af0f74a284388df025e09f1",
+      "taxonomyAlternatesHash": "60bfb7c9a89dee65543e64d2c0f4523f44d85fc4ffed74557d2ef40f0bbc5ac1",
+      "taxonomyHeadHashes": {
+        "pt-BR": "029f7bac46236c865da7131f0b3a6c4051acf84ec0fc29543a1b582e5b1c3a24",
+        "en": "4ad66603aa89e88e254fec31f140a6d1b3472e66f1e769f5b37dbe8e10e55bdd",
+        "es": "54111a7d1a8e0982af3554d14b20b2da4d00dbb1ced3ca9b0a59c62fbce0065d"
+      }
+    },
+    {
+      "slug": "baterias-de-sodio",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "be48179cc4e2a5dd4f900109f19f0afd8d2a21fa508a0e599ea13bcd00b51916",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "7b2636ec7e0f9e76262741c5c243856a6a653d186fe237c3afabb2e03d5ca6b9",
+        "en": "259d50536f47c35ec0f333a9f031802f7f7270f25c29129db625fc3976dadd7e",
+        "es": "87f23caba27603d0b7342bcf015a64b022aabfd95dad8383427535468c9709a8"
+      }
+    },
+    {
+      "slug": "biomassa",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "570064856d8bb6d33c4f202e31fca7f06d7ff01e6e9b6e3c054acc5d594ad077",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "c77890633af4eea617ba9eca51ee8b06c8a43be0b5b559d0c1f6f894242b5bab",
+        "en": "2ae384a85d95956248d61fceb81e5f2943c0cb57e067f9b5e2d34c36431b5a9b",
+        "es": "b2f5df552c0dd2f42ba05f1cb40fb9945b9f252c1e0b7e2d398de25add0bb03d"
+      }
+    },
+    {
+      "slug": "bombeamento-de-agua",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "bc281d4ab66d05c3a627942f5c0124337f0692c90ddf8ffee2d28da63f0ea472",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "6ba4065966905634bd54145c1e582dd65ef858771912c80ed640e43227d25500",
+        "en": "6d4e43d0ca10c5e85739d1e27fd29b6df468e3c74b30b8e648d4e389d5bc8eca",
+        "es": "a066b78ded9f7e7a229b29aefdbd07038feb59ef34ff132849949162f3424e22"
+      }
+    },
+    {
+      "slug": "brasil",
+      "articleCount": 8,
+      "sitemap": true,
+      "headHash": "78affb87da6215c68c097c9525584b77ef840dfb835f8aa06c54b45552ec78f8",
+      "taxonomyAlternatesHash": "a0a52a5c9aae8e7d08c21e29424463317a956366a2980982db08a7c1fcbcfdd5",
+      "taxonomyHeadHashes": {
+        "pt-BR": "e878259db5d09dfe8a2b297294541f6ffd8f2eecb3ab82717c0bbb6e9b702024",
+        "en": "0651e687b379d01a8fe8c3ab7c0c7d0f089c8dfccf3267c43801a2e1c56c744e",
+        "es": "631e28fc2a0c5645c9cdc2c46d628965892981483967f7af298c3ff1ff6dd1b9"
+      }
+    },
+    {
+      "slug": "brics",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "8daab3c94ced4be7c34d9a7f2ad6c56c2c8cf0d00d46a2d7e845a2e7988ba778",
+      "taxonomyAlternatesHash": "8d37204b6f15492cc9aac2db3ecb8bc914f94b5ad6df5212b8678b132fe04576",
+      "taxonomyHeadHashes": {
+        "pt-BR": "179c63714973f6e7fe191039127c58427897f0498df29eeabbf5d9ccbf1de619",
+        "en": "b52f13c7283f64f54955194ec7f33a65ffad96cd46f7235ed23d491b90f8fe36",
+        "es": "93d1402c9b368e884c604d3434368367d998164daaf2b25c946e92ce81a55ff0"
+      }
+    },
+    {
+      "slug": "calor-residual",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "391ea110c0ad34e5a22536779fc56f6fe9361273810cf1c55d259fb6b42524aa",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "3c8f4067611b3e8f4787d7d8359a7216244c850e9c6614c1774b31287f6a3ba3",
+        "en": "85953a74a7a6a0f66509d0fc221fb6d65f3f1ac5457c494cc73aa830b8af1bf9",
+        "es": "069f0f028e0e26c57b8a42248e43c2fbf78f79b60efc3994c468f8d0759260c9"
+      }
+    },
+    {
+      "slug": "carneiro-hidraulico",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "ed1ea95d6eb3f8eddb40eddf131449ccf4136d55462dec75b9083571b621edd4",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "5726e7ccf2388ec530f6aa238a4d7d83d09f50e8b6deba92347ac355a605181f",
+        "en": "8cc00f22507e1e3a8fd76efbb096d518a12d8bbb94eff746f51d73156690afb7",
+        "es": "5008fb982703fd61d44821b50aa8010ae3ca535f0448bc7532396f9ab879f48d"
+      }
+    },
+    {
+      "slug": "carvao",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "27104852696513770d8e26a58cc7bb766eb3bb53b923f4c82706f330d9c526d1",
+      "taxonomyAlternatesHash": "574abb399de063f4f30423dad945295c5c557a9d3477702ba3ef5317d448a739",
+      "taxonomyHeadHashes": {
+        "pt-BR": "e970780cfc64627fc7bae1bcec48f7d33436dee9dcafddb23991822780fdb9a7",
+        "en": "477e8f767941dbab28c9f06e54382daa08b0ce0305640c07b1468a979e3ea1bd",
+        "es": "0310f83d3610995d4c13a007ef7b6096cc04c5759a71f94daf79da213d6b2e09"
+      }
+    },
+    {
+      "slug": "celesc",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "b02dddc959bd2c422712154c693ccb27a150f5f8f3d216b3b365ab123caf5acd",
+      "taxonomyAlternatesHash": "8a250ede7df9ccdb1b47e8df0bcb376d35e37b3fe285db49c3d151fa5f1a9b61",
+      "taxonomyHeadHashes": {
+        "pt-BR": "cf313ea1f6164c43de0a4073a14e7d7ccdcbf9280698681a79067ce3aae45a1d",
+        "en": "3749a74ed53524f53fc0eb3e405b02ce32e7b26b0aba0112ba48bb3addbaf19d",
+        "es": "4f98e60c096d6032b1f18ce395761c0f0687ca96d4c89c9bf2120d513d424b27"
+      }
+    },
+    {
+      "slug": "celulas-tandem",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "8b03acb475a095301672780bf9649619527aa6c209671fdb9f29afb534936489",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "7259c617abfbb70efe232cd5300f97e04fbdd21eddba3e5361b565c5b828e990",
+        "en": "26c1c861780c89d477ec4a5ecfa02c513a0c285c87ea63c152266446e597266e",
+        "es": "a5cf21df4a9aa7325cd9a5a03691b684996278754851ea699d2f5a01cc6f5bed"
+      }
+    },
+    {
+      "slug": "centros-de-dados",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "10870f72743a3f3a12c743ae888a728c7fd7454bba6335ec210f52591763e285",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "ef2d69263ea13d2dd59934adaf42bf07c6a6b46549e9009a4e963c67b3c7db02",
+        "en": "80a33afc3c75461d18ecde1505f4771dd8e0d9b836522c3e5025f4b741a12db9",
+        "es": "833f2c783757bad334dcf13fcb42c4191ef805beced2e4fd23d87594ddb53933"
+      }
+    },
+    {
+      "slug": "chamine-solar",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "b87211df06a6ba5cf447b86285a1f7bab2b614096a9d421f5dc5f43c85c2d673",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "3cd1355a7653ce8c7615e079e32d03ca437c3fdeb7ed1929e6b34bc457976d0b",
+        "en": "514e710565a34fa97b2ab87ce79570d59ef328c3c8a21946fb64050e436a75a2",
+        "es": "2102b57528789ad7828f9c0f3a45e8e58fc0da1135d67bb242f7d727f52ad8c3"
+      }
+    },
+    {
+      "slug": "china",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "d2764f78312ae7ac0572b7e58820edc9f6de45250d0cd594e6db27235a5cb76a",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "d4f525bd0e964720955c4d462ef7cc42d7e5c1a16772742abf26f1f4a55c9030",
+        "en": "e9d731d29a3d4d8539808b9a6c76205a66fbb7f276f760015fe5a2ecb0e34287",
+        "es": "1b7293572ecc8adc6133ccb78d16610306e6625aa0e454d763a7cc7ab05de727"
+      }
+    },
+    {
+      "slug": "ciclo-rankine-organico",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "a82c2f71894e339eca34d32e42ff187e566c57048d1d220f211232685c802f20",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "da08b4184be1aea22a640ec0fbd900aa5dcd0697b12d5bb24519d89fbbbba5fc",
+        "en": "86383b17f7caaddb2f5381f8f8e13b2334826173013ab2c6d3143e593e2b1b4b",
+        "es": "ba2ecb692809d90f65ba2051b0acb296135b9b36112c48190bc8ad096eb02363"
+      }
+    },
+    {
+      "slug": "cobre",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "f5f576af5afb81960eaf365efabbc66d5e274079bad9a40681c3360879d307bb",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "9e0689d83960f8e3035a2ac86d4cadba5ec5ccdb150e2716d7c5ac95c748eca9",
+        "en": "d7c3ddebb465f725e0d74bb730cc49ee06b5bc0fbe2b4f962ae1f1fd8a847c1f",
+        "es": "fcb14813b8fce89b3d20b3b7ae21be6acba733f1db24035e700a41ff74a1c6cb"
+      }
+    },
+    {
+      "slug": "cogeracao",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "c8436e01476f266e6174695a168f93cd48c72b54e120dae7887ee81f4be9dbcf",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "602be42fa811deb911faf2163af106af68745c13d0342002a31bbaf6d3622ff0",
+        "en": "53b7f0f042426ecbe4f6318848a224c382abf6885339cf9550049acc62da2624",
+        "es": "4dabc29bfe804332b02abc0049ee56dcaf91418e521606db6aec5d04f59b93ed"
+      }
+    },
+    {
+      "slug": "conexao-a-rede",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "8c636ed7be8ed2fa940db4cd4856009d07bf6844292c455293520c36ec2df1a8",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "252a8a65e7eb91b72de6334fb851ccec2246db46b66620476e19822c34e7fa7c",
+        "en": "17911b68350fc71c762cce27b6c7dffdeb6b16de3b84e87b3ec6fa6fd53ca164",
+        "es": "c19005903285797dcfcb8699073606a3bd5f947572f9c854fa43aa3889e0f3ed"
+      }
+    },
+    {
+      "slug": "conservacao-de-energia",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "de32188a0f32a57d5fe7bfeaa7d07bd88da9e2c58fdc7266762cbc888c47a343",
+      "taxonomyAlternatesHash": "370e07d3107d6f03c3cd7fc8081be55a624c23d05055f8b84a6074f539387f94",
+      "taxonomyHeadHashes": {
+        "pt-BR": "f147c3d910e342b9e5e30d8af798edefc72901dabfb9746786b712440e7336b0",
+        "en": "156b9215f7d62d1b9f4fb0492da4e6aa5921af79cfc8dc093741725bf89eb222",
+        "es": "a29adbe939cdb32aa2c1d9ba59f818f7ef6d7aa339d3401406d137226d3c6a02"
+      }
+    },
+    {
+      "slug": "conversao-de-energia",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "587f9890fa56a3922a04efaa39378ccfbab7ffea3d92968c28a11ec0300411eb",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "79c2abd0134051d6a9555041cc3d996766c856888d6d9f7638a03a521a83ef96",
+        "en": "25fb7d7177c727b5379b3fa593f7ed5c810f2bbf227a59f090acaf4e24ef0d48",
+        "es": "e48a8a037e3671bb556274174452562a4ed5a8a4960221911342aeb6576f9d02"
+      }
+    },
+    {
+      "slug": "covid-19",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "5e6eb9dcc00afaa6ef8299e3753873c20c79adc8006f0c46649f4ff0b4025ace",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "62c619d2cafc6494b6eedcca7cf8d0be948adfdcd28facacae375e6468acd292",
+        "en": "aaf1888a11e6b064c2f53afaed052825b8d7381ea7986987f9ae3a0a8989c6d0",
+        "es": "3e4f35e8fbd4ed86542bfa23da76f4d67f99f21e76b8f1b588628cadd98ae7d6"
+      }
+    },
+    {
+      "slug": "custos-do-sistema-eletrico",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "fde79168195390590969d5cbaf028db5e4c6d5e86ea4de12fd2e2b23a2dbee7f",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "41401e78d633f7193e6ef4699c5f39b8f6037a466c426473ffba56aa90a8913a",
+        "en": "6404991a1ae4fcc4a6506c1a937b6ded66f426dfa0c776895621d980b533c35b",
+        "es": "9b4220985114ab68a5d12ba1a16eff0669afc8a8fa10a3da938d3a00a57a9f74"
+      }
+    },
+    {
+      "slug": "descarbonizacao",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "83a6ba024f930b2f82bb68b32eac56c7fec7b614b02831c3c9f8503533ac0e0f",
+      "taxonomyAlternatesHash": "f65912ebfb88009b3c8b2b59b1af6ac6ce82348d8bd1f176b61e19b4fdac57c7",
+      "taxonomyHeadHashes": {
+        "pt-BR": "58c7e65122b443168aeff8fe9c29031f3ebfb6c1088d8bc6dad07ff46e30f784",
+        "en": "649c43618fee60a6a99540058538a95cb9f623278de33a7fd74b938b5e3c50a4",
+        "es": "e8929e8741c44d218b9c2f576b37182d22849865931b7e7750bf5ec7c458ab5a"
+      }
+    },
+    {
+      "slug": "distribuicao",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "6bd11fd47e3c24c05fb950461bc79df607319b8a8f68e290f4aa3c172eea8c41",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "dd6aab734f378b95f61d4b51cc5da9f700c7832c29b8bad8312ac348088f4776",
+        "en": "a7eeb2e620d8a8701a92a178c76cc9babcbc0fcbd5a7c8719f64c8666cd82475",
+        "es": "a6c06a44838aa5568868f4f164caaea71298119f521bd5efdaeac4f960918a75"
+      }
+    },
+    {
+      "slug": "dlr",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "c65480548b56c3517842502d5e9be6ab754f1c23370c38e9676dbc91ed121d24",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "4425b6b269e42a9f0a5d95b635c3d9dfc88d7f73ea71a8ad4a592bd058b28e3c",
+        "en": "20ba93cbdb827d4200ab4098d31d05623f15a829964385322a1a32edff304d3c",
+        "es": "100b29b1d58ebbdc36de4585c4f0fd5e7338bdb679bebb216fce89101db11579"
+      }
+    },
+    {
+      "slug": "economia-circular",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "cec475821570960925938c3e3abe54ca76a537944c4566071c8b3a664a22ba91",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "aab5e0070f2a784d2746362d25b4dbe1c1c4c5b6e8ba05380990e6e36e2da26b",
+        "en": "7bc36b46349ba3185ddb702f3faba81b665e5c620863e3739742e214e872046c",
+        "es": "7d497c76fa9eaf9e36cbe9166023e8d68a0480c2221619a002d95434eda92e6b"
+      }
+    },
+    {
+      "slug": "eficiencia-energetica",
+      "articleCount": 9,
+      "sitemap": true,
+      "headHash": "10513e76c19f18228b1dec48b700318b3023ae760fbcb843ac371ab27c8055cc",
+      "taxonomyAlternatesHash": "fd6bce2cf11dbbd963cc0fdec00df712fb0e08018cb736cdcb6ca4d6b81c2edf",
+      "taxonomyHeadHashes": {
+        "pt-BR": "9acacb1fee3727eb5d90cdcc08f447e313f6a314f6215bbc8523a0234072f1ce",
+        "en": "dcf0c4d34ce8aafe99cb9446a6dcd7525797b16ebab67c615a96efdaf3d54bc0",
+        "es": "855eaa410957b5e17892fbd53087e7d8eb1053c31a1e559be82d11a53e6da452"
+      }
+    },
+    {
+      "slug": "egs",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "07e0e6b24c032de070b8846a98be134b42f6bf093c5ee145db23810f3611e74f",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "db2691fe3579086858e55b427ce34445471d9d61aea66e5b7abed54579dcdda6",
+        "en": "42e353e037d287d5e7339b6cdfeace24f75c5e667f6f6cb70c49e871a25b23da",
+        "es": "5a22846a00b8cb50907116152293d14e6434a5acd6de1058782a8e5be17e9700"
+      }
+    },
+    {
+      "slug": "eletrificacao",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "956c4fabb9927c9f64f7f749a9a0b8fc5b9e8914027c83cbedeef62ed3268351",
+      "taxonomyAlternatesHash": "c74945b1c85846cc4335c2fa36f5f51cf7127cf41706fc1ef34cb7f9b7c25138",
+      "taxonomyHeadHashes": {
+        "pt-BR": "9c2071c7e07a827f78d854d414dbc19908404550cfbe75e717df7382fc6582cd",
+        "en": "28ae62d21d6a10fd3f936565c8710404d12eaf14735076afb775c79f78f5d9fe",
+        "es": "83cd8f0e8d55a2afdc668e3e155f844108a0d1c5e1ddb055fc0171dd045dee04"
+      }
+    },
+    {
+      "slug": "eletrolise",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "5a3d5ea98db69ba05c8f09a2451b7463196b7080a5652f7f2f2bcbf8114e1587",
+      "taxonomyAlternatesHash": "feabdebc6fd3396031cfe84d8d76e42e1a3ff33be0f11b26fc1f6d26bac620cd",
+      "taxonomyHeadHashes": {
+        "pt-BR": "73f892d9c467d479f50c93a0d661dd5cdeb3d69fe91cd8dd120511bbad8ebdae",
+        "en": "66f772e4b3d82ac7a64f68c7a58da686785a0a1f92096a44c7e10206bee69307",
+        "es": "e68ae0fdbf0ac27f3239b3551ec4d7247a80640e9a88a90e549b6478a6dacc7a"
+      }
+    },
+    {
+      "slug": "emprego",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "51ed19b1ff7985a78aa1c38ff57b0bb02b939af2c6b55d3a684ef005202c4bb8",
+      "taxonomyAlternatesHash": "6c5697142baf95c092f9c06e0c1023b3e83d9c4f8cee45a1d40c7c7d255613c9",
+      "taxonomyHeadHashes": {
+        "pt-BR": "6510e8c279e06d99bd4b5aec70a740603fc83e799dee9fc166c190c7f6d569ce",
+        "en": "c89ef6e3be305cc044ef5d5953c8085f66cdc3d0b2f782fc5977515cb7e2717a",
+        "es": "bf3d6272e4e50da9fc21e29a8c7dd5b5d79b6568b330e3300d3afd1ed83d6c3a"
+      }
+    },
+    {
+      "slug": "energia",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "fbde408b2d02f51a274ddd458988fbaed80f2db554367964e6469ad8064daabc",
+      "taxonomyAlternatesHash": "64ce4aa229d985dec8bb2618f0d935977d8383d2ca3fe2a83aab57c960a53832",
+      "taxonomyHeadHashes": {
+        "pt-BR": "1135bba1e069937f940756f3c970ef7bbed60dc4e39f7dbadea77a60e4fdd07d",
+        "en": "0bd1d8d9b56710b50c126b40d78a98202ed2e57806eb85bd18ad3cafe4ee7db1",
+        "es": "2232a0a52902a57c104c417639849a4b70b88daaca70a2866e4bce5e009f5c06"
+      }
+    },
+    {
+      "slug": "energia-eolica",
+      "articleCount": 4,
+      "sitemap": true,
+      "headHash": "b2b4c3fd0e13c14c62282fd847f5a11a8f880403632bef5d1d7c25e7aedf8169",
+      "taxonomyAlternatesHash": "5c74a68b7e16819b9e00b455fbac68ff869df00c908838b06e57ebaea025f5a1",
+      "taxonomyHeadHashes": {
+        "pt-BR": "b0700d04c5d49add9b114fa7debe72af6431e16ff6d34f09d42124b18fd393e8",
+        "en": "e9ba2c833e997c9e3db1290c003cfab54ec18654d987599a9bf80393295f743a",
+        "es": "ed8624695a806144a5d3a6c590cb7a4705c1e0ceede7ca9f4b1cb42e0911cbd6"
+      }
+    },
+    {
+      "slug": "energia-firme",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "992e598f01dc499e4c9ef48c0e9126db6b9005061491f997cd041b546ff51951",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "de0a0633267702b9a5d083f9b6b418d29e9d00cbcc6faf9946f0431deba70e1c",
+        "en": "4cac591b6a6dd9d21fa22c91721c33ee22caf77d3ae840a726c4f705e14559a6",
+        "es": "11748bf8830004d0b13b7b023847fc0b548e664a7d409f34ff5c2e147059f0a1"
+      }
+    },
+    {
+      "slug": "energia-nuclear",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "27916b57ed0965fb460e9ebe3bc73765f74827ad16fae8bddd396cae18a8abf6",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "bc6ffc0b5975a50af377e642e964fbcb320da89898c16c87f96b7fe9d45f23c1",
+        "en": "d44fe6e4faf1f485cba1ace602a9a22f6c1a0b14f96c770fd18248e100b21187",
+        "es": "55a4b085fdcc578fb3c1da95d8ea3c9de2938b01a70e326f68588ad5ad264ec6"
+      }
+    },
+    {
+      "slug": "energia-solar",
+      "articleCount": 10,
+      "sitemap": true,
+      "headHash": "8ec47eae3f291c40e8d15ff814b613be8d7c26d4bc66bfe61944362e891ead5d",
+      "taxonomyAlternatesHash": "007506ceb4e987838b86bfb37aabac0f84901390a072b5e0ab7436f41187decd",
+      "taxonomyHeadHashes": {
+        "pt-BR": "f872344450464aebd6635d5318a9620eb1138f0232f009b340e19f41b65f48c7",
+        "en": "c32a10f49b7e67d24fa26724f257a86fe7b1ab97f2e7a4e185a8674f104d1717",
+        "es": "63c28404f16b6fa13a8e788ccc0a1e140b9ec872991ced856987a3ccceec870d"
+      }
+    },
+    {
+      "slug": "facts",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "fe4341ff95254c81fb125193125fc2b61f655d43d8af37151297e1b7c749e105",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "e11b07f0519eda7a6c76112b9b94a721433007256d52b8397987751d740fe9d5",
+        "en": "4c23f5dbd5a93c1edca6654d272db5efdb3e3918a19c3e91204cc2c1ca626298",
+        "es": "305a100378c5d8499157ce8c279bb6686d5d5b6c6b8be156e3fa8c9aa13f00c2"
+      }
+    },
+    {
+      "slug": "fapesc",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "78fa4b2048e5acc6630a80b05e12a34bb2eda3aea8b04dc88536f6ecfcd829cc",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "65dd647d3293d2e93ee053582ab34061b814569f0d1bf9ac96ad373be95b52da",
+        "en": "1d1bdae4ccd60efd4407647c3032d99103be01362e237ea35062aa4402f875f4",
+        "es": "d3861d2687d8e41dae2efc29743b3c48bcb9079fbfc6b2f7f496e793681c1b79"
+      }
+    },
+    {
+      "slug": "ferro-ar",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "c71787bc18b775224b1cfa19c0e7ab30ea20a62296b747b5787d3d9df8b898ff",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "1dc17815c7555054a91278abc9a8aee107807bd2baee32bfd7dfd61bb7b04da7",
+        "en": "239cc7fd25b19aaa66012fee3e3cab94605c0d2cf3ac356b8bd8d2c1c5e8defe",
+        "es": "4b3589e4eba5d874f2d9517da60211999dbe6670bcb8ca8680622ee0b82d20c2"
+      }
+    },
+    {
+      "slug": "financiamento-da-saude",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "c344f1293e2c8adaa90a91be0f716d2229f150bdf9ab4cf6bcb7675986cc5c2c",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "4cb4525dc41db341a8579f17717b34fc49015cf8d2d1bd280240cac89bdf5faa",
+        "en": "ab3a9369f2bc913b5adaec04e3efa4c67e8df886f87985db9d4f022381ab8d63",
+        "es": "cbbc98bd1c20112744b613a4b7aeafa6096d21d9bea1c5fcbe975fc53d8d5933"
+      }
+    },
+    {
+      "slug": "financiamento-da-transicao",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "a4e1ae328dd46ac9bcbd422c7ea4525458c917fa6e14284af55be880134fc310",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "f225185286a50d90e8ae8c73704c775924105b6bd03fde1a51c092694f8fb518",
+        "en": "c16c015c9b78032c818a9e83ed39fb0d5a22228be61df5b26b0d0b983a5cccbd",
+        "es": "a38689e5c45f114d8f959bd20a2c4aff9492805a35f6aea27cc4d1c541278c1b"
+      }
+    },
+    {
+      "slug": "flexibilidade-do-sistema-eletrico",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "ed440b754a0a705a1e150ab47d6a710e0401627c3c1c0ba6b0fd57bc4bef50d8",
+      "taxonomyAlternatesHash": "20afc8238afe867c752d31a6985e2b63dc114cec33e5728e9b7de1e67ed5d258",
+      "taxonomyHeadHashes": {
+        "pt-BR": "a029c67722ef3c072c672ab77e7439f6ea55e6663046e46381388909be7349aa",
+        "en": "5c827a976fe863b7c60dd425beb0571dadab104d910f37db732750ecad2f584a",
+        "es": "7f03ad262758cbf7b8d94ba210fff1cdbd7dda5466195f2ad3c85009f5a46709"
+      }
+    },
+    {
+      "slug": "fotovoltaica",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "3e39772eed0914128b44baa411b3764e334dfd5600134de54044a9f81b5fbbcc",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "450e5451906c163d4afda2a9786753fbd83b9ed7a99050aa0338bded9292d5dc",
+        "en": "7066a67c47eaa160ac00e0001b972c0ccaddd621f8a7176ce374889393601379",
+        "es": "60559c25b83184a0406c716091cbaf4aa9aa07846e2a25da20c8bc64d0f3af05"
+      }
+    },
+    {
+      "slug": "fusao-nuclear",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "f6fb02e649f9bfb4c0ed3bb1eb08acebbca01f068b955fb8c45e263597c1a0eb",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "61d64bdd2265ee8f3553938ea9aca9c243e4fd50b1d677e69e8a61577b8cc63f",
+        "en": "c8130194e1e1eefdadd39e13c4a04718d4adacf7c90078fe55b3901abd40b39b",
+        "es": "2ce29fab03c06a644756d446d8a55eed6a054b822174b9964b225b1a1d61094a"
+      }
+    },
+    {
+      "slug": "geotermia",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "11706f977a41d9c4c8357be0d42e983a6945c665205c6a160fea4d1a2043a5d5",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "8ec673af875da926a9fd566aea50adf10c44869a91137eb1f6afb8e5a68ab110",
+        "en": "d5fb419fee4fcd221c68d7803bb9936bab79f8a45debe15402d3d1cd2e384780",
+        "es": "820525bd0e5119bb4aaefe39c968fc8575f100234ef075cc21ea41910657b3fa"
+      }
+    },
+    {
+      "slug": "geracao-distribuida",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "54ab6d1bf60278c0adfc1939b0821835786eda17195cf1fa1d15212c2fdcc7c9",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "b9c35c0080f703370baeec579731ad9fec827c9e52c7341daa0f31c0a7254845",
+        "en": "cc1c6a118a2ac2dc272654030e553b5fb171fc72d9f98ce2a1f421aefe825de1",
+        "es": "b9d6558922b8868242def7811ba0013cd85c44f64143dd33df5b4ffd3e1b0083"
+      }
+    },
+    {
+      "slug": "gets",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "423a24a1efdf339f3f9dc73b07dd8136f743d171302f9babc900dd7c32ca912c",
+      "taxonomyAlternatesHash": "eef0e8a10bc1173e829ffa293d48d4ffbca93a54b0a6c66b883f432146f2d9a6",
+      "taxonomyHeadHashes": {
+        "pt-BR": "40056bf95e1733fba83771d6a5e1a7b7f1f8db2f944452489b81a948f28ec4c7",
+        "en": "ed93d39ee671c4bea228120e1fe346c3d25dcd874b220b51298a63e45c92d153",
+        "es": "dcdbbb2962375ff9d4356aa8ac49db5146350e7f4d248832199ee15e225ccb3f"
+      }
+    },
+    {
+      "slug": "golpe-de-ariete",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "1ea1eec19e391bc9d9b374acaf4dc154b813c9acf3e66558c8a7efca89008d59",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "074a396a2cba1c306f947f59bbff732802302e32161b7bb26501a6fabdb0b896",
+        "en": "99ff400332ae33e4ea128981efd9114cdda9548ac20cec5ca6204295ab588b5a",
+        "es": "0ba53c6c3236e9e0fd45fd23f2ce662b2942ca618483ec05c1bfb10d9ceb176b"
+      }
+    },
+    {
+      "slug": "hidrogenio",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "b32802d9cb4a4643c341a9563b143fa2d919603558b33ff5927b506fb8d4fcae",
+      "taxonomyAlternatesHash": "3624150e7b8a2efeb479aeab5993a323114ad0ec89083dbe1406ef5fff7edb41",
+      "taxonomyHeadHashes": {
+        "pt-BR": "cc0c1b8957395554edfc8363c30165751f83589a0c50313512ed0b78ae916eb2",
+        "en": "0765cf77f6898c9e6788f900047fa82ed3e8a8aa0df7743025f0ebc0773693a3",
+        "es": "b3f3a84afcda452e28b56600372caec3ed482fe05cc0302cce67d064fe0433c4"
+      }
+    },
+    {
+      "slug": "hidrogenio-verde",
+      "articleCount": 4,
+      "sitemap": true,
+      "headHash": "25d25cd0b126ebfd2aec069ed48fbd500a7880acc93ab67a7d043cd81609ddd8",
+      "taxonomyAlternatesHash": "019c85d9675a7cf4792b34b76436f227cb24bc7ea804d899c298daed1185982e",
+      "taxonomyHeadHashes": {
+        "pt-BR": "a1b5351626d0a81b0fab8cb841bc34713269f317005a49b9b8f02d2b72cf98c1",
+        "en": "a21856e5149454e08eb3c4657dd72089409787e7f1b720d23b59e6ba8ba8ff77",
+        "es": "ecfa0ff0a6a3ed6d5b9eca4250fc4787c2817467d2e9d793e83365fe1b9f553f"
+      }
+    },
+    {
+      "slug": "htls",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "ca555eb0e7b6938579e6289dfba438fe24d9a8e0ed046f6213b18e7c04ffeeaf",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "c6fba48f19e62b75e58b58f3e8eadd55f6ab9f6764032c975ae4d87e8bfce3a9",
+        "en": "71166034bb571fb3fea3dff465accd45050463ac89e4b5c783cdb1aeae297ecd",
+        "es": "ad3a1b94d606dc13a97daf911b1595e03d98f033cd85e4bc0b852569cf86050a"
+      }
+    },
+    {
+      "slug": "industria",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "b449183632f00f8f9a2951e3bd5394c8b207d02527aac899b3da1fdb4381e90b",
+      "taxonomyAlternatesHash": "5da62617bc91a0f453d17a488274689ab183284356ae3d0451ec5c9e799c032c",
+      "taxonomyHeadHashes": {
+        "pt-BR": "5eb43015ae5be7afe80c53407c20c5bc2079e1bb518484ffaad4cc0597b0a280",
+        "en": "bea414df2a15963ea6788e55eb054043144a56621fd10f1ebb1e8acfb711015a",
+        "es": "52bc1f46760ddb5d605be27ab74331950daa665eba75c9dcc619293adbd1d3ac"
+      }
+    },
+    {
+      "slug": "inteligencia-artificial",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "5d66761f443b6752059d536dc967fd73fa0d0b18e8466e5198fd1d6b8507de25",
+      "taxonomyAlternatesHash": "8eaed9aecfabaa140cdb6b7257b62f7508b73c343d087156081c0975667bc19c",
+      "taxonomyHeadHashes": {
+        "pt-BR": "5dd53d9ab28e15332d0b35ecb45a3610a78b43f885cdf931888fd9312e55e426",
+        "en": "32a779979e5a1cfcb93886ef23e4376fa3956853a805f20b1440a3dc9d9a636d",
+        "es": "a7f287ea185e2af62861adedc5d69d7281aa9364ffaf80a18fa81a894c7f6627"
+      }
+    },
+    {
+      "slug": "iter",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "86281722f962bc6cc8c8bf7e39c692cdfbf14523f83f385eeca050332805d7be",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "6c38ccb80e06954fa29faded49f67acfead62fe2537f1fed0a63025690d61638",
+        "en": "f48df94cfb76fe80516c069cd60df60c3761b87f89862196cd65ca7a12522972",
+        "es": "428cea368dfe5245d20a8ca59b6ba1c8d94d798c1d104f2757da8b545f022b50"
+      }
+    },
+    {
+      "slug": "logistica-reversa",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "77cda12dc3ab5e20fbf63585fd058ef2b3b34d392a9105a4d8e9382b2960e4f3",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "926774c624a39b59087f31f5fe8a23204dcdef3676d7e59f7e86839e64226735",
+        "en": "1307be53e9212f095d5dbac5db2e9ac053d1e224e7dec207f9f35f72eba48b21",
+        "es": "8e47eb10070698724511959479a93ed6424028543d00652cdaf7db7df027447c"
+      }
+    },
+    {
+      "slug": "mineracao",
+      "articleCount": 5,
+      "sitemap": true,
+      "headHash": "a66e529d8d2fa5180dfe9cc47760dd4ec95397accf06a03d94a168b68bc4f8a3",
+      "taxonomyAlternatesHash": "874c0b1bcb07b96d478c08df952cb0f3016c52b897169cfaa3064b6256b353c3",
+      "taxonomyHeadHashes": {
+        "pt-BR": "d2b47b2c5686204d3f0674ef99b64c0ffea9f7534dbaf838043dc4b818ceaead",
+        "en": "1ef698e9c1e27f8006f4f667c12e9421fbe9d52ddd0b4756a980183cc1095341",
+        "es": "bd4d40c0df51edc075c589645757f618dc9a7442c34c796d35595b04b73cebc3"
+      }
+    },
+    {
+      "slug": "minerais-criticos",
+      "articleCount": 5,
+      "sitemap": true,
+      "headHash": "55a77d65fd533881561cc0e7524639effd40aebfd049c3413f10ec5aad48d2d0",
+      "taxonomyAlternatesHash": "3981fb41a2e021458581fca449ce05a6afaf6c139ea295f5fd7cbb6ee9cf28ac",
+      "taxonomyHeadHashes": {
+        "pt-BR": "86203d0f114929d7148f6f946611e9529297dad31e2ee49cc90692f43a8df488",
+        "en": "f6a797fb56bacef8d33d62885f8f358493f5962ce1c3a8910f668774adfa4e55",
+        "es": "0e50a66f1304eb498466fc2730c7f6620e598ff68a590eb543dc211817d06713"
+      }
+    },
+    {
+      "slug": "mmgd",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "09cc393e0ec291a81244ce0893e6c63f167387c8f3973185aeda952f30f9a191",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "c873bb7532c69bc62e45acc26a31cd55dd24e1d44520a1fe071b7f3434fd26dd",
+        "en": "d799a18658948c2701e49bbaf2d75460499a39cf7be490e51d0ba16bce63d676",
+        "es": "c4d35d0c69f4d20c1dd548254fad6a32fef50fea9f2fc5124e1681defca5d1a1"
+      }
+    },
+    {
+      "slug": "modulos-fotovoltaicos",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "1967aac7987739232cd7204c6a59ab54fdc76c25dfc8ccd3dea282ef2e97d78c",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "7b9af02339d2cc3ef3a346c7fd17bbc59e462adaa65f72b1b462bab906be74d1",
+        "en": "1cce86bef3cbb6c793be22c913d033576d2892215d37ea96ab2a66627a64fe26",
+        "es": "e51351dcb6671f13176009604ed11eb2ac19684f6dba7a25e05540329ebf20e3"
+      }
+    },
+    {
+      "slug": "mudancas-climaticas",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "c3cdf60d338d737dff3579097d1a0f010439209ceda800a29c0f2356f949310f",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "04a3979f0fdfe9e302f040cfacdce31d2cfce8117c70679e56a430e78b98159a",
+        "en": "ba8a91ffce0bb9d9bc1b8d946ac33829cd1353ec82fcaa122a581f178811dcce",
+        "es": "0e1fc0f074c996775b426e80d9d08efefe5940cd9539a6ff015f5410471e16c0"
+      }
+    },
+    {
+      "slug": "nif",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "06326bf9ffee463b5663e3666123d9164bd0030accf5b1e888b18e72d249ca0f",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "d9bcfcdd78169976e70aff036da07b7a62741eb0adf337874c5a6dbf77b0127e",
+        "en": "8823311f86c156b2bc5e6ecba6305205b88faf8dd941625147d3f5f28caed1be",
+        "es": "32aa3e7889722b019126c513ea5de7f0881099497b4b0912a34ea5946a14d622"
+      }
+    },
+    {
+      "slug": "participacao-social",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "27034874c3e692b9825b1e80bb81a84fa10a4930bc1973998684389f8ea52043",
+      "taxonomyAlternatesHash": "2bdb51a66125680729f74909a4639a46885ca8904a6cfa27fa726db3dad3bc6d",
+      "taxonomyHeadHashes": {
+        "pt-BR": "1875946acbf7f0a7d359ce20068b6380fec9e9ac65a28c8a0a5b8f3bd4902055",
+        "en": "626fa651fd3b263c1b433321fa1903cd1bd37e77b3412c04c584935226fff818",
+        "es": "319560afeb84ef12c8e72a44622a63d9cb638d37d0af6a983157fdcc6fc91d20"
+      }
+    },
+    {
+      "slug": "perfuracao",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "756ff0535f9e1032fa78fc39fa9a3b46980c0486dc742d381d4918a0bf6cd08d",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "2ba71f47e9b768f630b3beccccd1b647d330c5e710a91405a48e6448f4e1fb38",
+        "en": "35707a0f3f2d7746bc2bdcba31a80b611cff04c7840436ec233cbc0ef29e4f06",
+        "es": "f5c649c86fdceb02bb4aa2ded527cf4b798437818286bf630a8bd231674ccc0b"
+      }
+    },
+    {
+      "slug": "perovskita",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "51717eeb19a4df48776c1b45f32464eca52c318815b82b7d95fbc0e3a63dfaaf",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "65e7fecf23ac39009b7822079d4b72c48b4be3757f7ddd0a476632819a685f67",
+        "en": "86099f230e4056ca6c228b126e345eb36044f6113a144b79290a40c6e2f14578",
+        "es": "2f90608b4246a170c24f035499f00f459bf11d40284e0b624c3da5720055a988"
+      }
+    },
+    {
+      "slug": "portos",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "b23afde3fdbdc7dd268e3506246a736524fcf410abb5aac0d5f5059b3ab24244",
+      "taxonomyAlternatesHash": "0427e5842c9731e6e35be3136bda748fd0d4407c981a2a75727e270a366db430",
+      "taxonomyHeadHashes": {
+        "pt-BR": "282183fbe24e89e3c3af6ce198c2afaffa191957a71b5b5222a7be2e2dabdb96",
+        "en": "85824d59a74b449dd1ba003cdb6a1962775a54baba1d29808cb449d6afcc4cae",
+        "es": "0e8891cd11fe8df788e826c4fd92ce6f8dc80e03fe27b05b24f493feb957b43f"
+      }
+    },
+    {
+      "slug": "potencia",
+      "articleCount": 2,
+      "sitemap": true,
+      "headHash": "10bcb8c19e127755091bbde63dcc963b42bd9690f4e144cdb53b8acceea3e8fd",
+      "taxonomyAlternatesHash": "b48ad20b7fc07af441f39aa8075945e143d2809d4477ec1ce2a04654cd568a89",
+      "taxonomyHeadHashes": {
+        "pt-BR": "c471299356349a2271f219716322b2fe72d023b1f77c0afacef5541fab29eef4",
+        "en": "745f0275b5f69a5e1877108800979f16691bfeb4ffec9272b487c5c568b4b9fa",
+        "es": "24507528d109bfe3ae5a4b8e06586639bd85ede9232c52871fc5437c74bec32c"
+      }
+    },
+    {
+      "slug": "ppges",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "802e04dd08810e5723cec1517ba916be72e6b29fcb8e468e4596650e851541b5",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "1b506c8bdfd3828d284b541279d1eec41662f7d1a2383c1c581b36d647ea6fd4",
+        "en": "382ac8d8bcb05c6ddfc79504abf7d2ba3be79a0ccf4cfc205d29aceb92afe5d0",
+        "es": "997fb5a30c2cb08900fc292e8a3883ee105bf80e0c820b7ff039b8f0df83422a"
+      }
+    },
+    {
+      "slug": "processamento-mineral",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "221b5cd22b6c34d15a3deaf4dd48e8c8358c1ee3a13992bd50a5d5bd13912095",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "2a8d44c20e86e70aa326e39d07703aba19faa19ec2caad1558405b7c2c7d1d7c",
+        "en": "404c9f97f913c6fca67fa0a8979fe54b60bce9363c69b611fd4132be6463bf4e",
+        "es": "bb049bd2c143a1130c0740756c83fa2879968c8a4f6965bf86b29b7c28f0f0b8"
+      }
+    },
+    {
+      "slug": "progeo",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "6ace173b9849a1f6aa204764013990ca1ca72e908040eef655c237b3d5780026",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "ae741d511a770451a69806ec30767a059f71b1fc4dad675778bcaa9f3fed4c6f",
+        "en": "c1b0a2b3a64c09d718790b7e5669cee24337599fe0fb05ece5b28dd772c00c0e",
+        "es": "3199d76101e927018c674c48f4b8d961aad338a00c6f2070a9c855c43f9ea4cc"
+      }
+    },
+    {
+      "slug": "reciclagem",
+      "articleCount": 6,
+      "sitemap": true,
+      "headHash": "2ff916fb3949054cd08932e1064d1cf9afd5ffd338db9481df0e95a524c7aff8",
+      "taxonomyAlternatesHash": "4fdd7321fbd75a0c161fd754bbc0c4c8c1502ec5d860ea17cabd2dfe4d1b383c",
+      "taxonomyHeadHashes": {
+        "pt-BR": "a08d905feb3a5504cf89353301de00a7a4a7834c9c442ede66b1cf19148e22c1",
+        "en": "00a9cb357e765dad35bcb90831d242840ad02a7c4d76fddfe95824c9060652da",
+        "es": "cd460cd899a3734193444102c0a58f15c72501036df9dc345d7ca12f16941bb2"
+      }
+    },
+    {
+      "slug": "redes-eletricas",
+      "articleCount": 6,
+      "sitemap": true,
+      "headHash": "9f2492171c129cc7b8e238f1b590dffac92c038d7cf4116eec51bb1d6b423093",
+      "taxonomyAlternatesHash": "8916c12f5989f18e810d85bad4d789979f7041335faa30a1ccb7c5d22d1bf34b",
+      "taxonomyHeadHashes": {
+        "pt-BR": "a1bd8814af7468092bec203bd84c7ec990ee0fbbe53f0dc0ef0d3959cf896301",
+        "en": "e7180410beea0f9f2e5b6813de7c00b60d917b83d9c8d6d6821b5d76ead7d7f6",
+        "es": "dc0d39daeb2b7cd19faa07bf33d7313d668308bb3640f8974efe9bbab5087fcd"
+      }
+    },
+    {
+      "slug": "refrigeracao",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "6929ecc1d8ced10bd40dd54f0b52d955e4c1421e4080cddc4278dabe08d3364c",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "f9ffc8b2e1be5096b849d4382474eb70be7da444cf1d3136185e66a0f592cdf3",
+        "en": "065fb05f9793ace13e3cf5d3b6ad8613ca79c3f146f28ef867329ea7bb560e4d",
+        "es": "e581beba4c8d8e571a18e19f8ed98bca8e7d737690cf0fbdbcf809882de227c2"
+      }
+    },
+    {
+      "slug": "refrigeracao-por-absorcao",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "d491aad274f95a5540f3990400d615668defdd75ac85713b5da2b95b785d1bbe",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "6f3d2675485e7e987f43c2eb09707993e74cf10d4f4cb71ade4cf6c3987ea541",
+        "en": "46f2952f93944ada408c84e0a741a315eba67e4ce5b8dd05c5512f651857b545",
+        "es": "5c94fdc2a8148eef9f0b563e213301cca2ed703d7ab848a8969042ec8d0e5186"
+      }
+    },
+    {
+      "slug": "requalificacao-profissional",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "ab4b98262c8eff8dbb5a3fd91f34a625a6bdb30252fdc74629a3f7f9fc471e39",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "c3ee354250748827257edbd6128fa10588eb91f9b7938e3913497555134937c5",
+        "en": "630c3f7a3d1e7051c1b4da0a8a21bf3f170b4f2c7f399337dcd49125d84b4fcc",
+        "es": "73b8c116fbdf2c2de8c605680771e0954d91eeb88870cb5e436d444579c7b779"
+      }
+    },
+    {
+      "slug": "resfriamento-passivo",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "815098f3c43eec93ee6f7b5104e4493cc5e7e68b647abe52e94304fe422c6bc6",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "ee5d3b90e131eec2e344e544b1d10f493d8bcf90b6e0074d387c83908c7b8f2c",
+        "en": "236811c3638b437071fccbb78789baa1f3fcc2ede3412830fcb1b03d0bddc46c",
+        "es": "5e62881f0d42faa5d6f311a63a29a85c83ad3cd6c893602bad4fe79f25128d18"
+      }
+    },
+    {
+      "slug": "restricao-de-geracao-curtailment",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "d3b88cd1ebe537cc27490d6419f76c0eb3c01031c6efbefe90634db9232a4fb0",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "adc7c955efc5c6e1ee86e66fb8fe9c10073b24a112441eb5106dc67c47e9e245",
+        "en": "09d8ed43057e0f7d633de7d58d7c239e2f0f40d3b9aa1729ba60c269a2040525",
+        "es": "f63ba952f192aea5fb1d292c632444d8a85f85ef79810453a50b3517de368922"
+      }
+    },
+    {
+      "slug": "santa-catarina",
+      "articleCount": 6,
+      "sitemap": true,
+      "headHash": "6654757ef87dc818f218ab20491ab4daa16ca3f95360d5560a996f27c972fe71",
+      "taxonomyAlternatesHash": "b50bed242580ec1202ade4eaccfef01e886c9a44cd0eb4fdb10ab59b5de3bcd1",
+      "taxonomyHeadHashes": {
+        "pt-BR": "d9c540c6644d56ba4669d6deef4a6da636aefe96512a6f3028ab0c1e90df605a",
+        "en": "fd67d9a5875c4e56558e3ef0705039c26a817d66a7023f177e367f1cb4684b78",
+        "es": "efc0c15caa21c8ad49af122dbebd48a271a2acd1239552575219a553f44b99cb"
+      }
+    },
+    {
+      "slug": "saude-publica",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "c651e335fc6584986f4712fcc3b4d0eadf7bd0c82d9bd0d8a9f75d4f1f844fc4",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "a1501ab11d13c69c32c851053183677cd7725960c02bb9e51083455969ebbe4f",
+        "en": "42f3001cc5780ab5d120029d346579437d73561bd3db254aa7a4f33c024485fc",
+        "es": "db49e54c6dfab701954a4d38ba7fefb43184ab44e5cd882e4e9330eee21d92bf"
+      }
+    },
+    {
+      "slug": "seguranca-energetica",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "79c1bca460276d69762e57f6d9b43af9addfe5a52b90c0093d805c5da1ff61cd",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "1ae0500a44538771f783f8310b603b92f570a5934211def957ae0b188b413308",
+        "en": "94f78ae4e379026b40127fbff1d61762d946decd589c4fbf033bc8d1fcd7815b",
+        "es": "3c632a45313dce1e535903cb9951d45d153abdd0c87c02742958b240267a607f"
+      }
+    },
+    {
+      "slug": "seguranca-mineral",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "ab61f3cef529db5b4054ba4d3001ef50aede9adfb80847bd7009b29e9539f8b2",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "083b64bfdce3498fcdd47842448c2351a2a5081acab9dc034144d2a73e08a084",
+        "en": "b3f91eb013f8f26db5bb75d7e227421281cb7e52da95f31ab27069f36a55d941",
+        "es": "d02cf7c840814a0d2bc42bd3d7a39161ad28d6b00a9608e2e7e38d416942566f"
+      }
+    },
+    {
+      "slug": "siderurgia",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "285763301ec19a3cd3a14bec7896b0366ab3b4566202200577839d19f3e7c4d6",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "cf96e6c0d60645961ad1c1b75c1c42c5ef2523dee1dcfd1d15a8a667f0247689",
+        "en": "2dd25031c6a7fe6edc93f766b6f872a009bb16dd7f969fe19cb7e29b1a9a0831",
+        "es": "346fc50ad520b1af70cc62da0e8ca8757100762fc049e93b3a89b015d7376686"
+      }
+    },
+    {
+      "slug": "silicio",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "918c03a9ea96bb3f274439780422de9bc8f497c6139b756e37fbaf2192bfffc6",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "4db9e74188694478706aaece6ed7237f7defd83714fd6f394146ec07fd0770c1",
+        "en": "3480030d67193854a832ccd0f7d3808ff8495dab367d8a92d16b54e3fe51a151",
+        "es": "2d3b8c3fce5183606990a94eb57036bc02bf9eeee7d60dc96342c7241eb55d65"
+      }
+    },
+    {
+      "slug": "sus",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "629d512c96a849562e9cd3dba8bf9a78e3f396021b8618a8c3529080c3730ab7",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "dffa2dccc3599689b1c9f00d49368968a520e7318a2de0655a813444368d8021",
+        "en": "043c71eaf86bffaa7b73be13a6a378951e24b5ae4e39471cbfd7895263a06db9",
+        "es": "2e0330959eb104bb8324bc5cb8289b8cd3eb4f81859461fdbfb9e46e85e5f3d4"
+      }
+    },
+    {
+      "slug": "sustentabilidade",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "36e9e2a3c9de8a9adf3fccec378e5a54794fd44d3520a51a28a259bef7b84c47",
+      "taxonomyAlternatesHash": "3480fa6ee5ad06800698219d5ec9002d6ab07e71275c70bee0cccec4bde4f143",
+      "taxonomyHeadHashes": {
+        "pt-BR": "eb0c6e44d535c054aa253d493adc09aa536a1cb10f09f89ad825a3f565591b2e",
+        "en": "55087baced4a4bb423ba30fe0d7bec4e0c4e446d7ff2443f34224a3c8dbc5931",
+        "es": "7aacf5c125cf2cc6d4784cd23cca3a64502fab9d40fb5f1ed318c201abc3ab19"
+      }
+    },
+    {
+      "slug": "tarifas-de-energia",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "5aa1d217e51c668b283f6ae68181aad7b9403695d136f3ad27f036291db01efc",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "148f0fa84e038eb3d9f5132f94de9436dd1ed8dc458f49fe9f8ab097aa28e179",
+        "en": "a9f22c0b8372aa13bfb715efb95b763b219aeeb5cc5f7257e89342ac89876aae",
+        "es": "b4904e64423310071917a740c95f98e23a6b7bf9b588f143b8d8ba97153e7fcc"
+      }
+    },
+    {
+      "slug": "termodinamica",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "5e592e59c7890119ffc560f44af95471ecd0957b5a35c885befbe4cb19ba5001",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "8cdffaeaaf810d64b1b4c7b56a2a87aacc14ab64fd687bd65f3d93210019b35a",
+        "en": "ce7feb63520e95c95834c2d9729c27a76b2becffcfa64cdf46c187a9bf0d3a90",
+        "es": "3670a09fb8c4788f5c47e0557ae25fe72d43bf84bfc5831e387cd5eb5a307f43"
+      }
+    },
+    {
+      "slug": "termoeletricidade",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "cad418d2bf01bd6b06949b9ce9d96b67d582f3d588bda275c023a58e1f6f575e",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "36bb4975415887ac25024468f79aeda7b2a6cf03cf6a5c25fb0ac19c7ba6dfee",
+        "en": "f108f65e75972584eeb2fefb17bb5cc19c5fddee4ea8d44490bab4b9f196c267",
+        "es": "09e456fb645785d8846a56b95e79d7c0b573bd54a170e0f23d7bc5d3e9700ce9"
+      }
+    },
+    {
+      "slug": "terras-raras",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "51dcceda7c6fca766100b7ad965a9bbc8e611a5f5aeef35885c557df380874ea",
+      "taxonomyAlternatesHash": "42351913c87e1fbc2e6cd03d289f4c8e08e992b54d2767ebb589deacf17c0258",
+      "taxonomyHeadHashes": {
+        "pt-BR": "5b0b4fd67c50cce4f00c8d285e67a3cdf49ce6f6f6df240b0ee32a8269d378bc",
+        "en": "0a8281cf7a1943d6ab46bc0ab57c8a184784a650a06c5454b29034d161fc5ad4",
+        "es": "a3a999409389fc6d461b86124a2fc813e4b1533aab3e21df252a289f91d83190"
+      }
+    },
+    {
+      "slug": "transicao-energetica",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "952468b14ddf9e4489cc9775465802d6b5cf2e04ea8a19cb05a11cc2dc187452",
+      "taxonomyAlternatesHash": "3bb94af5db7b1d2f67723590a3e765421e49819e7645abd5ce89b8616bdb9ba3",
+      "taxonomyHeadHashes": {
+        "pt-BR": "6983874a783836baa77d6dc7bfb519bbf0dd91e50eca1a85f22f6d95138bec5c",
+        "en": "928f2863c7fafaf4b006118d868c2f5ca474f5e143cfe183ceed60ebab910d50",
+        "es": "b72a9313a01248a0231eea5f78f345a426c12f7272bdb7bc2d8d7133bff89631"
+      }
+    },
+    {
+      "slug": "transicao-justa",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "5f72f43c1eedf868e3817ff6637b8047751c3224eae53d1a391b1a5d00754d6f",
+      "taxonomyAlternatesHash": "fa1e50bbb704c4b5c676c6e738cf39345cb5ff3ae06cb98534468cc682f7f280",
+      "taxonomyHeadHashes": {
+        "pt-BR": "da888ceec5d2b69d46102b77fd093c4af0cede5f1795df4793edb7d26950cb55",
+        "en": "48b7600e29c69990d78c293c41f5702e10bc0c86a451eaf856a268a784e481e1",
+        "es": "21df90ac99d56edba50fc2ce58948961094d55fdcc4c5785db2ec630c42dd1ff"
+      }
+    },
+    {
+      "slug": "transmissao",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "811a26b7a93901a798d52d1ae71e79e78b1021f5d159b59e0344cf1e857d1294",
+      "taxonomyAlternatesHash": "761d7d5a28abe02ffa91d2ce17080ce5eabec81411af5fbd68d3e263c2928629",
+      "taxonomyHeadHashes": {
+        "pt-BR": "06915e5174525dd94692dcd39f842b9c24fa12417ae3a1ccb4ae6654fe267900",
+        "en": "47d57372dc1a4541ed2944fce0c3b68e4011b776873f6940b8c837d87c0c2b10",
+        "es": "0be4ab51e84ddfbf28e82c64fb41ba7f118967a6155d4083c227a3fc5f9ecc5d"
+      }
+    },
+    {
+      "slug": "tritio",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "5d78f9ef74eefbb4615740d40ee45506779cca51c3b991c083de26cff6a127c3",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "ae3b9c04a8d3a14fdaf63b7b3dd4428859ea2a6b31bd939274dd6e58747f4025",
+        "en": "c768c2a190954bc573062d49230a16bd742ffacde94764ec18088fcc32b0d08b",
+        "es": "b8b1f50af869f056a542d999a31a982728ae8ebc6b8cc97bba0d7752855b3558"
+      }
+    },
+    {
+      "slug": "ufsc",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "e8fa7cfcdd4143d4f9fad42677ae71c7ef4659a85dba928916b741601a764c54",
+      "taxonomyAlternatesHash": "1f3fd34ba6ac70df7dae31b47d169c877815c331f873ac4ec069d220e0382714",
+      "taxonomyHeadHashes": {
+        "pt-BR": "a700d2b6a60dc64dd0ec36d2c7612ed3dae7cb761adf09eeb2cb20a193803a39",
+        "en": "84217ecd3311593325a8fd5324ea5b398fd08868a3ff51046ce6e65d38c7330a",
+        "es": "2daf2adf82bec99c4a4217112eed71785468ef4330ae945a891d6a89fd47438e"
+      }
+    },
+    {
+      "slug": "usinas-reversiveis",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "b41e45235278ad43d0a321d7859bed875787ebb137462bd1b54d2362087f9a0c",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "4d9e4fd51ed6da1c529a703f2a33e9de9df38ed7f6dd8e801fe43b65efeaae2c",
+        "en": "1fca510f51475b9f30d9decd2cd5c038d783a777430263b64b72114656a6815c",
+        "es": "e08c2d3e65e6073be01c52f8cc60c1c3ca1a0a093ac61b9251246b9d549e8b75"
+      }
+    },
+    {
+      "slug": "uso-da-terra",
+      "articleCount": 1,
+      "sitemap": false,
+      "headHash": "52376306a1d4f12a3d7252bb3515a03c191a226f5460ac78b993e139581c9267",
+      "taxonomyAlternatesHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "taxonomyHeadHashes": {
+        "pt-BR": "85f2e1894a740a2ccdb5f14b066a4e74467d8a6aaf9e3c453e4d7688fbabe3d6",
+        "en": "17e932c45e4f6f47354991608c004d6fd6278f2002ac313b658128d649372705",
+        "es": "0404ca3508d743a104ae96557987e3ddb59a4930bc82839cbb3720361b05cce5"
+      }
+    },
+    {
+      "slug": "weg",
+      "articleCount": 3,
+      "sitemap": true,
+      "headHash": "c52e89fe77d99feba387a0fb0e38043bb43c2927e7011e7e4a39fc5dbc9c1f6c",
+      "taxonomyAlternatesHash": "c880d468342ab9a844ec3858fae00046e82c8992606252001537f5e38b30967f",
+      "taxonomyHeadHashes": {
+        "pt-BR": "2b783e6661d7826b3abe6673105f10eb3d4ef7925f2efbecbd0c05a4339393b0",
+        "en": "a64d11315c4b03384f843d8a1b81940391eef2d96faf910522a3bdda0abdf1d8",
+        "es": "9e0dd4ec7e49601e823881a69d43b98910584e949070208f18ef928c74162b29"
+      }
+    }
+  ],
+  "copper": {
+    "slug": "cobre",
+    "name": "cobre",
+    "articleCount": 1,
+    "head": {
+      "title": "cobre — Temas — Sul Global",
+      "description": "Artigos do Sul Global sobre cobre. Explore análises e explicações relacionadas a este tema.",
+      "robots": "noindex, follow",
+      "canonical": "https://sulglobalenergia.com.br/tag/cobre",
+      "openGraph": {
+        "og:site_name": "Sul Global Energia e Sustentabilidade",
+        "og:locale": "pt_BR",
+        "og:type": "website",
+        "og:title": "cobre — Temas — Sul Global",
+        "og:description": "Artigos do Sul Global sobre cobre. Explore análises e explicações relacionadas a este tema.",
+        "og:url": "https://sulglobalenergia.com.br/tag/cobre",
+        "og:image": "https://sulglobalenergia.com.br/images/social/sul-global-editorial-placeholder.svg",
+        "og:image:alt": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento",
+        "og:image:width": "1200",
+        "og:image:height": "630"
+      },
+      "alternates": []
+    },
+    "sitemap": false,
+    "taxonomyAlternates": [],
+    "taxonomyHeads": {
+      "pt-BR": {
+        "indexable": false,
+        "head": {
+          "title": "cobre — Sul Global",
+          "description": "Artigos do Sul Global sobre cobre. Explore análises e explicações relacionadas a este tema.",
+          "robots": "noindex, follow",
+          "canonical": "https://sulglobalenergia.com.br/tag/cobre",
+          "openGraph": {
+            "og:site_name": "Sul Global Energia e Sustentabilidade",
+            "og:locale": "pt_BR",
+            "og:type": "website",
+            "og:title": "cobre — Sul Global",
+            "og:description": "Artigos do Sul Global sobre cobre. Explore análises e explicações relacionadas a este tema.",
+            "og:url": "https://sulglobalenergia.com.br/tag/cobre",
+            "og:image": "https://sulglobalenergia.com.br/images/social/sul-global-editorial-placeholder.svg",
+            "og:image:alt": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento",
+            "og:image:width": "1200",
+            "og:image:height": "630"
+          },
+          "alternates": []
+        }
+      },
+      "en": {
+        "indexable": false,
+        "head": {
+          "title": "Copper — Sul Global",
+          "description": "Sul Global articles about Copper. Explore related analysis and explanations.",
+          "robots": "noindex, follow",
+          "canonical": "https://sulglobalenergia.com.br/en/tag/copper",
+          "openGraph": {
+            "og:site_name": "Sul Global Energia e Sustentabilidade",
+            "og:locale": "en_US",
+            "og:type": "website",
+            "og:title": "Copper — Sul Global",
+            "og:description": "Sul Global articles about Copper. Explore related analysis and explanations.",
+            "og:url": "https://sulglobalenergia.com.br/en/tag/copper",
+            "og:image": "https://sulglobalenergia.com.br/images/social/sul-global-editorial-placeholder.svg",
+            "og:image:alt": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento",
+            "og:image:width": "1200",
+            "og:image:height": "630"
+          },
+          "alternates": []
+        }
+      },
+      "es": {
+        "indexable": false,
+        "head": {
+          "title": "Cobre — Sul Global",
+          "description": "Artículos de Sul Global sobre Cobre. Explore análisis y explicaciones relacionados.",
+          "robots": "noindex, follow",
+          "canonical": "https://sulglobalenergia.com.br/es/tema/cobre",
+          "openGraph": {
+            "og:site_name": "Sul Global Energia e Sustentabilidade",
+            "og:locale": "es_ES",
+            "og:type": "website",
+            "og:title": "Cobre — Sul Global",
+            "og:description": "Artículos de Sul Global sobre Cobre. Explore análisis y explicaciones relacionados.",
+            "og:url": "https://sulglobalenergia.com.br/es/tema/cobre",
+            "og:image": "https://sulglobalenergia.com.br/images/social/sul-global-editorial-placeholder.svg",
+            "og:image:alt": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento",
+            "og:image:width": "1200",
+            "og:image:height": "630"
+          },
+          "alternates": []
+        }
+      }
+    }
+  }
+}

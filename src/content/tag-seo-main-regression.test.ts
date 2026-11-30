@@ -1,0 +1,89 @@
+import { createHash } from "node:crypto";
+import { expect, test } from "bun:test";
+import { getPublishedTagTopics } from "./tags";
+import { getPublishedArticles } from "./repository";
+import { tagPageHead } from "../lib/tag-seo";
+import { taxonomyTopics, taxonomyAlternates } from "./taxonomy-topics";
+import { taxonomyHead } from "../lib/taxonomy-seo";
+import { generateSitemap } from "../lib/distribution";
+import baseline from "./topic-indexing/tags-main-seo.test.json";
+
+type Head = ReturnType<typeof tagPageHead> | ReturnType<typeof taxonomyHead>;
+function metadata(h: Head) {
+  const meta: { title?: string; name?: string; property?: string; content?: string }[] = h.meta;
+  return {
+    title: meta.find((m) => "title" in m)?.title,
+    description: meta.find((m) => "name" in m && m.name === "description")?.content,
+    robots: meta.find((m) => "name" in m && m.name === "robots")?.content,
+    canonical: h.links?.find((l) => l.rel === "canonical")?.href,
+    openGraph: Object.fromEntries(
+      meta
+        .filter((m) => "property" in m && m.property?.startsWith("og:"))
+        .map((m) => ["property" in m ? m.property : "", m.content]),
+    ),
+    alternates: h.links?.filter((l) => l.rel === "alternate") ?? [],
+  };
+}
+const hash = (value: unknown) => createHash("sha256").update(JSON.stringify(value)).digest("hex");
+const withoutCopperChanges = (h: ReturnType<typeof metadata>) => ({
+  ...h,
+  title: undefined,
+  description: undefined,
+  robots: undefined,
+  openGraph: { ...h.openGraph, "og:title": undefined, "og:description": undefined },
+});
+
+test("107 tags preservam metadados completos da main; somente Cobre tem diferenças autorizadas", () => {
+  // Use the official origin explicitly: this test validates production metadata, not preview defaults.
+  const topics = getPublishedTagTopics();
+  const xml = generateSitemap(getPublishedArticles());
+  const local = {
+    "pt-BR": taxonomyTopics("pt-BR"),
+    en: taxonomyTopics("en"),
+    es: taxonomyTopics("es"),
+  };
+  expect(topics).toHaveLength(107);
+  const changed: string[] = [];
+  for (const t of topics) {
+    const old = baseline.rows.find((r) => r.slug === t.slug)!;
+    const pt = local["pt-BR"].find((r) => r.term.kind === "tag" && r.term.sourceKey === t.name)!;
+    const head = metadata(tagPageHead(t, true));
+    // Resolve the production origin in test environments just as resolveCanonical does in production.
+    const production = (value: unknown) =>
+      JSON.parse(
+        JSON.stringify(value).replaceAll(
+          "http://localhost:8080",
+          "https://sulglobalenergia.com.br",
+        ),
+      );
+    expect(t.articles.length).toBe(old.articleCount);
+    expect(hash(production(taxonomyAlternates(pt.term)))).toBe(old.taxonomyAlternatesHash);
+    if (hash(production(head)) !== old.headHash) changed.push(t.slug);
+    if (t.slug !== "cobre") {
+      expect(hash(production(head))).toBe(old.headHash);
+      expect(xml.includes("/tag/" + t.slug + "</loc>")).toBe(old.sitemap);
+    } else {
+      expect(production(withoutCopperChanges(head))).toEqual(
+        withoutCopperChanges(baseline.copper.head),
+      );
+      expect(head.robots).toBe("index, follow");
+      expect(head.title).toBe("Cobre: propriedades, usos elétricos e reciclagem — Sul Global");
+      expect(head.description).not.toBe(baseline.copper.head.description);
+      expect(head.openGraph["og:title"]).toBe(head.title);
+      expect(head.openGraph["og:description"]).toBe(head.description);
+      expect(xml.includes("/tag/cobre</loc>")).toBe(true);
+    }
+    for (const locale of ["pt-BR", "en", "es"] as const) {
+      const topic = local[locale].find((r) => r.term.id === pt.term.id)!;
+      const result = { indexable: topic.indexable, head: metadata(taxonomyHead(topic, true)) };
+      if (t.slug === "cobre" && locale === "pt-BR") {
+        expect(result.indexable).toBe(true);
+        expect(production(withoutCopperChanges(result.head))).toEqual(
+          withoutCopperChanges(baseline.copper.taxonomyHeads[locale].head),
+        );
+      } else expect(hash(production(result))).toBe(old.taxonomyHeadHashes[locale]);
+    }
+  }
+  expect(changed).toEqual(["cobre"]);
+  expect(topics.filter((t) => t.indexable)).toHaveLength(40);
+});

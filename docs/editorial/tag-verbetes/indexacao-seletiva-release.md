@@ -35,3 +35,7 @@ A verdade científica continua dependente da revisão editorial, não da presen�
 Próximos temas continuam somente propostos: Água e energia, Centros de dados, Eficiência energética, Inteligência artificial e Sustentabilidade. Não foi redigido novo conteúdo. A eventual associação do ART-040 à tag existente Centros de dados exige decisão separada: elevaria sua contagem de um para dois e ativaria a regra histórica. Não foi aplicada.
 
 Aguardar revisão final e autorização separada de merge/deploy. Sem alterações de produção, migrações, inferências pagas ou ações sociais.
+
+## Correção final de compatibilidade hreflang
+
+Atendendo à revisão final do PR #41, o bloqueio genérico de taxonomyAlternates baseado em getTopicEntry foi removido. O comportamento anterior dessa função foi restabelecido para todas as tags, sem alterar a política de equivalência, conteúdos EN/ES ou criar traduções. A proteção específica de catálogos de resumo permanece. A comparação de robots, canonical, sitemap, título, descrição, OG, hreflang e x-default contra a main confirma que somente Cobre difere, nos campos de elegibilidade e metadados autorizados. [Comparação completa](comparacao-seo-107-tags.md). Um novo teste protege os metadados reais da main nas 107 tags.
