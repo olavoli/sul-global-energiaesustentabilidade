@@ -1,0 +1,105 @@
+{
+  "recordDate": "2026-11-29",
+  "dateBasis": "Data-calendário America/Sao_Paulo para campos ISO date. Não representa data/horário da avaliação humana de conflitos, que não foi informado.",
+  "ciBeforeTransitions": {
+    "headSha": "b09460143b1f752c122d03af42b54e4a495b5d82",
+    "url": "https://github.com/olavoli/sul-global-energiaesustentabilidade/actions/runs/46339527950",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "visual",
+        "conclusion": "success",
+        "url": "https://github.com/olavoli/sul-global-energiaesustentabilidade/actions/runs/46339527950/job/141587628510"
+      },
+      {
+        "name": "quality",
+        "conclusion": "success",
+        "url": "https://github.com/olavoli/sul-global-energiaesustentabilidade/actions/runs/46339527950/job/141587628766"
+      }
+    ]
+  },
+  "researchGate": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "status": "ready-for-writing",
+    "candidateCount": 9,
+    "confirmedCount": 14,
+    "openQuestionCount": 0,
+    "blockers": [],
+    "warnings": [],
+    "nextAction": "Iniciar draft factual; publicação e review continuam bloqueados.",
+    "readyForWriting": true,
+    "readyForReview": true
+  },
+  "reviewGate": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "blockers": [],
+    "warnings": [],
+    "checks": [
+      "schema válido",
+      "slug e taxonomia válidos",
+      "autoria verified",
+      "14 fonte(s) estruturada(s)"
+    ]
+  },
+  "publishCheck": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "blockers": [],
+    "warnings": [],
+    "checks": [
+      "schema válido",
+      "slug e taxonomia válidos",
+      "autoria verified",
+      "14 fonte(s) estruturada(s)"
+    ]
+  },
+  "transitions": [
+    {
+      "field": "researchStatus",
+      "from": "fact-checking",
+      "to": "ready-for-writing"
+    },
+    {
+      "field": "draftStage",
+      "from": "writing",
+      "to": "review-ready"
+    },
+    {
+      "field": "status",
+      "from": "draft",
+      "to": "review",
+      "method": "prepareStatusChange/persistStatusChange oficiais"
+    },
+    {
+      "field": "status",
+      "from": "review",
+      "to": "approved",
+      "method": "prepareStatusChange/persistStatusChange oficiais"
+    }
+  ],
+  "approvedAt": "2026-11-29",
+  "publishedAt": null,
+  "bodyUnchanged": true,
+  "bodySha256": "b0960c6f4fb4ff332f85abdee3b2505497567f1b499edc8b68f1963f20d687d9",
+  "noteSha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+  "images": [
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+      "same": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+      "same": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+      "same": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+      "same": true
+    }
+  ],
+  "technicalCiForResultingCommit": "Pendente de novo push/execução; o resultado anterior não é reatribuído a outro SHA.",
+  "productionActions": false
+}

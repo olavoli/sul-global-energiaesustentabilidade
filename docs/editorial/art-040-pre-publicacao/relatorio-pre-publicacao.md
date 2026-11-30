@@ -1,6 +1,6 @@
 # ART-040 — Relatório de pré-publicação
 
-> Estado mais recente: consultar [Declaração de conflitos e validação final](declaracao-conflitos-validacao-final.md). Avaliação humana e resultado sem conflitos registrados; controles técnicos/CI pendentes. Nenhuma aprovação técnica, transição indevida ou publicação foi presumida.
+> Estado mais recente: consultar [Transições editoriais autorizadas](transicoes-editoriais-autorizadas.md). Conflitos avaliados por declaração humana e sem conflitos a declarar. Após CI integral aprovado no commit de entrada, pesquisa ready-for-writing e artigo approved, com nova validação CI obrigatória para o commit administrativo resultante. Sem publicação, merge ou deploy.
 
 Data da integração e consulta: 29/11/2026. Branch: codex/art-040-integracao, criada a partir da main 070364bdd25d72938f001091d131da27b57d4882. Checkout isolado: .wrangler/art037-release. Não houve commit, push, merge, deploy, migração, tradução, inferência paga ou ação social.
 
