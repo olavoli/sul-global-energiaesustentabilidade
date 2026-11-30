@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-30",
+  "result": "satisfactory",
+  "originalComparison": "exactly three authorized paragraphs and one documented source addition",
+  "contentSha256": "5ad2f1bfd1b83866c4b7986c655d3245ec7961297445dcccb90a57cbea082d0f",
+  "sources": [
+    "iea-nexo-2020",
+    "unesco-agua-energia",
+    "ana-conjuntura-2025",
+    "usgs-termeletricas",
+    "ana-outros-usos",
+    "iea-weo-nexo",
+    "ana-evaporacao-reservatorios"
+  ],
+  "paragraphs": 11
+}

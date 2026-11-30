@@ -1,0 +1,7 @@
+{
+  "robots": "index, follow",
+  "canonical": "https://sulglobalenergia.com.br/tag/agua-e-energia",
+  "alternates": [],
+  "sitemap": true,
+  "indexingPolicy": "unchanged: 40 indexable / 67 noindex; full 107 metadata and hreflang regression test passed"
+}

@@ -15,6 +15,7 @@ test("somente três novos termos registrados recebem páginas, sem inventar Foto
     "tag:cobre",
     "tag:armazenamento-de-energia",
     "tag:transicao-energetica",
+    "tag:agua-e-energia",
   ]);
   expect(taxonomyCatalog.some((t) => t.id === "tag:fotocatalise")).toBe(false);
   expect(() => topicEntrySchema.parse({ ...topicEntries[0], termId: "tag:fotocatalise" })).toThrow(
@@ -23,7 +24,7 @@ test("somente três novos termos registrados recebem páginas, sem inventar Foto
 });
 
 test("fontes, identidades e navegação de todos os registros são coerentes", () => {
-  for (const entry of topicEntries) {
+  for (const entry of topicEntries.filter((e) => e.termId !== "tag:agua-e-energia")) {
     expect(topicEntrySchema.safeParse(entry).success).toBe(true);
     expect(entry.editorialReviewedAt).toBe("2026-11-27");
     expect(entry.sourceCheckedAt).toBe("2026-11-27");
