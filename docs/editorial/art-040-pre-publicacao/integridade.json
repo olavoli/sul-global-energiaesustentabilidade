@@ -1,0 +1,132 @@
+{
+  "articleId": "ART-040",
+  "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+  "document": {
+    "name": "ART 040 - A Ia de sede.docx",
+    "sha256": "f1b83332217821da3eb2d39ba95ac0338aa30622c6e05e4da5562b850f731e47"
+  },
+  "images": [
+    {
+      "name": "Hero - Data Center Industrial em Luz Azul com logo.png",
+      "size": 6561867,
+      "dimensions": [
+        1998,
+        1125
+      ],
+      "sha256": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+      "sources": [
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-720.webp",
+          "width": 720
+        },
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-1200.webp",
+          "width": 1200
+        },
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-1998.webp",
+          "width": 1998
+        }
+      ]
+    },
+    {
+      "name": "Imagem 1 - Captação de Água em Data Centers.png",
+      "size": 2464513,
+      "dimensions": [
+        941,
+        1672
+      ],
+      "sha256": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+      "sources": [
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1-720.webp",
+          "width": 720
+        },
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1-941.webp",
+          "width": 941
+        }
+      ]
+    },
+    {
+      "name": "imagem 2 - Geografia dos data centers e limites ambientais.png",
+      "size": 2745637,
+      "dimensions": [
+        941,
+        1672
+      ],
+      "sha256": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+      "sources": [
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2-720.webp",
+          "width": 720
+        },
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2-941.webp",
+          "width": 941
+        }
+      ]
+    },
+    {
+      "name": "Imagem 3 - Infográfico sobre resfriamento de data centers.png",
+      "size": 2424557,
+      "dimensions": [
+        941,
+        1672
+      ],
+      "sha256": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+      "sources": [
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3-720.webp",
+          "width": 720
+        },
+        {
+          "src": "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3-941.webp",
+          "width": 941
+        }
+      ]
+    }
+  ],
+  "referenceCount": 24,
+  "tableCount": 2,
+  "aiDisclosureSha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+  "aiDisclosureCharacters": 895,
+  "authorDeclaration": "Olavo Oliveira, confirmado expressamente pelo responsável nesta conversa.",
+  "status": "draft/writing",
+  "generatedDerivatives": "WebP, largura 720/1200/1998 para Hero; 720/941 para infográficos; PNGs originais preservados byte a byte.",
+  "wordCount": {
+    "includingBibliography": 4654,
+    "excludingBibliography": 4191,
+    "method": "Tokens separados por espaço no texto OOXML, incluindo células das duas tabelas; não é a contagem proprietária do Microsoft Word."
+  },
+  "firstCitationOrder": [
+    1,
+    2,
+    3,
+    6,
+    4,
+    5,
+    10,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "branch": "codex/art-040-integracao",
+  "tests": {
+    "pass": 57,
+    "fail": 0,
+    "assertions": 635,
+    "files": 6,
+    "log": ".git/art040-aprovacoes-tests.log"
+  },
+  "editorial": {
+    "errors": 0,
+    "warnings": 27
+  },
+  "typescript": {
+    "exitCode": 0,
+    "log": ".git/art040-aprovacoes-ts.log"
+  },
+  "eslint": {
+    "exitCode": 0,
+    "log": ".git/art040-aprovacoes-lint.log"
+  },
+  "productionMdxBuild": {
+    "exitCode": 0,
+    "log": ".git/art040-aprovacoes-build.log"
+  },
+  "preservation": {
+    "bodyUnchanged": true,
+    "aiDisclosureUnchanged": true,
+    "imagesUnchanged": true,
+    "frontmatterOnlyCoverLicenseChanged": true
+  },
+  "state": {
+    "status": "draft",
+    "draftStage": "writing",
+    "researchStatus": "fact-checking",
+    "conflictsOfInterestEvaluated": false
+  },
+  "researchBlockers": [
+    "Resolver perguntas abertas.",
+    "Avaliar conflitos de interesse.",
+    "researchStatus ainda não é ready-for-writing.",
+    "Impedimento concreto: Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+    "Impedimento concreto: Avaliação humana de conflitos de interesse do ART-040 ainda não declarada explicitamente."
+  ],
+  "transitionsPersisted": false,
+  "globalSuiteApproved": false,
+  "productionActions": false,
+  "evidenceHash": "a60cb981fc85d3b7bf00cd83f8bbddab54da066d276fcedc0be29b2371530652"
+}

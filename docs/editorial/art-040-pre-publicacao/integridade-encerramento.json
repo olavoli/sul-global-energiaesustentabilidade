@@ -1,0 +1,163 @@
+{
+  "branch": "codex/art-040-integracao",
+  "checkedAt": "2026-11-29",
+  "beforeAndAfter": [
+    {
+      "path": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "sha256": "35541671474ece38f6f89aed771077799fb378429267c2eec83e473964cddb4a",
+      "currentSha256": "35541671474ece38f6f89aed771077799fb378429267c2eec83e473964cddb4a",
+      "unchanged": true
+    },
+    {
+      "path": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "sha256": "c6b662c3451783dce1604ec218360e31674820518e174e4c6f1c4f31538665c0",
+      "currentSha256": "c6b662c3451783dce1604ec218360e31674820518e174e4c6f1c4f31538665c0",
+      "unchanged": true
+    },
+    {
+      "path": "src/content/generated/articles.ts",
+      "sha256": "4113bbb5138f492dc06942cedf4564289769959115b0d5c5a01b50b06eb67578",
+      "currentSha256": "4113bbb5138f492dc06942cedf4564289769959115b0d5c5a01b50b06eb67578",
+      "unchanged": true
+    },
+    {
+      "path": "src/content/generated/loaders.ts",
+      "sha256": "33d501027ee9e1c18328b9499256e053ffcc9802d0fc4fca2fa174f3191198c5",
+      "currentSha256": "33d501027ee9e1c18328b9499256e053ffcc9802d0fc4fca2fa174f3191198c5",
+      "unchanged": true
+    },
+    {
+      "path": "src/components/navigation/science-menu.test.ts",
+      "sha256": "4ab52b502191c56854995189199447e029e36dce0918424a4e6815540f31f4d0",
+      "currentSha256": "4ab52b502191c56854995189199447e029e36dce0918424a4e6815540f31f4d0",
+      "unchanged": true
+    },
+    {
+      "path": "src/content/art-040.test.tsx",
+      "sha256": "fcfd5ff293effa3b142a4d548cc265ed8c01bd34f9a48221e091dc90cf463f8f",
+      "currentSha256": "fcfd5ff293effa3b142a4d548cc265ed8c01bd34f9a48221e091dc90cf463f8f",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+      "sha256": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+      "currentSha256": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+      "sha256": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+      "currentSha256": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+      "sha256": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+      "currentSha256": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+      "sha256": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+      "currentSha256": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-720.webp",
+      "sha256": "b696c339ab990d0568b69ade1bee3761a66ac77e5a610e3f8bdd654649ed1c13",
+      "currentSha256": "b696c339ab990d0568b69ade1bee3761a66ac77e5a610e3f8bdd654649ed1c13",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-1200.webp",
+      "sha256": "69672cb2261a01a04d0e2a640b663c6fb419eabc56d188dd533fc6f4bab3d84f",
+      "currentSha256": "69672cb2261a01a04d0e2a640b663c6fb419eabc56d188dd533fc6f4bab3d84f",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-1998.webp",
+      "sha256": "708f7d5277207fe339e5f746c867481abe1b375e30449844fce69ef37f77f1ee",
+      "currentSha256": "708f7d5277207fe339e5f746c867481abe1b375e30449844fce69ef37f77f1ee",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1-720.webp",
+      "sha256": "d6ed7548968d135364ed9f82a163a414cc183e5c20d1da95822f9562376d2946",
+      "currentSha256": "d6ed7548968d135364ed9f82a163a414cc183e5c20d1da95822f9562376d2946",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1-941.webp",
+      "sha256": "a2e01c1942844adecdcfc0585c570bcdccd8322e8c7ab12651eac6c4f6d00fa7",
+      "currentSha256": "a2e01c1942844adecdcfc0585c570bcdccd8322e8c7ab12651eac6c4f6d00fa7",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2-720.webp",
+      "sha256": "936e87e5fe9af6db3d3a83a9bbc76d419ec16e18567451828831d4c4d8e2ecf2",
+      "currentSha256": "936e87e5fe9af6db3d3a83a9bbc76d419ec16e18567451828831d4c4d8e2ecf2",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2-941.webp",
+      "sha256": "8be4b9a471145a5f7fa27bfd21aa05c12296b8e0e720189c150144bc0730f71a",
+      "currentSha256": "8be4b9a471145a5f7fa27bfd21aa05c12296b8e0e720189c150144bc0730f71a",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3-720.webp",
+      "sha256": "84d55e5a035420448f6a2461f9df99a59c482fc3b512d97f036dd0ec41efe0ee",
+      "currentSha256": "84d55e5a035420448f6a2461f9df99a59c482fc3b512d97f036dd0ec41efe0ee",
+      "unchanged": true
+    },
+    {
+      "path": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3-941.webp",
+      "sha256": "12fbf4e3a3dac48397a29ec33ab0a85915d42db72a9bdb78fbfac5331e8c9ad3",
+      "currentSha256": "12fbf4e3a3dac48397a29ec33ab0a85915d42db72a9bdb78fbfac5331e8c9ad3",
+      "unchanged": true
+    }
+  ],
+  "all19SnapshotFilesUnchanged": true,
+  "document": {
+    "approved": "f1b83332217821da3eb2d39ba95ac0338aa30622c6e05e4da5562b850f731e47",
+    "current": "f1b83332217821da3eb2d39ba95ac0338aa30622c6e05e4da5562b850f731e47",
+    "unchanged": true
+  },
+  "originals": [
+    {
+      "name": "Hero - Data Center Industrial em Luz Azul com logo.png",
+      "approved": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+      "projectHash": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+      "receivedHash": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e"
+    },
+    {
+      "name": "Imagem 1 - Captação de Água em Data Centers.png",
+      "approved": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+      "projectHash": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+      "receivedHash": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d"
+    },
+    {
+      "name": "imagem 2 - Geografia dos data centers e limites ambientais.png",
+      "approved": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+      "projectHash": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+      "receivedHash": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d"
+    },
+    {
+      "name": "Imagem 3 - Infográfico sobre resfriamento de data centers.png",
+      "approved": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+      "projectHash": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+      "receivedHash": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952"
+    }
+  ],
+  "allFourApprovedPngsUnchanged": true,
+  "aiDisclosure": {
+    "characters": 895,
+    "sha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+    "literalTest": "4 testes específicos aprovados, 166 verificações nesta etapa"
+  },
+  "status": "draft/writing",
+  "scientificEditsApplied": false,
+  "deploy": false,
+  "merge": false,
+  "publication": false
+}

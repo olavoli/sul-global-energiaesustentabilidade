@@ -1,0 +1,382 @@
+{
+  "gates": [
+    {
+      "field": "imageRequirements.authorization",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": "Autorizada integração local das quatro imagens nesta conversa; publicação ainda não autorizada.",
+      "allowed": "Texto não vazio, null ou ausente no schema; evaluateResearch exige preenchimento. A validade material deve ser conferida.",
+      "evidence": "Declaração expressa para as quatro imagens identificadas do ART-040 e seu uso em publicação, não apenas integração local.",
+      "who": "Responsável editorial que concede/confirma a autorização de uso.",
+      "explicit": true,
+      "blocking": "Pendência humana: preenchido, mas o texto atual limita a autorização à integração local.",
+      "definition": "scripts/research-operations.ts:78–92,163–166; docs/ARTICLE_REVIEW_CHECKLIST.md:15"
+    },
+    {
+      "field": "imageRequirements.license",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": "Procedência registrada. Condições de uso para publicação devem ser documentadas antes da aprovação final.",
+      "allowed": "Texto livre não vazio, null ou ausente no schema; não há enum de licenças.",
+      "evidence": "Condições aplicáveis de uso fornecidas/documentadas pelo responsável; não inferir licença, cessão ou exclusividade da procedência ChatGPT.",
+      "who": "Responsável editorial; detentor/autorizante quando pertinente.",
+      "explicit": true,
+      "blocking": "Pendência documental: o texto atual reconhece condições ainda a documentar, embora satisfaça a checagem de texto.",
+      "definition": "scripts/research-operations.ts:78–92,163–165; docs/ARTICLE_REVIEW_CHECKLIST.md:15"
+    },
+    {
+      "field": "cover.license",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": "Arquivo fornecido pelo responsável editorial para integração do ART-040; condições de publicação a confirmar no fluxo editorial.",
+      "allowed": "Texto livre opcional; reviewArticle bloqueia vazio, unknown ou pending literalmente.",
+      "evidence": "Registro coerente com as condições e autorização efetivamente confirmadas; manter créditos e imagens.",
+      "who": "Responsável editorial.",
+      "explicit": true,
+      "blocking": "O gate automatizado passa com o texto atual; isso não equivale a licença de publicação verificada.",
+      "definition": "src/content/schema.ts:63–85; scripts/editorial-operations.ts:105–116"
+    },
+    {
+      "field": "conflictsOfInterestEvaluated",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": false,
+      "allowed": "Boolean: false ou true; evaluateResearch exige true.",
+      "evidence": "Avaliação humana explícita dos vínculos relevantes. O booleano significa avaliação realizada, não ausência de conflitos.",
+      "who": "Responsável editorial humano.",
+      "explicit": true,
+      "blocking": "Bloqueio automatizado e humano atual.",
+      "definition": "scripts/research-operations.ts:91,175–177"
+    },
+    {
+      "field": "editorialRisks[] (registro do resultado da avaliação)",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": [
+        "Correções autorizadas e renumeração Vancouver registradas individualmente em correcoes-cientificas.json; WEO confirmado textualmente, com limites de acesso registrados em etapa6-weo.json.",
+        "Autoria Olavo Oliveira confirmada expressamente; não há aprovação de publicação registrada."
+      ],
+      "allowed": "Lista de textos não vazios. Não existe campo conflictsOfInterestResult no schema.",
+      "evidence": "Registrar resultado real da declaração em texto/dossiê: vínculos a declarar ou resultado informado de inexistência; identidade/data somente quando fornecidas ou observadas na declaração.",
+      "who": "Responsável editorial humano.",
+      "explicit": true,
+      "blocking": "Evidência humana faltante; editorialRisks não tem gate booleano próprio. Não confundir autoria confirmada com avaliação de conflitos.",
+      "definition": "scripts/research-operations.ts:92; docs/ARTICLE_REVIEW_CHECKLIST.md:14; docs/AI_EDITORIAL_POLICY.md:27"
+    },
+    {
+      "field": "openQuestions[]",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": [
+        "Referência Microsoft e sequência Vancouver saneadas; WEO conferido no texto extraído do Box 1.10, p. 86, nota 5 e Figura 1.39, p. 87.",
+        "Sentença de 2024 e pertinência SEA de 2026 separadas; proponente Dataluna e endereço documentados, sem inferir operação.",
+        "Avaliação humana de conflitos de interesse ainda não registrada para o ART-040."
+      ],
+      "allowed": "Lista de textos; evaluateResearch exige lista vazia para conclusão normal.",
+      "evidence": "Duas entradas relatam WEO e Cerrillos já tratados; propor seu encerramento com remissão à Etapa 6. A entrada de conflitos depende da declaração humana.",
+      "who": "Operador editorial após autorização para atualização documental; responsável para declaração humana.",
+      "explicit": true,
+      "blocking": "Bloqueio automatizado atual: três entradas, nem todas correspondem a pergunta científica ainda aberta.",
+      "definition": "scripts/research-operations.ts:65–69,162"
+    },
+    {
+      "field": "concreteImpediments[]",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": [
+        "Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+        "Declarações humanas de condições de uso das imagens e avaliação de conflitos ainda não registradas."
+      ],
+      "allowed": "Lista de textos com pelo menos 10 caracteres cada; cada entrada bloqueia. Não dispensável por risco residual.",
+      "evidence": "Resolver os testes/gates correspondentes e obter as declarações antes de encerrar cada entrada; 12 testes terem passado não aprova a suíte global.",
+      "who": "Operador técnico pelas evidências e responsável editorial pelas declarações.",
+      "explicit": true,
+      "blocking": "Dois impedimentos vigentes; não apagar para liberar o gate.",
+      "definition": "scripts/research-operations.ts:95–98,187; docs/EDITORIAL_OPERATIONS.md"
+    },
+    {
+      "field": "researchStatus",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": "fact-checking",
+      "allowed": "not-started, researching, sources-collected, fact-checking, ready-for-writing, blocked.",
+      "evidence": "Schema válido e todos os bloqueios de evaluateResearch resolvidos antes de registrar ready-for-writing.",
+      "who": "Operador editorial autorizado, com evidências e declarações humanas reais.",
+      "explicit": true,
+      "blocking": "Bloqueio automatizado atual. research:status é consulta, não comando de promoção.",
+      "definition": "scripts/research-operations.ts:43–50,184–185,263–275"
+    },
+    {
+      "field": "factChecks[].status / factChecks[].sourceUrls",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": [
+        {
+          "statement": "CSO informa 23% da eletricidade medida em 2025.",
+          "status": "confirmed",
+          "sourceUrls": [
+            "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/"
+          ]
+        },
+        {
+          "statement": "Lei 15.504/2026 estabelece WUE <=0,05 L/kWh, aferição anual.",
+          "status": "confirmed",
+          "sourceUrls": [
+            "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html"
+          ]
+        },
+        {
+          "statement": "A atualização 485/950 TWh deve ser vinculada a Key Questions on Energy and AI.",
+          "status": "confirmed",
+          "sourceUrls": [
+            "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+          ]
+        },
+        {
+          "statement": "A sentença de 2024 e a pertinência SEA de 2026 identificam a Dataluna como titular ou proponente em Cerrillos; isso não comprova implantação.",
+          "status": "confirmed",
+          "sourceUrls": [
+            "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947"
+          ]
+        },
+        {
+          "statement": "WEO 2026, Box 1.10, p. 86, identifica 885 bilhões de litros de consumo hídrico global associado a data centers em 2025, dos quais 240 bilhões diretamente nas instalações; nota 5 distingue consumo de captação.",
+          "status": "confirmed",
+          "sourceUrls": [
+            "https://www.iea.org/reports/world-energy-outlook-2026"
+          ]
+        }
+      ],
+      "allowed": "status pending ou confirmed; sourceUrls lista de URLs. Gate exige todos confirmed e ao menos uma URL por item.",
+      "evidence": "Evidências verificáveis já preservadas. WEO e demais itens atuais estão confirmed.",
+      "who": "Verificação técnica/editorial documentada; não inventar validação humana.",
+      "explicit": false,
+      "blocking": "Passa atualmente; preservar a evidência e a ressalva de acesso ao PDF WEO.",
+      "definition": "scripts/research-operations.ts:70–77,156–161"
+    },
+    {
+      "field": "confirmedSources[] / candidateSources[]",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": {
+        "confirmed": 14,
+        "candidates": 9
+      },
+      "allowed": "Referências com título/URL; confirmadas exigem organization e verifiedAt ISO. Ao menos uma confirmada para o fluxo normal.",
+      "evidence": "Somente fontes realmente confirmadas contam. Candidatas e notas antigas não devem ser relabeladas como novas verificações.",
+      "who": "Operador editorial conforme evidência.",
+      "explicit": false,
+      "blocking": "Passa: há fontes confirmadas. Candidatas remanescentes não bloqueiam por si só.",
+      "definition": "scripts/research-operations.ts:60–64,154"
+    },
+    {
+      "field": "draftStage",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": "writing",
+      "allowed": "scaffold, writing, review-ready.",
+      "evidence": "Conclusão documentada do gate de pesquisa e preparação editorial; não é autorização de publicação.",
+      "who": "Responsável editorial para autorizar a atualização; operador executa.",
+      "explicit": true,
+      "blocking": "writing impede draft → review; necessário review-ready antes da transição.",
+      "definition": "src/content/schema.ts:174; scripts/editorial-operations.ts:268–270"
+    },
+    {
+      "field": "status",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": "draft",
+      "allowed": "draft, review, approved, scheduled, published, archived, correction-needed; transições limitadas em allowedTransitions.",
+      "evidence": "Percorrer draft → review → approved após revisão humana; published somente após autorização separada e gates.",
+      "who": "Responsável editorial humano; operador segue CLI oficial.",
+      "explicit": true,
+      "blocking": "Bloqueio de publicação atual. Permanecer draft nesta etapa.",
+      "definition": "scripts/editorial-operations.ts:25–33,250–276; docs/EDITORIAL_OPERATIONS.md:18"
+    },
+    {
+      "field": "approvedAt",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": "(ausente)",
+      "allowed": "Data ISO YYYY-MM-DD opcional; obrigatória para artigo real published.",
+      "evidence": "Aprovação humana efetiva; CLI registra a data ao promover review → approved. Não preencher retroativamente nem inferir do gate de pesquisa.",
+      "who": "Responsável editorial humano; CLI registra após comando autorizado.",
+      "explicit": true,
+      "blocking": "Ausente. Necessário antes de publicação; não adicionar nesta auditoria.",
+      "definition": "src/content/schema.ts:182,241–247; scripts/editorial-operations.ts:281"
+    },
+    {
+      "field": "publishedAt",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": "(ausente)",
+      "allowed": "Data ISO opcional; obrigatória em published.",
+      "evidence": "Autorização expressa de publicação e transição oficial elegível; data efetiva preservada pela CLI.",
+      "who": "Responsável editorial autoriza publicação; operador executa.",
+      "explicit": true,
+      "blocking": "Ausente por desenho: artigo não publicado.",
+      "definition": "src/content/schema.ts:180,234–240; scripts/editorial-operations.ts:282–287"
+    },
+    {
+      "field": "reviewedAt",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": "(ausente)",
+      "allowed": "Data ISO opcional. Para analysis não é exigida pelo gate; guide tem exigência própria.",
+      "evidence": "Somente registrar se revisão humana efetiva o justificar. Não existe reviewedBy/reviewer no schema principal de artigo.",
+      "who": "Responsável/revisor real quando houver registro.",
+      "explicit": true,
+      "blocking": "Não é bloqueio automático deste analysis; não criar identidade ou data só para preencher campo.",
+      "definition": "src/content/schema.ts:7,174–182,superRefine; docs/EDITORIAL_STANDARDS.md"
+    },
+    {
+      "field": "author → content/authors.json: status / verifiedAt",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": {
+        "slug": "olavo-oliveira",
+        "status": "verified",
+        "verifiedAt": "2026-07-15"
+      },
+      "allowed": "Autor cadastrado deve ser verified, com verifiedAt ISO; onboarding/perfil já confirmados.",
+      "evidence": "Cadastro existente de Olavo Oliveira verificado. Isso não comprova aprovação deste artigo.",
+      "who": "Responsável pelo onboarding; já registrado.",
+      "explicit": false,
+      "blocking": "Passa; nenhuma nova confirmação de autoria exigida.",
+      "definition": "scripts/editorial-operations.ts:91–99; src/content/author-schema.ts:35–40"
+    },
+    {
+      "field": "sources[] / isDemo / sponsored / sponsorName",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": {
+        "sources": 14,
+        "isDemo": false,
+        "sponsored": false,
+        "sponsorName": "(ausente)"
+      },
+      "allowed": "analysis exige fontes estruturadas reais, sem fonte demo; isDemo deve ser false para publicar; sponsored true exige sponsorName.",
+      "evidence": "Metadados atuais e fontes já documentadas; eventual patrocínio somente mediante informação humana real.",
+      "who": "Responsável editorial se houver vínculo/patrocínio a declarar.",
+      "explicit": false,
+      "blocking": "Passa atualmente. sponsored=false não é uma declaração abrangente de ausência de conflito.",
+      "definition": "scripts/editorial-operations.ts:101–106,131; src/content/schema.ts:256–262"
+    },
+    {
+      "field": "aiAssistance / aiDisclosure / aiDisclosureMode",
+      "file": "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx",
+      "value": {
+        "aiAssistance": "substantial",
+        "characters": 895,
+        "mode": "detailed"
+      },
+      "allowed": "none/limited/substantial; substantial exige disclosure; texto tem 3–1200 caracteres; summary/detailed.",
+      "evidence": "Nota aprovada já preservada literalmente, com 895 caracteres.",
+      "who": "Responsável editorial; aprovação já fornecida para a nota.",
+      "explicit": false,
+      "blocking": "Passa. Não modificar nem solicitar novamente a nota.",
+      "definition": "src/content/schema.ts:201–204; scripts/editorial-operations.ts:132–134"
+    },
+    {
+      "field": "imageRequirements: origin, credit, alt, width, height, aspectRatio, socialVersion, usageRisk, isDemoConfirmed",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": {
+        "origin": "Quatro arquivos fornecidos pelo responsável; geração com ChatGPT (OpenAI), logotipo da Hero inserido posteriormente no Microsoft PowerPoint (PPTX), conforme declaração expressa nesta conversa.",
+        "license": "Procedência registrada. Condições de uso para publicação devem ser documentadas antes da aprovação final.",
+        "authorization": "Autorizada integração local das quatro imagens nesta conversa; publicação ainda não autorizada.",
+        "credit": "Hero e três infográficos: ChatGPT (OpenAI); logotipo da Hero: Microsoft PowerPoint (PPTX).",
+        "alt": "Hero conceitual de profissionais e sistemas de água, refrigeração e eletricidade em um data center.",
+        "width": 1998,
+        "height": 1125,
+        "aspectRatio": "1998:1125",
+        "socialVersion": "Não preparada; nenhuma rede social autorizada.",
+        "usageRisk": "Ilustrações conceituais, não registros documentais. Conferência técnica e limites dos indicadores registrados na auditoria.",
+        "isDemoConfirmed": true
+      },
+      "allowed": "Textos não vazios, dimensões inteiras positivas, isDemoConfirmed=true para conclusão normal.",
+      "evidence": "Procedência, dimensões e créditos já documentados. socialVersion registra não preparada/sem redes autorizadas; não exige postar em redes sociais.",
+      "who": "Responsável editorial pelos fatos declarados; operador verifica arquivos.",
+      "explicit": false,
+      "blocking": "Campos presentes e aceitos pelo gate; autorização/licença continuam distintas da procedência.",
+      "definition": "scripts/research-operations.ts:78–92,163–174"
+    },
+    {
+      "field": "residualRiskApproval",
+      "file": "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+      "value": "(ausente)",
+      "allowed": "Objeto opcional com articleSlug, responsible verified, decidedAt, justification, acceptedRisks limitados a source-verification, fact-check-completion, image-license-documentation.",
+      "evidence": "Decisão explícita do responsável; não aceita automaticamente perguntas abertas, conflitos nem impedimentos concretos.",
+      "who": "Responsável editorial verificado.",
+      "explicit": true,
+      "blocking": "Não é requisito para o fluxo normal. Ausente e não proposto como atalho para estes bloqueios.",
+      "definition": "scripts/research-operations.ts:12–40,187–215; docs/EDITORIAL_OPERATIONS.md"
+    },
+    {
+      "field": "jobs.quality / jobs.visual",
+      "file": ".github/workflows/ci.yml",
+      "value": {
+        "quality": "definido",
+        "visual": "definido",
+        "articleSpecificResult": "não executado nesta etapa"
+      },
+      "allowed": "Jobs devem concluir com sucesso no commit de release; quality inclui testes/build/smokes e simulações offline; visual inclui verificações de navegador.",
+      "evidence": "CI real do commit exato. Passagem local parcial não substitui CI nem dispensa falhas. Proteções remotas não foram consultadas nesta auditoria.",
+      "who": "Operador técnico, sem poder presumir aprovação humana de publicação.",
+      "explicit": false,
+      "blocking": "Gate técnico futuro ainda sem resultado do release ART-040; não executado PR/merge/push.",
+      "definition": ".github/workflows/ci.yml; docs/RELEASE_CHECKLIST.md"
+    },
+    {
+      "field": "VITE_APP_ENV / VITE_PUBLIC_SITE_URL / VITE_ALLOW_DEMO_CONTENT",
+      "file": "docs/DEPLOYMENT.md",
+      "value": {
+        "planned": [
+          "production",
+          "https://sulglobalenergia.com.br",
+          "false"
+        ],
+        "remoteConfiguration": "não consultada nesta etapa"
+      },
+      "allowed": "Produção oficial, HTTPS público real e demos desabilitados; officialProduction calculado no contexto do publish-check.",
+      "evidence": "content:publish-check no contexto oficial mais configuração/build/check/dry-run oficiais antes de eventual deploy. Avaliação em memória não comprova estado remoto.",
+      "who": "Operador técnico após autorização específica de publicação/implantação.",
+      "explicit": true,
+      "blocking": "Não é metadado do artigo. Nenhuma variável remota ou secret foi alterado.",
+      "definition": "scripts/editorial-operations.ts:301–309; docs/DEPLOYMENT.md"
+    }
+  ],
+  "proposals": {
+    "applied": false,
+    "imageAuthorization": "Autorizo expressamente o uso e a publicação editorial das quatro imagens do ART-040 (Hero e infográficos 1, 2 e 3) no portal Sul Global, preservando os créditos e a Nota de Transparência.",
+    "license": "Condições de uso: [informação efetivamente confirmada pelo responsável e sua evidência aplicável; registrar limites/restrições, se houver]. Não inferir licença comercial, exclusividade ou cessão.",
+    "conflicts": "Avaliei os vínculos relevantes para o ART-040. Resultado da avaliação: [declaração humana efetiva, incluindo vínculos a declarar ou resultado informado de ausência].",
+    "conflictsStorage": "Somente depois da declaração: conflictsOfInterestEvaluated=true e resultado literal em editorialRisks[]/dossiê. Não há campo conflictsOfInterestResult no schema.",
+    "approval": "Após resolução dos gates, aprovo editorialmente a versão [hash/commit efetivo] do ART-040 para a transição oficial a approved. Registrar responsável e data efetiva, sem inventar revisor independente.",
+    "publication": "Autorização de publicação/deploy deve ser expressa e posterior aos controles. Não é implícita na autorização de imagens, na conclusão da pesquisa ou na aprovação da Nota."
+  },
+  "evaluated": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "status": "fact-checking",
+    "candidateCount": 9,
+    "confirmedCount": 14,
+    "openQuestionCount": 3,
+    "blockers": [
+      "Resolver perguntas abertas.",
+      "Avaliar conflitos de interesse.",
+      "researchStatus ainda não é ready-for-writing.",
+      "Impedimento concreto: Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+      "Impedimento concreto: Declarações humanas de condições de uso das imagens e avaliação de conflitos ainda não registradas."
+    ],
+    "warnings": [],
+    "nextAction": "Resolver os bloqueadores listados antes da redação factual.",
+    "readyForWriting": false,
+    "readyForReview": false
+  },
+  "reviewGate": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "blockers": [],
+    "warnings": [],
+    "checks": [
+      "schema válido",
+      "slug e taxonomia válidos",
+      "autoria verified",
+      "14 fonte(s) estruturada(s)"
+    ]
+  },
+  "publishGateOfficialContext": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "blockers": [
+      "Publicação exige estado approved ou scheduled elegível."
+    ],
+    "warnings": [],
+    "checks": [
+      "schema válido",
+      "slug e taxonomia válidos",
+      "autoria verified",
+      "14 fonte(s) estruturada(s)"
+    ]
+  }
+}

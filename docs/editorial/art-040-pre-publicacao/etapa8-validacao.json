@@ -1,0 +1,263 @@
+{
+  "date": "2026-11-29",
+  "branch": "codex/art-040-integracao",
+  "intact": {
+    "articleSha256": "a3a5177bc49d4200d64261cdd3fa2a538eb9473a41b8f785cd91490903f919d3",
+    "articleUnchanged": true,
+    "briefUnchanged": true,
+    "noteUnchanged": true,
+    "weoUnchanged": true,
+    "declarations28Unchanged": true,
+    "images": [
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+        "same": true
+      }
+    ],
+    "status": "draft",
+    "draftStage": "writing"
+  },
+  "preview": "http://127.0.0.1:8141/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+  "viewportWidths": [
+    1440,
+    768,
+    390
+  ],
+  "visual": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "robots": "noindex,nofollow",
+      "tables": [
+        {
+          "label": "Tabela 1. Onde os conflitos e as respostas institucionais aparecem",
+          "width": 664,
+          "scroll": 664,
+          "tabIndex": 0
+        },
+        {
+          "label": "Tabela 2. Como avaliar as tecnologias de resfriamento",
+          "width": 664,
+          "scroll": 664,
+          "tabIndex": 0
+        }
+      ],
+      "figures": [
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png"
+      ],
+      "headings": [
+        "A nuvem tem endereço, temperatura e conta de água",
+        "Uma fábrica de cálculos: por que os servidores precisam ser resfriados?",
+        "A pegada hídrica que não aparece na fachada",
+        "Estados Unidos: quando a expansão chega às comunidades",
+        "Irlanda e Europa: o limite da rede e a era da transparência",
+        "Chile e Uruguai: quando a participação pública redesenha o projeto",
+        "Brasil: o Nordeste entre a ambição digital e o licenciamento",
+        "O Sul Global pode construir uma economia digital diferente?",
+        "O paradoxo da eficiência: gastar menos por cálculo e consumir mais no total",
+        "O que deveria ser exigido antes de aprovar um novo data center?",
+        "Conclusão: por trás de cada servidor, existe uma comunidade que abre a torneira",
+        "Referências bibliográficas",
+        "Nota de Transparência"
+      ],
+      "structure": {
+        "keyPoints": 5,
+        "referenceCount": 25,
+        "heroBeforeKey": true,
+        "infographic1": true,
+        "infographic2": true,
+        "infographic3": true,
+        "calloutBeforeConclusion": true,
+        "referencesBeforeTransparency": true
+      },
+      "fonts": [
+        "Inter Tight",
+        "Inter Tight",
+        "Inter Tight",
+        "Inter Tight",
+        "Newsreader",
+        "Newsreader"
+      ],
+      "errors": [],
+      "imagesDecoded": true,
+      "noteLiteral": true,
+      "keyboardTable": true
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "robots": "noindex,nofollow",
+      "tables": [
+        {
+          "label": "Tabela 1. Onde os conflitos e as respostas institucionais aparecem",
+          "width": 664,
+          "scroll": 664,
+          "tabIndex": 0
+        },
+        {
+          "label": "Tabela 2. Como avaliar as tecnologias de resfriamento",
+          "width": 664,
+          "scroll": 664,
+          "tabIndex": 0
+        }
+      ],
+      "figures": [
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png"
+      ],
+      "headings": [
+        "A nuvem tem endereço, temperatura e conta de água",
+        "Uma fábrica de cálculos: por que os servidores precisam ser resfriados?",
+        "A pegada hídrica que não aparece na fachada",
+        "Estados Unidos: quando a expansão chega às comunidades",
+        "Irlanda e Europa: o limite da rede e a era da transparência",
+        "Chile e Uruguai: quando a participação pública redesenha o projeto",
+        "Brasil: o Nordeste entre a ambição digital e o licenciamento",
+        "O Sul Global pode construir uma economia digital diferente?",
+        "O paradoxo da eficiência: gastar menos por cálculo e consumir mais no total",
+        "O que deveria ser exigido antes de aprovar um novo data center?",
+        "Conclusão: por trás de cada servidor, existe uma comunidade que abre a torneira",
+        "Referências bibliográficas",
+        "Nota de Transparência"
+      ],
+      "structure": {
+        "keyPoints": 5,
+        "referenceCount": 25,
+        "heroBeforeKey": true,
+        "infographic1": true,
+        "infographic2": true,
+        "infographic3": true,
+        "calloutBeforeConclusion": true,
+        "referencesBeforeTransparency": true
+      },
+      "fonts": [
+        "Inter Tight",
+        "Inter Tight",
+        "Inter Tight",
+        "Inter Tight",
+        "Newsreader",
+        "Newsreader"
+      ],
+      "errors": [],
+      "imagesDecoded": true,
+      "noteLiteral": true,
+      "keyboardTable": true
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "robots": "noindex,nofollow",
+      "tables": [
+        {
+          "label": "Tabela 1. Onde os conflitos e as respostas institucionais aparecem",
+          "width": 356,
+          "scroll": 640,
+          "tabIndex": 0
+        },
+        {
+          "label": "Tabela 2. Como avaliar as tecnologias de resfriamento",
+          "width": 356,
+          "scroll": 640,
+          "tabIndex": 0
+        }
+      ],
+      "figures": [
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+        "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png"
+      ],
+      "headings": [
+        "A nuvem tem endereço, temperatura e conta de água",
+        "Uma fábrica de cálculos: por que os servidores precisam ser resfriados?",
+        "A pegada hídrica que não aparece na fachada",
+        "Estados Unidos: quando a expansão chega às comunidades",
+        "Irlanda e Europa: o limite da rede e a era da transparência",
+        "Chile e Uruguai: quando a participação pública redesenha o projeto",
+        "Brasil: o Nordeste entre a ambição digital e o licenciamento",
+        "O Sul Global pode construir uma economia digital diferente?",
+        "O paradoxo da eficiência: gastar menos por cálculo e consumir mais no total",
+        "O que deveria ser exigido antes de aprovar um novo data center?",
+        "Conclusão: por trás de cada servidor, existe uma comunidade que abre a torneira",
+        "Referências bibliográficas",
+        "Nota de Transparência"
+      ],
+      "structure": {
+        "keyPoints": 5,
+        "referenceCount": 25,
+        "heroBeforeKey": true,
+        "infographic1": true,
+        "infographic2": true,
+        "infographic3": true,
+        "calloutBeforeConclusion": true,
+        "referencesBeforeTransparency": true
+      },
+      "fonts": [
+        "Inter Tight",
+        "Inter Tight",
+        "Inter Tight",
+        "Inter Tight",
+        "Newsreader",
+        "Newsreader"
+      ],
+      "errors": [],
+      "imagesDecoded": true,
+      "noteLiteral": true,
+      "keyboardTable": true
+    }
+  ],
+  "access": [
+    {
+      "width": 1440,
+      "checked": 164,
+      "min": 6.598059270675118,
+      "failures": [],
+      "linkKeyboardFocus": true
+    },
+    {
+      "width": 768,
+      "checked": 164,
+      "min": 6.598059270675118,
+      "failures": [],
+      "linkKeyboardFocus": true
+    },
+    {
+      "width": 390,
+      "checked": 164,
+      "min": 6.598059270675118,
+      "failures": [],
+      "linkKeyboardFocus": true
+    }
+  ],
+  "fonts": "Newsreader e Inter Tight carregadas e verificadas nas três larguras; mesmas fontes definidas em src/routes/__root.tsx.",
+  "note": "Prévia local isolada com ArticleDetailView e assets reais; não substitui SSR/CI/Worker oficial. Sem alteração de layout ou fonte do projeto.",
+  "server": {
+    "pid": 31184,
+    "host": "127.0.0.1",
+    "port": 8141,
+    "healthHttp": 200,
+    "pageHtmlHttp": 200,
+    "accept": "text/html",
+    "xRobotsTag": "noindex, nofollow, noarchive",
+    "cacheControl": "no-store"
+  },
+  "productionActions": false,
+  "globalSuiteApproved": false
+}

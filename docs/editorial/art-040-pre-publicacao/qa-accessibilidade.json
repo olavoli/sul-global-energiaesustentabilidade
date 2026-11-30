@@ -1,0 +1,23 @@
+[
+  {
+    "width": 1440,
+    "checked": 161,
+    "min": 6.598059270675118,
+    "failures": [],
+    "linkKeyboardFocus": true
+  },
+  {
+    "width": 768,
+    "checked": 161,
+    "min": 6.598059270675118,
+    "failures": [],
+    "linkKeyboardFocus": true
+  },
+  {
+    "width": 390,
+    "checked": 161,
+    "min": 6.598059270675118,
+    "failures": [],
+    "linkKeyboardFocus": true
+  }
+]

@@ -535,6 +535,218 @@ export const articleRecords = [
     canonicalUrl: "/artigo/a-energia-nuclear-esta-voltando",
   },
   {
+    slug: "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    title:
+      "A inteligência artificial tem sede? A disputa por água e energia na nova geografia dos data centers",
+    subtitle: "REPORTAGEM ESPECIAL · TECNOLOGIA, RECURSOS NATURAIS E JUSTIÇA AMBIENTAL",
+    excerpt:
+      "A expansão dos data centers conecta inteligência artificial, consumo de água e eletricidade, planejamento territorial e justiça ambiental.",
+    contentType: "analysis",
+    status: "draft",
+    draftStage: "writing",
+    author: "olavo-oliveira",
+    category: "tecnologia",
+    tags: [
+      "inteligência artificial",
+      "água e energia",
+      "eficiência energética",
+      "sustentabilidade",
+      "energia",
+    ],
+    createdAt: "2026-11-29",
+    corrections: [],
+    readingTime: 22,
+    cover: {
+      src: "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+      alt: "Ilustração conceitual de profissionais junto a sistemas de água, refrigeração e eletricidade de um data center, com cidade ao fundo.",
+      decorative: false,
+      width: 1998,
+      height: 1125,
+      caption: "Ilustração conceitual editorial; não retrata uma instalação industrial existente.",
+      credit: "ChatGPT (OpenAI). Logotipo inserido posteriormente no Microsoft PowerPoint (PPTX).",
+      aiProvenance: {
+        status: "verified",
+        contributions: [
+          {
+            role: "generation",
+            tool: "ChatGPT (OpenAI)",
+          },
+          {
+            role: "editing",
+            tool: "Microsoft PowerPoint (PPTX)",
+          },
+        ],
+        year: 2026,
+      },
+      license:
+        "Uso editorial das quatro imagens no ART-040 autorizado expressamente pelo responsável editorial. Hero e três infográficos criados com ChatGPT (OpenAI); logotipo da Hero inserido no Microsoft PowerPoint (PPTX). Não foram informadas restrições adicionais de uso. Condições aplicáveis e direitos de terceiros preservados; não se atribui licença CC ou exclusividade.",
+      sources: [
+        {
+          src: "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-720.webp",
+          width: 720,
+        },
+        {
+          src: "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-1200.webp",
+          width: 1200,
+        },
+        {
+          src: "/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero-1998.webp",
+          width: 1998,
+        },
+      ],
+    },
+    featured: false,
+    isDemo: false,
+    sponsored: false,
+    sources: [
+      {
+        title: "International Energy Agency. Energy and AI. Paris: IEA; 2025.",
+        url: "https://www.iea.org/reports/energy-and-ai",
+        organizationOrAuthor: "International Energy Agency",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 1. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Interstate Commission on the Potomac River Basin. Data Centers and Water Use in the Potomac River Basin. 2026.",
+        url: "https://www.potomacriver.org/focus-areas/water-resources-and-drinking-water/water-resources/planning/data-centers-and-water-use-in-the-potomac-river-basin/",
+        organizationOrAuthor: "Interstate Commission on the Potomac River Basin",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 7. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Arizona Attorney General's Office. Attorney General Mayes Calls for Statewide Pause on Data Centers. 2026.",
+        url: "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall",
+        organizationOrAuthor: "Arizona Attorney General's Office",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 8. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Federal Energy Regulatory Commission. FERC Launches Aggressive Targeted Action to Speed Large Load Integration. 2026.",
+        url: "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration",
+        organizationOrAuthor: "Federal Energy Regulatory Commission",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 9. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Central Statistics Office. Data Centres Metered Electricity Consumption 2025. Irlanda: CSO; 2026.",
+        url: "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/",
+        organizationOrAuthor: "Central Statistics Office",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 11. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Commission for Regulation of Utilities. Decision on New Electricity Connection Policy for Data Centres. Irlanda: CRU; 2025.",
+        url: "https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/",
+        organizationOrAuthor: "Commission for Regulation of Utilities",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 12. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title: "Comissão Europeia. Data centres: an energy-hungry challenge. 2025.",
+        url: "https://energy.ec.europa.eu/news/focus-data-centres-energy-hungry-challenge-2025-11-17_en",
+        organizationOrAuthor: "Comissão Europeia",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 14. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Ministerio de Ambiente del Uruguay. Proyecto Google Datacenter [Internet]. Montevidéu: MA.",
+        url: "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/",
+        organizationOrAuthor: "Ministerio de Ambiente del Uruguay",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 17. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Empresa de Pesquisa Energética. PDE projeta avanço da demanda de energia e ganho de espaço da eletricidade até 2036. Rio de Janeiro: EPE; 2026.",
+        url: "https://www.epe.gov.br/pt/imprensa/noticias/pde-projeta-avanco-da-demanda-de-energia-e-ganho-de-espaco-da-eletricidade-ate-2036",
+        organizationOrAuthor: "Empresa de Pesquisa Energética",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 19. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Lei nº 15.504, de 15 de setembro de 2026. Institui o Regime Especial de Tributação para Serviços de Datacenter. Diário Oficial da União.",
+        url: "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html",
+        organizationOrAuthor: "Brasil",
+        verifiedAt: "2026-11-29",
+        type: "regulatory",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 20. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Ministério da Fazenda. Regime Especial de Tributação para Serviços de Datacenter é sancionado. Brasília: MF; 2026.",
+        url: "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
+        organizationOrAuthor: "Ministério da Fazenda",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 21. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Ministério Público Federal. MPF e DPU vão à Justiça para impedir operação de data center no Complexo do Pecém. Fortaleza: MPF; 2026.",
+        url: "https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce",
+        organizationOrAuthor: "Ministério Público Federal",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 22. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "UNESCO. United Nations World Water Development Report 2024: Water for Prosperity and Peace. Paris: UNESCO; 2024.",
+        url: "https://www.unesco.org/en/reports/wwdr/2024",
+        organizationOrAuthor: "UNESCO",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 23. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+      {
+        title: "International Energy Agency. Key Questions on Energy and AI. Paris: IEA; 2026.",
+        url: "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+        organizationOrAuthor: "International Energy Agency",
+        verifiedAt: "2026-11-29",
+        type: "official",
+        note: "Fonte consultada para as afirmações delimitadas na auditoria de pré-publicação; referência original 24. Bibliografia revisada com 25 itens; a numeração original e o mapa Vancouver estão preservados no dossiê.",
+        isDemo: false,
+      },
+    ],
+    referencesInBody: true,
+    aiAssistance: "substantial",
+    aiDisclosure:
+      "Criação visual: A imagem Hero e os três infográficos foram produzidos com ChatGPT (OpenAI). O logotipo da imagem Hero foi inserido posteriormente utilizando o Microsoft PowerPoint (PPTX). As imagens são ilustrações conceituais de caráter editorial e científico, não constituindo registros fotográficos documentais de instalações industriais existentes.\n\nPesquisa e revisão: A elaboração, a integração e a conferência das fontes foram assistidas por inteligência artificial. Os dados sobre consumo de água e eletricidade, os cenários de expansão dos data centers e os casos apresentados nos Estados Unidos, na Europa e no Sul Global foram examinados com base nas referências indicadas. As projeções e análises prospectivas não constituem confirmação de resultados futuros. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
+    aiDisclosureMode: "detailed",
+    aiImageTools: ["ChatGPT (OpenAI)", "Microsoft PowerPoint (PPTX)"],
+    canonicalUrl:
+      "/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+  },
+  {
     slug: "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
     title: "A inteligência artificial vai virar um problema para o sistema elétrico?",
     subtitle:

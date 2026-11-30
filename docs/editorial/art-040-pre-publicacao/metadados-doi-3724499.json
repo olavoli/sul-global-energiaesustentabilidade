@@ -1,0 +1,42 @@
+{
+  "source": "https://api.crossref.org/works/10.1145/3724499",
+  "consultedAt": "2026-11-29",
+  "title": [
+    "Making AI Less 'Thirsty'"
+  ],
+  "authors": [
+    {
+      "given": "Pengfei",
+      "family": "Li"
+    },
+    {
+      "given": "Jianyi",
+      "family": "Yang"
+    },
+    {
+      "given": "Mohammad A.",
+      "family": "Islam"
+    },
+    {
+      "given": "Shaolei",
+      "family": "Ren"
+    }
+  ],
+  "journal": [
+    "Communications of the ACM"
+  ],
+  "volume": "68",
+  "issue": "7",
+  "pages": "54-61",
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        27
+      ]
+    ]
+  },
+  "DOI": "10.1145/3724499",
+  "textOfPublisherRead": false
+}

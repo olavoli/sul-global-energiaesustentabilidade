@@ -1,0 +1,346 @@
+{
+  "date": "2026-11-29",
+  "branch": "codex/art-040-integracao",
+  "baseCommit": "070364bdd25d72938f001091d131da27b57d4882",
+  "targeted": {
+    "passed": 32,
+    "failed": 0,
+    "assertions": 573,
+    "log": ".git/art040-correcoes-tests.log"
+  },
+  "typescript": {
+    "exitCode": 0,
+    "log": ".git/art040-correcoes-ts.log"
+  },
+  "eslint": {
+    "exitCode": 0,
+    "log": ".git/art040-correcoes-lint-final.log",
+    "note": "Cinco erros de formatação no teste novo foram corrigidos com Prettier; lint final limpo."
+  },
+  "mdxProductionBuild": {
+    "exitCode": 0,
+    "log": ".git/art040-correcoes-build.log"
+  },
+  "editorial": {
+    "errors": 0,
+    "warnings": 27,
+    "note": "Avisos em outros artigos/demos, sem aviso do ART-040; geração e schema do briefing aprovados."
+  },
+  "fullSuite": {
+    "path": ".git/art040-correcoes-full-comparavel.log",
+    "sha256": "23cb9fcb89d35026bf74626442c3eeca5acf0110dad67b2a3f49b222e27296bf",
+    "passed": 1201,
+    "failed": 18,
+    "assertions": 10717,
+    "summary": "Ran 1219 tests across 140 files. [212.07s]",
+    "fails": [
+      {
+        "file": "scripts/i18n-operations/automatic-safety.test.ts",
+        "name": "pending identical publication can recover without replacing artifacts or paying again",
+        "excerpt": "scripts\\i18n-cloudflare-experiment\\proposal.test.ts:\n(pass) proposal is read only, linked to history and never applies proposed ceiling or reconciliation [58.75ms]\n(pass) after a synthetic second failure proposal still requires explicit reconciliation and cannot lift active limit [227.39ms]\n(pass) invalid proposals and CLI execute/proposal combination fail before credentials or network [659.06ms]\n\nscripts\\i18n-cloudflare-experiment\\protection.test.ts:\n(pass) pending IDs are not model outputs or untranslated findings [86.68ms]\n(pass) equation never enters model payload; prose and IDs do [14.84ms]\n(pass) Unicode mutation is real but source-copy avoids rewriting it; MDX remains protected [226.96ms]\n\nscripts\\i18n-operations\\automatic-fixtures.test.ts:\n\nscripts\\i18n-operations\\automatic-safety.test.ts:\n(fail) pending identical publication can recover without replacing artifacts or paying again [15972.76ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic-safety.test.ts",
+        "name": "generated public index accepts technical attestation and excludes outdated automatic editions",
+        "excerpt": "(pass) after a synthetic second failure proposal still requires explicit reconciliation and cannot lift active limit [227.39ms]\n(pass) invalid proposals and CLI execute/proposal combination fail before credentials or network [659.06ms]\n\nscripts\\i18n-cloudflare-experiment\\protection.test.ts:\n(pass) pending IDs are not model outputs or untranslated findings [86.68ms]\n(pass) equation never enters model payload; prose and IDs do [14.84ms]\n(pass) Unicode mutation is real but source-copy avoids rewriting it; MDX remains protected [226.96ms]\n\nscripts\\i18n-operations\\automatic-fixtures.test.ts:\n\nscripts\\i18n-operations\\automatic-safety.test.ts:\n(fail) pending identical publication can recover without replacing artifacts or paying again [15972.76ms]\n  ^ this test timed out after 5000ms.\n(fail) generated public index accepts technical attestation and excludes outdated automatic editions [5001.28ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic-safety.test.ts",
+        "name": "public routes admit technical editions but not pending or fake-human records",
+        "excerpt": "\nscripts\\i18n-operations\\automatic-safety.test.ts:\n(fail) pending identical publication can recover without replacing artifacts or paying again [15972.76ms]\n  ^ this test timed out after 5000ms.\n(fail) generated public index accepts technical attestation and excludes outdated automatic editions [5001.28ms]\n  ^ this test timed out after 5000ms.\n(pass) external provider exposure reduces available budget and cannot be silently omitted [10.15ms]\n(pass) model access verification is a non-inference mocked request [893.24ms]\n(pass) scheduled workflows remain guarded and never deploy before main CI [432.46ms]\n(pass) technical checks catch energy-unit and time-unit substitutions without treating articles as amperes [8.49ms]\n(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "complete offline discovery translation validation and publication are idempotent",
+        "excerpt": "(pass) external provider exposure reduces available budget and cannot be silently omitted [10.15ms]\n(pass) model access verification is a non-inference mocked request [893.24ms]\n(pass) scheduled workflows remain guarded and never deploy before main CI [432.46ms]\n(pass) technical checks catch energy-unit and time-unit substitutions without treating articles as amperes [8.49ms]\n(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "source change schedules updated editions rather than claiming stale translations current",
+        "excerpt": "(pass) scheduled workflows remain guarded and never deploy before main CI [432.46ms]\n(pass) technical checks catch energy-unit and time-unit substitutions without treating articles as amperes [8.49ms]\n(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "a failed publication resumes from complete run without another paid call",
+        "excerpt": "(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "bounded known-usage retry reserves a second attempt in contingency",
+        "excerpt": "Traduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "historical unknown billing remains unknown and fully reserved under explicit covered policy",
+        "excerpt": "  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "unknown network dispatch is quarantined across restarts without repeating it",
+        "excerpt": "(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "durable checkpoint failure stops before transport",
+        "excerpt": "scripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms.\n(fail) durable checkpoint failure stops before transport [5009.72ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "attestation rejects content tampering and never fabricates human approval",
+        "excerpt": "  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms.\n(fail) durable checkpoint failure stops before transport [5009.72ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous authorization and external activation are independently required [1327.91ms]\n(pass) carried uncertain liabilities and all attempts are counted before monthly or article work [0.49ms]\n(fail) attestation rejects content tampering and never fabricates human approval [5008.72ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/automatic.test.ts",
+        "name": "an unresolved article does not starve the next article",
+        "excerpt": "(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms.\n(fail) durable checkpoint failure stops before transport [5009.72ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous authorization and external activation are independently required [1327.91ms]\n(pass) carried uncertain liabilities and all attempts are counted before monthly or article work [0.49ms]\n(fail) attestation rejects content tampering and never fabricates human approval [5008.72ms]\n  ^ this test timed out after 5000ms.\n(pass) credential and private-state checks use read-only mocked transports [23.79ms]\n(fail) an unresolved article does not starve the next article [5003.24ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/editorial-policy.test.ts",
+        "name": "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+        "excerpt": "118 |     const original = await readFile(join(dir, \"content/translations/en\", slug + \".mdx\"), \"utf8\");\n119 |     const path = await demonstrate(dir, plan);\n120 |     expect(path).toContain(\"test-results/\");\n                       ^\nerror: expect(received).toContain(expected)\n\nExpected to contain: \"test-results/\"\nReceived: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-8z9Scv\\\\test-results\\\\i18n-editorial-policy\\\\3a6de0fc0151f1deec39b5a611f49440357dfd25cf66df69c4323629893628aa\"\n\n      at <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\editorial-policy.test.ts:120:18)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\editorial-policy.test.ts:41:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\editorial-policy.test.ts:27:9)\n(fail) end-to-end: candidates, build validation, local installation, idempotence and exact rollback [1453.19ms]\n(pass) authorization, stale plans and forged candidate payloads are rejected [1208.86ms]"
+      },
+      {
+        "file": "scripts/i18n-operations/meaning.test.ts",
+        "name": "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+        "excerpt": "(pass) other 429 and paid-only models also stop, without upgrade [3.89ms]\n(pass) single EN validates before any ES call; provider responses remain private and pending [1055.77ms]\n(pass) missing neurons remain unknown; valid tokens and structures can still complete on Free [1262.40ms]\n\nscripts\\i18n-operations\\meaning-fixtures.test.ts:\n\nscripts\\i18n-operations\\meaning.test.ts:\n(pass) meaning planning and prompt require all quote pairs without rewriting MDX [596.07ms]\n(pass) meaning parser rejects duplicate/missing IDs, incomplete JSON and uncertain final evidence [506.92ms]\n(pass) free meaning execution records reserve/dispatch/usage and resumes without duplicate requests [1874.70ms]\n(pass) a network failure is retained and never retried; no zero billing fabricated [840.53ms]\n(pass) free quota exhaustion stops before HTTP [772.76ms]\n(pass) meaning reservations cannot exceed the accumulated article budget [1168.04ms]\n(fail) complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy [5001.72ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/operations.test.ts",
+        "name": "complete simulated calls persist usage and only create nonpublic pending drafts",
+        "excerpt": "256 |   if (stage === \"source\" && systemCode === \"ENOENT\") code = \"source-not-found\";\n257 |   return new OperationError({\n               ^\nOperationError: plan-became-stale\n diagnostic: {\n  code: \"plan-became-stale\",\n  stage: \"source\",\n  dispatch: \"not-attempted\",\n  billingStatus: \"unconfirmed\",\n},\n\n      at failure (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\errors.ts:257:10)\n      at executeReserved (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\execution.ts:201:22)\n(fail) complete simulated calls persist usage and only create nonpublic pending drafts [1112.92ms]\n(pass) interrupted provider requires reconciliation, preserves full reserve, no retry or output [1023.13ms]"
+      },
+      {
+        "file": "scripts/i18n-operations/policy-cycle.test.ts",
+        "name": "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+        "excerpt": "    path: \"C:\\\\Projetos\\\\sul-global-energiaesustentabilidade\\\\.wrangler\\\\art037-release\\\\node_modules\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-5aP1qi\\\\node_modules\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at publicCheckout (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:44:9)\n      at C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:173:11\n      at C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:19:4\n      at C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:32:8\n      at temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\automatic-fixtures.test.ts:87:7)\n      at setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:20:9)\n      at policySetup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:16:5)\n(fail) actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout [2431.08ms]\n(pass) fresh mocked translations are staged once and resumed from private checkpoints under the daily quota [3813.57ms]"
+      },
+      {
+        "file": "scripts/i18n-operations/policy-cycle.test.ts",
+        "name": "standalone offline simulation and cost planner initialize without import cycles or credentials",
+        "excerpt": "    path: \"C:\\\\Projetos\\\\sul-global-energiaesustentabilidade\\\\.wrangler\\\\art037-release\\\\node_modules\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-2RN0jC\\\\node_modules\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at async publicCheckout (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:44:9)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:233:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:18:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:29:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:20:9)\n      at async policySetup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:15:9)\n(fail) standalone offline simulation and cost planner initialize without import cycles or credentials [1958.90ms]\n"
+      },
+      {
+        "file": "scripts/i18n-operations/state-copy.test.ts",
+        "name": "symlink state is rejected and no unrelated target history is deleted",
+        "excerpt": "45 |   temporary(async (a, b) => {\n46 |     await writeFile(join(b, \"retained-history.json\"), \"original\");\n47 |     await symlink(join(b, \"retained-history.json\"), join(a, \"link\"));\n               ^\nEPERM: operation not permitted, symlink 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-cB00Mb\\target\\retained-history.json' -> 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-cB00Mb\\source\\link'\n    path: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-cB00Mb\\\\target\\\\retained-history.json\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-cB00Mb\\\\source\\\\link\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\state-copy.test.ts:47:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\state-copy.test.ts:13:11)\n(fail) symlink state is rejected and no unrelated target history is deleted [11.79ms]\n"
+      }
+    ]
+  },
+  "fullBaseSuite": {
+    "path": ".git/art040-correcoes-base-full.log",
+    "sha256": "f3434a078bd38c8be542902ba4bb22db3326f3a2ab15853a1e30f8c7be075756",
+    "passed": 1208,
+    "failed": 7,
+    "assertions": 10621,
+    "summary": "Ran 1215 tests across 139 files. [160.16s]",
+    "fails": [
+      {
+        "file": "scripts/i18n-operations/editorial-policy.test.ts",
+        "name": "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+        "excerpt": "118 |     const original = await readFile(join(dir, \"content/translations/en\", slug + \".mdx\"), \"utf8\");\n119 |     const path = await demonstrate(dir, plan);\n120 |     expect(path).toContain(\"test-results/\");\n                       ^\nerror: expect(received).toContain(expected)\n\nExpected to contain: \"test-results/\"\nReceived: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-QCrXvw\\\\test-results\\\\i18n-editorial-policy\\\\3a6de0fc0151f1deec39b5a611f49440357dfd25cf66df69c4323629893628aa\"\n\n      at <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\editorial-policy.test.ts:120:18)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\editorial-policy.test.ts:41:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\editorial-policy.test.ts:27:9)\n(fail) end-to-end: candidates, build validation, local installation, idempotence and exact rollback [1048.68ms]\n(pass) authorization, stale plans and forged candidate payloads are rejected [1226.48ms]"
+      },
+      {
+        "file": "scripts/i18n-operations/meaning.test.ts",
+        "name": "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+        "excerpt": "(pass) other 429 and paid-only models also stop, without upgrade [3.55ms]\n(pass) single EN validates before any ES call; provider responses remain private and pending [1536.58ms]\n(pass) missing neurons remain unknown; valid tokens and structures can still complete on Free [1356.31ms]\n\nscripts\\i18n-operations\\meaning-fixtures.test.ts:\n\nscripts\\i18n-operations\\meaning.test.ts:\n(pass) meaning planning and prompt require all quote pairs without rewriting MDX [637.30ms]\n(pass) meaning parser rejects duplicate/missing IDs, incomplete JSON and uncertain final evidence [806.94ms]\n(pass) free meaning execution records reserve/dispatch/usage and resumes without duplicate requests [2348.10ms]\n(pass) a network failure is retained and never retried; no zero billing fabricated [1336.58ms]\n(pass) free quota exhaustion stops before HTTP [588.97ms]\n(pass) meaning reservations cannot exceed the accumulated article budget [845.10ms]\n(fail) complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy [5001.19ms]\n  ^ this test timed out after 5000ms."
+      },
+      {
+        "file": "scripts/i18n-operations/meaning.test.ts",
+        "name": "provider authentication rejection is recorded and cannot be retried automatically",
+        "excerpt": "249 |     await expect(executeMeaning(dir, slug, \"en\", opts)).rejects.toThrow();\n250 |     const book = await loadBook(join(dir, \"i18n/storage\"));\n251 |     expect(book.events.at(-1)?.data.code).toBe(\"provider-auth-rejected\");\n                                                ^\nerror: expect(received).toBe(expected)\n\nExpected: \"provider-auth-rejected\"\nReceived: \"free-quota-stale\"\n\n      at <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\meaning.test.ts:251:43)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\meaning-fixtures.test.ts:29:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\meaning-fixtures.test.ts:20:9)\n(fail) provider authentication rejection is recorded and cannot be retried automatically [1044.06ms]\n(pass) concurrent meaning executions cannot duplicate a dispatch [2329.76ms]"
+      },
+      {
+        "file": "scripts/i18n-operations/operations.test.ts",
+        "name": "complete simulated calls persist usage and only create nonpublic pending drafts",
+        "excerpt": "267 |     expect(manifest.publishable).toBe(false);\n268 |     expect(manifest.findings.en).toBeArray();\n269 |     expect(manifest.findings.es).toBeArray();\n270 |     expect(result.status).toBe(\"REVIEW_REQUIRED\");\n271 |     expect(result.destination).toContain(\"i18n/storage/review/\");\n                                     ^\nerror: expect(received).toContain(expected)\n\nExpected to contain: \"i18n/storage/review/\"\nReceived: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-operations-CZiSUb\\\\i18n\\\\storage\\\\review\\\\5b7d99279b86ea8f3b884c19e4f74a804b6ba7ad78832005f5adf739b6718c5f\"\n\n      at <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\operations.test.ts:271:32)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\operations.test.ts:16:11)\n(fail) complete simulated calls persist usage and only create nonpublic pending drafts [2280.03ms]\n(pass) interrupted provider requires reconciliation, preserves full reserve, no retry or output [1615.35ms]"
+      },
+      {
+        "file": "scripts/i18n-operations/policy-cycle.test.ts",
+        "name": "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+        "excerpt": "    path: \"C:\\\\Projetos\\\\sul-global-energiaesustentabilidade\\\\.wrangler\\\\art040-baseline\\\\node_modules\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-5chdbt\\\\node_modules\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at async publicCheckout (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:44:9)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:137:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:18:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\meaning-fixtures.test.ts:29:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\meaning-fixtures.test.ts:20:9)\n      at async policySetup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:15:9)\n(fail) actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout [4127.34ms]\n(pass) fresh mocked translations are staged once and resumed from private checkpoints under the daily quota [4306.36ms]"
+      },
+      {
+        "file": "scripts/i18n-operations/policy-cycle.test.ts",
+        "name": "standalone offline simulation and cost planner initialize without import cycles or credentials",
+        "excerpt": "    path: \"C:\\\\Projetos\\\\sul-global-energiaesustentabilidade\\\\.wrangler\\\\art040-baseline\\\\node_modules\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-gNtTR5\\\\node_modules\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at async publicCheckout (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:44:9)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:233:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:18:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\meaning-fixtures.test.ts:29:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\meaning-fixtures.test.ts:20:9)\n      at async policySetup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\policy-cycle.test.ts:15:9)\n(fail) standalone offline simulation and cost planner initialize without import cycles or credentials [2437.76ms]\n"
+      },
+      {
+        "file": "scripts/i18n-operations/state-copy.test.ts",
+        "name": "symlink state is rejected and no unrelated target history is deleted",
+        "excerpt": "45 |   temporary(async (a, b) => {\n46 |     await writeFile(join(b, \"retained-history.json\"), \"original\");\n47 |     await symlink(join(b, \"retained-history.json\"), join(a, \"link\"));\n               ^\nEPERM: operation not permitted, symlink 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-hXPr93\\target\\retained-history.json' -> 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-hXPr93\\source\\link'\n    path: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-hXPr93\\\\target\\\\retained-history.json\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-hXPr93\\\\source\\\\link\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\state-copy.test.ts:47:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\state-copy.test.ts:13:11)\n(fail) symlink state is rejected and no unrelated target history is deleted [8.49ms]\n"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "file": "scripts/i18n-operations/automatic-safety.test.ts",
+      "name": "pending identical publication can recover without replacing artifacts or paying again",
+      "excerpt": "scripts\\i18n-cloudflare-experiment\\proposal.test.ts:\n(pass) proposal is read only, linked to history and never applies proposed ceiling or reconciliation [58.75ms]\n(pass) after a synthetic second failure proposal still requires explicit reconciliation and cannot lift active limit [227.39ms]\n(pass) invalid proposals and CLI execute/proposal combination fail before credentials or network [659.06ms]\n\nscripts\\i18n-cloudflare-experiment\\protection.test.ts:\n(pass) pending IDs are not model outputs or untranslated findings [86.68ms]\n(pass) equation never enters model payload; prose and IDs do [14.84ms]\n(pass) Unicode mutation is real but source-copy avoids rewriting it; MDX remains protected [226.96ms]\n\nscripts\\i18n-operations\\automatic-fixtures.test.ts:\n\nscripts\\i18n-operations\\automatic-safety.test.ts:\n(fail) pending identical publication can recover without replacing artifacts or paying again [15972.76ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic-safety.test.ts",
+      "name": "generated public index accepts technical attestation and excludes outdated automatic editions",
+      "excerpt": "(pass) after a synthetic second failure proposal still requires explicit reconciliation and cannot lift active limit [227.39ms]\n(pass) invalid proposals and CLI execute/proposal combination fail before credentials or network [659.06ms]\n\nscripts\\i18n-cloudflare-experiment\\protection.test.ts:\n(pass) pending IDs are not model outputs or untranslated findings [86.68ms]\n(pass) equation never enters model payload; prose and IDs do [14.84ms]\n(pass) Unicode mutation is real but source-copy avoids rewriting it; MDX remains protected [226.96ms]\n\nscripts\\i18n-operations\\automatic-fixtures.test.ts:\n\nscripts\\i18n-operations\\automatic-safety.test.ts:\n(fail) pending identical publication can recover without replacing artifacts or paying again [15972.76ms]\n  ^ this test timed out after 5000ms.\n(fail) generated public index accepts technical attestation and excludes outdated automatic editions [5001.28ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic-safety.test.ts",
+      "name": "public routes admit technical editions but not pending or fake-human records",
+      "excerpt": "\nscripts\\i18n-operations\\automatic-safety.test.ts:\n(fail) pending identical publication can recover without replacing artifacts or paying again [15972.76ms]\n  ^ this test timed out after 5000ms.\n(fail) generated public index accepts technical attestation and excludes outdated automatic editions [5001.28ms]\n  ^ this test timed out after 5000ms.\n(pass) external provider exposure reduces available budget and cannot be silently omitted [10.15ms]\n(pass) model access verification is a non-inference mocked request [893.24ms]\n(pass) scheduled workflows remain guarded and never deploy before main CI [432.46ms]\n(pass) technical checks catch energy-unit and time-unit substitutions without treating articles as amperes [8.49ms]\n(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "complete offline discovery translation validation and publication are idempotent",
+      "excerpt": "(pass) external provider exposure reduces available budget and cannot be silently omitted [10.15ms]\n(pass) model access verification is a non-inference mocked request [893.24ms]\n(pass) scheduled workflows remain guarded and never deploy before main CI [432.46ms]\n(pass) technical checks catch energy-unit and time-unit substitutions without treating articles as amperes [8.49ms]\n(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "source change schedules updated editions rather than claiming stale translations current",
+      "excerpt": "(pass) scheduled workflows remain guarded and never deploy before main CI [432.46ms]\n(pass) technical checks catch energy-unit and time-unit substitutions without treating articles as amperes [8.49ms]\n(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "a failed publication resumes from complete run without another paid call",
+      "excerpt": "(pass) unit checks distinguish ordinals from seconds and normalize capitalized unit names [0.69ms]\nTraduções validadas: 2; atestação editorial/técnica e publicação são gates independentes.\nTraduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "bounded known-usage retry reserves a second attempt in contingency",
+      "excerpt": "Traduções validadas: 0; atestação editorial/técnica e publicação são gates independentes.\n(fail) public routes admit technical editions but not pending or fake-human records [5011.35ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "historical unknown billing remains unknown and fully reserved under explicit covered policy",
+      "excerpt": "  ^ this test timed out after 5000ms.\n(pass) continuous budget cannot be bypassed by the old individual reservation path [1586.56ms]\n(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "unknown network dispatch is quarantined across restarts without repeating it",
+      "excerpt": "(pass) reported usage does not release prior-month unconfirmed liability [1.08ms]\n\nscripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "durable checkpoint failure stops before transport",
+      "excerpt": "scripts\\i18n-operations\\automatic.test.ts:\n(fail) complete offline discovery translation validation and publication are idempotent [5007.62ms]\n  ^ this test timed out after 5000ms.\n(fail) source change schedules updated editions rather than claiming stale translations current [5000.46ms]\n  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms.\n(fail) durable checkpoint failure stops before transport [5009.72ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "attestation rejects content tampering and never fabricates human approval",
+      "excerpt": "  ^ this test timed out after 5000ms.\n(fail) a failed publication resumes from complete run without another paid call [5013.65ms]\n  ^ this test timed out after 5000ms.\n(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms.\n(fail) durable checkpoint failure stops before transport [5009.72ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous authorization and external activation are independently required [1327.91ms]\n(pass) carried uncertain liabilities and all attempts are counted before monthly or article work [0.49ms]\n(fail) attestation rejects content tampering and never fabricates human approval [5008.72ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "name": "an unresolved article does not starve the next article",
+      "excerpt": "(fail) bounded known-usage retry reserves a second attempt in contingency [5000.44ms]\n  ^ this test timed out after 5000ms.\n(fail) historical unknown billing remains unknown and fully reserved under explicit covered policy [5003.41ms]\n  ^ this test timed out after 5000ms.\n(fail) unknown network dispatch is quarantined across restarts without repeating it [5148.49ms]\n  ^ this test timed out after 5000ms.\n(fail) durable checkpoint failure stops before transport [5009.72ms]\n  ^ this test timed out after 5000ms.\n(pass) continuous authorization and external activation are independently required [1327.91ms]\n(pass) carried uncertain liabilities and all attempts are counted before monthly or article work [0.49ms]\n(fail) attestation rejects content tampering and never fabricates human approval [5008.72ms]\n  ^ this test timed out after 5000ms.\n(pass) credential and private-state checks use read-only mocked transports [23.79ms]\n(fail) an unresolved article does not starve the next article [5003.24ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": false,
+      "classification": "Não reproduzida na execução atual da base. Timeout/instabilidade ainda sem diagnóstico causal; não certificada como preexistente nem como regressão do artigo."
+    },
+    {
+      "file": "scripts/i18n-operations/editorial-policy.test.ts",
+      "name": "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+      "excerpt": "118 |     const original = await readFile(join(dir, \"content/translations/en\", slug + \".mdx\"), \"utf8\");\n119 |     const path = await demonstrate(dir, plan);\n120 |     expect(path).toContain(\"test-results/\");\n                       ^\nerror: expect(received).toContain(expected)\n\nExpected to contain: \"test-results/\"\nReceived: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-8z9Scv\\\\test-results\\\\i18n-editorial-policy\\\\3a6de0fc0151f1deec39b5a611f49440357dfd25cf66df69c4323629893628aa\"\n\n      at <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\editorial-policy.test.ts:120:18)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\editorial-policy.test.ts:41:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\editorial-policy.test.ts:27:9)\n(fail) end-to-end: candidates, build validation, local installation, idempotence and exact rollback [1453.19ms]\n(pass) authorization, stale plans and forged candidate payloads are rejected [1208.86ms]",
+      "reproducedInCurrentBase": true,
+      "classification": "Reproduzida nominalmente na base."
+    },
+    {
+      "file": "scripts/i18n-operations/meaning.test.ts",
+      "name": "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+      "excerpt": "(pass) other 429 and paid-only models also stop, without upgrade [3.89ms]\n(pass) single EN validates before any ES call; provider responses remain private and pending [1055.77ms]\n(pass) missing neurons remain unknown; valid tokens and structures can still complete on Free [1262.40ms]\n\nscripts\\i18n-operations\\meaning-fixtures.test.ts:\n\nscripts\\i18n-operations\\meaning.test.ts:\n(pass) meaning planning and prompt require all quote pairs without rewriting MDX [596.07ms]\n(pass) meaning parser rejects duplicate/missing IDs, incomplete JSON and uncertain final evidence [506.92ms]\n(pass) free meaning execution records reserve/dispatch/usage and resumes without duplicate requests [1874.70ms]\n(pass) a network failure is retained and never retried; no zero billing fabricated [840.53ms]\n(pass) free quota exhaustion stops before HTTP [772.76ms]\n(pass) meaning reservations cannot exceed the accumulated article budget [1168.04ms]\n(fail) complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy [5001.72ms]\n  ^ this test timed out after 5000ms.",
+      "reproducedInCurrentBase": true,
+      "classification": "Reproduzida nominalmente na base."
+    },
+    {
+      "file": "scripts/i18n-operations/operations.test.ts",
+      "name": "complete simulated calls persist usage and only create nonpublic pending drafts",
+      "excerpt": "256 |   if (stage === \"source\" && systemCode === \"ENOENT\") code = \"source-not-found\";\n257 |   return new OperationError({\n               ^\nOperationError: plan-became-stale\n diagnostic: {\n  code: \"plan-became-stale\",\n  stage: \"source\",\n  dispatch: \"not-attempted\",\n  billingStatus: \"unconfirmed\",\n},\n\n      at failure (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\errors.ts:257:10)\n      at executeReserved (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\execution.ts:201:22)\n(fail) complete simulated calls persist usage and only create nonpublic pending drafts [1112.92ms]\n(pass) interrupted provider requires reconciliation, preserves full reserve, no retry or output [1023.13ms]",
+      "reproducedInCurrentBase": true,
+      "classification": "Reproduzida nominalmente na base."
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "name": "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+      "excerpt": "    path: \"C:\\\\Projetos\\\\sul-global-energiaesustentabilidade\\\\.wrangler\\\\art037-release\\\\node_modules\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-5aP1qi\\\\node_modules\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at publicCheckout (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:44:9)\n      at C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:173:11\n      at C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:19:4\n      at C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:32:8\n      at temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\automatic-fixtures.test.ts:87:7)\n      at setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:20:9)\n      at policySetup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:16:5)\n(fail) actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout [2431.08ms]\n(pass) fresh mocked translations are staged once and resumed from private checkpoints under the daily quota [3813.57ms]",
+      "reproducedInCurrentBase": true,
+      "classification": "Reproduzida nominalmente na base."
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "name": "standalone offline simulation and cost planner initialize without import cycles or credentials",
+      "excerpt": "    path: \"C:\\\\Projetos\\\\sul-global-energiaesustentabilidade\\\\.wrangler\\\\art037-release\\\\node_modules\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-auto-2RN0jC\\\\node_modules\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at async publicCheckout (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:44:9)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:233:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:18:11)\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:29:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\automatic-fixtures.test.ts:72:11)\n      at async setup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\meaning-fixtures.test.ts:20:9)\n      at async policySetup (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\policy-cycle.test.ts:15:9)\n(fail) standalone offline simulation and cost planner initialize without import cycles or credentials [1958.90ms]\n",
+      "reproducedInCurrentBase": true,
+      "classification": "Reproduzida nominalmente na base."
+    },
+    {
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "name": "symlink state is rejected and no unrelated target history is deleted",
+      "excerpt": "45 |   temporary(async (a, b) => {\n46 |     await writeFile(join(b, \"retained-history.json\"), \"original\");\n47 |     await symlink(join(b, \"retained-history.json\"), join(a, \"link\"));\n               ^\nEPERM: operation not permitted, symlink 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-cB00Mb\\target\\retained-history.json' -> 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-cB00Mb\\source\\link'\n    path: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-cB00Mb\\\\target\\\\retained-history.json\",\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-cB00Mb\\\\source\\\\link\",\n syscall: \"symlink\",\n   errno: -1,\n    code: \"EPERM\"\n\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\state-copy.test.ts:47:11)\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\state-copy.test.ts:13:11)\n(fail) symlink state is rejected and no unrelated target history is deleted [11.79ms]\n",
+      "reproducedInCurrentBase": true,
+      "classification": "Reproduzida nominalmente na base."
+    }
+  ],
+  "testFileIdentity": [
+    {
+      "file": "scripts/i18n-operations/automatic-safety.test.ts",
+      "currentSha256": "e105b554d3b18062f052021d503725ca98f1670b6557ffdf5540271e92f077ff",
+      "baseSha256": "e105b554d3b18062f052021d503725ca98f1670b6557ffdf5540271e92f077ff"
+    },
+    {
+      "file": "scripts/i18n-operations/automatic.test.ts",
+      "currentSha256": "b3df36dec77e38704bb115cfe18e2b947949293658343d8e009df18c3a6e1a01",
+      "baseSha256": "b3df36dec77e38704bb115cfe18e2b947949293658343d8e009df18c3a6e1a01"
+    },
+    {
+      "file": "scripts/i18n-operations/editorial-policy.test.ts",
+      "currentSha256": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb",
+      "baseSha256": "fe481fe0b52347539c1647485114d0c34024219eed54c573b7c8a53677d9debb"
+    },
+    {
+      "file": "scripts/i18n-operations/meaning.test.ts",
+      "currentSha256": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07",
+      "baseSha256": "f85fa53e7549822cd1b42dede2ba9b78e4b7cf854cbb9b2a594b7996daf4bf07"
+    },
+    {
+      "file": "scripts/i18n-operations/operations.test.ts",
+      "currentSha256": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5",
+      "baseSha256": "078be2cf0522aded16124ee9d44eee0fe4724df41a3a9cf8f6c7b312907e3bb5"
+    },
+    {
+      "file": "scripts/i18n-operations/policy-cycle.test.ts",
+      "currentSha256": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393",
+      "baseSha256": "489d01e5de46096ab59274ca16c2741d0344e29d78c36b0cb4826d87f78e7393"
+    },
+    {
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "currentSha256": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "baseSha256": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3"
+    }
+  ],
+  "settingsChanged": false,
+  "productionActions": false,
+  "firstSandboxAttempt": {
+    "log": ".git/art040-correcoes-full.log",
+    "status": "Interrompida após ausência de progresso; excluída da contagem comparável. Execuções integrais posteriores concluídas, sequencialmente, no mesmo contexto permitido."
+  },
+  "readiness": "Não liberar publicação: WEO pendente, declarações humanas não registradas e suíte global não aprovada."
+}

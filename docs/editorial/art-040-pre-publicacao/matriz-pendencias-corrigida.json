@@ -1,0 +1,280 @@
+[
+  {
+    "id": "P01",
+    "exactExcerpt": "Em sua atualização de 2026, a agência estimou 485 TWh em 2025 e projetou aproximadamente 950 TWh para 2030 no cenário central [2].",
+    "nature": "Erro de correspondência bibliográfica; números não demonstrados errados",
+    "reference": "2 e 24",
+    "evidence": "Resumo da referência 24 fornece exatamente o par 485/950. Busca textual no PDF 2 não o localizou.",
+    "proposedCorrection": "Trocar o vínculo [2] por referência 24; renumerar somente depois de aprovar a bibliografia final.",
+    "confidence": "Alta para o vínculo proposto",
+    "editorialApproval": "Sim — altera citação",
+    "priority": "Obrigatória",
+    "evidenceUrls": [
+      "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+      "https://www.iea.org/files/cd360a30-aaef-43cd-84e6-a125c3a0bc67/PoweringArtificialIntelligence.pdf"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P02",
+    "exactExcerpt": "3. Microsoft. Arquitetura de data centers para IA com resfriamento sem evaporação de água [Internet]. Redmond: Microsoft; 2026. Disponível em: https://cdn-dynmedia-1.microsoft.com",
+    "nature": "Referência incompleta; ano pretendido não demonstrado",
+    "reference": "3",
+    "evidence": "A raiz do CDN não identifica um documento. Solomon/Microsoft publicou anúncio direto em 09/12/2024; atualização empresarial em 24/06/2026 também existe.",
+    "proposedCorrection": "Substituir por fonte Microsoft identificável, preferencialmente o anúncio específico de 2024, com autoria/título/data/URL. O parágrafo já qualifica a origem empresarial e pode permanecer.",
+    "confidence": "Alta no documento alternativo; indeterminada na intenção da referência incompleta",
+    "editorialApproval": "Sim — substituição justificada de referência",
+    "priority": "Obrigatória",
+    "evidenceUrls": [
+      "https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P03",
+    "exactExcerpt": "No World Energy Outlook 2026, a IEA estimou uma pegada de consumo hídrico associada aos data centers de aproximadamente 885 bilhões de litros em 2025, considerando a operação direta e componentes da cadeia energética e industrial, dos quais cerca de 240 bilhões de litros corresponderiam ao uso direto nas instalações [4].",
+    "nature": "Limitação de acesso; não erro numérico comprovado",
+    "reference": "4",
+    "evidence": "Ficha WEO confirmada. PDF original indisponível; URL atual encontrada, mas leitor excedeu limite e download local recebeu desafio de acesso. Índice não equivale a leitura da figura/metodologia.",
+    "proposedCorrection": "Recuperar trecho primário com página/figura/escopo antes de certificar o dado; usar URL estável da ficha. Se persistir, decidir expressamente por omissão/qualificação ou tratamento do limite, sem inventar números substitutos.",
+    "confidence": "Alta no limite observado; verificação integral dos números pendente",
+    "editorialApproval": "Sim para qualquer mudança de texto ou aceitação editorial do limite",
+    "priority": "Pendente antes da liberação",
+    "evidenceUrls": [
+      "https://www.iea.org/reports/world-energy-outlook-2026"
+    ],
+    "applied": false,
+    "result": "Parcial: URL corrigida; conferência quantitativa e escolha da alternativa permanecem pendentes."
+  },
+  {
+    "id": "P04",
+    "exactExcerpt": "5. Li P, Yang J, Islam MA, Ren S. Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models. ACM; 2025. Disponível em: https://doi.org/10.1145/3724499",
+    "nature": "Erro bibliográfico comprovado: título do preprint associado ao DOI da versão publicada",
+    "reference": "5",
+    "evidence": "Crossref identifica Making AI Less 'Thirsty', Communications of the ACM, 2025, 68(7), 54–61; DOI preservado. Texto da editora não foi recuperado.",
+    "proposedCorrection": "Li P, Yang J, Islam MA, Ren S. Making AI Less 'Thirsty'. Commun ACM. 2025;68(7):54-61. doi:10.1145/3724499.",
+    "confidence": "Alta nos metadados",
+    "editorialApproval": "Sim — altera referência, sem reescrever ciência",
+    "priority": "Obrigatória",
+    "evidenceUrls": [
+      "https://api.crossref.org/works/10.1145/3724499",
+      "https://arxiv.org/abs/2304.03271"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P05",
+    "exactExcerpt": "Essas grandezas não são intercambiáveis, conforme a sistematização metodológica da área de recursos hídricos [6].",
+    "nature": "Sustentação parcial da fonte citada",
+    "reference": "6; complemento existente em 2",
+    "evidence": "USGS 6 trata retirada/uso industrial; Powering, p. 30, distingue retirada/consumo/devolução e limites de WUE. Chapter 11B continua não recuperado nesta consulta.",
+    "proposedCorrection": "Manter as definições e ampliar a citação para fontes efetivamente consultadas, por exemplo [2,6], antes da renumeração. Não acrescentar fonte inacessível como verificada.",
+    "confidence": "Alta",
+    "editorialApproval": "Sim — muda vínculo bibliográfico",
+    "priority": "Obrigatória",
+    "evidenceUrls": [
+      "https://www.iea.org/files/cd360a30-aaef-43cd-84e6-a125c3a0bc67/PoweringArtificialIntelligence.pdf",
+      "https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P06",
+    "exactExcerpt": "Em fevereiro de 2024, o Segundo Tribunal Ambiental do Chile acolheu parcialmente uma reclamação e determinou que a análise ambiental incorporasse os efeitos das mudanças climáticas sobre a disponibilidade de água",
+    "nature": "Divergência na fonte secundária, não no mês escrito no artigo",
+    "reference": "15 e 16",
+    "evidence": "Sentença primária R-271/270-2020 é de 26/02/2024; notícia 16 é de 27/02. Resumo universitário 15 afirma 26/09/2024.",
+    "proposedCorrection": "Preservar o mês do manuscrito; priorizar/incluir a sentença de 26/02/2024. Se substituir 15, justificar a cronologia divergente e preservar a rastreabilidade da fonte anterior.",
+    "confidence": "Alta",
+    "editorialApproval": "Sim para acrescentar/substituir referência; não é necessária reescrita do fato",
+    "priority": "Obrigatória resolver a divergência",
+    "evidenceUrls": [
+      "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "https://climate.law.columbia.edu/news/october-2024-updates-climate-case-charts",
+      "https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P07",
+    "exactExcerpt": "O episódio ganhou um novo capítulo em outubro de 2026, quando o Serviço de Avaliação Ambiental chileno concluiu que a configuração reformulada não exigia ingresso no sistema de avaliação de impacto ambiental.",
+    "nature": "Falta de citação para fato posterior; identidade documental agora sustentada",
+    "reference": "Não há referência de 2026 correspondente entre as 24; proposta SEA PERTI-2026-7923",
+    "evidence": "Sentença de 2024 e resolução SEA de 2026 identificam Dataluna/Cerrillos; referência 16 vincula titular a Google. SEA dispensa ingresso prévio segundo antecedentes, preservando normas e autorizações setoriais. Não é certificado de equivalência integral dos projetos ou autorização geral de operação.",
+    "proposedCorrection": "Citar o ato SEA de 16/10/2026 e preferir formulação delimitada ao pronunciamento de pertinência. Conservar as ressalvas seguintes. A inclusão pode elevar o total de referências; não impor artificialmente 24.",
+    "confidence": "Alta quanto ao titular/ato; relação Google apoiada na notícia, não em certidão societária",
+    "editorialApproval": "Sim — nova referência e eventual ajuste de precisão",
+    "priority": "Obrigatória citar a decisão",
+    "evidenceUrls": [
+      "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947",
+      "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P08",
+    "exactExcerpt": "no morador do Arizona que vê o reservatório encolher antes do verão [9]",
+    "nature": "Citação incompatível e cena individual não documentada",
+    "reference": "9; tema apoiado em 8",
+    "evidence": "9 é comunicado FERC sobre rede elétrica. 8 documenta preocupações públicas com recursos, mas não este morador.",
+    "proposedCorrection": "Corrigir o vínculo e generalizar para comunidades que discutem água/eletricidade, ou identificar expressamente a cena como ilustração. Não apresentá-la como personagem entrevistado.",
+    "confidence": "Alta no erro de referência; não se conclui que a situação nunca ocorreu",
+    "editorialApproval": "Sim — redação da conclusão e citação",
+    "priority": "Obrigatória resolver ambiguidade factual",
+    "evidenceUrls": [
+      "https://www.azag.gov/press-release/attorney-general-mayes-calls-statewide-pause-data-centers-announces-town-hall",
+      "https://www.ferc.gov/news-events/news/ferc-launches-aggressive-targeted-action-speed-large-load-integration"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P09",
+    "exactExcerpt": "no vizinho de Cerrillos que se organizou para defender o aquífero de seus pomares [15,16]",
+    "nature": "Detalhe individual sem sustentação localizada",
+    "reference": "15 e 16; sentença primária",
+    "evidence": "A participação de residentes e o aquífero estão documentados; o detalhe dos pomares não foi localizado nas fontes citadas ou na busca textual da sentença.",
+    "proposedCorrection": "Preservar a participação comunitária, retirando/qualificando o detalhe dos pomares, ou fornecer fonte específica; a escolha de voz narrativa cabe ao responsável.",
+    "confidence": "Alta para a insuficiência documental localizada, não para negar existência de pomares",
+    "editorialApproval": "Sim — altera detalhe narrativo",
+    "priority": "Obrigatória resolver ambiguidade factual",
+    "evidenceUrls": [
+      "https://tribunalambiental.cl/wp-content/uploads/2024/02/2024.02.26_Sentencia_R-271_270-2020.pdf",
+      "https://climate.law.columbia.edu/news/october-2024-updates-climate-case-charts",
+      "https://www.df.cl/empresas/construccion/tribunal-ambiental-anula-aprobacion-del-proyecto-de-google-cerrillos"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P10",
+    "exactExcerpt": "na família de Canelones que espera empregos sem perder água [17,18]",
+    "nature": "Ilustração genérica sem declaração de família identificável",
+    "reference": "17 e 18",
+    "evidence": "As fontes tratam do projeto e do anúncio, não de entrevista com família. O acesso integral de 18 permanece limitado.",
+    "proposedCorrection": "Se mantida como imagem retórica, torná-la inequivocamente ilustrativa; alternativa é formulação coletiva sobre emprego e recursos, sem depoimento implícito.",
+    "confidence": "Média: avaliação editorial de possível ambiguidade",
+    "editorialApproval": "Sim, se reformulada; não inventar personagem ou entrevista",
+    "priority": "Decisão editorial necessária; forma de resolver é opcional",
+    "evidenceUrls": [
+      "https://www.ambiente.gub.uy/oan/proyectos/proyecto-google-datacenter/",
+      "https://www.imcanelones.gub.uy/noticias/google-inicia-construccion-su-centro-datos-parque-las-ciencias-canelones"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P11",
+    "exactExcerpt": "A IEA documenta um consumo elétrico em expansão acelerada [1,3]",
+    "nature": "Erro de correspondência comprovado",
+    "reference": "1 e 3; correção para 1 e 24",
+    "evidence": "3 é fonte Microsoft, não IEA. 24 fornece atualização da demanda.",
+    "proposedCorrection": "Usar [1,24], ou outra combinação IEA efetivamente sustentada, e renumerar após decisões.",
+    "confidence": "Alta",
+    "editorialApproval": "Sim — altera citação",
+    "priority": "Obrigatória",
+    "evidenceUrls": [
+      "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    ],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P12",
+    "exactExcerpt": "Essas grandezas não são intercambiáveis, conforme a sistematização metodológica da área de recursos hídricos [6].",
+    "nature": "Ordem Vancouver fora da primeira ocorrência",
+    "reference": "24 referências atuais",
+    "evidence": "Sequência original: 1 → 2 → 3 → 6 → 4 → 5 → 10 → 7 → 8 → 9 → 11 → 12 → 13 → 14 → 15 → 16 → 17 → 18 → 19 → 20 → 21 → 22 → 23 → 24. A referência 6 precede 4/5 e 10 precede 7/8/9.",
+    "proposedCorrection": "Reordenar somente após aprovar inclusões/substituições e atualizar corpo, tabelas e bibliografia em conjunto. Não apenas ordenar a lista ao final.",
+    "confidence": "Alta",
+    "editorialApproval": "Sim — alteração global de números, não de dados",
+    "priority": "Obrigatória",
+    "evidenceUrls": [],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "P13",
+    "exactExcerpt": "Referências biográficas",
+    "nature": "Erro de digitação formal, sem efeito nos resultados científicos",
+    "reference": "Cabeçalho da bibliografia",
+    "evidence": "O manuscrito tem referências bibliográficas, não uma seção biográfica.",
+    "proposedCorrection": "Proposta: Referências bibliográficas. Não foi aplicado.",
+    "confidence": "Alta",
+    "editorialApproval": "Autorização de aplicação; não requer nova aprovação científica",
+    "priority": "Correção formal recomendada",
+    "evidenceUrls": [],
+    "applied": true,
+    "result": "Correção aplicada; ver antes/depois e mapa de numeração."
+  },
+  {
+    "id": "O01",
+    "exactExcerpt": "fontes limpas ou renováveis",
+    "nature": "Sugestão opcional de precisão terminológica",
+    "reference": "20 e 21",
+    "evidence": "Comunicado 21 sustenta o resumo; a lei usa renováveis ou de baixa emissão. O trecho já remete às condições legais.",
+    "proposedCorrection": "Opcional: empregar a redação legal “fontes renováveis ou de baixa emissão”, sem anunciar mudança de obrigação jurídica.",
+    "confidence": "Alta na comparação textual",
+    "editorialApproval": "Sim se adotada",
+    "priority": "Opcional",
+    "evidenceUrls": [
+      "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15504-15-setembro-2026-799925-publicacaooriginal-181334-pl.html",
+      "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado"
+    ],
+    "applied": false,
+    "result": "Sugestão opcional não aplicada; redação é atribuída à divulgação do Ministério da Fazenda."
+  },
+  {
+    "id": "O02",
+    "exactExcerpt": "a inteligência artificial, isoladamente, não responde por todo esse consumo",
+    "nature": "Ressalva correta a preservar, não uma pendência",
+    "reference": "1 e 24",
+    "evidence": "Os números se referem ao conjunto de data centers.",
+    "proposedCorrection": "Nenhuma correção; não confundir todos os data centers com IA apenas.",
+    "confidence": "Alta",
+    "editorialApproval": "Não — manutenção de conteúdo já adequado",
+    "priority": "Resolvida/preservar",
+    "evidenceUrls": [
+      "https://www.iea.org/reports/energy-and-ai/executive-summary",
+      "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    ],
+    "applied": false,
+    "result": "Conferido e preservado; nenhuma correção necessária."
+  },
+  {
+    "id": "D01",
+    "exactExcerpt": "Arquivo fornecido pelo responsável editorial para integração do ART-040; condições de publicação a confirmar no fluxo editorial.",
+    "nature": "Pendência documental de licença/uso; não altera ciência",
+    "reference": "Metadado cover.license e briefing",
+    "evidence": "Procedência e autorização de integração foram declaradas; não se fabricou declaração formal de uso em publicação.",
+    "proposedCorrection": "Documentar as condições aplicáveis na aprovação final; não copiar declarações de outros artigos. Nenhum novo bloqueio técnico foi criado.",
+    "confidence": "Alta no registro existente",
+    "editorialApproval": "Declaração/decisão do responsável na etapa de publicação",
+    "priority": "Documental",
+    "evidenceUrls": [],
+    "applied": false,
+    "result": "Declaração humana pendente; não presumida."
+  },
+  {
+    "id": "D02",
+    "exactExcerpt": null,
+    "location": "briefing: conflictsOfInterestEvaluated=false; não existe declaração humana no manuscrito",
+    "nature": "Pendência documental, não suspeita de conflito",
+    "reference": "Fluxo de pesquisa do repositório",
+    "evidence": "Não há declaração de avaliação humana para ART-040. Não é legítimo presumir vínculos nem ausência deles.",
+    "proposedCorrection": "Registrar a avaliação do responsável quando houver; esta auditoria não faz declaração em seu nome.",
+    "confidence": "Alta sobre a ausência do registro",
+    "editorialApproval": "Sim — declaração humana",
+    "priority": "Documental",
+    "evidenceUrls": [],
+    "applied": false,
+    "result": "Declaração humana pendente; não presumida."
+  }
+]

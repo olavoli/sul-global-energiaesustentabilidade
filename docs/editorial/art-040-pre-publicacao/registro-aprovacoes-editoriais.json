@@ -1,0 +1,147 @@
+{
+  "date": "2026-11-29",
+  "evidence": "Mensagem do responsável editorial: SUL GLOBAL | ART-040 — Registro das aprovações editoriais, nesta conversa. Identidade de revisor independente ou assinatura não foi atribuída.",
+  "authorized": {
+    "images": true,
+    "manuscript": true,
+    "recordsAndEligibleTransitions": true,
+    "conflictsEvaluation": false,
+    "productionPublication": false,
+    "merge": false,
+    "deploy": false
+  },
+  "approvedManuscriptSnapshotSha256": "a3a5177bc49d4200d64261cdd3fa2a538eb9473a41b8f785cd91490903f919d3",
+  "currentArticleSha256": "0fd976387d18a5e1a4be521ea2e38d060c43bcb4b4597e7a8b118c8d49606742",
+  "bodySha256": "b0960c6f4fb4ff332f85abdee3b2505497567f1b499edc8b68f1963f20d687d9",
+  "bodyUnchanged": true,
+  "aiDisclosureSha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+  "aiDisclosureUnchanged": true,
+  "images": [
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+      "same": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+      "same": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+      "same": true
+    },
+    {
+      "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+      "same": true
+    }
+  ],
+  "changes": [
+    {
+      "field": "imageRequirements.authorization",
+      "before": "Autorizada integração local das quatro imagens nesta conversa; publicação ainda não autorizada.",
+      "after": "O responsável editorial autorizou expressamente a publicação editorial das quatro imagens do ART-040 (Hero e infográficos 1, 2 e 3), incluindo o logotipo inserido posteriormente na Hero, preservando os arquivos, créditos e a Nota de Transparência.",
+      "reason": "Autorização expressa atual do responsável editorial."
+    },
+    {
+      "field": "imageRequirements.license",
+      "before": "Procedência registrada. Condições de uso para publicação devem ser documentadas antes da aprovação final.",
+      "after": "Uso editorial das quatro imagens no ART-040 autorizado expressamente pelo responsável editorial. Hero e três infográficos criados com ChatGPT (OpenAI); logotipo da Hero inserido no Microsoft PowerPoint (PPTX). Não foram informadas restrições adicionais de uso. Condições aplicáveis e direitos de terceiros preservados; não se atribui licença CC ou exclusividade.",
+      "reason": "Registrar escopo autorizado e ausência de restrições adicionais informadas; sem inventar cessão ou exclusividade."
+    },
+    {
+      "field": "openQuestions[]",
+      "before": [
+        "Referência Microsoft e sequência Vancouver saneadas; WEO conferido no texto extraído do Box 1.10, p. 86, nota 5 e Figura 1.39, p. 87.",
+        "Sentença de 2024 e pertinência SEA de 2026 separadas; proponente Dataluna e endereço documentados, sem inferir operação.",
+        "Avaliação humana de conflitos de interesse ainda não registrada para o ART-040."
+      ],
+      "after": [
+        "Avaliação humana de conflitos de interesse ainda não registrada para o ART-040."
+      ],
+      "reason": "Encerramento documental apenas dos registros de WEO e Cerrillos já comprovados na Etapa 6; avaliação humana de conflitos continua aberta."
+    },
+    {
+      "field": "cover.license",
+      "before": "Arquivo fornecido pelo responsável editorial para integração do ART-040; condições de publicação a confirmar no fluxo editorial.",
+      "after": "Uso editorial das quatro imagens no ART-040 autorizado expressamente pelo responsável editorial. Hero e três infográficos criados com ChatGPT (OpenAI); logotipo da Hero inserido no Microsoft PowerPoint (PPTX). Não foram informadas restrições adicionais de uso. Condições aplicáveis e direitos de terceiros preservados; não se atribui licença CC ou exclusividade.",
+      "reason": "Sincronizar as condições de uso efetivamente autorizadas."
+    },
+    {
+      "field": "editorialRisks[]",
+      "before": [
+        "Correções autorizadas e renumeração Vancouver registradas individualmente em correcoes-cientificas.json; WEO confirmado textualmente, com limites de acesso registrados em etapa6-weo.json.",
+        "Autoria Olavo Oliveira confirmada expressamente; não há aprovação de publicação registrada."
+      ],
+      "after": [
+        "Correções autorizadas e renumeração Vancouver registradas individualmente em correcoes-cientificas.json; WEO confirmado textualmente, com limites de acesso registrados em etapa6-weo.json.",
+        "O responsável editorial aprovou expressamente a versão revisada do manuscrito ART-040, com 25 referências, tabelas, cinco pontos-chave, destaque e Nota de Transparência. O registro e as transições elegíveis foram autorizados; não há autorização de merge, deploy ou publicação em produção nesta etapa.",
+        "Não foi declarada avaliação específica de conflitos de interesse para o ART-040; conflictsOfInterestEvaluated permanece false. A aprovação do manuscrito não encerra esse gate."
+      ],
+      "reason": "Registrar homologação humana real e limite da decisão; não inventar avaliação de conflitos."
+    },
+    {
+      "field": "concreteImpediments[]",
+      "before": [
+        "Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+        "Declarações humanas de condições de uso das imagens e avaliação de conflitos ainda não registradas."
+      ],
+      "after": [
+        "Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+        "Avaliação humana de conflitos de interesse do ART-040 ainda não declarada explicitamente."
+      ],
+      "reason": "Remover apenas a parte de imagens agora resolvida; preservar conflitos e suíte/CI pendentes."
+    }
+  ],
+  "researchGate": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "status": "fact-checking",
+    "candidateCount": 9,
+    "confirmedCount": 14,
+    "openQuestionCount": 1,
+    "blockers": [
+      "Resolver perguntas abertas.",
+      "Avaliar conflitos de interesse.",
+      "researchStatus ainda não é ready-for-writing.",
+      "Impedimento concreto: Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+      "Impedimento concreto: Avaliação humana de conflitos de interesse do ART-040 ainda não declarada explicitamente."
+    ],
+    "warnings": [],
+    "nextAction": "Resolver os bloqueadores listados antes da redação factual.",
+    "readyForWriting": false,
+    "readyForReview": false
+  },
+  "reviewGate": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "blockers": [],
+    "warnings": [],
+    "checks": [
+      "schema válido",
+      "slug e taxonomia válidos",
+      "autoria verified",
+      "14 fonte(s) estruturada(s)"
+    ]
+  },
+  "publishGate": {
+    "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+    "blockers": [
+      "Publicação exige estado approved ou scheduled elegível."
+    ],
+    "warnings": [],
+    "checks": [
+      "schema válido",
+      "slug e taxonomia válidos",
+      "autoria verified",
+      "14 fonte(s) estruturada(s)"
+    ]
+  },
+  "transitionAttempt": {
+    "mode": "Somente preparação em memória, sem persistência de status.",
+    "target": "review",
+    "eligible": false,
+    "error": "Error: Pesquisa ainda não permite review: Resolver perguntas abertas. Avaliar conflitos de interesse. researchStatus ainda não é ready-for-writing. Impedimento concreto: Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6. Impedimento concreto: Avaliação humana de conflitos de interesse do ART-040 ainda não declarada explicitamente."
+  },
+  "status": "draft",
+  "draftStage": "writing",
+  "researchStatus": "fact-checking",
+  "conflictsOfInterestEvaluated": false,
+  "frontmatterOnlyCoverLicenseChanged": true
+}

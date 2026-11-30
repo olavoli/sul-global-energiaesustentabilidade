@@ -1,0 +1,160 @@
+{
+  "branch": "codex/art-040-integracao",
+  "date": "2026-11-29",
+  "divergent": {
+    "name": "a silent copy no-op is rejected before any checkpoint can be acknowledged",
+    "file": "scripts/i18n-operations/state-copy.test.ts",
+    "previousAdditional": false,
+    "cause": {
+      "kind": "Timeout transitório / causa ainda desconhecida",
+      "evidence": "Excedeu 5000 ms na seleção da branch, passou na base e voltou a passar isoladamente nas duas árvores. Não envolve o manuscrito nem criação de link.",
+      "fix": "Não modificar teste; conservar evidência da oscilação."
+    },
+    "oldBranch": {
+      "name": "a silent copy no-op is rejected before any checkpoint can be acknowledged",
+      "status": "pass",
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "ms": 12.16,
+      "error": "",
+      "stack": [],
+      "normalizedError": "",
+      "normalizedStack": []
+    },
+    "oldBase": {
+      "name": "a silent copy no-op is rejected before any checkpoint can be acknowledged",
+      "status": "pass",
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "ms": 6.99,
+      "error": "",
+      "stack": [],
+      "normalizedError": "",
+      "normalizedStack": []
+    },
+    "branch": {
+      "name": "a silent copy no-op is rejected before any checkpoint can be acknowledged",
+      "status": "fail",
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "ms": 5004.15,
+      "error": "(fail) a silent copy no-op is rejected before any checkpoint can be acknowledged [5004.15ms]\n  ^ this test timed out after 5000ms.",
+      "stack": [],
+      "normalizedError": "(fail) a silent copy no-op is rejected before any checkpoint can be acknowledged [5004.15ms]\n  ^ this test timed out after 5000ms.",
+      "normalizedStack": []
+    },
+    "base": {
+      "name": "a silent copy no-op is rejected before any checkpoint can be acknowledged",
+      "status": "pass",
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "ms": 10.21,
+      "error": "",
+      "stack": [],
+      "normalizedError": "",
+      "normalizedStack": []
+    },
+    "stateBranch": {
+      "name": "a silent copy no-op is rejected before any checkpoint can be acknowledged",
+      "status": "pass",
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "ms": 8.72,
+      "error": "",
+      "stack": [],
+      "normalizedError": "",
+      "normalizedStack": []
+    },
+    "stateBase": {
+      "name": "a silent copy no-op is rejected before any checkpoint can be acknowledged",
+      "status": "pass",
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "ms": 5.58,
+      "error": "",
+      "stack": [],
+      "normalizedError": "",
+      "normalizedStack": []
+    }
+  },
+  "logs": {
+    "isolatedBranch": {
+      "path": ".git/art040-etapa7-isolado-branch.log",
+      "sha256": "06afbfe795b19f0705c695b79c9b30f74ef55b35c1fd33ade0a1be8155421581",
+      "summary": "Ran 1 test across 1 file. [142.00ms]",
+      "passed": 1,
+      "failed": 0,
+      "text": "bun test v1.3.14 (0d9b296a)\r\n\r\nscripts\\i18n-operations\\state-copy.test.ts:\r\n(pass) a silent copy no-op is rejected before any checkpoint can be acknowledged [16.82ms]\r\n\r\n 1 pass\r\n 2 filtered out\r\n 0 fail\r\n 1 expect() calls\r\nRan 1 test across 1 file. [142.00ms]\r\n"
+    },
+    "isolatedBase": {
+      "path": ".git/art040-etapa7-isolado-base.log",
+      "sha256": "b8e2ac3f2e629ac105ce0438793972677cb9a0d75ef5e248be25062b059025fd",
+      "summary": "Ran 1 test across 1 file. [102.00ms]",
+      "passed": 1,
+      "failed": 0,
+      "text": "bun test v1.3.14 (0d9b296a)\r\n\r\nscripts\\i18n-operations\\state-copy.test.ts:\r\n(pass) a silent copy no-op is rejected before any checkpoint can be acknowledged [12.58ms]\r\n\r\n 1 pass\r\n 2 filtered out\r\n 0 fail\r\n 1 expect() calls\r\nRan 1 test across 1 file. [102.00ms]\r\n"
+    },
+    "fileBranch": {
+      "path": ".git/art040-etapa7-arquivo-branch.log",
+      "sha256": "07e7e7361338e9638a323e4b5c602bba2571481c0211f671349f5e89d54e0596",
+      "summary": "Ran 3 tests across 1 file. [190.00ms]",
+      "passed": 2,
+      "failed": 1,
+      "text": "bun test v1.3.14 (0d9b296a)\r\n\r\nscripts\\i18n-operations\\state-copy.test.ts:\r\n(pass) existing ledger/head and nested artifacts must be overwritten byte-for-byte [76.47ms]\r\n(pass) a silent copy no-op is rejected before any checkpoint can be acknowledged [5.75ms]\r\n42 |     );\r\n43 |   }));\r\n44 | test(\"symlink state is rejected and no unrelated target history is deleted\", () =>\r\n45 |   temporary(async (a, b) => {\r\n46 |     await writeFile(join(b, \"retained-history.json\"), \"original\");\r\n47 |     await symlink(join(b, \"retained-history.json\"), join(a, \"link\"));\r\n               ^\r\nEPERM: operation not permitted, symlink 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-RsTigq\\target\\retained-history.json' -> 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-RsTigq\\source\\link'\r\n    path: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-RsTigq\\\\target\\\\retained-history.json\",\r\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-RsTigq\\\\source\\\\link\",\r\n syscall: \"symlink\",\r\n   errno: -1,\r\n    code: \"EPERM\"\r\n\r\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\state-copy.test.ts:47:11)\r\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art037-release\\scripts\\i18n-operations\\state-copy.test.ts:13:11)\r\n(fail) symlink state is rejected and no unrelated target history is deleted [31.03ms]\r\n\r\n 2 pass\r\n 1 fail\r\n 6 expect() calls\r\nRan 3 tests across 1 file. [190.00ms]\r\n"
+    },
+    "fileBase": {
+      "path": ".git/art040-etapa7-arquivo-base.log",
+      "sha256": "9e92f74f7055c218df85fac696049e3b34f61ca5e75b32437e02580d9e36926d",
+      "summary": "Ran 3 tests across 1 file. [139.00ms]",
+      "passed": 2,
+      "failed": 1,
+      "text": "bun test v1.3.14 (0d9b296a)\r\n\r\nscripts\\i18n-operations\\state-copy.test.ts:\r\n(pass) existing ledger/head and nested artifacts must be overwritten byte-for-byte [54.87ms]\r\n(pass) a silent copy no-op is rejected before any checkpoint can be acknowledged [5.78ms]\r\n42 |     );\r\n43 |   }));\r\n44 | test(\"symlink state is rejected and no unrelated target history is deleted\", () =>\r\n45 |   temporary(async (a, b) => {\r\n46 |     await writeFile(join(b, \"retained-history.json\"), \"original\");\r\n47 |     await symlink(join(b, \"retained-history.json\"), join(a, \"link\"));\r\n               ^\r\nEPERM: operation not permitted, symlink 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-KPVjHn\\target\\retained-history.json' -> 'C:\\Users\\IMAGIN~1\\AppData\\Local\\Temp\\sg-state-copy-KPVjHn\\source\\link'\r\n    path: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-KPVjHn\\\\target\\\\retained-history.json\",\r\n    dest: \"C:\\\\Users\\\\IMAGIN~1\\\\AppData\\\\Local\\\\Temp\\\\sg-state-copy-KPVjHn\\\\source\\\\link\",\r\n syscall: \"symlink\",\r\n   errno: -1,\r\n    code: \"EPERM\"\r\n\r\n      at async <anonymous> (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\state-copy.test.ts:47:11)\r\n      at async temporary (C:\\Projetos\\sul-global-energiaesustentabilidade\\.wrangler\\art040-baseline\\scripts\\i18n-operations\\state-copy.test.ts:13:11)\r\n(fail) symlink state is rejected and no unrelated target history is deleted [5.63ms]\r\n\r\n 2 pass\r\n 1 fail\r\n 6 expect() calls\r\nRan 3 tests across 1 file. [139.00ms]\r\n"
+    },
+    "gatesTests": {
+      "path": ".git/art040-etapa7-gates-tests.log",
+      "sha256": "ca5c6a5ab81a31278fa4ac29e7cbd934465249b5bc6cb6a3ad8988220c8939bd",
+      "summary": "Ran 52 tests across 4 files. [1.79s]",
+      "passed": 52,
+      "failed": 0,
+      "text": "bun test v1.3.14 (0d9b296a)\r\n\r\nsrc\\content\\art-040.test.tsx:\r\n(pass) ART-040 conserva literalmente os dois parágrafos aprovados no componente existente [31.88ms]\r\n(pass) ART-040 preserva o Word salvo correções explícitas e remissões Vancouver rastreáveis [21.87ms]\r\n(pass) ART-040 preserva os quatro PNGs aprovados e os créditos de procedência [124.80ms]\r\n(pass) ART-040 respeita os posicionamentos autorizados sem publicar o rascunho [2.72ms]\r\n\r\nsrc\\content\\author-research-operations.test.ts:\r\n(pass) onboarding e autoria real > autor pending pode assinar draft [14.21ms]\r\n(pass) onboarding e autoria real > autor pending não pode publicar [0.55ms]\r\n(pass) onboarding e autoria real > autor verified exige verifiedAt [2.59ms]\r\n(pass) onboarding e autoria real > autor demo não pode assinar conteúdo real [0.34ms]\r\n(pass) onboarding e autoria real > onboarding vazio não é válido [3.36ms]\r\n(pass) onboarding e autoria real > onboarding não é publicado [1.97ms]\r\n(pass) onboarding e autoria real > autor não é verificado automaticamente [0.44ms]\r\n(pass) onboarding e autoria real > promoção é dry-run por padrão e não altera origem [0.60ms]\r\n(pass) onboarding e autoria real > CLI não sobrescreve onboarding existente [18.61ms]\r\n(pass) onboarding e autoria real > dados internos são removidos do perfil público [2.15ms]\r\n(pass) briefing e gate de pesquisa > artigo piloto permanece invisível [0.23ms]\r\n(pass) briefing e gate de pesquisa > pesquisa não iniciada bloqueia review [35.74ms]\r\n(pass) briefing e gate de pesquisa > pesquisa pronta permite redação, não publicação [2.56ms]\r\n(pass) briefing e gate de pesquisa > fonte candidata não vale como confirmada [0.79ms]\r\n(pass) briefing e gate de pesquisa > fonte rejeitada não vale como confirmada [0.63ms]\r\n(pass) briefing e gate de pesquisa > fact-check pendente bloqueia review [0.24ms]\r\n(pass) briefing e gate de pesquisa > imagem sem licença bloqueia review [0.21ms]\r\n(pass) briefing e gate de pesquisa > briefing não entra no bundle [1.33ms]\r\n\r\nsrc\\content\\editorial-json-trailing-comma.test.ts:\r\n(pass) JSON field insertion preserves content with trailingComma=false [65.96ms]\r\n(pass) JSON field insertion preserves content with trailingComma=true [50.70ms]\r\n\r\nsrc\\content\\editorial-operations.test.ts:\r\n(pass) persistência editorial JSON e YAML > JSON draft → review preserva todos os bytes exceto o status [5.42ms]\r\n(pass) persistência editorial JSON e YAML > json: persiste transição e preserva outros campos e corpo [85.85ms]\r\n(pass) persistência editorial JSON e YAML > yaml: persiste transição e preserva outros campos e corpo [53.07ms]\r\n(pass) persistência editorial JSON e YAML > JSON altera somente o escalar status quando não há campos novos [10.48ms]\r\n(pass) persistência editorial JSON e YAML > arquivo inválido e transição proibida são rejeitados antes da escrita [3.62ms]\r\n(pass) operação editorial diária > decisão explícita permite review sem falsificar pesquisa ou licença [12.12ms]\r\n(pass) operação editorial diária > impedimento concreto e perguntas substantivas não podem ser aceitos [0.57ms]\r\n(pass) operação editorial diária > sem decisão, decisão incompleta ou de outro artigo não libera review [0.73ms]\r\n(pass) operação editorial diária > aceitação de licença não supera falta de proveniência ou responsável não verificado [0.52ms]\r\n(pass) operação editorial diária > aceita transição válida [4.27ms]\r\n(pass) operação editorial diária > rejeita transição inválida [4.85ms]\r\n(pass) operação editorial diária > publicação sem aprovação falha [0.42ms]\r\n(pass) operação editorial diária > publish-check pode verificar published sem permitir repetir a transição [2.41ms]\r\n(pass) operação editorial diária > publicação sem fonte falha [0.35ms]\r\n(pass) operação editorial diária > publicação sem licença de imagem falha [0.34ms]\r\n(pass) operação editorial diária > demo não vira real por troca de status [3.22ms]\r\n(pass) operação editorial diária > conteúdo real draft não aparece [0.55ms]\r\n(pass) operação editorial diária > produção com zero conteúdos reais funciona [0.14ms]\r\n(pass) operação editorial diária > produção com um artigo real funciona [0.47ms]\r\n(pass) operação editorial diária > produção com vários artigos reais funciona [0.48ms]\r\n(pass) operação editorial diária > RSS exclui drafts [0.58ms]\r\n(pass) operação editorial diária > sitemap exclui drafts [9.77ms]\r\n(pass) operação editorial diária > CLI lista status [2.31ms]\r\n(pass) operação editorial diária > review reporta bloqueadores [0.24ms]\r\n(pass) operação editorial diária > publish-check não altera o registro [0.10ms]\r\n(pass) operação editorial diária > autor demo bloqueia conteúdo real [0.25ms]\r\n(pass) operação editorial diária > autor verified permite revisão [0.06ms]\r\n(pass) operação editorial diária > artigo piloto permanece invisível [10.73ms]\r\n\r\n 52 pass\r\n 0 fail\r\n 275 expect() calls\r\nRan 52 tests across 4 files. [1.79s]\r\n"
+    }
+  },
+  "identity": [
+    {
+      "file": "scripts/i18n-operations/state-copy.test.ts",
+      "branch": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3",
+      "base": "eef119f48d7c5bd3010f544baf31de478a7f8858be0d2055d5de4e821e55d2f3"
+    },
+    {
+      "file": "scripts/i18n-operations/state-copy.ts",
+      "branch": "8393d85695cb76b8f350fb162537dea348e7187ce1a77168306b98c3d996dfa4",
+      "base": "8393d85695cb76b8f350fb162537dea348e7187ce1a77168306b98c3d996dfa4"
+    }
+  ],
+  "integrity": {
+    "article": "a3a5177bc49d4200d64261cdd3fa2a538eb9473a41b8f785cd91490903f919d3",
+    "matchesEtapa6": true,
+    "brief": "bb5b7d062f5051576bde71cda56721dcba04c5d5bf86aed1c5c69f5d6176e6cf",
+    "weo": "92511b1a5cbe2d748713125080058817d8ebbc8a0eced38564812d470ba0de2a",
+    "declarations28": "630747dc644fc043219f5e0af50d38e967c763f716b9633e0e23fa18022a32ed",
+    "images": [
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+        "same": true
+      }
+    ],
+    "aiDisclosure": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+    "briefUnchanged": true
+  },
+  "status": "draft",
+  "draftStage": "writing",
+  "changesToManuscript": false,
+  "administrativeWrites": false,
+  "readiness": "Sem regressão demonstrada; autorização humana e gates técnicos ainda não concluídos. Sem merge/deploy/publicação."
+}

@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-29",
+  "branch": "codex/art-040-integracao",
+  "immutableFiles": 19,
+  "mismatches": [],
+  "references": 24,
+  "matrixItems": 17,
+  "onlyDocumentationPrepared": true,
+  "scientificEdits": false,
+  "reportSha256": "b409b66e3764cc2526863a5b8af3a605919a6923fb23639e1bf136c2bd5085d3"
+}

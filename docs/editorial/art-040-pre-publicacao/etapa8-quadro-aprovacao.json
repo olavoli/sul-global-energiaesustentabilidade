@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-29",
+  "applied": false,
+  "groupA": [
+    {
+      "id": "A1",
+      "fields": [
+        "imageRequirements.authorization",
+        "imageRequirements.license",
+        "cover.license"
+      ],
+      "files": [
+        "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+        "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx"
+      ],
+      "current": {
+        "authorization": "Autorizada integração local das quatro imagens nesta conversa; publicação ainda não autorizada.",
+        "briefLicense": "Procedência registrada. Condições de uso para publicação devem ser documentadas antes da aprovação final.",
+        "coverLicense": "Arquivo fornecido pelo responsável editorial para integração do ART-040; condições de publicação a confirmar no fluxo editorial."
+      },
+      "proposed": {
+        "authorization": "O responsável editorial autoriza expressamente o uso e a publicação editorial das quatro imagens fornecidas para o ART-040 (Hero e infográficos 1, 2 e 3), inclusive o logotipo da Hero, no portal Sul Global, com os créditos e a Nota de Transparência preservados.",
+        "license": "Uso editorial das quatro imagens no ART-040 autorizado pelo responsável editorial. Hero e três infográficos gerados com ChatGPT (OpenAI); logotipo da Hero inserido no Microsoft PowerPoint (PPTX). Uso sujeito às condições aplicáveis e aos direitos sobre os elementos fornecidos. Não constitui licença CC ou garantia de exclusividade."
+      },
+      "meaning": "Confirma poder autorizar os arquivos e o logotipo e permite sua publicação editorial específica; não cria cessão, exclusividade nem aval da OpenAI/Microsoft.",
+      "evidence": "Quatro PNGs e hashes, procedência declarada pelo responsável, Nota aprovada e termos oficiais consultados. Falta a autorização expressa de publicação, distinta da integração local.",
+      "responsible": "Responsável editorial/autorizante das quatro imagens, com autoridade sobre os elementos fornecidos.",
+      "consequence": "Permite registrar autorização e condições reais de uso nos campos existentes. Não publica nem autoriza deploy.",
+      "confirmation": "Autorizo o uso e a publicação editorial das quatro imagens do ART-040, inclusive o logotipo da Hero, no Sul Global, preservando créditos e Nota de Transparência; confirmo que posso autorizar esse uso e informo eventuais restrições aplicáveis."
+    },
+    {
+      "id": "A2",
+      "fields": [
+        "conflictsOfInterestEvaluated",
+        "editorialRisks[] (resultado literal)"
+      ],
+      "files": [
+        "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml"
+      ],
+      "current": {
+        "evaluated": false,
+        "result": "Sem declaração específica registrada para ART-040. Existe disclosure geral do autor no cadastro, que não substitui esta avaliação."
+      },
+      "proposed": {
+        "evaluated": "true somente após avaliação humana expressa",
+        "result": "[Resultado efetivamente declarado pelo responsável: vínculos a informar, ou declaração de que não identificou conflitos após avaliação.]"
+      },
+      "meaning": "True confirma que houve avaliação humana; não significa por si só ausência de conflitos.",
+      "evidence": "Autoria Olavo Oliveira confirmada e cadastro verified. Falta a avaliação específica do responsável para este artigo.",
+      "responsible": "Responsável editorial humano; autor informa seus vínculos relevantes.",
+      "consequence": "Permite registrar o booleano e o resultado real, resolvendo o bloqueio de avaliação. Não inferir sponsored nem ausência de vínculos.",
+      "confirmation": "Avaliei os vínculos relevantes para o ART-040. Resultado: [declaração efetiva]."
+    },
+    {
+      "id": "A3",
+      "fields": [
+        "researchStatus",
+        "draftStage",
+        "status",
+        "approvedAt",
+        "openQuestions[] / concreteImpediments[] (encerramento condicionado)"
+      ],
+      "files": [
+        "content/research/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.yml",
+        "content/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers.mdx"
+      ],
+      "current": {
+        "researchStatus": "fact-checking",
+        "draftStage": "writing",
+        "status": "draft",
+        "approvedAt": "ausente",
+        "openQuestions": [
+          "Referência Microsoft e sequência Vancouver saneadas; WEO conferido no texto extraído do Box 1.10, p. 86, nota 5 e Figura 1.39, p. 87.",
+          "Sentença de 2024 e pertinência SEA de 2026 separadas; proponente Dataluna e endereço documentados, sem inferir operação.",
+          "Avaliação humana de conflitos de interesse ainda não registrada para o ART-040."
+        ],
+        "concreteImpediments": [
+          "Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+          "Declarações humanas de condições de uso das imagens e avaliação de conflitos ainda não registradas."
+        ]
+      },
+      "proposed": {
+        "researchStatus": "ready-for-writing somente após eliminar os bloqueadores reais",
+        "draftStage": "review-ready após conclusão documental",
+        "status": "review e depois approved pelo fluxo oficial, após homologação humana",
+        "approvedAt": "data efetiva registrada pela CLI quando autorizada a transição para approved",
+        "questionsAndImpediments": "Encerrar apenas os itens comprovadamente resolvidos; manter impedimentos técnicos sem evidência de aprovação."
+      },
+      "meaning": "Homologa o conteúdo revisado e autoriza registrar as decisões administrativas confirmadas. Não equivale a aprovação da suíte global nem a autorização de publicação/deploy.",
+      "evidence": "Auditorias científicas/bibliográficas, WEO confirmado no trecho primário extraído, matriz de 28 atribuições, integridade e prévia final. Falta a decisão humana de homologação desta versão.",
+      "responsible": "Responsável editorial humano; operador executa somente transições elegíveis autorizadas.",
+      "consequence": "Permite preparar/promover o fluxo editorial até approved quando os gates aplicáveis permitirem. Merge, published e deploy continuarão sujeitos a autorização expressa própria e CI aprovado.",
+      "confirmation": "Homologo editorialmente o conteúdo revisado do ART-040 identificado pelo SHA-256 do MDX a3a5177bc49d4200d64261cdd3fa2a538eb9473a41b8f785cd91490903f919d3 e pelas limitações documentadas. Autorizo registrar somente as declarações que confirmei e encerrar apenas pendências comprovadamente resolvidas; preparar as transições editoriais elegíveis até approved, sem publicar ou executar deploy."
+    }
+  ],
+  "groupB": [
+    {
+      "field": "openQuestions[]",
+      "current": [
+        "Referência Microsoft e sequência Vancouver saneadas; WEO conferido no texto extraído do Box 1.10, p. 86, nota 5 e Figura 1.39, p. 87.",
+        "Sentença de 2024 e pertinência SEA de 2026 separadas; proponente Dataluna e endereço documentados, sem inferir operação.",
+        "Avaliação humana de conflitos de interesse ainda não registrada para o ART-040."
+      ],
+      "proposed": "Após autorização administrativa, retirar da lista ativa os registros de WEO/Cerrillos já resolvidos, com referências à Etapa 6; encerrar a pergunta de conflitos somente depois de A2.",
+      "proof": "Etapa 6 e declaração humana A2. Nenhuma nova revisão geral necessária.",
+      "consequence": "Remove o bloqueio mecânico de perguntas abertas somente quando todas estiverem resolvidas."
+    },
+    {
+      "field": "concreteImpediments[]",
+      "current": [
+        "Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+        "Declarações humanas de condições de uso das imagens e avaliação de conflitos ainda não registradas."
+      ],
+      "proposed": "Encerrar cada texto somente com declaração humana correspondente ou evidência técnica válida. Não limpar em bloco.",
+      "proof": "A1/A2 para documentação humana; resultado real dos gates de release para testes.",
+      "consequence": "Preserva bloqueios que não foram superados por evidência."
+    },
+    {
+      "field": "evaluateResearch / reviewArticle / publishCheck",
+      "current": {
+        "researchBlockers": [
+          "Resolver perguntas abertas.",
+          "Avaliar conflitos de interesse.",
+          "researchStatus ainda não é ready-for-writing.",
+          "Impedimento concreto: Suíte global ainda reprovada; comparação nominal e nova execução equivalente documentadas na Etapa 6.",
+          "Impedimento concreto: Declarações humanas de condições de uso das imagens e avaliação de conflitos ainda não registradas."
+        ],
+        "reviewBlockers": [],
+        "publishBlockers": [
+          "Publicação exige estado approved ou scheduled elegível."
+        ]
+      },
+      "proposed": "Reavaliar após as decisões e atualizações autorizadas; exigir elegibilidade real para cada transição.",
+      "proof": "Schema/CLI oficiais em leitura e testes de fluxo.",
+      "consequence": "Conclui validação formal; não substitui homologação humana."
+    },
+    {
+      "field": ".github/workflows/ci.yml: jobs.quality e jobs.visual",
+      "current": "Não há CI do release ART-040 aprovado nesta etapa; suíte Windows integral anterior continua com falhas.",
+      "proposed": "Após preparar commit/PR autorizado, executar os jobs obrigatórios no commit exato e exigir sucesso.",
+      "proof": "Relatório real do CI; inclui typecheck, lint, testes, build, smokes e verificações visuais previstos.",
+      "consequence": "Comprova o release, sem dispensar falhas pela revisão editorial."
+    },
+    {
+      "field": "Configuração/artefato de produção e pós-deploy",
+      "current": "Não executados nesta etapa.",
+      "proposed": "Somente após autorização expressa de publicação: seguir docs/DEPLOYMENT.md, preservar rollback, bindings, vars/secrets; check e dry-run oficiais; smoke após eventual deploy.",
+      "proof": "Artefato e resultados dos controles oficiais do commit aprovado.",
+      "consequence": "Nenhuma alteração remota nesta etapa; não é decisão científica nem declaração humana a inventar."
+    }
+  ],
+  "groupC": [
+    {
+      "item": "Autorização específica e resultado da avaliação humana",
+      "status": "Faltam A1/A2/A3; textos propostos não são aprovação. A declaração geral do perfil do autor não preenche automaticamente o briefing do ART-040.",
+      "closure": "Confirmações humanas reais e registro autorizado."
+    },
+    {
+      "item": "Suíte global/CI do release",
+      "status": "A falha divergente não se repetiu e não há regressão demonstrada. EPERM de symlink é compartilhado; continuam registrados separadores Windows e timeouts. A raiz de todos os atrasos não foi isolada.",
+      "closure": "CI obrigatório aprovado no commit exato; nenhuma aceitação de risco de outro release é transportada para este artigo."
+    },
+    {
+      "item": "Alcance dos direitos sobre insumos/logotipo",
+      "status": "As ferramentas foram identificadas, mas isso não comprova autoridade do autorizante sobre todos os elementos. Não foi encontrada vedação específica de publicação destes PNGs nos termos consultados.",
+      "closure": "Confirmação abrangida em A1, com restrições concretas informadas se houver; não se pede licença CC, exclusividade ou contratação de plano."
+    }
+  ]
+}
