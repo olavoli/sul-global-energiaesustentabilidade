@@ -542,7 +542,7 @@ export const articleRecords = [
     excerpt:
       "A expansão dos data centers conecta inteligência artificial, consumo de água e eletricidade, planejamento territorial e justiça ambiental.",
     contentType: "analysis",
-    status: "approved",
+    status: "published",
     draftStage: "review-ready",
     author: "olavo-oliveira",
     category: "tecnologia",
@@ -554,6 +554,7 @@ export const articleRecords = [
       "energia",
     ],
     createdAt: "2026-11-29",
+    publishedAt: "2026-11-30",
     approvedAt: "2026-11-29",
     corrections: [],
     readingTime: 22,

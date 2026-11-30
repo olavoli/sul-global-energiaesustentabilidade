@@ -1,0 +1,432 @@
+{
+  "recordDate": "2026-11-29",
+  "commit": "a0e4ecfe81aefce52b16721ed8f8f3983dfd56a1",
+  "pr": {
+    "number": 40,
+    "url": "https://github.com/olavoli/sul-global-energiaesustentabilidade/pull/40",
+    "state": "OPEN",
+    "isDraft": true,
+    "mergedAt": null,
+    "autoMergeRequest": null
+  },
+  "conflicts": {
+    "conflictsOfInterestEvaluated": true,
+    "result": "O responsável editorial confirmou expressamente ter realizado a avaliação de conflitos de interesse do ART-040 e não ter identificado conflitos de interesse a declarar. Registro da declaração humana nesta conversa; não constitui auditoria independente.",
+    "assessmentDate": "Não informada. Nenhuma data de avaliação humana foi criada."
+  },
+  "state": {
+    "researchStatus": "ready-for-writing",
+    "status": "approved",
+    "draftStage": "review-ready",
+    "approvedAt": "2026-11-29",
+    "publishedAt": null
+  },
+  "gates": {
+    "research": {
+      "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+      "status": "ready-for-writing",
+      "candidateCount": 9,
+      "confirmedCount": 14,
+      "openQuestionCount": 0,
+      "blockers": [],
+      "warnings": [],
+      "nextAction": "Iniciar draft factual; publicação e review continuam bloqueados.",
+      "readyForWriting": true,
+      "readyForReview": true
+    },
+    "review": {
+      "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+      "blockers": [],
+      "warnings": [],
+      "checks": [
+        "schema válido",
+        "slug e taxonomia válidos",
+        "autoria verified",
+        "14 fonte(s) estruturada(s)"
+      ]
+    },
+    "publishCheckOfficialContext": {
+      "slug": "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+      "blockers": [],
+      "warnings": [],
+      "checks": [
+        "schema válido",
+        "slug e taxonomia válidos",
+        "autoria verified",
+        "14 fonte(s) estruturada(s)"
+      ]
+    }
+  },
+  "ci": {
+    "conclusion": "success",
+    "headSha": "a0e4ecfe81aefce52b16721ed8f8f3983dfd56a1",
+    "jobs": [
+      {
+        "completedAt": "2026-11-30T02:23:32Z",
+        "conclusion": "success",
+        "databaseId": 141590270840,
+        "name": "visual",
+        "startedAt": "2026-11-30T02:21:19Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-30T02:21:20Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-30T02:21:19Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:43Z",
+            "conclusion": "success",
+            "name": "Run actions/checkout@v4",
+            "number": 2,
+            "startedAt": "2026-11-30T02:21:20Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:43Z",
+            "conclusion": "success",
+            "name": "Run actions/setup-node@v4",
+            "number": 3,
+            "startedAt": "2026-11-30T02:21:43Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:44Z",
+            "conclusion": "success",
+            "name": "Run oven-sh/setup-bun@v2",
+            "number": 4,
+            "startedAt": "2026-11-30T02:21:43Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:46Z",
+            "conclusion": "success",
+            "name": "Run bun install --frozen-lockfile",
+            "number": 5,
+            "startedAt": "2026-11-30T02:21:44Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:58Z",
+            "conclusion": "success",
+            "name": "Install Chromium",
+            "number": 6,
+            "startedAt": "2026-11-30T02:21:46Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:44Z",
+            "conclusion": "success",
+            "name": "Visual behavior and candidate captures",
+            "number": 7,
+            "startedAt": "2026-11-30T02:21:58Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:23:25Z",
+            "conclusion": "success",
+            "name": "Power article PT EN ES review captures",
+            "number": 8,
+            "startedAt": "2026-11-30T02:22:44Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:23:29Z",
+            "conclusion": "success",
+            "name": "Upload browser report and captures",
+            "number": 9,
+            "startedAt": "2026-11-30T02:23:25Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:23:30Z",
+            "conclusion": "success",
+            "name": "Post Run oven-sh/setup-bun@v2",
+            "number": 16,
+            "startedAt": "2026-11-30T02:23:29Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:23:30Z",
+            "conclusion": "success",
+            "name": "Post Run actions/setup-node@v4",
+            "number": 17,
+            "startedAt": "2026-11-30T02:23:30Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:23:30Z",
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@v4",
+            "number": 18,
+            "startedAt": "2026-11-30T02:23:30Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:23:30Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 19,
+            "startedAt": "2026-11-30T02:23:30Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/olavoli/sul-global-energiaesustentabilidade/actions/runs/46340348186/job/141590270840"
+      },
+      {
+        "completedAt": "2026-11-30T02:22:45Z",
+        "conclusion": "success",
+        "databaseId": 141590271273,
+        "name": "quality",
+        "startedAt": "2026-11-30T02:21:19Z",
+        "status": "completed",
+        "steps": [
+          {
+            "completedAt": "2026-11-30T02:21:20Z",
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "startedAt": "2026-11-30T02:21:19Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:42Z",
+            "conclusion": "success",
+            "name": "Checkout",
+            "number": 2,
+            "startedAt": "2026-11-30T02:21:20Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:43Z",
+            "conclusion": "success",
+            "name": "Setup Bun",
+            "number": 3,
+            "startedAt": "2026-11-30T02:21:42Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:47Z",
+            "conclusion": "success",
+            "name": "Cache Bun packages",
+            "number": 4,
+            "startedAt": "2026-11-30T02:21:43Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:49Z",
+            "conclusion": "success",
+            "name": "Install dependencies",
+            "number": 5,
+            "startedAt": "2026-11-30T02:21:47Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:21:56Z",
+            "conclusion": "success",
+            "name": "Typecheck",
+            "number": 6,
+            "startedAt": "2026-11-30T02:21:49Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:05Z",
+            "conclusion": "success",
+            "name": "Lint",
+            "number": 7,
+            "startedAt": "2026-11-30T02:21:56Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:30Z",
+            "conclusion": "success",
+            "name": "Test",
+            "number": 8,
+            "startedAt": "2026-11-30T02:22:05Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:30Z",
+            "conclusion": "success",
+            "name": "Offline multilingual decision simulation",
+            "number": 9,
+            "startedAt": "2026-11-30T02:22:30Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:30Z",
+            "conclusion": "success",
+            "name": "Real-cost pilot planning (offline, no credentials)",
+            "number": 10,
+            "startedAt": "2026-11-30T02:22:30Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:30Z",
+            "conclusion": "success",
+            "name": "Offline editorial translation policy demonstration",
+            "number": 11,
+            "startedAt": "2026-11-30T02:22:30Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:31Z",
+            "conclusion": "success",
+            "name": "Upload editorial policy report",
+            "number": 12,
+            "startedAt": "2026-11-30T02:22:30Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:32Z",
+            "conclusion": "success",
+            "name": "Upload real-cost pilot plan",
+            "number": 13,
+            "startedAt": "2026-11-30T02:22:31Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:33Z",
+            "conclusion": "success",
+            "name": "Upload simulation evidence",
+            "number": 14,
+            "startedAt": "2026-11-30T02:22:32Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:42Z",
+            "conclusion": "success",
+            "name": "Build",
+            "number": 15,
+            "startedAt": "2026-11-30T02:22:33Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:42Z",
+            "conclusion": "success",
+            "name": "Smoke preview worker",
+            "number": 16,
+            "startedAt": "2026-11-30T02:22:42Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:42Z",
+            "conclusion": "success",
+            "name": "Smoke multilingual SSR",
+            "number": 17,
+            "startedAt": "2026-11-30T02:22:42Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:42Z",
+            "conclusion": "success",
+            "name": "Post Cache Bun packages",
+            "number": 32,
+            "startedAt": "2026-11-30T02:22:42Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:43Z",
+            "conclusion": "success",
+            "name": "Post Setup Bun",
+            "number": 33,
+            "startedAt": "2026-11-30T02:22:42Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:43Z",
+            "conclusion": "success",
+            "name": "Post Checkout",
+            "number": 34,
+            "startedAt": "2026-11-30T02:22:43Z",
+            "status": "completed"
+          },
+          {
+            "completedAt": "2026-11-30T02:22:43Z",
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 35,
+            "startedAt": "2026-11-30T02:22:43Z",
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/olavoli/sul-global-energiaesustentabilidade/actions/runs/46340348186/job/141590271273"
+      }
+    ],
+    "status": "completed",
+    "url": "https://github.com/olavoli/sul-global-energiaesustentabilidade/actions/runs/46340348186",
+    "testEvidence": [
+      "quality\tTest\t2026-11-30T02:22:30.1466532Z  1219 pass",
+      "quality\tTest\t2026-11-30T02:22:30.1466705Z  0 fail",
+      "quality\tTest\t2026-11-30T02:22:30.1467020Z Ran 1219 tests across 140 files. [24.55s]",
+      "quality\tSmoke preview worker\t2026-11-30T02:22:42.4626047Z Smoke tests concluídos: 24 endpoints públicos e fluxo administrativo; expectDemo=false.",
+      "quality\tSmoke multilingual SSR\t2026-11-30T02:22:42.7510430Z I18N SSR smoke: 20 local responses verified; discovery catalogs, full editions and draft exclusions preserved; no external requests."
+    ],
+    "visualEvidence": [
+      "visual\tVisual behavior and candidate captures\t2026-11-30T02:21:59.9387348Z Running 12 tests using 1 worker",
+      "visual\tVisual behavior and candidate captures\t2026-11-30T02:22:44.3776420Z   12 passed (45.3s)",
+      "visual\tPower article PT EN ES review captures\t2026-11-30T02:22:45.5266756Z Running 12 tests using 1 worker",
+      "visual\tPower article PT EN ES review captures\t2026-11-30T02:23:24.5205038Z   12 passed (39.6s)"
+    ],
+    "qualityLogSha256": "732fe365fc170a3ac704db9eba2447fd176ea63bd3fba5de4f6dcf4173c69a18",
+    "visualLogSha256": "078a9756bea661a2e85528aaf8635ef65e5cbabce468a9138bcb80284a1631fc"
+  },
+  "localWindows": {
+    "branch": "1212 pass, 7 fail, 1 error; 1219 testes",
+    "base": "1208 pass, 7 fail; 1215 testes",
+    "divergentRetest": "2 pass, 0 fail, 5 verificações por árvore",
+    "status": "Falhas ambientais e instabilidades preservadas no dossiê; não apresentadas como suíte local verde."
+  },
+  "localProductionBuild": "Aprovado após as transições; artefato local, sem deploy.",
+  "localPublicExclusion": [
+    {
+      "path": "/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
+      "status": 404,
+      "approvedArticleExcluded": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "approvedArticleExcluded": true
+    },
+    {
+      "path": "/rss.xml",
+      "status": 200,
+      "approvedArticleExcluded": true
+    }
+  ],
+  "integrity": {
+    "bodySha256": "b0960c6f4fb4ff332f85abdee3b2505497567f1b499edc8b68f1963f20d687d9",
+    "bodyUnchanged": true,
+    "noteSha256": "0f3ca7b41bb26eec76b403cc7c4f60cc0061f76275d491df3b609000c476c339",
+    "noteLiteralPreserved": true,
+    "images": [
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-hero.png",
+        "sha256": "d1ac8187241779a3198a4d2071cf8942c4f08146dbe3e8304df74acd4b43500e",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-1.png",
+        "sha256": "592d5e33acc0e44ce1ea70eaf4e52434baf029e7b94245add49c2049ae53a09d",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-2.png",
+        "sha256": "332f54a03c1acf5d5ff8b021486ba0db5c4eb2b39b5efb6bf14eda8fcb00839d",
+        "same": true
+      },
+      {
+        "file": "public/images/articles/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers/art-040-infografico-3.png",
+        "sha256": "daf5d86347a1466c2a9b61c77d3fc8ac3ec7c7c655978dabb60f772db6d03952",
+        "same": true
+      }
+    ]
+  },
+  "remaining": "Nenhum bloqueador editorial/técnico demonstrado para o commit validado. Publicação, merge e deploy exigem autorização expressa posterior e seus controles de release. Falhas Windows permanecem como limitações documentadas.",
+  "productionActions": false,
+  "recordScope": "Relatório local de resultado pós-CI. Não integra o SHA que validou e não é apresentado como novo input do CI."
+}

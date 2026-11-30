@@ -128,7 +128,7 @@ test("ART-040 preserva os quatro PNGs aprovados e os créditos de procedência",
   expect(body.match(/aiGenerationTool="ChatGPT \(OpenAI\)"/g)).toHaveLength(3);
   expect(source).not.toMatch(/Pippit|Seedream/);
 });
-test("ART-040 respeita os posicionamentos autorizados sem publicar o artigo aprovado", () => {
+test("ART-040 respeita os posicionamentos autorizados e publica somente a versão autorizada", () => {
   const at = (s: string) => body.indexOf(s);
   expect(at("art-040-infografico-1.png")).toBeGreaterThan(at("## A pegada hídrica"));
   expect(at("art-040-infografico-1.png")).toBeLessThan(at("## Estados Unidos"));
@@ -140,12 +140,14 @@ test("ART-040 respeita os posicionamentos autorizados sem publicar o artigo apro
   expect(at("art-040-infografico-3.png")).toBeLessThan(at("## O que deveria"));
   expect(at("<Callout")).toBeLessThan(at("## Conclusão:"));
   expect(at("<Callout")).toBeGreaterThan(at("## O que deveria"));
-  expect(frontmatter.status).toBe("approved");
+  expect(frontmatter.status).toBe("published");
   expect(frontmatter.draftStage).toBe("review-ready");
   expect(frontmatter.approvedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-  expect(frontmatter.publishedAt).toBeUndefined();
+  expect(frontmatter.publishedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   expect(frontmatter.author).toBe("olavo-oliveira");
   expect(
-    createContentRepository(articleRecords, false, "2026-11-29").getArticleBySlug(manifest.slug),
-  ).toBeUndefined();
+    createContentRepository(articleRecords, false, frontmatter.publishedAt!).getArticleBySlug(
+      manifest.slug,
+    ),
+  ).toBeDefined();
 });
