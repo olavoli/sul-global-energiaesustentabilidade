@@ -1,3 +1,4 @@
+import { verifiedTagApproval } from "../content/tag-indexing";
 import { siteConfig } from "../config/site";
 import { resolveCanonical, socialMeta, breadcrumbJsonLd } from "./seo";
 import { taxonomyAlternates, type LocalizedTopic } from "../content/taxonomy-topics";
@@ -12,18 +13,22 @@ export function taxonomyHead(
     return {
       meta: [{ title: "Not found — Sul Global" }, { name: "robots", content: "noindex, follow" }],
     };
-  const { locale, label, description, path, indexable, term } = topic;
+  const { locale, label, path, indexable, term } = topic;
+  const editorial =
+    term.kind === "tag" ? verifiedTagApproval(term.editions[locale].slug, locale)?.seo : undefined;
+  const title = editorial?.title ?? `${label} — Sul Global`;
+  const description = editorial?.description ?? topic.description;
   const home = locale === "en" ? "Home" : locale === "es" ? "Inicio" : "Início";
   return {
     meta: [
-      { title: `${label} — Sul Global` },
+      { title: title },
       { name: "description", content: description },
       {
         name: "robots",
         content: !enabled ? "noindex, nofollow" : indexable ? "index, follow" : "noindex, follow",
       },
       ...socialMeta({
-        title: `${label} — Sul Global`,
+        title: title,
         description,
         path,
         locale: ogLocales[locale],

@@ -68,9 +68,9 @@ test("os quatro textos aprovados permanecem idênticos, incluindo fontes e class
   }
 });
 
-test("aprovação exige registro de data e não promove indexabilidade", () => {
+test("aprovação exige data; Cobre usa autorização documental independente", () => {
   expect(() => topicEntrySchema.parse({ ...topicEntries[0], editorialReviewedAt: null })).toThrow(
     "exige data",
   );
-  expect(getTagTopic("cobre")?.indexable).toBe(false);
+  expect(getTagTopic("cobre")?.indexable).toBe(true);
 });
