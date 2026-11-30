@@ -1,7 +1,8 @@
 import { taxonomySlug as tagSlug } from "./taxonomy-catalog";
 import { getPublishedArticles } from "./repository";
 
-export const MIN_TAG_ARTICLES_FOR_INDEXING = 2;
+import { isTagIndexable } from "./tag-indexing";
+export { MIN_TAG_ARTICLES_FOR_INDEXING } from "./tag-indexing";
 
 interface TaggedArticle {
   slug: string;
@@ -52,7 +53,7 @@ export function buildTagTopics<T extends TaggedArticle>(
         (a, b) =>
           b.publishedAt!.localeCompare(a.publishedAt!) || a.slug.localeCompare(b.slug, "pt-BR"),
       ),
-      indexable: topic.articles.length >= MIN_TAG_ARTICLES_FOR_INDEXING,
+      indexable: isTagIndexable(topic.slug, topic.articles.length),
     }))
     .sort((a, b) => a.name.localeCompare(b.name, "pt-BR"));
 }

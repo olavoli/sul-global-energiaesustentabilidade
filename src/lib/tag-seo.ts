@@ -1,4 +1,5 @@
 import { portugueseTaxonomyAlternates } from "@/content/taxonomy-topics";
+import { verifiedTagApproval } from "@/content/tag-indexing";
 import { siteConfig } from "@/config/site";
 import { resolveCanonical, socialMeta } from "./seo";
 
@@ -20,8 +21,11 @@ export function tagPageHead(
       ],
     };
   }
-  const title = `${topic.name} — Temas — Sul Global`;
-  const description = `Artigos do Sul Global sobre ${topic.name}. Explore análises e explicações relacionadas a este tema.`;
+  const editorial = verifiedTagApproval(topic.slug)?.seo;
+  const title = editorial?.title ?? `${topic.name} — Temas — Sul Global`;
+  const description =
+    editorial?.description ??
+    `Artigos do Sul Global sobre ${topic.name}. Explore análises e explicações relacionadas a este tema.`;
   const path = `/tag/${topic.slug}`;
   return {
     meta: [

@@ -41,7 +41,7 @@ test("fontes, identidades e navegação de todos os registros são coerentes", (
 test("as coleções reais mantêm associações e indexação, independentemente do verbete", () => {
   const topics = buildTagTopics(articleRecords);
   for (const [slug, count, robots] of [
-    ["cobre", 1, "noindex, follow"],
+    ["cobre", 1, "index, follow"],
     ["armazenamento-de-energia", 7, "index, follow"],
     ["transicao-energetica", 3, "index, follow"],
   ] as const) {

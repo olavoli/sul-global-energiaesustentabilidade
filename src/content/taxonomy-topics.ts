@@ -1,4 +1,6 @@
 import { taxonomyCatalog, taxonomyPath, type TaxonomyTerm } from "./taxonomy-catalog";
+import { getTopicEntry } from "./topic-entries";
+import { isTagIndexable } from "./tag-indexing";
 import { getPublishedArticles } from "./repository";
 import { publishedTranslations } from "./i18n";
 import type { ContentLocale, TranslationRecord } from "./translation-schema";
@@ -30,7 +32,10 @@ export function taxonomyTopics(
       ...term.editions[locale],
       path: taxonomyPath(term, locale),
       articles: members,
-      indexable: members.length >= (term.kind === "tag" ? 2 : 1),
+      indexable:
+        term.kind === "tag"
+          ? isTagIndexable(term.editions[locale].slug, members.length, locale)
+          : members.length >= 1,
     };
   });
 }
@@ -40,6 +45,8 @@ export function taxonomyAlternates(
   term: TaxonomyTerm,
   records: readonly TranslationRecord[] = translationRecords,
 ) {
+  // A Portuguese scientific entry has no equivalent translated entry in the current catalog.
+  if (term.kind === "tag" && getTopicEntry(term.editions["pt-BR"].slug)) return [];
   const available = (["pt-BR", "en", "es"] as const).filter((locale) => {
     const count = topicArticles(term, taxonomyArticles(locale, records)).length;
     return count >= (term.kind === "tag" ? 2 : 1);

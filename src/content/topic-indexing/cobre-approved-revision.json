@@ -1,0 +1,71 @@
+{
+  "termId": "tag:cobre",
+  "locale": "pt-BR",
+  "status": "approved",
+  "sourceCheckedAt": "2026-11-27",
+  "editorialReviewedAt": "2026-11-27",
+  "title": "Cobre",
+  "editorialClassification": "Materiais · Recursos minerais",
+  "subtitle": "Da condução elétrica à reciclagem: por que o cobre é importante para a infraestrutura e quais limites acompanham seu uso.",
+  "readingNote": "Minério extraído, metal refinado e sucata recuperada são etapas diferentes da cadeia.",
+  "definition": {
+    "paragraphs": [
+      "Cobre é um elemento metálico, representado por Cu. Sua elevada condutividade elétrica e térmica, combinada à ductilidade, permite fabricar fios e componentes que transportam corrente ou transferem calor. Essas propriedades ajudam a explicar sua presença em instalações elétricas e máquinas."
+    ],
+    "sourceIds": ["usgs-copper"],
+    "title": "O que é cobre?"
+  },
+  "sections": [
+    {
+      "paragraphs": [
+        "Fios, cabos, enrolamentos de motores e geradores são aplicações elétricas do cobre. A ductilidade facilita transformar o metal em fios; a condutividade favorece o transporte de corrente. A seleção de um condutor depende também do projeto, das condições de serviço e dos demais materiais disponíveis."
+      ],
+      "sourceIds": ["usgs-copper"],
+      "id": "propriedades",
+      "kind": "applications",
+      "title": "Um metal que conecta equipamentos"
+    },
+    {
+      "paragraphs": [
+        "O cobre é utilizado desde a Antiguidade, mas sua produção industrial envolve várias etapas. Para minérios sulfetados, uma rota reúne extração, concentração, fundição e refino. Há também rotas por lixiviação, conforme a composição do minério.",
+        "Não se deve confundir a quantidade de minério movimentado com a de cobre produzido. A recuperação depende da jazida e das operações de concentração e refino empregadas."
+      ],
+      "sourceIds": ["usgs-copper"],
+      "id": "minerio",
+      "kind": "production",
+      "title": "Do minério ao metal"
+    },
+    {
+      "paragraphs": [
+        "Sobras de fabricação e produtos descartados podem retornar à cadeia como matéria-prima secundária. A contribuição real depende da coleta, da separação e do processamento: um produto ser reciclável não significa que todo o seu cobre será recuperado.",
+        "A IEA identifica a reciclagem como forma de aliviar a necessidade de novas minas, sem eliminar completamente a produção primária. Por isso, prolongar a vida útil dos produtos e organizar sua destinação importa tanto quanto anunciar capacidade de reciclagem."
+      ],
+      "sourceIds": ["iea-recycling"],
+      "id": "reciclagem",
+      "kind": "context",
+      "title": "Reciclar ajuda, mas não fecha a conta sozinho"
+    },
+    {
+      "paragraphs": [
+        "Mineração, refino e reciclagem têm impactos que precisam ser avaliados, não apagados pelo uso final do metal em tecnologias de energia. Gestão de resíduos e rastreabilidade são partes dessa avaliação.",
+        "Mais eletrificação não significa disponibilidade ilimitada de materiais. O planejamento precisa considerar oferta, recuperação de sucata e infraestrutura industrial, sem tratar cenários de demanda como previsões inevitáveis."
+      ],
+      "sourceIds": ["iea-recycling"],
+      "id": "impactos",
+      "kind": "challenges",
+      "title": "Os limites materiais da eletrificação"
+    }
+  ],
+  "sources": [
+    {
+      "id": "usgs-copper",
+      "citation": "United States Geological Survey. Copper Statistics and Information. National Minerals Information Center. Página institucional sem data de publicação indicada.",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information/"
+    },
+    {
+      "id": "iea-recycling",
+      "citation": "International Energy Agency. Recycling of Critical Minerals: executive summary. Paris: IEA; 2024.",
+      "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary"
+    }
+  ]
+}

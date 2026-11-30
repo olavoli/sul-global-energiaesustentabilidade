@@ -60,7 +60,7 @@ test("artigos relacionados vêm da associação exata no cadastro publicado", ()
   expect(JSON.stringify(articleRecords)).toBe(before);
 });
 
-test("preserva canonical e indexabilidade, inclusive cobre e ambientes não oficiais", () => {
+test("preserva canonical e protege ambientes não oficiais, com exceção documentada para cobre", () => {
   const topic = getTagTopic("hidrogenio-verde")!;
   expect(tagPageHead(topic, true).links?.[0]?.href).toEndWith("/tag/hidrogenio-verde");
   expect(tagPageHead(topic, true).meta).toContainEqual({
@@ -69,7 +69,7 @@ test("preserva canonical e indexabilidade, inclusive cobre e ambientes não ofic
   });
   expect(tagPageHead(getTagTopic("cobre"), true).meta).toContainEqual({
     name: "robots",
-    content: "noindex, follow",
+    content: "index, follow",
   });
   expect(tagPageHead(topic, false).meta).toContainEqual({
     name: "robots",

@@ -1,0 +1,1480 @@
+{
+  "base": "9fd39c2e97d711a53ca4ac4e7f6bc0e1277740c5",
+  "date": "2026-11-30",
+  "rows": [
+    {
+      "name": "agricultura",
+      "slug": "agricultura",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra"
+        }
+      ]
+    },
+    {
+      "name": "agrivoltaica",
+      "slug": "agrivoltaica",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra"
+        }
+      ]
+    },
+    {
+      "name": "água e energia",
+      "slug": "agua-e-energia",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+        }
+      ]
+    },
+    {
+      "name": "amônia",
+      "slug": "amonia",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "amônia verde",
+      "slug": "amonia-verde",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        }
+      ]
+    },
+    {
+      "name": "armazenamento",
+      "slug": "armazenamento",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        }
+      ]
+    },
+    {
+      "name": "armazenamento de energia",
+      "slug": "armazenamento-de-energia",
+      "articleCount": 7,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/baterias-de-sodio-estao-chegando"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-armazenar-energia-e-tao-dificil"
+        }
+      ]
+    },
+    {
+      "name": "armazenamento de longa duração (ldes)",
+      "slug": "armazenamento-de-longa-duracao-ldes",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-armazenar-energia-e-tao-dificil"
+        }
+      ]
+    },
+    {
+      "name": "armazenamento térmico",
+      "slug": "armazenamento-termico",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/e-possivel-produzir-eletricidade-de-dia-e-de-noite"
+        }
+      ]
+    },
+    {
+      "name": "arquitetura bioclimática",
+      "slug": "arquitetura-bioclimatica",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/e-possivel-resfriar-uma-casa-sem-ar-condicionado"
+        }
+      ]
+    },
+    {
+      "name": "atenção primária à saúde",
+      "slug": "atencao-primaria-a-saude",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-pandemia-salvou-o-sus"
+        }
+      ]
+    },
+    {
+      "name": "baterias",
+      "slug": "baterias",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/baterias-de-sodio-estao-chegando"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-armazenar-energia-e-tao-dificil"
+        }
+      ]
+    },
+    {
+      "name": "baterias de sódio",
+      "slug": "baterias-de-sodio",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/baterias-de-sodio-estao-chegando"
+        }
+      ]
+    },
+    {
+      "name": "biomassa",
+      "slug": "biomassa",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-maquina-que-transforma-calor-desperdicado-em-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "bombeamento de água",
+      "slug": "bombeamento-de-agua",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-bomba-dagua-que-nao-precisa-de-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "brasil",
+      "slug": "brasil",
+      "articleCount": 8,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-energia-nuclear-esta-voltando"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-paradoxo-da-energia-barata"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+        }
+      ]
+    },
+    {
+      "name": "brics",
+      "slug": "brics",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-paradoxo-da-energia-barata"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "calor residual",
+      "slug": "calor-residual",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-maquina-que-transforma-calor-desperdicado-em-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "carneiro hidráulico",
+      "slug": "carneiro-hidraulico",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-bomba-dagua-que-nao-precisa-de-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "carvão",
+      "slug": "carvao",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-empregos-e-cidades-depois-do-carvao"
+        }
+      ]
+    },
+    {
+      "name": "celesc",
+      "slug": "celesc",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        }
+      ]
+    },
+    {
+      "name": "células tandem",
+      "slug": "celulas-tandem",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/perovskita-silicio-por-que-empilhar-duas-celulas-solares"
+        }
+      ]
+    },
+    {
+      "name": "centros de dados",
+      "slug": "centros-de-dados",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+        }
+      ]
+    },
+    {
+      "name": "chaminé solar",
+      "slug": "chamine-solar",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-chamine-que-produz-eletricidade-com-o-calor-do-sol"
+        }
+      ]
+    },
+    {
+      "name": "china",
+      "slug": "china",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-energia-nuclear-esta-voltando"
+        }
+      ]
+    },
+    {
+      "name": "ciclo rankine orgânico",
+      "slug": "ciclo-rankine-organico",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-maquina-que-transforma-calor-desperdicado-em-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "cobre",
+      "slug": "cobre",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-ficar-sem-cobre"
+        }
+      ]
+    },
+    {
+      "name": "cogeração",
+      "slug": "cogeracao",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-maquina-que-transforma-calor-desperdicado-em-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "conexão à rede",
+      "slug": "conexao-a-rede",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+        }
+      ]
+    },
+    {
+      "name": "conservação de energia",
+      "slug": "conservacao-de-energia",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-nenhuma-maquina-e-100-eficiente"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-e-energia"
+        }
+      ]
+    },
+    {
+      "name": "conversão de energia",
+      "slug": "conversao-de-energia",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-e-energia"
+        }
+      ]
+    },
+    {
+      "name": "covid-19",
+      "slug": "covid-19",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-pandemia-salvou-o-sus"
+        }
+      ]
+    },
+    {
+      "name": "custos do sistema elétrico",
+      "slug": "custos-do-sistema-eletrico",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+        }
+      ]
+    },
+    {
+      "name": "descarbonização",
+      "slug": "descarbonizacao",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-energia-nuclear-esta-voltando"
+        }
+      ]
+    },
+    {
+      "name": "distribuição",
+      "slug": "distribuicao",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+        }
+      ]
+    },
+    {
+      "name": "dlr",
+      "slug": "dlr",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+        }
+      ]
+    },
+    {
+      "name": "economia circular",
+      "slug": "economia-circular",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+        }
+      ]
+    },
+    {
+      "name": "eficiência energética",
+      "slug": "eficiencia-energetica",
+      "articleCount": 9,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-maquina-que-transforma-calor-desperdicado-em-eletricidade"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/e-possivel-resfriar-uma-casa-sem-ar-condicionado"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-chamine-que-produz-eletricidade-com-o-calor-do-sol"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-ar-condicionado-que-funciona-sem-compressor"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-bomba-dagua-que-nao-precisa-de-eletricidade"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-e-potencia"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-nenhuma-maquina-e-100-eficiente"
+        }
+      ]
+    },
+    {
+      "name": "egs",
+      "slug": "egs",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/geotermia-de-nova-geracao"
+        }
+      ]
+    },
+    {
+      "name": "eletrificação",
+      "slug": "eletrificacao",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-ficar-sem-cobre"
+        }
+      ]
+    },
+    {
+      "name": "eletrólise",
+      "slug": "eletrolise",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "emprego",
+      "slug": "emprego",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-empregos-e-cidades-depois-do-carvao"
+        }
+      ]
+    },
+    {
+      "name": "energia",
+      "slug": "energia",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-e-potencia"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-e-energia"
+        }
+      ]
+    },
+    {
+      "name": "energia eólica",
+      "slug": "energia-eolica",
+      "articleCount": 4,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-paradoxo-da-energia-barata"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao"
+        }
+      ]
+    },
+    {
+      "name": "energia firme",
+      "slug": "energia-firme",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/geotermia-de-nova-geracao"
+        }
+      ]
+    },
+    {
+      "name": "energia nuclear",
+      "slug": "energia-nuclear",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-energia-nuclear-esta-voltando"
+        }
+      ]
+    },
+    {
+      "name": "energia solar",
+      "slug": "energia-solar",
+      "articleCount": 10,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/e-possivel-produzir-eletricidade-de-dia-e-de-noite"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-chamine-que-produz-eletricidade-com-o-calor-do-sol"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-paradoxo-da-energia-barata"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/perovskita-silicio-por-que-empilhar-duas-celulas-solares"
+        }
+      ]
+    },
+    {
+      "name": "facts",
+      "slug": "facts",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+        }
+      ]
+    },
+    {
+      "name": "fapesc",
+      "slug": "fapesc",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        }
+      ]
+    },
+    {
+      "name": "ferro-ar",
+      "slug": "ferro-ar",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+        }
+      ]
+    },
+    {
+      "name": "financiamento da saúde",
+      "slug": "financiamento-da-saude",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-pandemia-salvou-o-sus"
+        }
+      ]
+    },
+    {
+      "name": "financiamento da transição",
+      "slug": "financiamento-da-transicao",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+        }
+      ]
+    },
+    {
+      "name": "flexibilidade do sistema elétrico",
+      "slug": "flexibilidade-do-sistema-eletrico",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao"
+        }
+      ]
+    },
+    {
+      "name": "fotovoltaica",
+      "slug": "fotovoltaica",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/perovskita-silicio-por-que-empilhar-duas-celulas-solares"
+        }
+      ]
+    },
+    {
+      "name": "fusão nuclear",
+      "slug": "fusao-nuclear",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/fusao-nuclear-esta-mais-perto-mas-perto-de-que"
+        }
+      ]
+    },
+    {
+      "name": "geotermia",
+      "slug": "geotermia",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/geotermia-de-nova-geracao"
+        }
+      ]
+    },
+    {
+      "name": "geração distribuída",
+      "slug": "geracao-distribuida",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+        }
+      ]
+    },
+    {
+      "name": "gets",
+      "slug": "gets",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+        }
+      ]
+    },
+    {
+      "name": "golpe de aríete",
+      "slug": "golpe-de-ariete",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-bomba-dagua-que-nao-precisa-de-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "hidrogênio",
+      "slug": "hidrogenio",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+        }
+      ]
+    },
+    {
+      "name": "hidrogênio verde",
+      "slug": "hidrogenio-verde",
+      "articleCount": 4,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "htls",
+      "slug": "htls",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+        }
+      ]
+    },
+    {
+      "name": "indústria",
+      "slug": "industria",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        }
+      ]
+    },
+    {
+      "name": "inteligência artificial",
+      "slug": "inteligencia-artificial",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+        }
+      ]
+    },
+    {
+      "name": "iter",
+      "slug": "iter",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/fusao-nuclear-esta-mais-perto-mas-perto-de-que"
+        }
+      ]
+    },
+    {
+      "name": "logística reversa",
+      "slug": "logistica-reversa",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+        }
+      ]
+    },
+    {
+      "name": "mineração",
+      "slug": "mineracao",
+      "articleCount": 5,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-ficar-sem-cobre"
+        }
+      ]
+    },
+    {
+      "name": "minerais críticos",
+      "slug": "minerais-criticos",
+      "articleCount": 5,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-ficar-sem-cobre"
+        }
+      ]
+    },
+    {
+      "name": "mmgd",
+      "slug": "mmgd",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+        }
+      ]
+    },
+    {
+      "name": "módulos fotovoltaicos",
+      "slug": "modulos-fotovoltaicos",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+        }
+      ]
+    },
+    {
+      "name": "mudanças climáticas",
+      "slug": "mudancas-climaticas",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+        }
+      ]
+    },
+    {
+      "name": "nif",
+      "slug": "nif",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/fusao-nuclear-esta-mais-perto-mas-perto-de-que"
+        }
+      ]
+    },
+    {
+      "name": "participação social",
+      "slug": "participacao-social",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+        }
+      ]
+    },
+    {
+      "name": "perfuração",
+      "slug": "perfuracao",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/geotermia-de-nova-geracao"
+        }
+      ]
+    },
+    {
+      "name": "perovskita",
+      "slug": "perovskita",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/perovskita-silicio-por-que-empilhar-duas-celulas-solares"
+        }
+      ]
+    },
+    {
+      "name": "portos",
+      "slug": "portos",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        }
+      ]
+    },
+    {
+      "name": "potência",
+      "slug": "potencia",
+      "articleCount": 2,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-e-potencia"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-armazenar-energia-e-tao-dificil"
+        }
+      ]
+    },
+    {
+      "name": "ppges",
+      "slug": "ppges",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        }
+      ]
+    },
+    {
+      "name": "processamento mineral",
+      "slug": "processamento-mineral",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+        }
+      ]
+    },
+    {
+      "name": "progeo",
+      "slug": "progeo",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/geotermia-de-nova-geracao"
+        }
+      ]
+    },
+    {
+      "name": "reciclagem",
+      "slug": "reciclagem",
+      "articleCount": 6,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-ficar-sem-cobre"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+        }
+      ]
+    },
+    {
+      "name": "redes elétricas",
+      "slug": "redes-eletricas",
+      "articleCount": 6,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-paradoxo-da-energia-barata"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+        }
+      ]
+    },
+    {
+      "name": "refrigeração",
+      "slug": "refrigeracao",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-ar-condicionado-que-funciona-sem-compressor"
+        }
+      ]
+    },
+    {
+      "name": "refrigeração por absorção",
+      "slug": "refrigeracao-por-absorcao",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-ar-condicionado-que-funciona-sem-compressor"
+        }
+      ]
+    },
+    {
+      "name": "requalificação profissional",
+      "slug": "requalificacao-profissional",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-empregos-e-cidades-depois-do-carvao"
+        }
+      ]
+    },
+    {
+      "name": "resfriamento passivo",
+      "slug": "resfriamento-passivo",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/e-possivel-resfriar-uma-casa-sem-ar-condicionado"
+        }
+      ]
+    },
+    {
+      "name": "restrição de geração (curtailment)",
+      "slug": "restricao-de-geracao-curtailment",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao"
+        }
+      ]
+    },
+    {
+      "name": "santa catarina",
+      "slug": "santa-catarina",
+      "articleCount": 6,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-empregos-e-cidades-depois-do-carvao"
+        }
+      ]
+    },
+    {
+      "name": "saúde pública",
+      "slug": "saude-publica",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-pandemia-salvou-o-sus"
+        }
+      ]
+    },
+    {
+      "name": "segurança energética",
+      "slug": "seguranca-energetica",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-energia-nuclear-esta-voltando"
+        }
+      ]
+    },
+    {
+      "name": "segurança mineral",
+      "slug": "seguranca-mineral",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+        }
+      ]
+    },
+    {
+      "name": "siderurgia",
+      "slug": "siderurgia",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+        }
+      ]
+    },
+    {
+      "name": "silício",
+      "slug": "silicio",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/perovskita-silicio-por-que-empilhar-duas-celulas-solares"
+        }
+      ]
+    },
+    {
+      "name": "sus",
+      "slug": "sus",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-pandemia-salvou-o-sus"
+        }
+      ]
+    },
+    {
+      "name": "sustentabilidade",
+      "slug": "sustentabilidade",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra"
+        }
+      ]
+    },
+    {
+      "name": "tarifas de energia",
+      "slug": "tarifas-de-energia",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/o-paradoxo-da-energia-barata"
+        }
+      ]
+    },
+    {
+      "name": "termodinâmica",
+      "slug": "termodinamica",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-nenhuma-maquina-e-100-eficiente"
+        }
+      ]
+    },
+    {
+      "name": "termoeletricidade",
+      "slug": "termoeletricidade",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/e-possivel-produzir-eletricidade-de-dia-e-de-noite"
+        }
+      ]
+    },
+    {
+      "name": "terras raras",
+      "slug": "terras-raras",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+        }
+      ]
+    },
+    {
+      "name": "transição energética",
+      "slug": "transicao-energetica",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        }
+      ]
+    },
+    {
+      "name": "transição justa",
+      "slug": "transicao-justa",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-empregos-e-cidades-depois-do-carvao"
+        }
+      ]
+    },
+    {
+      "name": "transmissão",
+      "slug": "transmissao",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+        }
+      ]
+    },
+    {
+      "name": "trítio",
+      "slug": "tritio",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/fusao-nuclear-esta-mais-perto-mas-perto-de-que"
+        }
+      ]
+    },
+    {
+      "name": "ufsc",
+      "slug": "ufsc",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+        }
+      ]
+    },
+    {
+      "name": "usinas reversíveis",
+      "slug": "usinas-reversiveis",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+        }
+      ]
+    },
+    {
+      "name": "uso da terra",
+      "slug": "uso-da-terra",
+      "articleCount": 1,
+      "expectedRobots": "noindex, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra"
+        }
+      ]
+    },
+    {
+      "name": "weg",
+      "slug": "weg",
+      "articleCount": 3,
+      "expectedRobots": "index, follow",
+      "articles": [
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+        },
+        {
+          "url": "https://sulglobalenergia.com.br/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+        }
+      ]
+    }
+  ]
+}

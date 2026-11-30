@@ -161,7 +161,9 @@ test("ART-032 publicado integra rotas públicas, busca, tags, RSS e sitemap", ()
     ).toBeTrue();
   }
   for (const topic of buildTagTopics(articleRecords))
-    expect(topic.indexable).toBe(topic.articles.length >= 2);
+    expect(topic.indexable).toBe(
+      topic.articles.length >= 2 || (topic.slug === "cobre" && topic.articles.length === 1),
+    );
 });
 
 test("originais intactos e cinco conjuntos responsivos com proporção preservada", () => {
