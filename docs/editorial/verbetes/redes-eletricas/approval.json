@@ -1,0 +1,9 @@
+{
+  "decision": "approve-editorial-content",
+  "slug": "redes-eletricas",
+  "contentSha256": "74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd",
+  "evidenceSha256": "dc201d609fe18bf1a76f9f6e5c148934e4a8d60d283e702376b0b2b0e09b1917",
+  "reviewedAt": "2026-12-01",
+  "declaredBy": "Responsável editorial do Sul Global",
+  "declaration": "O responsável editorial aprovou expressamente o conteúdo científico de Redes elétricas, vinculado ao Content SHA-256 74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd e ao Evidence SHA-256 dc201d609fe18bf1a76f9f6e5c148934e4a8d60d283e702376b0b2b0e09b1917. Autorizado registrar a decisão pelo mecanismo oficial e atualizar o PR #47, sem merge ou deploy."
+}

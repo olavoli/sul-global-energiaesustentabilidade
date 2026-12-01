@@ -121,4 +121,43 @@ export const managedTopicEntries: readonly TopicEntry[] = [
       },
     ],
   },
+  {
+    termId: "tag:redes-eletricas",
+    locale: "pt-BR",
+    format: "compact",
+    status: "approved",
+    sourceCheckedAt: "2026-12-01",
+    editorialReviewedAt: "2026-12-01",
+    title: "Redes elétricas",
+    editorialClassification: "Sistemas elétricos · Infraestrutura energética",
+    subtitle: "",
+    definition: {
+      paragraphs: [
+        "Redes elétricas são conjuntos de linhas, subestações, transformadores e equipamentos de proteção e controle que conectam a geração ao consumo de eletricidade. A transmissão transporta energia entre regiões e grandes instalações; a distribuição atende os consumidores e também recebe geração conectada localmente. Sua operação exige coordenar os fluxos de potência e manter condições adequadas de tensão e frequência. No Brasil, o Sistema Interligado Nacional permite intercâmbios de energia entre subsistemas. Planejamento, manutenção e modernização das redes são necessários para integrar novas fontes e atender à demanda com segurança.",
+      ],
+      sourceIds: ["ons-sin", "epe-eletricidade", "iea-redes"],
+      title: "Definição científica",
+    },
+    sections: [],
+    sources: [
+      {
+        id: "ons-sin",
+        citation:
+          "Operador Nacional do Sistema Elétrico. O que é o SIN [Internet]. ONS; [s.d.] [citado 2026 dez 1].",
+        url: "https://www.ons.org.br/paginas/sobre-o-sin/o-que-e-o-sin",
+      },
+      {
+        id: "epe-eletricidade",
+        citation:
+          "Empresa de Pesquisa Energética. Energia elétrica [infográfico na Internet]. ABCD Energia; [s.d.] [citado 2026 dez 1].",
+        url: "https://www.epe.gov.br/sites-pt/abcdenergia/PublishingImages/Infogr%C3%A1ficos/eletrica.png",
+      },
+      {
+        id: "iea-redes",
+        citation:
+          "International Energy Agency. Electricity grids and secure energy transitions [Internet]. Paris: IEA; 2023. Versão revisada, novembro de 2023 [citado 2026 dez 1].",
+        url: "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf",
+      },
+    ],
+  },
 ];

@@ -1,6 +1,6 @@
 # Dossiê científico e editorial — Redes elétricas
 
-Estado: prototype. Revisão exata: 74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd.
+Estado: approved. Revisão exata: 74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd.
 
 
 
@@ -39,17 +39,25 @@ PDF primário de 130 páginas acessado; versão revisada de novembro de 2023 na 
 
 Decisão editorial registrada (não é autorização de publicação):
 ```json
-null
+{
+  "decision": "approve-editorial-content",
+  "slug": "redes-eletricas",
+  "contentSha256": "74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd",
+  "evidenceSha256": "dc201d609fe18bf1a76f9f6e5c148934e4a8d60d283e702376b0b2b0e09b1917",
+  "reviewedAt": "2026-12-01",
+  "declaredBy": "Responsável editorial do Sul Global",
+  "declaration": "O responsável editorial aprovou expressamente o conteúdo científico de Redes elétricas, vinculado ao Content SHA-256 74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd e ao Evidence SHA-256 dc201d609fe18bf1a76f9f6e5c148934e4a8d60d283e702376b0b2b0e09b1917. Autorizado registrar a decisão pelo mecanismo oficial e atualizar o PR #47, sem merge ou deploy."
+}
 ```
 
 Validação local registrada (não substitui CI no SHA final):
 ```json
 {
   "revision": "74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd",
-  "state": "prototype",
+  "state": "approved",
   "evidenceSha256": "dc201d609fe18bf1a76f9f6e5c148934e4a8d60d283e702376b0b2b0e09b1917",
-  "approvalSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
-  "completedAt": "2026-12-01T13:39:03.182Z",
+  "approvalSha256": "3007c23eec90773883c9bf5cf50ccaa0c71229320496036aea961bf9a9b0ee1b",
+  "completedAt": "2026-12-01T13:55:06.304Z",
   "checks": [
     "content:validate",
     "testes locais de fluxo/schema/SEO/produção (suíte integral obrigatória no CI)",
@@ -62,14 +70,4 @@ Validação local registrada (não substitui CI no SHA final):
 
 Pendências: Nenhuma nos controles documentais locais; publicação ainda exige autorização independente e CI.
 
-Próxima ação: Solicitar declaração humana vinculada aos hashes; executar review --apply somente depois.
-
-## Retomada científica e separação do release — 2026-12-01
-
-Texto, três referências e evidências copiados integralmente da branch original codex/verbetes-compactos, sem reiniciar a pesquisa. Definição de 88 palavras e hashes preservados. ONS, infográfico institucional da EPE e PDF primário da IEA foram reconferidos nesta rodada; as evidências individuais registram o alcance e as limitações de cada fonte. Nenhuma passagem exigiu correção científica.
-
-Este PR é rascunho para revisão de conteúdo, não PR de release aprovado: status prototype e editorialReviewedAt null, sem arquivo de aprovação, autorização de publicação ou inclusão no índice gerado. O workflow review --pr continua exigindo approved; não foi alterado nem utilizado para promover este protótipo. Após decisão humana sobre a revisão exata, utilizar o review oficial para homologar e revalidar antes de qualquer release.
-
-Validação oficial prepare --validate concluída: 135 testes em 16 arquivos, 4.547 asserções, zero falhas; schema/proveniência, TypeScript, ESLint e build de produção aprovados. Renderização estática da definição e das três referências conferida, sem índice redundante. Seis artigos relacionados obtidos automaticamente pela taxonomia existente. Seis verbetes publicados idênticos, 107 tags preservadas (40 indexáveis / 67 noindex). Nenhum artigo, tradução, metadado SEO ou configuração foi alterado.
-
-A flexibilização do limite de palavras está isolada no PR #46. Este conteúdo já satisfaz o schema atual, portanto o PR científico não incorpora código do PR técnico. Não houve merge ou deploy.
+Próxima ação: Preparar PR e exigir CI; release exige autorização independente.
