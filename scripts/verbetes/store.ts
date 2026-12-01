@@ -120,7 +120,8 @@ export async function inspect(root: string, slug: string, now = new Date()) {
     approval: approvalSchema.safeParse(approval).success ? approval : null,
     requiredApprovals: {
       editorial: "Declaração humana explícita vinculada à revisão e às evidências.",
-      publication: "Autorização independente, vinculada ao PR/SHA/escopo e com validade.",
+      publication:
+        "Permissão expressa de publicação com escopo e validade; pode integrar a decisão científica. PR/SHA são vinculados após validação.",
     },
     localValidation:
       validation &&

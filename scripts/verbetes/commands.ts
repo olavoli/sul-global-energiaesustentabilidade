@@ -25,6 +25,7 @@ import {
   productionDryRunArguments,
 } from "../production-config";
 import { runRelease, type Event, type Step } from "./release";
+import { recoverTransientCI } from "./ci-recovery";
 
 export const repository = "olavoli/sul-global-energiaesustentabilidade";
 export async function appendEvent(path: string, event: Event) {
@@ -100,6 +101,8 @@ export const productionEnv = {
   VITE_ALLOW_DEMO_CONTENT: "false",
 };
 export const localTests = [
+  "scripts/verbetes/publication.test.ts",
+  "scripts/verbetes/ci-recovery.test.ts",
   "scripts/verbetes/workflow.test.ts",
   "scripts/verbetes/adapters.test.ts",
   "src/content/topic-entry-compact.test.tsx",
@@ -162,7 +165,17 @@ async function waitFor(check: () => Promise<boolean>, label: string) {
   } while (Date.now() < deadline);
   throw Error(`Espera de ${label} expirada; nenhuma aprovação presumida.`);
 }
-export async function preparePR(root: string, slug: string) {
+export async function preparePR(
+  root: string,
+  slug: string,
+  ciRecoveryUntil?: string,
+  authorizedUntil?: string,
+) {
+  const permission = () => {
+    if (authorizedUntil && !(Date.parse(authorizedUntil) > Date.now()))
+      throw Error("Autorização expirada durante preparação do PR.");
+  };
+  permission();
   const branch = await command(root, ["git", "branch", "--show-current"]);
   if (!branch.startsWith("codex/")) throw Error("Usar branch codex/ dedicada, nunca main.");
   const allowed = new Set(allowedFiles(slug));
@@ -185,6 +198,7 @@ export async function preparePR(root: string, slug: string) {
   );
   if ([...changed].some((p) => !allowed.has(p)))
     throw Error("Validações produziram alteração fora do escopo; interromper antes do commit.");
+  permission();
   if (changed.size) await command(root, ["git", "add", "--", ...[...changed]]);
   if (changed.size)
     await command(root, [
@@ -200,6 +214,7 @@ export async function preparePR(root: string, slug: string) {
   );
   if (!["https://github.com/" + repository, "git@github.com:" + repository].includes(remote))
     throw Error("Origin diverge do repositório autorizado.");
+  permission();
   await command(root, ["git", "push", "-u", "origin", branch]);
   const prs = JSON.parse(
     await command(root, [
@@ -216,6 +231,7 @@ export async function preparePR(root: string, slug: string) {
       "number",
     ]),
   ) as { number: number }[];
+  permission();
   if (!prs.length)
     await command(root, [
       "gh",
@@ -249,12 +265,16 @@ export async function preparePR(root: string, slug: string) {
   ) as { number: number }[];
   if (list.length !== 1) throw Error("PR ambíguo.");
   await waitFor(async () => {
+    permission();
     const pr = await pullRequest(root, list[0].number);
     if (pr.headRefOid !== sha) throw Error("SHA mudou durante a espera do CI.");
     for (const name of ["quality", "visual"]) {
       const checks = pr.statusCheckRollup.filter((c) => c.name === name);
-      if (checks.some((c) => c.status === "COMPLETED" && c.conclusion !== "SUCCESS"))
+      if (checks.some((c) => c.status === "COMPLETED" && c.conclusion !== "SUCCESS")) {
+        if (ciRecoveryUntil && (await recoverTransientCI(root, sha, ciRecoveryUntil, command)))
+          return false;
         throw Error(`CI ${name} falhou; interromper.`);
+      }
     }
     return ["quality", "visual"].every(
       (name) =>
@@ -351,7 +371,7 @@ export async function executeRelease(
   root: string,
   slug: string,
   rawAuthorization: unknown,
-  dependencies: { runner?: typeof command; now?: () => Date } = {},
+  dependencies: { runner?: typeof command; now?: () => Date; ciRecoveryUntil?: string } = {},
 ) {
   const runCommand = dependencies.runner ?? command;
   const now = dependencies.now ?? (() => new Date());
@@ -536,8 +556,20 @@ export async function executeRelease(
                 !["quality", "visual"].every((name) =>
                   run.jobs.some((j) => j.name === name && j.conclusion === "success"),
                 )
-              )
+              ) {
+                if (
+                  dependencies.ciRecoveryUntil &&
+                  (await recoverTransientCI(
+                    root,
+                    context.mergeSha!,
+                    dependencies.ciRecoveryUntil,
+                    runCommand,
+                    now,
+                  ))
+                )
+                  return false;
                 throw Error("CI pós-merge falhou.");
+              }
               return true;
             }, "CI pós-merge");
             return "quality+visual";
