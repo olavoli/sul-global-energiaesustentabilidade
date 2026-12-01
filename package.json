@@ -8,8 +8,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "content:generate": "bun run scripts/generate-content.ts",
-    "content:validate": "bun run scripts/generate-content.ts --check",
+    "content:generate": "bun run scripts/verbetes/generate.ts && bun run scripts/generate-content.ts",
+    "content:validate": "bun run scripts/verbetes/generate.ts --check && bun run scripts/generate-content.ts --check",
     "content:new": "bun run scripts/new-content.ts",
     "content:list": "bun run scripts/editorial-operations.ts list",
     "content:review": "bun run scripts/editorial-operations.ts review",
@@ -163,7 +163,12 @@
     "i18n:operations:test": "bun test scripts/i18n-operations",
     "i18n:batch": "bun run scripts/i18n-operations/batch.ts",
     "i18n:auto": "bun run scripts/i18n-operations/automatic-cli.ts",
-    "i18n:editorial": "bun run scripts/i18n-operations/editorial-policy-cli.ts"
+    "i18n:editorial": "bun run scripts/i18n-operations/editorial-policy-cli.ts",
+    "verbete:prepare": "bun run scripts/verbete-operations.ts prepare",
+    "verbete:review": "bun run scripts/verbete-operations.ts review",
+    "verbete:release": "bun run scripts/verbete-operations.ts release",
+    "verbete:validate": "bun run scripts/verbetes/generate.ts --check",
+    "verbete:demo": "bun run scripts/verbetes/example.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

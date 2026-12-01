@@ -1,3 +1,4 @@
+import { legacyTopicEntries } from "./topic-entries-legacy";
 import { createHash } from "node:crypto";
 import { expect, test } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -18,7 +19,7 @@ test("Água e energia tem aprovação condicionada efetivada após conferência 
   expect(entry.subtitle).toBe(
     "Do rio à tomada: por que a segurança energética também depende da segurança hídrica.",
   );
-  expect(topicEntries.filter((e) => e.status === "approved")).toHaveLength(5);
+  expect(legacyTopicEntries.filter((e) => e.status === "approved")).toHaveLength(5);
   expect(verifiedTagApproval("agua-e-energia")).toBeUndefined();
   expect(selectiveTagApprovals.map((a) => a.termId)).toEqual(["tag:cobre"]);
 });
