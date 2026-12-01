@@ -1,0 +1,9 @@
+{
+  "decision": "approve-editorial-content",
+  "slug": "centros-de-dados",
+  "contentSha256": "9097077ee6f3ffde60b0f01632b6a6402f7fdf212306f494a9b2eabcf1758dc4",
+  "evidenceSha256": "e242ba6e19b63827e71fd67ecd18bc1db001f3a1d278e8e58d058a3d2944fdce",
+  "reviewedAt": "2026-11-30",
+  "declaredBy": "Responsável editorial do Sul Global",
+  "declaration": "Aprovo expressamente o conteúdo científico e editorial do verbete Centros de dados, revisão SHA-256 9097077ee6f3ffde60b0f01632b6a6402f7fdf212306f494a9b2eabcf1758dc4. Autorizo o Codex a registrar a aprovação e preparar o PR pelo novo workflow, mantendo as evidências e validações. Não autorizo merge nem deploy."
+}

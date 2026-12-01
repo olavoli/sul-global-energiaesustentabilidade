@@ -1,0 +1,92 @@
+{
+  "contentSha256": "9097077ee6f3ffde60b0f01632b6a6402f7fdf212306f494a9b2eabcf1758dc4",
+  "sources": [
+    {
+      "sourceId": "iea-demanda",
+      "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+      "checkedAt": "2026-11-30",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Capítulo acessado integralmente em HTML; publicação do relatório em 10 abr 2025 confirmada na página principal. Subseção What is a data centre? identifica servidores, armazenamento, redes, UPS, geradores e refrigeração; seção de demanda discute carga e ganhos de eficiência. Sustenta definição, funções e componentes; não se importaram projeções ou participações quantitativas. A distinção entre eficiência por tarefa e total é síntese conceitual, não resultado quantitativo atribuído à IEA.",
+      "supportedBlocks": [
+        "definicao",
+        "funcoes",
+        "infraestrutura",
+        "eletricidade"
+      ]
+    },
+    {
+      "sourceId": "doe-projeto",
+      "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design_0.pdf",
+      "checkedAt": "2026-11-30",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "PDF de 48 páginas acessado; capa Revised July 2024 e autores Otto Van Geet e David Sickinger na p. iii. Seções 2, 5, 6, 7 e 8 sustentam colocation, utilização, equipamentos, sistemas elétricos/térmicos, refrigeração líquida, recuperação de calor e indicadores. Seção 8.3 usa annual site water usage; o verbete explicita que adota consumo, conforme LBNL, sem apresentar essa escolha como definição normativa universal. Não se prescrevem classes de redundância nem temperaturas. Reconsulta em 30/11/2026: seção 6.1.1 (p. 24 impressa) descreve UPS de reserva e tecnologias possíveis; seção 8.3 (p. 30) relaciona água anual local à energia IT, em L/kWh, e distingue a fronteira de fonte. A explicação de autonomia é qualitativa e condicionada ao projeto, sem tempo garantido ou hipótese de que todo UPS usa baterias.",
+      "supportedBlocks": [
+        "funcoes",
+        "infraestrutura",
+        "eletricidade",
+        "agua-calor",
+        "indicadores-planejamento"
+      ]
+    },
+    {
+      "sourceId": "eia-medicao",
+      "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+      "checkedAt": "2026-11-30",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Página Measuring electricity acessada diretamente: blocos Electricity is measured in Watts and kilowatts e Electricity use over time is measured in Watthours. Sustenta distinção entre potência e energia; delimitação de demanda e de capacidade anunciada é explicação dimensional aplicada, não definição tarifária ou normativa. Data editorial não encontrada: referência registra s.d., sem inventar ano.",
+      "supportedBlocks": [
+        "eletricidade"
+      ]
+    },
+    {
+      "sourceId": "ana-usos",
+      "url": "https://conjuntura2025.ana.gov.br/usos-da-agua.html",
+      "checkedAt": "2026-11-30",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Página institucional do Conjuntura 2025 acessada diretamente. Seção Usos da água distingue retirada, consumo e retorno e discute manancial/tempo, desigualdade espacial e temporal e planejamento por bacia. Sustenta balanço hídrico e contexto territorial; não foi adotada fórmula universal retirada menos retorno sem fronteira temporal/espacial. Não se utilizaram números nacionais.",
+      "supportedBlocks": [
+        "agua-calor",
+        "indicadores-planejamento"
+      ]
+    },
+    {
+      "sourceId": "lbnl-2024",
+      "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf",
+      "checkedAt": "2026-11-30",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "PDF completo de 79 páginas acessado no arquivo _1.pdf. Capa e ficha conferidas; seção Data Center Infrastructure Electricity and Water Modeling, pp. 39–46 impressas, e Water and Emission Impacts, pp. 55–58, distinguem consumo direto/indireto, WUE local/fonte, clima e trade-offs PUE/WUE. WUE é consumo em litros dividido por energia IT em kWh. Relatório modela EUA: não se extrapolaram estimativas para Brasil ou instalação específica. URL sem sufixo redirecionou a verificação antirrobô; utilizada cópia oficial _1.pdf acessível. Reconsulta em 30/11/2026: p. 39 impressa define consumo de água/energia IT e L/kWh; p. 45 distingue site/source; pp. 56–57 distinguem consumo hídrico da geração elétrica. Confirma o parágrafo autorizado de WUE com numerador de consumo, não retirada. A prevenção de dupla contagem é uma ressalva metodológica sobre a agregação de componentes com fronteiras explícitas.",
+      "supportedBlocks": [
+        "agua-calor",
+        "indicadores-planejamento"
+      ]
+    },
+    {
+      "sourceId": "tgg-pue",
+      "url": "https://datacenters.lbl.gov/sites/default/files/WP49-PUE%20A%20Comprehensive%20Examination%20of%20the%20Metric_v6.pdf",
+      "checkedAt": "2026-11-30",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "PDF primário WP49 de 83 páginas hospedado no LBNL acessado. Editores e ano 2012 conferidos na capa. Pp. 8–11 e orientações de medição esclarecem razão total/IT e que PUE não mede produtividade/completude da eficiência; documentam efeito da carga e fronteira. Referência histórica de fundamentos, sem afirmar conformidade com edição atual de norma ISO. Não foram reproduzidas tabelas ou figuras.",
+      "supportedBlocks": [
+        "indicadores-planejamento"
+      ]
+    },
+    {
+      "sourceId": "iea-oferta",
+      "url": "https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai",
+      "checkedAt": "2026-11-30",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Capítulo HTML acessado diretamente; parágrafo que delimita a análise distingue matriz da eletricidade fisicamente consumida da matriz contratual dos operadores. Usado somente para essa distinção de planejamento, sem números/projeções ou afirmações de fornecimento renovável garantido.",
+      "supportedBlocks": [
+        "indicadores-planejamento"
+      ]
+    }
+  ],
+  "unresolvedBlockers": []
+}
