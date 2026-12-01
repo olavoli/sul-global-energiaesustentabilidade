@@ -1,0 +1,39 @@
+{
+  "contentSha256": "74e312662b6b8826eb3da1aab1a38ba9fbaf3ebc5a4f7bf00e92ff800e48fadd",
+  "sources": [
+    {
+      "sourceId": "ons-sin",
+      "url": "https://www.ons.org.br/paginas/sobre-o-sin/o-que-e-o-sin",
+      "checkedAt": "2026-12-01",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Página original acessada em HTML: descreve a interconexão dos subsistemas, os intercâmbios e a integração geração/transmissão para segurança. Sustenta a frase específica sobre o SIN; não fundamenta sozinha a definição de distribuição ou controle de frequência. Não foram importadas estatísticas ou afirmações históricas de composição da geração. Data editorial não identificada: s.d.",
+      "supportedBlocks": [
+        "definicao"
+      ]
+    },
+    {
+      "sourceId": "epe-eletricidade",
+      "url": "https://www.epe.gov.br/sites-pt/abcdenergia/PublishingImages/Infogr%C3%A1ficos/eletrica.png",
+      "checkedAt": "2026-12-01",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Imagem original obtida a partir do link Energia elétrica na página institucional https://www.epe.gov.br/pt/abcdenergia/infograficos, aberta e inspecionada visualmente. Itens 2, 4 e 5 apresentam distribuição, subestações/transformação de tensão e transmissão desde a geração até o consumidor. Sustenta esses componentes e funções; não foi reproduzida a simplificação de que toda geração usa turbinas. Data editorial não identificada: s.d.",
+      "supportedBlocks": [
+        "definicao"
+      ]
+    },
+    {
+      "sourceId": "iea-redes",
+      "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf",
+      "checkedAt": "2026-12-01",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "PDF primário de 130 páginas acessado; versão revisada de novembro de 2023 na ficha. Capítulo 1, em especial Grids 101, e discussão de interconexões na p. 28 impressa sustentam componentes, coordenação/frequência e redes. Resumo executivo e capítulo 3 sustentam planejamento/modernização e integração de recursos distribuídos. Não se apresenta frequência uniforme em toda interconexão (HVDC pode conectar sistemas assíncronos), nem garantia absoluta de segurança ou ausência de impactos. Não se importaram números ou projeções.",
+      "supportedBlocks": [
+        "definicao"
+      ]
+    }
+  ],
+  "unresolvedBlockers": []
+}
