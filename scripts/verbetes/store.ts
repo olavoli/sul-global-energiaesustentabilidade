@@ -226,7 +226,12 @@ export async function writeReport(root: string, slug: string) {
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, lines.join("\n"));
 }
-export async function scaffold(root: string, slug: string, legacyIds: string[]) {
+export async function scaffold(
+  root: string,
+  slug: string,
+  legacyIds: string[],
+  format: "compact" | "full" = "full",
+) {
   const term = taxonomyCatalog.find(
     (t) => t.kind === "tag" && t.id === "tag:" + slugSchema.parse(slug),
   );
@@ -242,6 +247,7 @@ export async function scaffold(root: string, slug: string, legacyIds: string[]) 
     {
       termId: term.id,
       locale: "pt-BR",
+      ...(format === "compact" ? { format } : {}),
       status: "prototype",
       sourceCheckedAt: null,
       editorialReviewedAt: null,
@@ -249,13 +255,16 @@ export async function scaffold(root: string, slug: string, legacyIds: string[]) 
       editorialClassification: "",
       subtitle: "",
       definition: { title: "Definição científica", paragraphs: [], sourceIds: [] },
-      sections: titles.map((title, i) => ({
-        id: ["contexto", "aplicacoes", "desafios"][i],
-        kind: "other",
-        title,
-        paragraphs: [],
-        sourceIds: [],
-      })),
+      sections:
+        format === "compact"
+          ? []
+          : titles.map((title, i) => ({
+              id: ["contexto", "aplicacoes", "desafios"][i],
+              kind: "other",
+              title,
+              paragraphs: [],
+              sourceIds: [],
+            })),
       sources: [],
     },
     true,

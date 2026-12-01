@@ -181,3 +181,22 @@ No Windows, a verificação de comprimento do caminho ocorre antes do merge. Git
 ## Homologação dos adaptadores
 
 `bun test scripts/verbetes` executa também os adaptadores reais com runner injetado, sem subprocessos ou rede. `verbete:demo` usa o mesmo isolamento, demonstra bloqueios e relê o journal após falha controlada. A preflight exige origin correto e branch codex idêntica à headRefName do PR. Os detalhes e limitações estão no relatório de homologação. Nenhum teste autoriza merge ou deploy reais.
+
+## Verbetes compactos
+
+Novos `prepare --create` usam o formato compacto por padrão. Para manter um verbete longo, usar `--format full`; `--format` só é aceito na criação. A API interna scaffold preserva seu padrão histórico quando chamada sem formato. Nenhum registro publicado é migrado.
+
+```powershell
+bun run verbete:prepare -- --slug TAG_EXISTENTE --format compact --create
+bun run verbete:prepare -- --slug TAG_EXISTENTE --validate
+# Alternativa para assuntos que exigem desenvolvimento:
+bun run verbete:prepare -- --slug TAG --format full --create
+```
+
+`format: compact` exige `sections: []`, um único parágrafo e 80–100 palavras na definição. A contagem usa unidades separadas por espaços/quebras de linha; termos hifenizados contam como uma palavra. Título, classificação, referências e cartões não entram na contagem. O subtítulo pode ficar vazio e não é exibido no compacto; a definição não repete seu título nem recebe índice lateral/móvel. Fontes continuam visíveis, discretas e acessíveis.
+
+Sem `format`, ou com `format: full`, as regras antigas continuam: subtítulo de ao menos 30 caracteres e uma ou mais seções. O campo não possui default no schema: parse e hashes dos registros históricos não mudam. A definição tem título técnico para identidade/acessibilidade do cadastro, mas esse título não é repetido visualmente no compacto.
+
+Duas ou três fontes são recomendadas quando suficientes, sem impor quantidade artificial: o schema mantém referências/citações obrigatórias e o workflow exige evidência por fonte e por bloco. Aprovação individual, autorização independente de publicação, CI, escopo e gates de deploy permanecem iguais. Mudança de formato ou texto invalida a aprovação vinculada à revisão. A regra de indexação não muda.
+
+Prévia técnica sintética (Node; somente loopback, noindex/nofollow e no-store): definir TOPIC_PREVIEW_FIXTURE=compact e I18N_PREVIEW_PORT=8127, executar node scripts/visual/preview-server.ts e abrir http://127.0.0.1:8127/. O harness reutiliza TagTopicPageView e ArticleCard com o catálogo real. O texto, as duas referências example.org e a data fixa de teste são explicitamente fictícios; não há consulta científica nem aprovação humana. Nenhum JSON editorial é importado, criado ou promovido. Não usar esta fixture como conteúdo de publicação.

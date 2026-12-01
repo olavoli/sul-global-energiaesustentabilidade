@@ -9,6 +9,12 @@ import { fileURLToPath } from "node:url";
 
 // Separate local SPA harness. No public file route, editorial mutation or production switch.
 const root = fileURLToPath(new URL("../../", import.meta.url));
+const topicPreview = process.env.TOPIC_PREVIEW_FIXTURE;
+if (topicPreview && topicPreview !== "compact")
+  throw new Error("Only the isolated compact UI fixture is supported by this preview.");
+const previewEntry = topicPreview
+  ? "scripts/visual/topic-preview-entry.tsx"
+  : "scripts/visual/review-entry.tsx";
 const port = Number(process.env.I18N_PREVIEW_PORT ?? 8093);
 if (!Number.isInteger(port) || port < 1024 || port > 65535) throw new Error("Invalid preview port");
 console.log(`[preview] Node ${process.version}; initializing isolated Vite server`);
@@ -22,7 +28,7 @@ const server = await createServer({
         "terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
     ),
   },
-  optimizeDeps: { entries: ["scripts/visual/review-entry.tsx"] },
+  optimizeDeps: { entries: [previewEntry] },
   plugins: [
     react(),
     tailwind(),
@@ -54,7 +60,7 @@ const server = await createServer({
             res.end(
               await server.transformIndexHtml(
                 req.url ?? "/",
-                `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Local editorial preview — NOT PUBLISHED</title></head><body><div id="root"></div><script type="module" src="/scripts/visual/review-entry.tsx"></script></body></html>`,
+                `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Local editorial preview — NOT PUBLISHED</title></head><body><div id="root"></div><script type="module" src="/${previewEntry}"></script></body></html>`,
               ),
             );
           } catch (error) {
@@ -75,7 +81,8 @@ const server = await createServer({
         ".env",
         ".env.*",
         "**/.git/**",
-        "**/.wrangler/**",
+        // Deny this checkout's private state, not a trusted parent containing the worktree/toolchain.
+        resolve(root, ".wrangler/**").replaceAll("\\", "/"),
         "**/.dev.vars*",
         "**/artifacts/**",
         "**/i18n/storage/**",

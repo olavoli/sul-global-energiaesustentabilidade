@@ -27,12 +27,12 @@ export async function main(args: string[], root = process.cwd()) {
   const phase = args.shift();
   if (phase === "help" || !phase || args.includes("--help")) {
     console.log(
-      "verbete:prepare --slug TAG [--create] [--validate]\nverbete:review --slug TAG [--approval docs/...json --apply] [--pr]\nverbete:release --slug TAG [--authorization .wrangler/...json --execute]\nSem flags de ação: somente relatório/plano. Um slug por operação; lote não implementado.",
+      "verbete:prepare --slug TAG [--create] [--format compact|full] [--validate]\nverbete:review --slug TAG [--approval docs/...json --apply] [--pr]\nverbete:release --slug TAG [--authorization .wrangler/...json --execute]\nSem flags de ação: somente relatório/plano. Um slug por operação; lote não implementado.",
     );
     return;
   }
   const options = new Map<string, string | boolean>();
-  const values = new Set(["--slug", "--approval", "--authorization", "--pr-number"]);
+  const values = new Set(["--slug", "--approval", "--authorization", "--pr-number", "--format"]);
   const flags = new Set(["--create", "--validate", "--apply", "--pr", "--execute"]);
   for (let i = 0; i < args.length; i++) {
     const key = args[i];
@@ -45,12 +45,17 @@ export async function main(args: string[], root = process.cwd()) {
   }
   if (!["prepare", "review", "release"].includes(phase)) throw Error("Fase inválida.");
   const allowed: Record<string, string[]> = {
-    prepare: ["--slug", "--create", "--validate"],
+    prepare: ["--slug", "--create", "--validate", "--format"],
     review: ["--slug", "--apply", "--approval", "--pr", "--validate"],
     release: ["--slug", "--authorization", "--execute", "--pr-number"],
   };
   if ([...options.keys()].some((key) => !allowed[phase].includes(key)))
     throw Error("Flag não permitida nesta fase.");
+  if (
+    options.has("--format") &&
+    (!options.has("--create") || !["compact", "full"].includes(String(options.get("--format"))))
+  )
+    throw Error("--format compact|full é permitido somente em prepare --create.");
   const slug = String(options.get("--slug") ?? ""),
     p = paths(slug);
   if (options.has("--pr-number") && options.has("--execute"))
@@ -117,6 +122,7 @@ export async function main(args: string[], root = process.cwd()) {
         root,
         slug,
         legacyTopicEntries.map((e) => e.termId),
+        (options.get("--format") ?? "compact") as "compact" | "full",
       );
     let report = await inspect(root, slug);
     if (phase === "review" && options.has("--apply")) {

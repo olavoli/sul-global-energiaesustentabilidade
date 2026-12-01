@@ -4,10 +4,11 @@ import { approvedEntry, revision } from "./model";
 import { paths, readJson, writeJson } from "./store";
 import { getTagTopic, getPublishedTagTopics } from "../../src/content/tags";
 import { tagPageHead } from "../../src/lib/tag-seo";
+import type { SmokeFetcher } from "../production-smoke";
 
 const origin = "https://sulglobalenergia.com.br";
 const escaped = (s: string) => renderToStaticMarkup(createElement("span", null, s)).slice(6, -7);
-export async function verifyPublic(root: string, slug: string, fetcher: typeof fetch = fetch) {
+export async function verifyPublic(root: string, slug: string, fetcher: SmokeFetcher = fetch) {
   const p = paths(slug),
     entry = approvedEntry(
       await readJson(root, p.entry),
@@ -32,7 +33,11 @@ export async function verifyPublic(root: string, slug: string, fetcher: typeof f
   if ((html.match(/id="fonte-[^"]+"/g) ?? []).length !== entry.sources.length)
     throw Error("Quantidade de referências divergente.");
   for (const block of [entry.definition, ...entry.sections]) {
-    if (!html.includes(escaped(block.title))) throw Error("Título de seção ausente.");
+    if (
+      !(entry.format === "compact" && block === entry.definition) &&
+      !html.includes(escaped(block.title))
+    )
+      throw Error("Título de seção ausente.");
     for (const paragraph of block.paragraphs)
       if (!html.includes(escaped(paragraph)))
         throw Error("Parágrafo público diverge da revisão aprovada.");
