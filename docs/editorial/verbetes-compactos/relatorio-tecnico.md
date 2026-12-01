@@ -10,7 +10,7 @@ A prévia foi desacoplada: importa compactPreviewFixture(), nunca content/topic-
 
 ## Contrato e compatibilidade
 
-format: compact permite sections: [] e exige uma definição de um parágrafo, de 80 a 100 palavras. Título, classificação, fontes e cartões não contam. O formato completo mantém suas seções e subtítulo, e a ausência do novo campo não injeta defaults nem modifica hashes antigos. Referências continuam obrigatórias e proporcionais às afirmações; evidências por fonte/bloco e aprovação da revisão exata não são dispensadas.
+format: compact permite sections: [] e exige uma definição de um parágrafo, sem limite rígido de palavras. Clareza e concisão permanecem orientações editoriais. Título, classificação, fontes e cartões não contam. O formato completo mantém suas seções e subtítulo, e a ausência do novo campo não injeta defaults nem modifica hashes antigos. Referências continuam obrigatórias e proporcionais às afirmações; evidências por fonte/bloco e aprovação da revisão exata não são dispensadas.
 
 O compacto oculta índice e títulos repetidos, preservando referências e artigos relacionados. Gerador e review reutilizam os mecanismos existentes. O verificador público foi adaptado à ausência do h2 repetido e reutiliza o contrato SmokeFetcher, sem modificar gates de autorização, CI, escopo, merge ou deploy.
 
@@ -45,3 +45,9 @@ Prévia sintética conferida em 1440, 768 e 390 px: sem índice ou overflow, 93 
 Não contém nem publica Redes elétricas. A fixture não é fonte verificada nem decisão editorial. Não houve merge, deploy, tradução ou inferência paga. Integração técnica depende de autorização expressa posterior ao CI. A publicação futura de conteúdo mantém aprovação individual e autorização independente.
 
 Validação local final: 135 testes aprovados em 16 arquivos, zero falhas, 4.547 asserções; content:validate, TypeScript, ESLint e build de produção concluídos com sucesso. Treze testes novos cobrem o contrato compacto e a fixture independente. Os SHA-256 dos arquivos científicos no checkout original foram reconferidos e permanecem iguais. As 27 advertências editoriais preexistentes não foram alteradas. CI remoto será registrado na descrição do PR no SHA final.
+
+## Simplificação posterior ao PR #45 — 2026-12-01
+
+Removido somente o limite obrigatório de palavras; formato compacto mantém um parágrafo, sections: [], referências e vínculos automáticos. Definição curta e clara passa a orientação editorial. As validações comuns de texto não vazio, fontes, evidências, revisão exata, CI e autorizações permanecem. Nenhuma alteração em componentes, geradores, workflow de autorização ou indexação.
+
+Validação desta adaptação: 137 testes locais em 16 arquivos, 4.549 asserções, zero falhas; TypeScript, ESLint e build de produção aprovados. O primeiro ensaio no sandbox Windows teve EPERM em renomeações temporárias; a mesma seleção fora da restrição passou sem mudanças de testes ou permissões. Os seis verbetes históricos continuam protegidos pelos testes de regressão; o diff não inclui conteúdo, índices gerados, traduções, taxonomia ou configurações. CI Linux integral permanece exigido no novo PR.

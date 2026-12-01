@@ -193,7 +193,7 @@ bun run verbete:prepare -- --slug TAG_EXISTENTE --validate
 bun run verbete:prepare -- --slug TAG --format full --create
 ```
 
-`format: compact` exige `sections: []`, um único parágrafo e 80–100 palavras na definição. A contagem usa unidades separadas por espaços/quebras de linha; termos hifenizados contam como uma palavra. Título, classificação, referências e cartões não entram na contagem. O subtítulo pode ficar vazio e não é exibido no compacto; a definição não repete seu título nem recebe índice lateral/móvel. Fontes continuam visíveis, discretas e acessíveis.
+`format: compact` exige `sections: []` e um único parágrafo de definição. Uma definição curta e clara é orientação editorial, sem limite obrigatório de palavras. A contagem informativa considera somente a definição, excluindo título, classificação, referências e cartões. O subtítulo pode ficar vazio e não é exibido no compacto; a definição não repete seu título nem recebe índice lateral/móvel. Fontes continuam visíveis, discretas e acessíveis.
 
 Sem `format`, ou com `format: full`, as regras antigas continuam: subtítulo de ao menos 30 caracteres e uma ou mais seções. O campo não possui default no schema: parse e hashes dos registros históricos não mudam. A definição tem título técnico para identidade/acessibilidade do cadastro, mas esse título não é repetido visualmente no compacto.
 
