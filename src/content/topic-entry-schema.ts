@@ -48,16 +48,10 @@ export const topicEntrySchema = z
   })
   .superRefine((entry, ctx) => {
     if (entry.format === "compact") {
-      const words = definitionWordCount(entry.definition.paragraphs);
-      if (
-        entry.sections.length ||
-        entry.definition.paragraphs.length !== 1 ||
-        words < 80 ||
-        words > 100
-      )
+      if (entry.sections.length || entry.definition.paragraphs.length !== 1)
         ctx.addIssue({
           code: "custom",
-          message: "Verbete compacto exige um parágrafo de 80 a 100 palavras e sections: [].",
+          message: "Verbete compacto exige um único parágrafo e sections: [].",
         });
     } else {
       if (!entry.sections.length)

@@ -42,8 +42,8 @@ async function temporary(fn: (root: string) => Promise<void>) {
     await rm(root, { recursive: true, force: true });
   }
 }
-for (const words of [79, 80, 100, 101])
-  test(`compact: limite de ${words} palavras apenas na definição`, () => {
+for (const words of [10, 79, 80, 100, 101, 150])
+  test(`compact aceita ${words} palavras sem limite editorial rígido`, () => {
     const { entry } = compact();
     expect(
       topicEntrySchema.safeParse({
@@ -51,7 +51,7 @@ for (const words of [79, 80, 100, 101])
         title: "Título não entra na contagem",
         definition: { ...entry.definition, paragraphs: [Array(words).fill("Palavra").join(" ")] },
       }).success,
-    ).toBe(words >= 80 && words <= 100);
+    ).toBe(true);
   });
 test("compact exige formato explícito, um parágrafo e nenhuma seção", () => {
   const { entry } = compact();
