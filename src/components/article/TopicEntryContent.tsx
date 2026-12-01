@@ -59,6 +59,39 @@ export function TopicEntryContent({ entry }: { entry: TopicEntry }) {
   const checkedAt = new Intl.DateTimeFormat("pt-BR", { dateStyle: "long", timeZone: "UTC" }).format(
     new Date(entry.sourceCheckedAt + "T00:00:00Z"),
   );
+  if (entry.format === "compact")
+    return (
+      <div className="max-w-3xl space-y-5 border-b border-border pb-6">
+        <section id="definicao" aria-label="Definição científica" className="scroll-mt-32">
+          <p className="text-base leading-relaxed md:text-lg">{entry.definition.paragraphs[0]}</p>
+          <Citations entry={entry} sourceIds={entry.definition.sourceIds} />
+        </section>
+        <section id="fontes" aria-labelledby="fontes-title" className="scroll-mt-32">
+          <h2 id="fontes-title" className="text-base font-semibold">
+            Referências
+          </h2>
+          <ol className="mt-2 list-decimal space-y-2 pl-5 text-sm leading-relaxed text-muted-foreground">
+            {entry.sources.map((source) => (
+              <li key={source.id} id={"fonte-" + source.id} className="scroll-mt-32 pl-1">
+                <a className={focus} href={source.url}>
+                  {source.citation}
+                </a>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+            Fontes consultadas em {checkedAt}.{" "}
+            {entry.editorialReviewedAt
+              ? "Revisão editorial aprovada em " +
+                new Intl.DateTimeFormat("pt-BR", { dateStyle: "long", timeZone: "UTC" }).format(
+                  new Date(entry.editorialReviewedAt + "T00:00:00Z"),
+                ) +
+                "."
+              : "Revisão editorial formal pendente; nenhuma aprovação científica humana foi registrada."}
+          </p>
+        </section>
+      </div>
+    );
   return (
     <div className="grid gap-8 border-b border-border pb-10 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-x-14">
       <aside

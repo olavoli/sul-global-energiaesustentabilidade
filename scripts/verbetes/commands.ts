@@ -102,6 +102,7 @@ export const productionEnv = {
 export const localTests = [
   "scripts/verbetes/workflow.test.ts",
   "scripts/verbetes/adapters.test.ts",
+  "src/content/topic-entry-compact.test.tsx",
   "src/content/topic-entry-water-energy.test.tsx",
   "src/content/topic-entries.test.tsx",
   "src/content/topic-entries-stage3.test.tsx",

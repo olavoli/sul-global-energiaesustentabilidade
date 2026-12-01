@@ -2,6 +2,9 @@ import { z } from "zod";
 import { taxonomyCatalog } from "./taxonomy-catalog";
 
 const id = z.string().regex(/^[a-z][a-z0-9-]*$/);
+/** Only definition paragraphs count; hyphenated terms remain one whitespace-delimited word. */
+export const definitionWordCount = (paragraphs: readonly string[]) =>
+  paragraphs.join(" ").trim().match(/\S+/gu)?.length ?? 0;
 export const topicEntryDateSchema = z
   .string()
   .regex(/^\d{4}-\d{2}-\d{2}$/)
@@ -30,18 +33,41 @@ export const topicEntrySchema = z
   .object({
     termId: z.string(),
     locale: z.literal("pt-BR"),
+    // No default: historical records and their approval hashes remain byte-for-byte compatible.
+    format: z.enum(["compact", "full"]).optional(),
     status: z.enum(["prototype", "approved"]),
     sourceCheckedAt: topicEntryDateSchema,
     editorialReviewedAt: topicEntryDateSchema.nullable(),
     title: z.string().min(3),
     editorialClassification: z.string().trim().min(3).max(90),
-    subtitle: z.string().min(30),
+    subtitle: z.string(),
     readingNote: z.string().min(20).optional(),
     definition: textBlock.extend({ title: z.string().min(5) }),
-    sections: z.array(sectionSchema).min(1),
+    sections: z.array(sectionSchema),
     sources: z.array(sourceSchema).min(1),
   })
   .superRefine((entry, ctx) => {
+    if (entry.format === "compact") {
+      const words = definitionWordCount(entry.definition.paragraphs);
+      if (
+        entry.sections.length ||
+        entry.definition.paragraphs.length !== 1 ||
+        words < 80 ||
+        words > 100
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "Verbete compacto exige um parágrafo de 80 a 100 palavras e sections: [].",
+        });
+    } else {
+      if (!entry.sections.length)
+        ctx.addIssue({ code: "custom", message: "Verbete completo exige pelo menos uma seção." });
+      if (entry.subtitle.length < 30)
+        ctx.addIssue({
+          code: "custom",
+          message: "Verbete completo exige subtítulo com pelo menos 30 caracteres.",
+        });
+    }
     if (!taxonomyCatalog.some((term) => term.kind === "tag" && term.id === entry.termId))
       ctx.addIssue({ code: "custom", message: "Identificador de tag inexistente." });
     if (entry.status === "approved" && !entry.editorialReviewedAt)
