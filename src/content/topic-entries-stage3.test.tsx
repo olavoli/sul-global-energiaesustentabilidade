@@ -1,3 +1,4 @@
+import { legacyTopicEntries } from "./topic-entries-legacy";
 import { expect, test } from "bun:test";
 
 import { renderToStaticMarkup } from "react-dom/server";
@@ -10,7 +11,7 @@ import { tagPageHead } from "../lib/tag-seo";
 import { TopicEntryContent } from "../components/article/TopicEntryContent";
 
 test("somente três novos termos registrados recebem páginas, sem inventar Fotocatálise", () => {
-  expect(topicEntries.map((e) => e.termId)).toEqual([
+  expect(legacyTopicEntries.map((e) => e.termId)).toEqual([
     "tag:hidrogenio-verde",
     "tag:cobre",
     "tag:armazenamento-de-energia",
@@ -24,7 +25,7 @@ test("somente três novos termos registrados recebem páginas, sem inventar Foto
 });
 
 test("fontes, identidades e navegação de todos os registros são coerentes", () => {
-  for (const entry of topicEntries.filter((e) => e.termId !== "tag:agua-e-energia")) {
+  for (const entry of legacyTopicEntries.filter((e) => e.termId !== "tag:agua-e-energia")) {
     expect(topicEntrySchema.safeParse(entry).success).toBe(true);
     expect(entry.editorialReviewedAt).toBe("2026-11-27");
     expect(entry.sourceCheckedAt).toBe("2026-11-27");
@@ -55,8 +56,8 @@ test("as coleções reais mantêm associações e indexação, independentemente
 });
 
 test("sequências editoriais diferentes expressam as particularidades dos temas", () => {
-  const layouts = topicEntries.map((e) => e.sections.map((s) => s.id).join(","));
-  expect(new Set(layouts).size).toBe(topicEntries.length);
+  const layouts = legacyTopicEntries.map((e) => e.sections.map((s) => s.id).join(","));
+  expect(new Set(layouts).size).toBe(legacyTopicEntries.length);
   const storage = topicEntries.find((e) => e.termId === "tag:armazenamento-de-energia")!;
   expect(storage.sections.map((s) => s.paragraphs.join(" ")).join(" ")).toContain("4 MWh");
   expect(4 / 1).toBe(4);

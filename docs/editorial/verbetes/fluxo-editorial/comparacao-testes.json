@@ -1,0 +1,68 @@
+[
+  {
+    "file": "scripts\\i18n-operations\\editorial-policy.test.ts",
+    "test": "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+    "branch": "fail",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\meaning.test.ts",
+    "test": "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+    "branch": "fail",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\meaning.test.ts",
+    "test": "provider authentication rejection is recorded and cannot be retried automatically",
+    "branch": "fail",
+    "base": "pass"
+  },
+  {
+    "file": "scripts\\i18n-operations\\operations.test.ts",
+    "test": "complete simulated calls persist usage and only create nonpublic pending drafts",
+    "branch": "fail",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\policy-cycle.test.ts",
+    "test": "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+    "branch": "fail",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\policy-cycle.test.ts",
+    "test": "fresh mocked translations are staged once and resumed from private checkpoints under the daily quota",
+    "branch": "fail",
+    "base": "pass"
+  },
+  {
+    "file": "scripts\\i18n-operations\\policy-cycle.test.ts",
+    "test": "standalone offline simulation and cost planner initialize without import cycles or credentials",
+    "branch": "fail",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\state-copy.test.ts",
+    "test": "symlink state is rejected and no unrelated target history is deleted",
+    "branch": "fail",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\automatic.test.ts",
+    "test": "bounded known-usage retry reserves a second attempt in contingency",
+    "branch": "pass",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\automatic.test.ts",
+    "test": "historical unknown billing remains unknown and fully reserved under explicit covered policy",
+    "branch": "pass",
+    "base": "fail"
+  },
+  {
+    "file": "scripts\\i18n-operations\\operations.test.ts",
+    "test": "interrupted provider requires reconciliation, preserves full reserve, no retry or output",
+    "branch": "pass",
+    "base": "fail"
+  }
+]

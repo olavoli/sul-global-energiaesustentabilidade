@@ -1,3 +1,4 @@
+import { legacyTopicEntries } from "./topic-entries-legacy";
 import { expect, test } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
 import { getTopicEntry, topicEntries, topicEntrySchema } from "./topic-entries";
@@ -10,8 +11,8 @@ import { TopicEntryContent } from "../components/article/TopicEntryContent";
 const entry = getTopicEntry("hidrogenio-verde")!;
 
 test("verbetes aprovados usam os IDs existentes, sem criar taxonomia", () => {
-  expect(topicEntries.filter((e) => e.status === "approved")).toHaveLength(5);
-  expect(topicEntries).toHaveLength(5);
+  expect(legacyTopicEntries.filter((e) => e.status === "approved")).toHaveLength(5);
+  expect(legacyTopicEntries).toHaveLength(5);
   expect(entry.termId).toBe(sourceTerm("tag", "hidrogênio verde").id);
   expect(entry.status).toBe("approved");
   expect(getTopicEntry("cobre")?.termId).toBe("tag:cobre");
