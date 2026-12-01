@@ -1,6 +1,7 @@
 import { legacyTopicEntries } from "../src/content/topic-entries-legacy";
 import { topicEntrySchema } from "../src/content/topic-entry-schema";
 import { approvedEntry, authorizationSchema, revision, scopeHash } from "./verbetes/model";
+import { decisionTemplate, publishApproved } from "./verbetes/publication";
 import {
   paths,
   inspect,
@@ -27,13 +28,20 @@ export async function main(args: string[], root = process.cwd()) {
   const phase = args.shift();
   if (phase === "help" || !phase || args.includes("--help")) {
     console.log(
-      "verbete:prepare --slug TAG [--create] [--format compact|full] [--validate]\nverbete:review --slug TAG [--approval docs/...json --apply] [--pr]\nverbete:release --slug TAG [--authorization .wrangler/...json --execute]\nSem flags de ação: somente relatório/plano. Um slug por operação; lote não implementado.",
+      "verbete:prepare --slug TAG [--create] [--format compact|full] [--validate]\nverbete:review --slug TAG --decision .wrangler/...json --publish\nAlternativas anteriores: review --approval docs/...json --apply --pr; release --authorization .wrangler/...json --execute\nSem flags de ação: somente relatório/plano. Um slug por operação; lote não implementado.",
     );
     return;
   }
   const options = new Map<string, string | boolean>();
-  const values = new Set(["--slug", "--approval", "--authorization", "--pr-number", "--format"]);
-  const flags = new Set(["--create", "--validate", "--apply", "--pr", "--execute"]);
+  const values = new Set([
+    "--slug",
+    "--approval",
+    "--authorization",
+    "--pr-number",
+    "--format",
+    "--decision",
+  ]);
+  const flags = new Set(["--create", "--validate", "--apply", "--pr", "--execute", "--publish"]);
   for (let i = 0; i < args.length; i++) {
     const key = args[i];
     if (options.has(key)) throw Error("Opção repetida.");
@@ -46,11 +54,19 @@ export async function main(args: string[], root = process.cwd()) {
   if (!["prepare", "review", "release"].includes(phase)) throw Error("Fase inválida.");
   const allowed: Record<string, string[]> = {
     prepare: ["--slug", "--create", "--validate", "--format"],
-    review: ["--slug", "--apply", "--approval", "--pr", "--validate"],
+    review: ["--slug", "--apply", "--approval", "--pr", "--validate", "--decision", "--publish"],
     release: ["--slug", "--authorization", "--execute", "--pr-number"],
   };
   if ([...options.keys()].some((key) => !allowed[phase].includes(key)))
     throw Error("Flag não permitida nesta fase.");
+  if (
+    options.has("--decision") !== options.has("--publish") ||
+    (options.has("--publish") &&
+      ["--apply", "--approval", "--pr", "--validate"].some((f) => options.has(f)))
+  )
+    throw Error(
+      "Usar somente --decision ARQUIVO --publish para aprovação e publicação coordenadas.",
+    );
   if (
     options.has("--format") &&
     (!options.has("--create") || !["compact", "full"].includes(String(options.get("--format"))))
@@ -66,11 +82,19 @@ export async function main(args: string[], root = process.cwd()) {
     );
   const print = () =>
     inspect(root, slug).then((r) => {
-      console.log(JSON.stringify(r, null, 2));
+      console.log(
+        JSON.stringify(
+          phase === "prepare" && r.revision && r.evidenceSha256 && !r.blockers.length
+            ? { ...r, publicationDecision: decisionTemplate(slug, r.revision, r.evidenceSha256) }
+            : r,
+          null,
+          2,
+        ),
+      );
       return r;
     });
-  const mutations = ["--create", "--validate", "--apply", "--pr", "--execute"].some((f) =>
-    options.has(f),
+  const mutations = ["--create", "--validate", "--apply", "--pr", "--execute", "--publish"].some(
+    (f) => options.has(f),
   );
   if (!mutations) {
     const report = await print();
@@ -117,6 +141,15 @@ export async function main(args: string[], root = process.cwd()) {
     return report;
   }
   return lock(root, async () => {
+    if (phase === "review" && options.has("--publish")) {
+      const result = await publishApproved(
+        root,
+        slug,
+        await readJson(root, String(options.get("--decision"))),
+      );
+      console.log(JSON.stringify(result, null, 2));
+      return result;
+    }
     if (phase === "prepare" && options.has("--create"))
       await scaffold(
         root,

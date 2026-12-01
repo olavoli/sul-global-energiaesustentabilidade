@@ -24,6 +24,29 @@ content:generate chama o gerador; content:validate confere sua atualização. O 
 
 ## Comandos
 
+### Uso cotidiano em duas interações
+
+1. **Criar e revisar:** receber o tema, preparar ciência e evidências e executar `verbete:prepare -- --slug TAG --create` e, após preencher os arquivos, `verbete:prepare -- --slug TAG --validate`. Entregar o texto, fontes, hashes e escopo para decisão humana. O protótipo continua sem aprovação. O relatório CLI inclui `publicationDecision`, um modelo com marcadores, nunca uma autorização preenchida automaticamente.
+2. **Aprovar e publicar:** o responsável pode aprovar a revisão científica **e** autorizar expressamente PR, merge e deploy na mesma manifestação, delimitando hashes de conteúdo/evidências, os cinco caminhos oficiais, branch, validade e permissão de recuperação de CI. O operador transcreve fielmente a declaração em um único arquivo privado e executa:
+
+```powershell
+bun run verbete:review -- --slug TAG --decision .wrangler/verbetes/TAG/decision.json --publish
+```
+
+Não solicitar novamente autorização individual para PR, CI, merge ou deploy abrangidos por essa decisão vigente. O comando não interpreta uma aprovação somente científica como permissão para publicar. `--decision` e `--publish` são usados juntos, sem misturar as flags antigas.
+
+O JSON usa `decision: approve-and-authorize-publication`, `repository`, `slug`, `branch`, `contentSha256`, `evidenceSha256`, `scope` (lista exata dos cinco caminhos retornados pelo modelo), `baselinePolicy: production-equals-main`, `declaredBy`, `declaration`, `authorizedAt`, `validUntil` e `ciRecovery`. Datas são ISO 8601 UTC reais; a validade vem da manifestação humana, nunca de um prazo presumido. A data pública da revisão é extraída do instante declarado em America/Sao_Paulo. Identidade/função e redação são as efetivamente declaradas. O operador não precisa pedir ao responsável que edite JSON.
+
+O fluxo verifica a revisão/evidências, registra a mesma decisão, gera o approval.json oficial e reutiliza gerador, validação, `preparePR` e `executeRelease`. PR, SHA final e escopo efetivo são vinculados **depois de comprovados**, sem uma segunda autorização humana e sem autorizar alterações científicas posteriores. A declaração e o registro privado permanecem vinculados; não há validade renovada implicitamente. O approval.json público conserva a declaração e os hashes; a autorização técnica derivada e o baseline ficam em .wrangler.
+
+A produção deve corresponder à main atual antes da preparação. O delta do PR deve ser exclusivamente do verbete. Regularização de código/infraestrutura fora desse escopo continua exigindo decisão própria. Um verbete já aprovado no baseline não é modificado pelo novo atalho. Fontes limitadas, bloqueios, alterações de texto/evidências, expiração ou divergência de baseline interrompem. Os sete verbetes publicados não são migrados nem revalidados como novas aprovações.
+
+**Recuperação limitada de CI:** `ciRecovery: none` não autoriza rerun. Com `one-proven-transient-rerun`, há no máximo uma tentativa por SHA, somente do job visual quando quality passou e a única falha é Install Chromium, antes das capturas, com logs comprovando falha de rede na obtenção de pacotes Ubuntu. Asserções, testes executados, falhas desconhecidas e segunda tentativa são bloqueantes. Um recibo durável é escrito antes do rerun; resposta incerta exige reconciliação, sem repetição. O CI completo continua obrigatório. Essa recuperação não executa merge nem deploy.
+
+**Retomada:** repetir o mesmo comando, com a mesma declaração ainda válida. A autorização derivada existente encaminha diretamente ao release e ao journal anterior: não refaz aprovação/PR nem merge confirmado; repete CI e gates necessários. Deploy iniciado ou resultado externo incerto continua bloqueando nova tentativa automática. A sequência permanece build → production:check → production:dry-run → deploy --keep-vars → smoke → verificação pública, sempre aguardando cada sucesso. Uma falha real retorna diagnóstico e pede decisão somente sobre a pendência; não flexibiliza os gates.
+
+Os comandos separados documentados abaixo permanecem disponíveis para decisões que não incluam publicação. Não há CMS novo, mudança de política de indexação, lote implícito ou nova automação GitHub.
+
 Sem flags de ação, prepare/review mostram estado, revisão, fontes, aprovações necessárias, validação local registrada, pendências e próxima ação. Não modificam conteúdo nem produção. O plano de release com PR consulta GitHub/Cloudflare somente para leitura, com logs locais ignorados pelo Git.
 
 ```powershell
@@ -200,3 +223,13 @@ Sem `format`, ou com `format: full`, as regras antigas continuam: subtítulo de 
 Duas ou três fontes são recomendadas quando suficientes, sem impor quantidade artificial: o schema mantém referências/citações obrigatórias e o workflow exige evidência por fonte e por bloco. Aprovação individual, autorização independente de publicação, CI, escopo e gates de deploy permanecem iguais. Mudança de formato ou texto invalida a aprovação vinculada à revisão. A regra de indexação não muda.
 
 Prévia técnica sintética (Node; somente loopback, noindex/nofollow e no-store): definir TOPIC_PREVIEW_FIXTURE=compact e I18N_PREVIEW_PORT=8127, executar node scripts/visual/preview-server.ts e abrir http://127.0.0.1:8127/. O harness reutiliza TagTopicPageView e ArticleCard com o catálogo real. O texto, as duas referências example.org e a data fixa de teste são explicitamente fictícios; não há consulta científica nem aprovação humana. Nenhum JSON editorial é importado, criado ou promovido. Não usar esta fixture como conteúdo de publicação.
+
+## Homologação local da simplificação — 2026-12-01
+
+Branch de desenvolvimento isolada: codex/verbete-duas-interacoes, baseada em be9917e594ae085d7fee8681d1723a8a6dcaa5ef. Nenhum merge, deploy ou publicação real foi executado nos testes. As simulações usam fixtures sintéticas em diretórios temporários e runners injetados; não alteram um verbete publicado para simular decisões humanas.
+
+Validação coordenada: 165 testes em 18 arquivos, zero falhas e 4.624 asserções; content:validate, TypeScript, ESLint e build de produção aprovados. Os casos novos cobrem declaração ausente, revisão/evidências alteradas, fonte bloqueada, validade, escopo, branch/repositório, baseline, SHA, falha de validação/CI/build, sequência oficial, retomada, conteúdo já publicado e recuperação transitória limitada com resposta incerta.
+
+Suíte integral Windows: branch com 1.301 aprovados e seis falhas; base limpa com 1.273 aprovados e as mesmas seis falhas por identificador. As diferenças de 28 testes são os novos testes aprovados. Falhas compartilhadas: end-to-end de política editorial/rollback de traduções; avaliação EN/ES através de dias de quota (timeout de 5 s); chamadas simuladas que criam drafts privados; instalação EN/ES com regressões de SEO; inicialização de simulador/planner offline; proteção de symlink. Há erros de separador de caminho Windows e EPERM, além do timeout. Não foram alterados asserções, permissões, timeouts ou fixtures desses testes. Um primeiro ensaio da branch foi encerrado pelo runtime com ERROR_ABANDONED_WAIT_0 após workerd; não se repetiu na execução completa posterior e sua causa não foi estabelecida. A suíte integral não é declarada aprovada; quality e visual Linux permanecem obrigatórios antes de integração/publicação.
+
+Preservação: os sete verbetes têm dados, fontes, aprovações e hashes idênticos à base (digest conjunto 1a47692d166f7b82e4ffbe01b22d053d3957608677222f1357c330e048856648). Permanecem 107 tags, 40 indexáveis e 67 noindex. O diff não inclui artigos, traduções, taxonomia, componentes públicos, dependências, workflows GitHub ou configurações de produção. Logs locais em .wrangler/two-\* e .wrangler/verbetes/logs não integram o código.
