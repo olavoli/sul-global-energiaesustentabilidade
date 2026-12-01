@@ -233,3 +233,50 @@ Validação coordenada: 165 testes em 18 arquivos, zero falhas e 4.624 asserçõ
 Suíte integral Windows: branch com 1.301 aprovados e seis falhas; base limpa com 1.273 aprovados e as mesmas seis falhas por identificador. As diferenças de 28 testes são os novos testes aprovados. Falhas compartilhadas: end-to-end de política editorial/rollback de traduções; avaliação EN/ES através de dias de quota (timeout de 5 s); chamadas simuladas que criam drafts privados; instalação EN/ES com regressões de SEO; inicialização de simulador/planner offline; proteção de symlink. Há erros de separador de caminho Windows e EPERM, além do timeout. Não foram alterados asserções, permissões, timeouts ou fixtures desses testes. Um primeiro ensaio da branch foi encerrado pelo runtime com ERROR_ABANDONED_WAIT_0 após workerd; não se repetiu na execução completa posterior e sua causa não foi estabelecida. A suíte integral não é declarada aprovada; quality e visual Linux permanecem obrigatórios antes de integração/publicação.
 
 Preservação: os sete verbetes têm dados, fontes, aprovações e hashes idênticos à base (digest conjunto 1a47692d166f7b82e4ffbe01b22d053d3957608677222f1357c330e048856648). Permanecem 107 tags, 40 indexáveis e 67 noindex. O diff não inclui artigos, traduções, taxonomia, componentes públicos, dependências, workflows GitHub ou configurações de produção. Logs locais em .wrangler/two-\* e .wrangler/verbetes/logs não integram o código.
+# Verbetes em idiomas internacionais
+
+O mesmo fluxo de duas interações aceita `pt-BR` (padrão), `en` e `es`.
+Use o slug estável PT da taxonomia e `--locale`; o endereço público é resolvido
+pela edição localizada existente, nunca construído a partir da chave do workflow.
+
+```sh
+bun run verbete:prepare -- --slug redes-eletricas --locale en --create
+bun run verbete:prepare -- --slug redes-eletricas --locale en --validate
+bun run verbete:review -- --slug redes-eletricas --locale en --decision .wrangler/decisao-en.json --publish
+```
+
+As duas primeiras operações continuam sendo produção/revisão; a última somente
+pode executar após declaração humana válida. Os exemplos não concedem autorização.
+O CLI também aceita a chave qualificada `--slug en--redes-eletricas`, sem `--locale`.
+Não combinar as duas formas. Um tema/idioma por operação; não há release em lote implícito.
+
+Os caminhos PT existentes não mudam. Para EN, os cinco arquivos oficiais são:
+
+- `content/topic-entries/en--redes-eletricas.json`;
+- `docs/editorial/verbetes/en--redes-eletricas/evidence.json`;
+- `docs/editorial/verbetes/en--redes-eletricas/approval.json`;
+- `docs/editorial/verbetes/en--redes-eletricas/report.md`;
+- `src/content/generated/topic-entries.ts` (índice compartilhado).
+
+ES utiliza o prefixo `es--`. `termId` continua `tag:redes-eletricas`; `locale`
+identifica o idioma no conteúdo. Os campos `slug` das decisões e autorizações
+guardam a chave qualificada. O hash oficial inclui o idioma e deve ser calculado
+sobre o objeto aceito pelo schema. Cada idioma exige evidências e aprovação da
+sua revisão exata; uma decisão PT não aprova EN/ES, nem uma decisão EN aprova ES.
+Datas, identidade, validade, SHA, escopo e baseline continuam sujeitos aos mesmos gates.
+
+Protótipos não entram no índice público. A renderização busca somente um registro
+aprovado para o termo e idioma exatos, sem fallback de ciência PT para EN/ES.
+As referências e rótulos da interface são localizados. Os artigos continuam sendo
+obtidos pelo catálogo de descoberta: resumos localizados identificam o idioma do
+artigo completo; não são anunciados como traduções integrais.
+
+Canonical, slugs, robots, sitemap e regras de hreflang existentes permanecem.
+A existência ou aprovação de um verbete não cria exceção de indexação. O release
+resolve a URL localizada real, executa os mesmos gates sequenciais e verifica
+conteúdo, referências, artigos e metadados públicos. Journals e recibos ficam
+isolados pela chave de idioma. Nenhuma operação externa deve ser repetida diante
+de resultado incerto; continuam válidos os controles de validade e reconciliação.
+
+O piloto de dez definições está em `docs/editorial/piloto-tags-internacionais`,
+fora do cadastro público, para revisão. Não contém decisões humanas aprovadas.

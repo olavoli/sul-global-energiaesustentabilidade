@@ -1,5 +1,9 @@
 import { legacyTopicEntries } from "../src/content/topic-entries-legacy";
-import { topicEntrySchema } from "../src/content/topic-entry-schema";
+import {
+  topicEntrySchema,
+  topicEntryLocaleSchema,
+  topicEntryKey,
+} from "../src/content/topic-entry-schema";
 import { approvedEntry, authorizationSchema, revision, scopeHash } from "./verbetes/model";
 import { decisionTemplate, publishApproved } from "./verbetes/publication";
 import {
@@ -28,13 +32,14 @@ export async function main(args: string[], root = process.cwd()) {
   const phase = args.shift();
   if (phase === "help" || !phase || args.includes("--help")) {
     console.log(
-      "verbete:prepare --slug TAG [--create] [--format compact|full] [--validate]\nverbete:review --slug TAG --decision .wrangler/...json --publish\nAlternativas anteriores: review --approval docs/...json --apply --pr; release --authorization .wrangler/...json --execute\nSem flags de ação: somente relatório/plano. Um slug por operação; lote não implementado.",
+      "verbete:prepare --slug TAG [--locale pt-BR|en|es] [--create] [--format compact|full] [--validate]\nverbete:review --slug TAG --decision .wrangler/...json --publish\nAlternativas anteriores: review --approval docs/...json --apply --pr; release --authorization .wrangler/...json --execute\nSem flags de ação: somente relatório/plano. Um slug por operação; lote não implementado.",
     );
     return;
   }
   const options = new Map<string, string | boolean>();
   const values = new Set([
     "--slug",
+    "--locale",
     "--approval",
     "--authorization",
     "--pr-number",
@@ -53,9 +58,18 @@ export async function main(args: string[], root = process.cwd()) {
   }
   if (!["prepare", "review", "release"].includes(phase)) throw Error("Fase inválida.");
   const allowed: Record<string, string[]> = {
-    prepare: ["--slug", "--create", "--validate", "--format"],
-    review: ["--slug", "--apply", "--approval", "--pr", "--validate", "--decision", "--publish"],
-    release: ["--slug", "--authorization", "--execute", "--pr-number"],
+    prepare: ["--locale", "--slug", "--create", "--validate", "--format"],
+    review: [
+      "--locale",
+      "--slug",
+      "--apply",
+      "--approval",
+      "--pr",
+      "--validate",
+      "--decision",
+      "--publish",
+    ],
+    release: ["--locale", "--slug", "--authorization", "--execute", "--pr-number"],
   };
   if ([...options.keys()].some((key) => !allowed[phase].includes(key)))
     throw Error("Flag não permitida nesta fase.");
@@ -72,7 +86,12 @@ export async function main(args: string[], root = process.cwd()) {
     (!options.has("--create") || !["compact", "full"].includes(String(options.get("--format"))))
   )
     throw Error("--format compact|full é permitido somente em prepare --create.");
-  const slug = String(options.get("--slug") ?? ""),
+  const inputSlug = String(options.get("--slug") ?? "");
+  if (options.has("--locale") && inputSlug.includes("--"))
+    throw Error("Não combinar chave qualificada com --locale.");
+  const slug = options.has("--locale")
+      ? topicEntryKey(inputSlug, topicEntryLocaleSchema.parse(options.get("--locale")))
+      : inputSlug,
     p = paths(slug);
   if (options.has("--pr-number") && options.has("--execute"))
     throw Error("--pr-number serve somente ao plano; execução usa o PR da autorização humana.");

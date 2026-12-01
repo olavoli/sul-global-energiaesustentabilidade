@@ -2,6 +2,21 @@ import { z } from "zod";
 import { taxonomyCatalog } from "./taxonomy-catalog";
 
 const id = z.string().regex(/^[a-z][a-z0-9-]*$/);
+export const topicEntryLocaleSchema = z.enum(["pt-BR", "en", "es"]);
+export type TopicEntryLocale = z.infer<typeof topicEntryLocaleSchema>;
+/** Persistent workflow identity; historical PT paths and hashes are unchanged. */
+export function topicEntryKey(termId: string, locale: TopicEntryLocale = "pt-BR") {
+  const slug = id.parse(termId.replace(/^tag:/, ""));
+  return locale === "pt-BR" ? slug : `${locale}--${slug}`;
+}
+export function topicEntryIdentity(key: string) {
+  id.parse(key);
+  const parts = key.split("--");
+  if (parts.length === 1) return { slug: key, locale: "pt-BR" as const };
+  if (parts.length !== 2 || !["en", "es"].includes(parts[0]))
+    throw Error("Identidade de verbete/idioma inválida.");
+  return { slug: id.parse(parts[1]), locale: topicEntryLocaleSchema.parse(parts[0]) };
+}
 /** Only definition paragraphs count; hyphenated terms remain one whitespace-delimited word. */
 export const definitionWordCount = (paragraphs: readonly string[]) =>
   paragraphs.join(" ").trim().match(/\S+/gu)?.length ?? 0;
@@ -32,7 +47,7 @@ const sectionSchema = textBlock.extend({
 export const topicEntrySchema = z
   .object({
     termId: z.string(),
-    locale: z.literal("pt-BR"),
+    locale: topicEntryLocaleSchema,
     // No default: historical records and their approval hashes remain byte-for-byte compatible.
     format: z.enum(["compact", "full"]).optional(),
     status: z.enum(["prototype", "approved"]),

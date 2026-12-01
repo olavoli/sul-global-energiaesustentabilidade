@@ -1,0 +1,215 @@
+{
+  "notice": "MODELOS NÃO ASSINADOS. Nenhuma aprovação ou autorização de publicação concedida. Campos entre sinais devem ser preenchidos somente após declaração humana real.",
+  "templates": [
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "en--redes-eletricas",
+      "contentSha256": "2e902389a93306d2f5b74937fe6ffe8fb34b6665d3a80035738483e118ae16f6",
+      "evidenceSha256": "dc426873deee62eaf22be84a7e931b2c7ec760c239fea6330ae6a2e152237edd",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/en--redes-eletricas.json",
+        "docs/editorial/verbetes/en--redes-eletricas/evidence.json",
+        "docs/editorial/verbetes/en--redes-eletricas/approval.json",
+        "docs/editorial/verbetes/en--redes-eletricas/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "es--redes-eletricas",
+      "contentSha256": "d82010319c523e945d806adeb3c9f92ba2e1b5d0f8c18ae8ea10ff57ead88e99",
+      "evidenceSha256": "288a1a9a59c54fee79f57c0addc1bd7f9f08236f12ad1f5a2141180e93d7e606",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/es--redes-eletricas.json",
+        "docs/editorial/verbetes/es--redes-eletricas/evidence.json",
+        "docs/editorial/verbetes/es--redes-eletricas/approval.json",
+        "docs/editorial/verbetes/es--redes-eletricas/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "en--armazenamento-de-energia",
+      "contentSha256": "1311a5fe557183d4e2affacf006ae068d1480077bf24564bc0362c3c5e70504a",
+      "evidenceSha256": "fcf8051f6ebf78e4b75b068f91c5f4723a9b451c2976e35b4860460f5ca41705",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/en--armazenamento-de-energia.json",
+        "docs/editorial/verbetes/en--armazenamento-de-energia/evidence.json",
+        "docs/editorial/verbetes/en--armazenamento-de-energia/approval.json",
+        "docs/editorial/verbetes/en--armazenamento-de-energia/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "es--armazenamento-de-energia",
+      "contentSha256": "77cf05c66cfeae31304db77a766913ba807434b164f9c6577fc573e02d37fcdd",
+      "evidenceSha256": "d9be7315c14d3500c7b766dfc9ab26a6a725693bae3a7bc801c1dcb8d874e0ce",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/es--armazenamento-de-energia.json",
+        "docs/editorial/verbetes/es--armazenamento-de-energia/evidence.json",
+        "docs/editorial/verbetes/es--armazenamento-de-energia/approval.json",
+        "docs/editorial/verbetes/es--armazenamento-de-energia/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "en--transicao-energetica",
+      "contentSha256": "14763eaa671b64ad2ac758405225f967d104739d252872a7c00bfc281fd8d949",
+      "evidenceSha256": "80b954016b1c7fd2b4574474f29c954c2ead0c08ce17d75abf060a674f4e3132",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/en--transicao-energetica.json",
+        "docs/editorial/verbetes/en--transicao-energetica/evidence.json",
+        "docs/editorial/verbetes/en--transicao-energetica/approval.json",
+        "docs/editorial/verbetes/en--transicao-energetica/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "es--transicao-energetica",
+      "contentSha256": "760908d588f60b67c595908e5930c75ca321e0a687346565fcc641f018c6ba90",
+      "evidenceSha256": "41eac1e0f854731e09ecbaba992d112d5b23149a79b843108031e1837180b5aa",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/es--transicao-energetica.json",
+        "docs/editorial/verbetes/es--transicao-energetica/evidence.json",
+        "docs/editorial/verbetes/es--transicao-energetica/approval.json",
+        "docs/editorial/verbetes/es--transicao-energetica/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "en--minerais-criticos",
+      "contentSha256": "a4aa0e78868c40e6e0f4c9d3a8e78988dbf336e064b6590fa31f7859cf6bb5f5",
+      "evidenceSha256": "3409d79c44c71dec9c7345e93abe6d89e307f3f1a67b25ec5186fbd0bd6603b6",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/en--minerais-criticos.json",
+        "docs/editorial/verbetes/en--minerais-criticos/evidence.json",
+        "docs/editorial/verbetes/en--minerais-criticos/approval.json",
+        "docs/editorial/verbetes/en--minerais-criticos/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "es--minerais-criticos",
+      "contentSha256": "1183d2e31e8cc34390e5e151b5c28d6637705ec0abee9b4370d7dcf8b7221968",
+      "evidenceSha256": "397cf46824717fdb3ca3da251f0f73f3e705c42147736a2a05cadb72313b4c3b",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/es--minerais-criticos.json",
+        "docs/editorial/verbetes/es--minerais-criticos/evidence.json",
+        "docs/editorial/verbetes/es--minerais-criticos/approval.json",
+        "docs/editorial/verbetes/es--minerais-criticos/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "en--hidrogenio-verde",
+      "contentSha256": "ff24417d4c431f6b97402d377987c4cd82c3d7926e4b33649603c0d4d2c76e11",
+      "evidenceSha256": "73e6ccd8bf90aeab3db97e5fc490d8c243fa423ed7e867bfb86e6be7ed67b408",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/en--hidrogenio-verde.json",
+        "docs/editorial/verbetes/en--hidrogenio-verde/evidence.json",
+        "docs/editorial/verbetes/en--hidrogenio-verde/approval.json",
+        "docs/editorial/verbetes/en--hidrogenio-verde/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    },
+    {
+      "decision": "approve-and-authorize-publication",
+      "repository": "olavoli/sul-global-energiaesustentabilidade",
+      "slug": "es--hidrogenio-verde",
+      "contentSha256": "5dead7c08e47d223270d0583644c4be98e7d1176f117b60760e2821238104c42",
+      "evidenceSha256": "599f8bcfdd4bc614a5df18276499151a4f66c72e646c44af03fca14bef0ea843",
+      "branch": "<branch codex/ dedicada>",
+      "scope": [
+        "content/topic-entries/es--hidrogenio-verde.json",
+        "docs/editorial/verbetes/es--hidrogenio-verde/evidence.json",
+        "docs/editorial/verbetes/es--hidrogenio-verde/approval.json",
+        "docs/editorial/verbetes/es--hidrogenio-verde/report.md",
+        "src/content/generated/topic-entries.ts"
+      ],
+      "baselinePolicy": "production-equals-main",
+      "declaredBy": "<função ou identidade declarada>",
+      "declaration": "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+      "authorizedAt": "<registro efetivo ISO 8601 UTC>",
+      "validUntil": "<validade expressamente autorizada>",
+      "ciRecovery": "none"
+    }
+  ]
+}
