@@ -8,6 +8,14 @@ import { taxonomyHead } from "../lib/taxonomy-seo";
 import { generateSitemap } from "../lib/distribution";
 import baseline from "./topic-indexing/tags-main-seo.test.json";
 
+import { topicEntries } from "./topic-entries";
+import {
+  assertPreservedRegistry,
+  assertAuthorizedTopicHead,
+  assertTagSitemap,
+  loadRegistryProofs,
+} from "../../tests/support/topic-regression";
+
 type Head = ReturnType<typeof tagPageHead> | ReturnType<typeof taxonomyHead>;
 function metadata(h: Head) {
   const meta: { title?: string; name?: string; property?: string; content?: string }[] = h.meta;
@@ -33,10 +41,14 @@ const withoutCopperChanges = (h: ReturnType<typeof metadata>) => ({
   openGraph: { ...h.openGraph, "og:title": undefined, "og:description": undefined },
 });
 
-test("107 tags preservam metadados completos da main; somente Cobre tem diferenças autorizadas", () => {
+test("107 tags preservam baseline e política; somente Cobre e revisões EN/ES autorizadas alteram metadados", async () => {
+  const proofs = await loadRegistryProofs(topicEntries);
+  assertPreservedRegistry(topicEntries, proofs);
+  const ptEntries = topicEntries.filter((e) => e.locale === "pt-BR");
   // Use the official origin explicitly: this test validates production metadata, not preview defaults.
   const topics = getPublishedTagTopics();
   const xml = generateSitemap(getPublishedArticles());
+  assertTagSitemap(xml);
   const local = {
     "pt-BR": taxonomyTopics("pt-BR"),
     en: taxonomyTopics("en"),
@@ -75,7 +87,12 @@ test("107 tags preservam metadados completos da main; somente Cobre tem diferen�
     }
     for (const locale of ["pt-BR", "en", "es"] as const) {
       const topic = local[locale].find((r) => r.term.id === pt.term.id)!;
-      const result = { indexable: topic.indexable, head: metadata(taxonomyHead(topic, true)) };
+      const before = taxonomyHead(topic, true, undefined, ptEntries);
+      const after = taxonomyHead(topic, true);
+      assertAuthorizedTopicHead(topic, before, after, topicEntries, proofs);
+      // The pre-verbete head must still match the immutable baseline exactly.
+      // Only the exact approved title/description and their social copies may differ above.
+      const result = { indexable: topic.indexable, head: metadata(before) };
       if (t.slug === "cobre" && locale === "pt-BR") {
         expect(result.indexable).toBe(true);
         expect(production(withoutCopperChanges(result.head))).toEqual(

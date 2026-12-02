@@ -22,7 +22,7 @@ import { getPublishedTagTopics } from "../../src/content/tags";
 import { taxonomyHead } from "../../src/lib/taxonomy-seo";
 import { TaxonomyPage } from "../../src/components/article/TaxonomyPage";
 import { approvedEntry, revision, digest, sourceBlockers } from "./model";
-import { generateManaged, paths, writeJson, inspect } from "./store";
+import { generateManaged, paths, writeJson, readJson, inspect } from "./store";
 import { workflowTopic } from "./topic";
 import { main } from "../verbete-operations";
 import { verifyPublic } from "./verify-public";
@@ -31,8 +31,318 @@ import { allowedFiles } from "./commands";
 import { decisionTemplate, publishApproved } from "./publication";
 import { runRelease } from "./release";
 
+import {
+  assertPreservedRegistry,
+  assertAuthorizedTopicHead,
+  assertTagSitemap,
+  loadRegistryProofs,
+  type RegistryProof,
+} from "../../tests/support/topic-regression";
+import { generateSitemap } from "../../src/lib/distribution";
+import { getPublishedArticles } from "../../src/content/repository";
+import { legacyTopicEntries } from "../../src/content/topic-entries-legacy";
+
 const now = new Date("2026-12-01T23:59:00Z");
 const origin = "https://sulglobalenergia.com.br";
+
+function authorizedFixtures(count = 10) {
+  const proofs = new Map<string, RegistryProof>();
+  const entries = proposals.slice(0, count).map((p) => {
+    const entry = topicEntrySchema.parse(p.entry),
+      approval = syntheticApproval(entry, p.evidence);
+    const approved = approvedEntry(entry, p.evidence, approval, now);
+    proofs.set(topicEntryKey(entry.termId, entry.locale), {
+      entry: approved,
+      evidence: p.evidence,
+      approval,
+    });
+    return approved;
+  });
+  return { entries: [...topicEntries.filter((e) => e.locale === "pt-BR"), ...entries], proofs };
+}
+
+test("aprovação oficial individual permite acréscimos EN/ES sem novo limite total", () => {
+  // Synthetic future revision only: no real content or decision is written.
+  const f = fixture();
+  const entry = topicEntrySchema.parse({ ...f.entry, locale: "en" });
+  const evidence = { ...f.evidence, contentSha256: revision(entry) };
+  const approval = {
+    ...f.approval,
+    slug: topicEntryKey(entry.termId, entry.locale),
+    contentSha256: revision(entry),
+    evidenceSha256: digest(evidence),
+  };
+  const approved = approvedEntry(entry, evidence, approval, now);
+  const entries = [...topicEntries.filter((e) => e.locale === "pt-BR"), approved];
+  const proofs = new Map([[approval.slug, { entry: approved, evidence, approval }]]);
+  assertPreservedRegistry(entries, proofs, now);
+  const topic = discoveryTopics("en").find((t) => t.term.id === entry.termId)!;
+  const before = taxonomyHead(topic, true, undefined, []),
+    after = taxonomyHead(topic, true, undefined, entries);
+  assertAuthorizedTopicHead(topic, before, after, entries, proofs, now);
+  expect(after.meta).toContainEqual({ name: "robots", content: "noindex, follow" });
+  expect(() => assertPreservedRegistry(entries, new Map(), now)).toThrow();
+});
+
+for (let count = 0; count <= 10; count++) {
+  test(`registro e SEO aceitam acumulação sequencial de ${count}/10 revisões autorizadas`, () =>
+    temporary(async (root) => {
+      const f = authorizedFixtures(count);
+      // Copy immutable PT provenance into the temporary registry; no original is ever changed.
+      for (const slug of ["centros-de-dados", "redes-eletricas"]) {
+        const p = paths(slug);
+        for (const file of [p.entry, p.evidence, p.approval])
+          await writeJson(root, file, await readJson(process.cwd(), file));
+      }
+      for (const [key, proof] of f.proofs) {
+        const p = paths(key);
+        await writeJson(root, p.entry, proof.entry);
+        await writeJson(root, p.evidence, proof.evidence);
+        await writeJson(root, p.approval, proof.approval);
+      }
+      const managed = await generateManaged(root, false, now);
+      await generateManaged(root, true, now);
+      const entries = [...legacyTopicEntries, ...managed],
+        proofs = await loadRegistryProofs(entries, root);
+      assertPreservedRegistry(entries, proofs, now);
+      expect(entries.filter((e) => e.locale !== "pt-BR")).toHaveLength(count);
+      assertTagSitemap(generateSitemap(getPublishedArticles()));
+      const pt = entries.filter((e) => e.locale === "pt-BR");
+      for (const locale of ["en", "es"] as const) {
+        const topics = discoveryTopics(locale).filter(
+          (t) => t.term.kind === "tag" && t.articles.length,
+        );
+        expect(topics).toHaveLength(107);
+        expect(topics.filter((t) => t.indexable)).toHaveLength(39);
+        for (const topic of topics)
+          assertAuthorizedTopicHead(
+            topic,
+            taxonomyHead(topic, true, undefined, pt),
+            taxonomyHead(topic, true, undefined, entries),
+            entries,
+            proofs,
+            now,
+          );
+      }
+      for (const entry of entries.filter((e) => e.locale !== "pt-BR")) {
+        const topic = discoveryTopics(entry.locale as "en" | "es").find(
+          (t) => t.term.id === entry.termId,
+        )!;
+        const html = await renderPage(topic, entry);
+        expect(getTopicEntry(topic.slug, entry.locale, entries)).toEqual(entry);
+        expect(html).toContain(entry.definition.paragraphs[0].replaceAll("&", "&amp;"));
+        expect((html.match(/id="fonte-/g) ?? []).length).toBe(entry.sources.length);
+        for (const article of topic.articles) expect(html).toContain(article.canonicalUrl!);
+      }
+    }));
+}
+
+test("preservação rejeita remoção, duplicação e alterações de cada um dos sete PT", () => {
+  const f = authorizedFixtures();
+  expect(() =>
+    assertPreservedRegistry(
+      [...f.entries, { ...f.entries[0], termId: "tag:eficiencia-energetica" }],
+      f.proofs,
+      now,
+    ),
+  ).toThrow();
+  for (const entry of f.entries.filter((e) => e.locale === "pt-BR")) {
+    expect(() =>
+      assertPreservedRegistry(
+        f.entries.filter((e) => e !== entry),
+        f.proofs,
+        now,
+      ),
+    ).toThrow();
+    expect(() => assertPreservedRegistry([...f.entries, entry], f.proofs, now)).toThrow();
+    for (const changed of [
+      {
+        ...entry,
+        definition: {
+          ...entry.definition,
+          paragraphs: [entry.definition.paragraphs[0] + " ALTERADO."],
+        },
+      },
+      {
+        ...entry,
+        sources: entry.sources.map((s, i) =>
+          i ? s : { ...s, url: "https://example.org/changed" },
+        ),
+      },
+      { ...entry, editorialReviewedAt: "2026-12-01" },
+    ]) {
+      // A date already equal to the proposed value is not a mutation.
+      if (digest(changed) === digest(entry)) continue;
+      expect(() =>
+        assertPreservedRegistry(
+          f.entries.map((e) => (e === entry ? changed : e)),
+          f.proofs,
+          now,
+        ),
+      ).toThrow();
+    }
+  }
+});
+
+test("internacionais exigem revisão autorizada, identidade única e prova individual válida", () => {
+  const f = authorizedFixtures(),
+    entry = f.entries.find((e) => e.locale === "en")!,
+    key = topicEntryKey(entry.termId, entry.locale);
+  expect(() => assertPreservedRegistry([...f.entries, entry], f.proofs, now)).toThrow();
+  expect(() => assertPreservedRegistry(f.entries, new Map(), now)).toThrow();
+  for (const mutate of [
+    (p: RegistryProof) => ({ ...p, approval: null }),
+    (p: RegistryProof) => ({
+      ...p,
+      entry: { ...entry, status: "prototype", editorialReviewedAt: null },
+    }),
+    (p: RegistryProof) => ({
+      ...p,
+      evidence: {
+        ...proposals[0].evidence,
+        sources: proposals[0].evidence.sources.map((s, i) =>
+          i ? s : { ...s, evidence: s.evidence + " ALTERADO" },
+        ),
+      },
+    }),
+    (p: RegistryProof) => ({
+      ...p,
+      approval: { ...syntheticApproval(entry, p.evidence), slug: "es--redes-eletricas" },
+    }),
+  ]) {
+    const proofs = new Map(f.proofs);
+    proofs.set(key, mutate(proofs.get(key)!));
+    expect(() => assertPreservedRegistry(f.entries, proofs, now)).toThrow();
+  }
+  for (const changed of [
+    { ...entry, status: "prototype" as const, editorialReviewedAt: null },
+    { ...entry, termId: "tag:centros-de-dados" },
+    {
+      ...entry,
+      definition: {
+        ...entry.definition,
+        paragraphs: [entry.definition.paragraphs[0] + " Changed."],
+      },
+    },
+    { ...entry, editorialReviewedAt: "2026-12-02" },
+  ])
+    expect(() =>
+      assertPreservedRegistry(
+        f.entries.map((e) => (e === entry ? changed : e)),
+        f.proofs,
+        now,
+      ),
+    ).toThrow();
+});
+
+test("revisões do piloto não podem trocar texto ou evidência mesmo com hashes recalculados", () => {
+  const original = proposals[0];
+  for (const field of ["content", "evidence"]) {
+    const f = authorizedFixtures(),
+      source = topicEntrySchema.parse(original.entry);
+    const changed =
+      field === "content"
+        ? {
+            ...source,
+            definition: {
+              ...source.definition,
+              paragraphs: [source.definition.paragraphs[0] + " Changed."],
+            },
+          }
+        : source;
+    const evidence = {
+      ...original.evidence,
+      contentSha256: revision(changed),
+      sources: original.evidence.sources.map((s, i) =>
+        field === "evidence" && i === 0 ? { ...s, evidence: s.evidence + " Changed." } : s,
+      ),
+    };
+    const approval = syntheticApproval(changed, evidence);
+    const approved = approvedEntry(changed, evidence, approval, now);
+    const key = topicEntryKey(approved.termId, approved.locale);
+    f.proofs.set(key, { entry: approved, evidence, approval });
+    expect(() =>
+      assertPreservedRegistry(
+        f.entries.map((e) => (topicEntryKey(e.termId, e.locale) === key ? approved : e)),
+        f.proofs,
+        now,
+      ),
+    ).toThrow();
+  }
+});
+
+test("SEO rejeita qualquer mudança fora dos seis campos editoriais exatos autorizados", () => {
+  const f = authorizedFixtures(),
+    pt = f.entries.filter((e) => e.locale === "pt-BR");
+  for (const locale of ["en", "es"] as const) {
+    const topic = discoveryTopics(locale).find((t) => t.term.id === "tag:redes-eletricas")!;
+    const before = taxonomyHead(topic, true, undefined, pt),
+      after = taxonomyHead(topic, true, undefined, f.entries);
+    assertAuthorizedTopicHead(topic, before, after, f.entries, f.proofs, now);
+    const mutateMeta = (key: string, value: string) => ({
+      ...after,
+      meta: after.meta.map((m) =>
+        ("name" in m && m.name === key) || ("property" in m && m.property === key)
+          ? { ...m, content: value }
+          : m,
+      ),
+    });
+    const variants = [
+      {
+        ...after,
+        links: after.links?.map((l) =>
+          l.rel === "canonical" ? { ...l, href: "https://example.org/duplicate" } : l,
+        ),
+      },
+      {
+        ...after,
+        links: [
+          ...(after.links ?? []),
+          { rel: "alternate", hrefLang: "fr", href: "https://example.org/fr" },
+        ],
+      },
+      mutateMeta("robots", "noindex, follow"),
+      mutateMeta("og:url", "https://example.org/changed"),
+      mutateMeta("og:locale", "fr_FR"),
+      mutateMeta("description", "Unauthorized summary"),
+      mutateMeta("og:description", "Unauthorized social copy"),
+      mutateMeta("twitter:title", "Unauthorized title"),
+      { ...after, meta: [...after.meta, { name: "unexpected", content: "injected" }] },
+      { ...after, scripts: [] },
+      {
+        ...after,
+        meta: after.meta.map((m) => ("title" in m ? { ...m, title: "Unauthorized title" } : m)),
+      },
+    ];
+    for (const changed of variants)
+      expect(() =>
+        assertAuthorizedTopicHead(topic, before, changed, f.entries, f.proofs, now),
+      ).toThrow();
+    expect(() =>
+      assertAuthorizedTopicHead(topic, before, after, f.entries, new Map(), now),
+    ).toThrow();
+    const other = discoveryTopics(locale).find((t) => t.term.id === "tag:cobre")!;
+    const untouched = taxonomyHead(other, true, undefined, pt);
+    expect(() =>
+      assertAuthorizedTopicHead(
+        other,
+        untouched,
+        { ...untouched, meta: [{ title: "Not authorized" }] },
+        f.entries,
+        f.proofs,
+        now,
+      ),
+    ).toThrow();
+    assertAuthorizedTopicHead(
+      topic,
+      taxonomyHead(topic, false, undefined, pt),
+      taxonomyHead(topic, false, undefined, f.entries),
+      f.entries,
+      f.proofs,
+      now,
+    );
+  }
+});
 
 for (const locale of ["en", "es"] as const) {
   test(`duas interações e gates sequenciais reutilizados em ${locale}, sem rede`, () =>
@@ -231,9 +541,9 @@ for (const proposal of proposals) {
   });
 }
 
-test("sete verbetes, hashes publicados e política das 107 tags preservados", () => {
-  expect(topicEntries).toHaveLength(7);
-  expect(digest(topicEntries)).toBe(
+test("sete verbetes, hashes publicados e política das 107 tags preservados", async () => {
+  assertPreservedRegistry(topicEntries, await loadRegistryProofs(topicEntries));
+  expect(digest(topicEntries.filter((e) => e.locale === "pt-BR"))).toBe(
     "1a47692d166f7b82e4ffbe01b22d053d3957608677222f1357c330e048856648",
   );
   const topics = getPublishedTagTopics();
@@ -245,7 +555,10 @@ test("sete verbetes, hashes publicados e política das 107 tags preservados", ()
     );
     expect(topics).toHaveLength(107);
     expect(topics.filter((t) => t.indexable)).toHaveLength(39);
-    for (const t of topics) expect(getTopicEntry(t.slug, locale)).toBeUndefined();
+    for (const t of topics)
+      expect(getTopicEntry(t.slug, locale)).toEqual(
+        topicEntries.find((e) => e.termId === t.term.id && e.locale === locale),
+      );
   }
 });
 
@@ -362,3 +675,25 @@ test("verificação pública localizada mantém texto, fontes, canonical e sitem
         .canonical,
     ).toBe(origin + topic.path);
   }));
+
+test("sitemap rejeita remoções, duplicações, noindex, URLs alteradas e páginas sem conteúdo", () => {
+  const xml = generateSitemap(getPublishedArticles());
+  assertTagSitemap(xml);
+  const first = getPublishedTagTopics().find((t) => t.indexable)!;
+  const match = xml.match(new RegExp(`<loc>[^<]+/tag/${first.slug}</loc>`))![0];
+  for (const changed of [
+    xml.replace(match, ""),
+    xml.replace("</urlset>", match + "</urlset>"),
+    xml.replace("</urlset>", "<loc>https://sulglobalenergia.com.br/tag/agricultura</loc></urlset>"),
+    xml.replace("/en/tag/power-grids", "/en/tag/duplicate-grid"),
+    xml.replace(
+      "</urlset>",
+      "<loc>https://sulglobalenergia.com.br/en/tema/invalid-route</loc></urlset>",
+    ),
+    xml.replace(
+      "</urlset>",
+      "<loc>https://sulglobalenergia.com.br/es/tema/unapproved-blank</loc></urlset>",
+    ),
+  ])
+    expect(() => assertTagSitemap(changed)).toThrow();
+});
