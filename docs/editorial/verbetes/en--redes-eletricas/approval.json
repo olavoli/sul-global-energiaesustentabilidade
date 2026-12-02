@@ -1,0 +1,9 @@
+{
+  "decision": "approve-editorial-content",
+  "slug": "en--redes-eletricas",
+  "contentSha256": "2e902389a93306d2f5b74937fe6ffe8fb34b6665d3a80035738483e118ae16f6",
+  "evidenceSha256": "dc426873deee62eaf22be84a7e931b2c7ec760c239fea6330ae6a2e152237edd",
+  "reviewedAt": "2026-12-01",
+  "declaredBy": "Responsável editorial do Sul Global",
+  "declaration": "O responsável editorial autorizou expressamente, por 24 horas, a integração do PR #50 e a publicação coordenada dos dez verbetes EN/ES aprovados. A autorização abrange PRs de conteúdo, CI, merges protegidos, deploy e smoke, sem novas confirmações intermediárias dentro do escopo aprovado. A aprovação editorial única está vinculada aos dez pares de hashes oficiais da seção Normalização técnica do documento docs/editorial/piloto-tags-internacionais/revisao-editorial.md. Não alterar definições, referências, evidências, hashes, sete PT-BR, artigos, traduções, política das 107 tags ou configurações; não contornar gates nem repetir operações incertas."
+}
