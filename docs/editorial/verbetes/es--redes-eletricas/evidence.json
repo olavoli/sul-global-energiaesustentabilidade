@@ -1,0 +1,28 @@
+{
+  "contentSha256": "d82010319c523e945d806adeb3c9f92ba2e1b5d0f8c18ae8ea10ff57ead88e99",
+  "sources": [
+    {
+      "sourceId": "iea-grids",
+      "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf",
+      "checkedAt": "2026-12-01",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Grids 101: linhas, transformadores, subestações, controle, frequência e limites de conexão. Relatório de 2023; não utilizado para estatísticas atuais.",
+      "supportedBlocks": [
+        "definicao"
+      ]
+    },
+    {
+      "sourceId": "iea-flexibility",
+      "url": "https://www.iea.org/reports/introduction-to-system-integration-of-renewables",
+      "checkedAt": "2026-12-01",
+      "result": "verified",
+      "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+      "evidence": "Define flexibilidade em múltiplas escalas temporais e distingue geração, redes/interconexões, armazenamento e recursos distribuídos; soluções dependem do sistema.",
+      "supportedBlocks": [
+        "definicao"
+      ]
+    }
+  ],
+  "unresolvedBlockers": []
+}

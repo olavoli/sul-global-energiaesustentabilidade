@@ -1,0 +1,34 @@
+{
+  "termId": "tag:redes-eletricas",
+  "locale": "es",
+  "format": "compact",
+  "status": "approved",
+  "sourceCheckedAt": "2026-12-01",
+  "editorialReviewedAt": "2026-12-01",
+  "title": "Redes eléctricas y flexibilidad",
+  "editorialClassification": "Sistemas eléctricos · Infraestructura energética",
+  "subtitle": "",
+  "definition": {
+    "paragraphs": [
+      "Las redes eléctricas conectan la generación con los consumidores mediante líneas de transmisión y distribución, subestaciones, transformadores y equipos de protección y control. Su operación debe equilibrar oferta y demanda, manteniendo la tensión y la frecuencia dentro de límites operativos. La flexibilidad del sistema eléctrico permite ajustar la generación, el consumo o el almacenamiento ante cambios, en distintas escalas temporales. La demanda flexible, el almacenamiento, la generación gestionable y las interconexiones pueden contribuir, pero no son intercambiables. La capacidad y la ubicación de las redes condicionan las soluciones. Instalar más generación renovable, por sí solo, no garantiza un suministro fiable: también hacen falta planificación, mantenimiento y operación coordinada."
+    ],
+    "sourceIds": [
+      "iea-grids",
+      "iea-flexibility"
+    ],
+    "title": "Definición científica"
+  },
+  "sections": [],
+  "sources": [
+    {
+      "id": "iea-grids",
+      "citation": "International Energy Agency. Electricity Grids and Secure Energy Transitions. Paris: IEA; 2023. Revised November 2023.",
+      "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf"
+    },
+    {
+      "id": "iea-flexibility",
+      "citation": "International Energy Agency. Introduction to System Integration of Renewables. Paris: IEA; 11 March 2020.",
+      "url": "https://www.iea.org/reports/introduction-to-system-integration-of-renewables"
+    }
+  ]
+}
