@@ -235,6 +235,58 @@ Suíte integral Windows: branch com 1.301 aprovados e seis falhas; base limpa co
 Preservação: os sete verbetes têm dados, fontes, aprovações e hashes idênticos à base (digest conjunto 1a47692d166f7b82e4ffbe01b22d053d3957608677222f1357c330e048856648). Permanecem 107 tags, 40 indexáveis e 67 noindex. O diff não inclui artigos, traduções, taxonomia, componentes públicos, dependências, workflows GitHub ou configurações de produção. Logs locais em .wrangler/two-\* e .wrangler/verbetes/logs não integram o código.
 # Verbetes em idiomas internacionais
 
+## Derivação PT-BR → EN/ES
+
+O PT-BR aprovado é a fonte científica. No mesmo comando de preparação:
+
+```sh
+bun run verbete:prepare -- --slug TAG_PT --translations
+# Somente após configurar o modo gratuito e sua confirmação já existente:
+bun run verbete:prepare -- --slug TAG_PT --translations --execute-free
+```
+
+Sem `--execute-free` a operação apenas informa candidatos; não consulta o provedor,
+não grava arquivos nem reserva consumo. A execução exige `I18N_EXECUTION_MODE=free-only`,
+credenciais existentes e `I18N_FREE_PLAN_CONFIRMATION_FILE` dentro do repositório.
+Qualquer variável de autorização paga bloqueia esta adaptação. Nenhum orçamento muda.
+
+O cliente Workers AI, prompt/decoder de segmentos, reservas, ledger, lock financeiro,
+quota compartilhada, limites e cálculo de consumo são os mesmos de i18n-operations.
+O executor de artigos continua exclusivo de MDX; não se fabrica um artigo intermediário.
+O adaptador usa uma chamada limitada por idioma. Conteúdo acima do limite vigente
+interrompe a preparação, sem truncamento nem aumento de limites. Em CI, a execução
+real exige persistência durável; o CLI de preparação não a habilita implicitamente.
+
+As versões existentes e os dez registros do piloto aprovado são preservados mesmo
+quando ainda não publicados. Não há fallback por similaridade de nome: identidade
+e URLs vêm da taxonomia existente. Referências, URLs, IDs de fonte e seções, datas e
+evidências de consulta são herdados literalmente. Essa herança não afirma uma nova
+consulta nem revisão humana da tradução. Equações, números e unidades protegidos
+não podem divergir silenciosamente; alertas linguísticos existentes também bloqueiam.
+Equivalência científica completa continua dependendo da revisão humana.
+
+Cada saída nova permanece `prototype`, `editorialReviewedAt: null`, sem aprovação,
+sem alteração no índice gerado e sem PR. O `evidence.json` recebe `translationOrigin`
+com hash do conteúdo e das evidências PT, chave PT, identificador da inferência e
+modo gratuito. O schema do conteúdo e seus hashes históricos não mudam.
+Alterações do original ou das evidências bloqueiam inspeção, geração e publicação
+das derivações até revisão específica. Verbetes legados sem dossiê individual no
+schema atual são bloqueados; não se inventam evidências históricas nem se migram
+aprovações para permitir a tradução.
+
+Depois de revisar cada idioma, usar o mesmo `verbete:review --decision ... --publish`,
+com hashes próprios e autorização operacional válida. A aprovação PT não aprova EN/ES.
+O fluxo existente mantém PR, CI, merge protegido, baseline, build, check, dry-run,
+deploy e smoke sequenciais. Não há publicação automática por conclusão de tradução,
+nem autorização genérica de lote introduzida aqui. Execuções coordenadas continuam
+usando o mecanismo individual existente, sem replicar suas regras.
+
+Resultados de inferência concluídos são reutilizados via checkpoint conferido pelo
+ledger. Em publicação parcial ou EN concluído/ES falho, registros concluídos são
+preservados. Despacho incerto ou falho exige reconciliação; não se tenta inferir ou
+publicar novamente às cegas. Journals de releases e regras de reconciliação anteriores
+permanecem intactos. Não há alteração de SEO ou da política das 107 tags.
+
 O mesmo fluxo de duas interações aceita `pt-BR` (padrão), `en` e `es`.
 Use o slug estável PT da taxonomia e `--locale`; o endereço público é resolvido
 pela edição localizada existente, nunca construído a partir da chave do workflow.

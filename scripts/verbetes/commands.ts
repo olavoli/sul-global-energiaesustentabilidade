@@ -380,6 +380,9 @@ export async function executeRelease(
   const readSnapshot = (directory: string) => snapshot(directory, runCommand);
   const p = paths(slug),
     raw = await readJson(root, p.entry);
+  await (
+    await import("./translation")
+  ).assertTranslationOrigin(root, slug, await readJson(root, p.evidence));
   if ((raw as { status?: string }).status !== "approved")
     throw Error("Estado editorial ainda não aprovado.");
   const e = approvedEntry(
@@ -645,6 +648,9 @@ export async function executeRelease(
             return "passed";
           }
           case "deploy": {
+            await (
+              await import("./translation")
+            ).assertTranslationOrigin(work, slug, await readJson(work, paths(slug).evidence));
             await runCommand(work, ["git", "fetch", "origin", "main"]);
             if (
               (await runCommand(work, ["git", "rev-parse", "origin/main"])) !== context.mergeSha ||

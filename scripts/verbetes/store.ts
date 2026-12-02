@@ -106,6 +106,13 @@ export async function inspect(root: string, slug: string, now = new Date()) {
       blockers.push((error as Error).message);
     }
     blockers.push(...sourceBlockers(parsed.data, evidence, now));
+    if (evidenceSchema.safeParse(evidence).success) {
+      try {
+        await (await import("./translation")).assertTranslationOrigin(root, slug, evidence);
+      } catch (error) {
+        blockers.push((error as Error).message);
+      }
+    }
     if (parsed.data.status === "approved") {
       try {
         const checked = approvedEntry(parsed.data, evidence, approval, now);
@@ -297,6 +304,9 @@ export async function generateManaged(root: string, check = false, now = new Dat
       throw Error("Identidade divergente no cadastro.");
     if (identity.status === "prototype") continue;
     const entry = parseEntry(raw);
+    await (
+      await import("./translation")
+    ).assertTranslationOrigin(root, slug, await readJson(root, p.evidence));
     if (topicEntryKey(entry.termId, entry.locale) !== slug)
       throw Error("Identidade divergente no cadastro.");
     const approved = approvedEntry(

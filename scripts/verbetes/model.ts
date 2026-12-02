@@ -36,6 +36,16 @@ export function revision(entry: TopicEntry) {
 export const evidenceSchema = z
   .object({
     contentSha256: hash,
+    translationOrigin: z
+      .object({
+        sourceKey: slugSchema,
+        contentSha256: hash,
+        evidenceSha256: hash,
+        run: hash,
+        provider: z.literal("workers-ai-free-only"),
+      })
+      .strict()
+      .optional(),
     sources: z.array(
       z
         .object({

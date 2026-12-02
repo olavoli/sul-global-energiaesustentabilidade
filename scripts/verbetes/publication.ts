@@ -104,6 +104,7 @@ export async function publishApproved(
     reviewedAt,
   });
   const approved = approvedEntry(entry, evidence, approval, now());
+  await (await import("./translation")).assertTranslationOrigin(root, slug, evidence);
   if (revision(approved) !== decision.contentSha256 || digest(evidence) !== decision.evidenceSha256)
     throw Error("Texto ou evidências divergem da decisão humana.");
   const origin = (await runner(root, ["git", "remote", "get-url", "origin"])).replace(/\.git$/, "");
