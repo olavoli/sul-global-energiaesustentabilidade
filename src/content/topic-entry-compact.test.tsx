@@ -77,6 +77,7 @@ const historicalTermIds = [
   "tag:centros-de-dados",
 ];
 function historicalPortugueseEntries(entries: readonly TopicEntry[]) {
+  // Taxonomy IDs are shared across languages; these historical records are the PT-BR originals.
   return entries.filter((e) => e.locale === "pt-BR" && historicalTermIds.includes(e.termId));
 }
 
