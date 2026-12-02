@@ -3,7 +3,7 @@ import { mkdtemp, rm, readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
-import { topicEntrySchema, definitionWordCount } from "./topic-entry-schema";
+import { topicEntrySchema, definitionWordCount, type TopicEntry } from "./topic-entry-schema";
 import { topicEntries, getTopicEntry } from "./topic-entries";
 import { TopicEntryContent } from "../components/article/TopicEntryContent";
 import { fixture, fixtureNow } from "../../scripts/verbetes/fixtures";
@@ -68,18 +68,22 @@ test("compact exige formato explícito, um parágrafo e nenhuma seção", () => 
   expect(() => topicEntrySchema.parse({ ...entry, sections: fixture().entry.sections })).toThrow();
   expect(definitionWordCount(["  água-energia\n sistemas elétricos  "])).toBe(3);
 });
+const historicalTermIds = [
+  "tag:hidrogenio-verde",
+  "tag:cobre",
+  "tag:armazenamento-de-energia",
+  "tag:transicao-energetica",
+  "tag:agua-e-energia",
+  "tag:centros-de-dados",
+];
+function historicalPortugueseEntries(entries: readonly TopicEntry[]) {
+  return entries.filter((e) => e.locale === "pt-BR" && historicalTermIds.includes(e.termId));
+}
+
 test("seis verbetes completos não ganham campos/defaults nem mudam hashes", () => {
-  const historical = topicEntries.filter((e) =>
-    [
-      "tag:hidrogenio-verde",
-      "tag:cobre",
-      "tag:armazenamento-de-energia",
-      "tag:transicao-energetica",
-      "tag:agua-e-energia",
-      "tag:centros-de-dados",
-    ].includes(e.termId),
-  );
+  const historical = historicalPortugueseEntries(topicEntries);
   expect(historical).toHaveLength(6);
+  expect(historical.map((e) => e.termId).sort()).toEqual([...historicalTermIds].sort());
   for (const entry of historical) {
     expect(entry.format).toBeUndefined();
     expect(topicEntrySchema.parse(entry)).toEqual(entry);
@@ -90,6 +94,23 @@ test("seis verbetes completos não ganham campos/defaults nem mudam hashes", () 
   );
   expect(() => topicEntrySchema.parse({ ...fixture().entry, sections: [] })).toThrow();
 });
+
+for (const locale of ["en", "es"] as const)
+  test(`edição ${locale} sintética aprovada não altera os seis históricos PT-BR`, () => {
+    const international = topicEntrySchema.parse({
+      ...fixture().entry,
+      termId: "tag:armazenamento-de-energia",
+      locale,
+      status: "approved",
+      editorialReviewedAt: "2026-11-30",
+    });
+    const before = historicalPortugueseEntries(topicEntries);
+    const historical = historicalPortugueseEntries([...topicEntries, international]);
+    expect(historical).toHaveLength(6);
+    expect(historical.every((e) => e.locale === "pt-BR")).toBe(true);
+    expect(historical.map((e) => e.termId).sort()).toEqual([...historicalTermIds].sort());
+    expect(historical.map((e) => digest(e))).toEqual(before.map((e) => digest(e)));
+  });
 test("fontes e evidências continuam obrigatórias e a revisão é exata", () => {
   const f = compact();
   expect(() => topicEntrySchema.parse({ ...f.entry, sources: [] })).toThrow();
