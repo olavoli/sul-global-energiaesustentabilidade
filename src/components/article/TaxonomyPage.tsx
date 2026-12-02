@@ -7,6 +7,7 @@ import type { LocalizedTopic } from "../../content/taxonomy-topics";
 import { getTopicEntry, type TopicEntry } from "../../content/topic-entries";
 import { TopicEntryContent } from "./TopicEntryContent";
 import { topicEntryCopy } from "../../content/topic-entry-copy";
+import { tagEditorialDescription } from "../../content/tag-descriptions";
 /** Shared language-specific category/tag view; drafts are excluded by its loader. */
 export function TaxonomyPage({
   topic,
@@ -43,7 +44,9 @@ export function TaxonomyPage({
         </h1>
         {!compact && (
           <p className="mt-3 max-w-2xl text-muted-foreground md:text-lg">
-            {entry?.subtitle ?? topic.description}
+            {entry?.subtitle ??
+              tagEditorialDescription(topic.term.id, topic.locale) ??
+              topic.description}
           </p>
         )}
         {!entry && (en || es) && (
