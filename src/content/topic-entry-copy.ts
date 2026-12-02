@@ -60,6 +60,10 @@ export function topicEntryDate(day: string, locale: TopicEntryLocale) {
   );
 }
 export function topicEntryReviewText(entry: TopicEntry) {
+  if (entry.status === "validated-translation")
+    return entry.locale === "es"
+      ? "Traducción automática por IA de un original PT-BR aprobado por una persona. Validación automática; sin revisión humana de esta traducción ni certificación científica integral."
+      : "AI translation of a human-approved PT-BR original. Automatically validated; no human review of this translation or comprehensive scientific certification.";
   const copy = topicEntryCopy(entry.locale);
   return entry.editorialReviewedAt
     ? `${copy.approved} ${topicEntryDate(entry.editorialReviewedAt, entry.locale)}.`

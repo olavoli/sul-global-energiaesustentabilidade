@@ -21,6 +21,9 @@ export async function verifyPublic(root: string, slug: string, fetcher: SmokeFet
     );
   if (topicEntryKey(entry.termId, entry.locale) !== slug)
     throw Error("Identidade pública divergente.");
+  await (
+    await import("./translation")
+  ).assertTranslationOrigin(root, slug, await readJson(root, p.evidence));
   const topic = workflowTopic(slug);
   if (!topic || !topic.articles.length)
     throw Error("Não há artigos publicados associados; não publicar página vazia.");

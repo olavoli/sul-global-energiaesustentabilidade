@@ -235,6 +235,73 @@ Suíte integral Windows: branch com 1.301 aprovados e seis falhas; base limpa co
 Preservação: os sete verbetes têm dados, fontes, aprovações e hashes idênticos à base (digest conjunto 1a47692d166f7b82e4ffbe01b22d053d3957608677222f1357c330e048856648). Permanecem 107 tags, 40 indexáveis e 67 noindex. O diff não inclui artigos, traduções, taxonomia, componentes públicos, dependências, workflows GitHub ou configurações de produção. Logs locais em .wrangler/two-\* e .wrangler/verbetes/logs não integram o código.
 # Verbetes em idiomas internacionais
 
+## Derivação PT-BR → EN/ES
+
+O PT-BR aprovado é a fonte científica. No mesmo comando de preparação:
+
+```sh
+bun run verbete:prepare -- --slug TAG_PT --translations
+# Somente após configurar o modo gratuito e sua confirmação já existente:
+bun run verbete:prepare -- --slug TAG_PT --translations --execute-free
+```
+
+Sem `--execute-free` a operação apenas informa candidatos; não consulta o provedor,
+não grava arquivos nem reserva consumo. A execução exige `I18N_EXECUTION_MODE=free-only`,
+credenciais existentes e `I18N_FREE_PLAN_CONFIRMATION_FILE` dentro do repositório.
+Qualquer variável de autorização paga bloqueia esta adaptação. Nenhum orçamento muda.
+
+O cliente Workers AI, prompt/decoder de segmentos, reservas, ledger, lock financeiro,
+quota compartilhada, limites e cálculo de consumo são os mesmos de i18n-operations.
+O executor de artigos continua exclusivo de MDX; não se fabrica um artigo intermediário.
+O adaptador usa uma chamada de tradução e uma de comparação/idioma por idioma,
+cada uma com reserva própria no mesmo ledger. Conteúdo acima do limite vigente
+interrompe a preparação, sem truncamento nem aumento de limites. Em CI, a execução
+real exige persistência durável; o CLI de preparação não a habilita implicitamente.
+
+As versões existentes e os dez registros do piloto aprovado são preservados mesmo
+quando ainda não publicados. Não há fallback por similaridade de nome: identidade
+e URLs vêm da taxonomia existente. Referências, URLs, IDs de fonte e seções, datas e
+evidências de consulta são herdados literalmente. Essa herança não afirma uma nova
+consulta nem revisão humana da tradução. Equações, números e unidades protegidos
+não podem divergir silenciosamente; alertas linguísticos existentes também bloqueiam.
+Uma comparação IA posterior cobre literalmente cada segmento, verifica o idioma
+alvo e a terminologia e precisa retornar `equivalent` em todos. `uncertain`,
+`contradiction`, ausência de cobertura, idioma incorreto ou alerta bloqueiam e
+registram o motivo em `.wrangler/verbetes/CHAVE/translation-block.json`.
+São verificações automáticas falíveis, não comprovação de equivalência científica integral.
+
+Somente após todos os controles, a saída recebe `status: validated-translation`,
+`editorialReviewedAt: null` e `translationOf`, sem segunda aprovação humana EN/ES.
+`evidence.json` recebe `translationOrigin` com os hashes do conteúdo, evidências e
+aprovação humana PT, chave PT, identificador da inferência e modo gratuito.
+O caminho histórico `approval.json` guarda neste caso um registro distintamente
+automático (`decision: validate-derived-translation`, `validatedAt`, `humanReview:
+false`, `certification: false`, resultados literais e run da comparação), sem
+`declaredBy`, `reviewedAt` ou assinatura humana. A página identifica tradução IA e
+validação automática, sem atribuir revisão humana EN/ES. Registros e hashes antigos
+permanecem iguais; nenhum cadastro publicado é migrado.
+Alterações do original ou das evidências bloqueiam inspeção, geração e publicação
+das derivações até revisão específica. Verbetes legados sem dossiê individual no
+schema atual são bloqueados; não se inventam evidências históricas nem se migram
+aprovações para permitir a tradução.
+
+Usar o mesmo `verbete:review --decision ... --publish`, com hashes próprios e
+autorização operacional válida. Para uma derivação, o template usa
+`decision: authorize-derived-publication`: autoriza PR, merge e deploy sem registrar
+uma aprovação científica humana fictícia. O registro automático é preservado.
+Não é necessário solicitar uma segunda aprovação humana da tradução que passou
+todos os controles. O PT continua sendo o original aprovado por pessoa.
+O fluxo existente mantém PR, CI, merge protegido, baseline, build, check, dry-run,
+deploy e smoke sequenciais. Não há publicação automática por conclusão de tradução,
+nem autorização genérica de lote introduzida aqui. Execuções coordenadas continuam
+usando o mecanismo individual existente, sem replicar suas regras.
+
+Resultados de inferência concluídos são reutilizados via checkpoint conferido pelo
+ledger. Em publicação parcial ou EN concluído/ES falho, registros concluídos são
+preservados. Despacho incerto ou falho exige reconciliação; não se tenta inferir ou
+publicar novamente às cegas. Journals de releases e regras de reconciliação anteriores
+permanecem intactos. Não há alteração de SEO ou da política das 107 tags.
+
 O mesmo fluxo de duas interações aceita `pt-BR` (padrão), `en` e `es`.
 Use o slug estável PT da taxonomia e `--locale`; o endereço público é resolvido
 pela edição localizada existente, nunca construído a partir da chave do workflow.
@@ -246,7 +313,9 @@ bun run verbete:review -- --slug redes-eletricas --locale en --decision .wrangle
 ```
 
 As duas primeiras operações continuam sendo produção/revisão; a última somente
-pode executar após declaração humana válida. Os exemplos não concedem autorização.
+pode executar após autorização operacional humana válida. Traduções manuais e o
+piloto preservam sua aprovação histórica; derivações automáticas utilizam o estado
+e o registro próprios descritos acima. Os exemplos não concedem autorização.
 O CLI também aceita a chave qualificada `--slug en--redes-eletricas`, sem `--locale`.
 Não combinar as duas formas. Um tema/idioma por operação; não há release em lote implícito.
 
@@ -261,12 +330,13 @@ Os caminhos PT existentes não mudam. Para EN, os cinco arquivos oficiais são:
 ES utiliza o prefixo `es--`. `termId` continua `tag:redes-eletricas`; `locale`
 identifica o idioma no conteúdo. Os campos `slug` das decisões e autorizações
 guardam a chave qualificada. O hash oficial inclui o idioma e deve ser calculado
-sobre o objeto aceito pelo schema. Cada idioma exige evidências e aprovação da
-sua revisão exata; uma decisão PT não aprova EN/ES, nem uma decisão EN aprova ES.
+sobre o objeto aceito pelo schema. Cada idioma exige evidências de sua revisão
+exata. Traduções manuais usam aprovação humana; derivações do original aprovado
+usam validação automática rastreável. Uma decisão EN não valida ES.
 Datas, identidade, validade, SHA, escopo e baseline continuam sujeitos aos mesmos gates.
 
 Protótipos não entram no índice público. A renderização busca somente um registro
-aprovado para o termo e idioma exatos, sem fallback de ciência PT para EN/ES.
+com aprovação humana ou validação derivada para o termo e idioma exatos, sem fallback de ciência PT para EN/ES.
 As referências e rótulos da interface são localizados. Os artigos continuam sendo
 obtidos pelo catálogo de descoberta: resumos localizados identificam o idioma do
 artigo completo; não são anunciados como traduções integrais.

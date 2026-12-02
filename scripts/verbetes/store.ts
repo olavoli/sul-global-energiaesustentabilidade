@@ -5,13 +5,14 @@ import {
   topicEntryIdentity,
   topicEntryKey,
   type TopicEntry,
+  isPublishableTopicEntry,
 } from "../../src/content/topic-entry-schema";
 import { taxonomyCatalog } from "../../src/content/taxonomy-catalog";
 import { legacyTopicEntries } from "../../src/content/topic-entries-legacy";
 import {
   slugSchema,
   approvedEntry,
-  approvalSchema,
+  editorialRecordSchema,
   evidenceSchema,
   revision,
   digest,
@@ -106,7 +107,14 @@ export async function inspect(root: string, slug: string, now = new Date()) {
       blockers.push((error as Error).message);
     }
     blockers.push(...sourceBlockers(parsed.data, evidence, now));
-    if (parsed.data.status === "approved") {
+    if (evidenceSchema.safeParse(evidence).success) {
+      try {
+        await (await import("./translation")).assertTranslationOrigin(root, slug, evidence);
+      } catch (error) {
+        blockers.push((error as Error).message);
+      }
+    }
+    if (isPublishableTopicEntry(parsed.data)) {
       try {
         const checked = approvedEntry(parsed.data, evidence, approval, now);
         if (checked.editorialReviewedAt !== parsed.data.editorialReviewedAt)
@@ -125,9 +133,12 @@ export async function inspect(root: string, slug: string, now = new Date()) {
       ? digest(evidenceSchema.parse(evidence))
       : null,
     sources: parsed.success ? parsed.data.sources.map((s) => ({ id: s.id, url: s.url })) : [],
-    approval: approvalSchema.safeParse(approval).success ? approval : null,
+    approval: editorialRecordSchema.safeParse(approval).success ? approval : null,
     requiredApprovals: {
-      editorial: "Declaração humana explícita vinculada à revisão e às evidências.",
+      editorial:
+        parsed.success && parsed.data.translationOf
+          ? "Original PT-BR aprovado por pessoa; tradução IA e validação automática rastreáveis. Sem segunda aprovação humana."
+          : "Declaração humana explícita vinculada à revisão e às evidências.",
       publication:
         "Permissão expressa de publicação com escopo e validade; pode integrar a decisão científica. PR/SHA são vinculados após validação.",
     },
@@ -151,7 +162,7 @@ export async function inspect(root: string, slug: string, now = new Date()) {
         ? active.phase === "validated"
           ? "Publicação verificada; não repetir deploy."
           : "Pós-validação pendente; reconciliar sem repetir deploy."
-        : parsed.data?.status === "approved"
+        : parsed.data && isPublishableTopicEntry(parsed.data)
           ? "Preparar PR e exigir CI; release exige autorização independente."
           : "Solicitar declaração humana vinculada aos hashes; executar review --apply somente depois.",
   };
@@ -214,7 +225,7 @@ export async function writeReport(root: string, slug: string) {
     }),
     "## Gates e decisões",
     "",
-    "Decisão editorial registrada (não é autorização de publicação):",
+    "Registro editorial: aprovação humana ou validação automática identificada; não é autorização de publicação:",
     "```json",
     JSON.stringify(report.approval, null, 2),
     "```",
@@ -297,6 +308,9 @@ export async function generateManaged(root: string, check = false, now = new Dat
       throw Error("Identidade divergente no cadastro.");
     if (identity.status === "prototype") continue;
     const entry = parseEntry(raw);
+    await (
+      await import("./translation")
+    ).assertTranslationOrigin(root, slug, await readJson(root, p.evidence));
     if (topicEntryKey(entry.termId, entry.locale) !== slug)
       throw Error("Identidade divergente no cadastro.");
     const approved = approvedEntry(

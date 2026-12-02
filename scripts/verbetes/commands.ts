@@ -202,12 +202,17 @@ export async function preparePR(
     throw Error("Validações produziram alteração fora do escopo; interromper antes do commit.");
   permission();
   if (changed.size) await command(root, ["git", "add", "--", ...[...changed]]);
+  const derived =
+    ((await readJson(root, paths(slug).entry)) as { status?: string }).status ===
+    "validated-translation";
   if (changed.size)
     await command(root, [
       "git",
       "commit",
       "-m",
-      `feat(content): adiciona verbete ${slug} aprovado`,
+      derived
+        ? `feat(content): adiciona tradução ${slug} validada automaticamente`
+        : `feat(content): adiciona verbete ${slug} aprovado`,
     ]);
   const sha = await command(root, ["git", "rev-parse", "HEAD"]);
   const remote = (await command(root, ["git", "remote", "get-url", "origin"])).replace(
@@ -246,9 +251,11 @@ export async function preparePR(
       "--head",
       branch,
       "--title",
-      `Verbete aprovado: ${slug}`,
+      derived ? `Tradução validada automaticamente: ${slug}` : `Verbete aprovado: ${slug}`,
       "--body",
-      `Conteúdo e fontes vinculados à aprovação em docs/editorial/verbetes/${slug}/approval.json. Indexação e artigos preservados. Merge e deploy exigem autorização independente.`,
+      derived
+        ? `Tradução IA do original PT-BR aprovado por pessoa. Validação automática em docs/editorial/verbetes/${slug}/approval.json, sem revisão humana EN/ES ou certificação científica integral. Indexação e artigos preservados. Merge e deploy exigem autorização operacional válida.`
+        : `Conteúdo e fontes vinculados à aprovação em docs/editorial/verbetes/${slug}/approval.json. Indexação e artigos preservados. Merge e deploy exigem autorização independente.`,
     ]);
   const list = JSON.parse(
     await command(root, [
@@ -380,7 +387,10 @@ export async function executeRelease(
   const readSnapshot = (directory: string) => snapshot(directory, runCommand);
   const p = paths(slug),
     raw = await readJson(root, p.entry);
-  if ((raw as { status?: string }).status !== "approved")
+  await (
+    await import("./translation")
+  ).assertTranslationOrigin(root, slug, await readJson(root, p.evidence));
+  if (!["approved", "validated-translation"].includes(String((raw as { status?: string }).status)))
     throw Error("Estado editorial ainda não aprovado.");
   const e = approvedEntry(
     raw,
@@ -645,6 +655,9 @@ export async function executeRelease(
             return "passed";
           }
           case "deploy": {
+            await (
+              await import("./translation")
+            ).assertTranslationOrigin(work, slug, await readJson(work, paths(slug).evidence));
             await runCommand(work, ["git", "fetch", "origin", "main"]);
             if (
               (await runCommand(work, ["git", "rev-parse", "origin/main"])) !== context.mergeSha ||
