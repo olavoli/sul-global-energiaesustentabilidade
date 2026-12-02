@@ -6,6 +6,7 @@ import { getTopicEntry, type TopicEntry } from "@/content/topic-entries";
 import { TopicEntryContent } from "@/components/article/TopicEntryContent";
 import { getTagTopic } from "@/content/tags";
 import { tagPageHead } from "@/lib/tag-seo";
+import { tagEditorialDescription } from "@/content/tag-descriptions";
 
 export const Route = createFileRoute("/tag/$slug")({
   loader: ({ params }) => {
@@ -39,6 +40,7 @@ export function TagTopicPageView({
   entry?: TopicEntry;
 }) {
   const compact = entry?.format === "compact";
+  const description = tagEditorialDescription(`tag:${topic.slug}`, "pt-BR");
   return (
     <Container className="py-12">
       <header
@@ -73,6 +75,11 @@ export function TagTopicPageView({
               </p>
             )}
           </>
+        )}
+        {!entry && description && (
+          <p className="mt-3 max-w-3xl text-base leading-relaxed text-muted-foreground md:text-lg">
+            {description}
+          </p>
         )}
         {!compact && (
           <p className="mt-3 max-w-2xl text-muted-foreground md:text-lg">
