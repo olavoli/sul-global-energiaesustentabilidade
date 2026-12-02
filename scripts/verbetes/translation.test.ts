@@ -3,13 +3,14 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fixture } from "./fixtures";
-import { approvedEntry, revision, digest } from "./model";
+import { approvedEntry, revision, digest, automaticValidationSchema } from "./model";
 import { paths, writeJson, readJson, inspect } from "./store";
 import {
   prepareTranslations,
   translationSegments,
   translatedPrototype,
   assertTranslationOrigin,
+  verifyDerivedTranslation,
 } from "./translation";
 import { freeSegments } from "../i18n-operations/segments-free";
 import { loadBook, append } from "../i18n-operations/ledger";
@@ -18,6 +19,13 @@ import type { FreeSnapshot } from "../i18n-operations/free-policy";
 import type { Transport } from "../i18n-real-pilot/adapters";
 import { runRelease } from "./release";
 import { main } from "../verbete-operations";
+import { decisionTemplate, publishApproved } from "./publication";
+import { allowedFiles } from "./commands";
+import { generateManaged } from "./store";
+import { topicEntryReviewText } from "../../src/content/topic-entry-copy";
+import { getTopicEntry } from "../../src/content/topic-entries";
+import { taxonomyHead } from "../../src/lib/taxonomy-seo";
+import { discoveryTopics } from "../../src/content/discovery";
 
 const credentials = { account: "a".repeat(32), token: "SYNTHETIC" };
 const quota = (): FreeSnapshot => ({
@@ -61,12 +69,21 @@ function fake(override?: () => Response) {
     return Response.json({
       success: true,
       result: {
-        response: {
-          translations: leaves.map((s) => ({
-            id: s.id,
-            text: "SYNTHETIC translated fixture: " + s.text,
-          })),
-        },
+        response: body.messages[0].content.includes("do not translate or rewrite")
+          ? {
+              findings: leaves.map((s) => ({
+                id: s.id,
+                outcome: "equivalent",
+                rationale: "SYNTHETIC language and meaning assessment only.",
+                resolvedSignals: [],
+              })),
+            }
+          : {
+              translations: leaves.map((s) => ({
+                id: s.id,
+                text: "SYNTHETIC translated fixture: " + s.text,
+              })),
+            },
         usage: { prompt_tokens: 50, completion_tokens: 50, neurons: 1 },
       },
     });
@@ -80,32 +97,38 @@ const opts = (transport: Transport) => ({
   persist: async () => {},
 });
 
-test("PT approval produces sequential EN/ES prototypes, linked evidence, no automatic approval or overwrites", () =>
+test("PT approval produces derived EN/ES validations without fictitious human approval", () =>
   temporary(async (root, f) => {
     const mock = fake(),
       result = await prepareTranslations(root, f.approval.slug, opts(mock.transport));
-    expect(mock.count()).toBe(2);
+    expect(mock.count()).toBe(4);
     expect(result.publication).toBe(false);
     for (const locale of ["en", "es"]) {
       const key = locale + "--" + f.approval.slug,
         p = paths(key);
       const entry = (await readJson(root, p.entry)) as typeof f.entry;
-      expect(entry.status).toBe("prototype");
+      expect(entry.status).toBe("validated-translation");
       expect(entry.editorialReviewedAt).toBeNull();
       expect(entry.sources).toEqual(f.entry.sources);
       const evidence = (await readJson(root, p.evidence)) as typeof f.evidence & {
         translationOrigin: { contentSha256: string };
       };
       expect(evidence.translationOrigin.contentSha256).toBe(revision(f.entry));
-      await expect(readJson(root, p.approval)).rejects.toThrow();
-      expect((await inspect(root, key)).next).toContain("declaração humana");
+      const record = automaticValidationSchema.parse(await readJson(root, p.approval));
+      expect(record.humanReview).toBe(false);
+      expect(record.certification).toBe(false);
+      expect("declaredBy" in record).toBe(false);
+      expect((await inspect(root, key)).next).toContain("exigir CI");
     }
     await prepareTranslations(root, f.approval.slug, opts(mock.transport));
-    expect(mock.count()).toBe(2);
+    expect(mock.count()).toBe(4);
     expect(
       (await loadBook(join(root, "i18n/storage"))).events.filter(
         (e) => e.kind === "free-quota-reserve",
       ),
+    ).toHaveLength(4);
+    expect(
+      (await generateManaged(root)).filter((e) => e.status === "validated-translation"),
     ).toHaveLength(2);
   }));
 test("pending PT cannot dispatch", () =>
@@ -239,17 +262,17 @@ test("partial EN completion resumes only missing ES with no retry of uncertain E
     const ok = fake();
     let calls = 0;
     const transport: Transport = async (...args) => {
-      if (++calls === 2) throw Error("simulated ES outage");
+      if (++calls === 3) throw Error("simulated ES outage");
       return ok.transport(...args);
     };
     await expect(prepareTranslations(root, f.approval.slug, opts(transport))).rejects.toThrow();
     expect(
       ((await readJson(root, paths("en--" + f.approval.slug).entry)) as typeof f.entry).status,
-    ).toBe("prototype");
+    ).toBe("validated-translation");
     await expect(prepareTranslations(root, f.approval.slug, opts(transport))).rejects.toThrow(
       "reconcile-before-retry",
     );
-    expect(calls).toBe(2);
+    expect(calls).toBe(3);
   }));
 test("numbers, equations and units cannot change silently", () => {
   const f = fixture(),
@@ -308,12 +331,15 @@ test("PT EN ES simulated publication uses existing approval and sequential relea
         raw = await readJson(root, p.entry),
         ev = await readJson(root, p.evidence);
       const entry = raw as typeof f.entry;
-      const approval = {
-        ...f.approval,
-        slug: key,
-        contentSha256: revision(entry),
-        evidenceSha256: digest(ev),
-      };
+      const approval =
+        key === f.approval.slug
+          ? {
+              ...f.approval,
+              slug: key,
+              contentSha256: revision(entry),
+              evidenceSha256: digest(ev),
+            }
+          : await readJson(root, p.approval);
       if (key !== f.approval.slug)
         expect(() => approvedEntry(entry, ev, f.approval, new Date())).toThrow();
       const approved = approvedEntry(entry, ev, approval, new Date());
@@ -348,4 +374,168 @@ test("PT EN ES simulated publication uses existing approval and sequential relea
       );
       expect(steps.slice(-6)).toEqual(["build", "check", "dry-run", "deploy", "smoke", "public"]);
     }
+  }));
+
+for (const outcome of ["uncertain", "contradiction"] as const) {
+  test(`automatic ${outcome} blocks, records the reason and cannot be retried into approval`, () =>
+    temporary(async (root, f) => {
+      const ok = fake();
+      let calls = 0;
+      const transport: Transport = async (...args) => {
+        calls++;
+        const response = await ok.transport(...args),
+          json = await response.json();
+        if (json.result.response.findings) json.result.response.findings[0].outcome = outcome;
+        return Response.json(json);
+      };
+      await expect(prepareTranslations(root, f.approval.slug, opts(transport))).rejects.toThrow(
+        "ambiguity-or-divergence",
+      );
+      expect(
+        await readJson(root, `.wrangler/verbetes/en--${f.approval.slug}/translation-block.json`),
+      ).toMatchObject({
+        reason: "translation-ambiguity-or-divergence",
+        humanReview: false,
+        publicationAllowed: false,
+      });
+      await expect(readJson(root, paths("en--" + f.approval.slug).entry)).rejects.toThrow();
+      await expect(prepareTranslations(root, f.approval.slug, opts(transport))).rejects.toThrow(
+        "ambiguity-or-divergence",
+      );
+      expect(calls).toBe(2);
+    }));
+}
+
+test("wrong target language is explicitly assessed and an uncertain language finding blocks", () =>
+  temporary(async (root, f) => {
+    const ok = fake();
+    let checked = false;
+    const transport: Transport = async (...args) => {
+      const body = JSON.parse(String(args[1].body));
+      const response = await ok.transport(...args),
+        json = await response.json();
+      if (json.result.response.findings) {
+        expect(body.messages[0].content).toContain("Wrong or mixed language");
+        checked = true;
+        json.result.response.findings[0].outcome = "uncertain";
+        json.result.response.findings[0].rationale = "SYNTHETIC wrong target language detected.";
+      }
+      return Response.json(json);
+    };
+    await expect(prepareTranslations(root, f.approval.slug, opts(transport))).rejects.toThrow(
+      "ambiguity-or-divergence",
+    );
+    expect(checked).toBe(true);
+  }));
+
+test("derived publication reuses operational authorization without manufacturing human EN approval", () =>
+  temporary(async (root, f) => {
+    await prepareTranslations(root, f.approval.slug, opts(fake().transport));
+    const key = "en--" + f.approval.slug,
+      p = paths(key);
+    const entry = (await readJson(root, p.entry)) as typeof f.entry,
+      evidence = await readJson(root, p.evidence);
+    const before = await readJson(root, p.approval),
+      now = new Date();
+    const decision = {
+      ...decisionTemplate(key, revision(entry), digest(evidence), true),
+      branch: "codex/synthetic",
+      declaredBy: "SYNTHETIC operational authorization only",
+      declaration:
+        "SIMULATION: authorize publication; this is not human review of the translation.",
+      authorizedAt: new Date(+now - 1000).toISOString(),
+      validUntil: new Date(+now + 3600000).toISOString(),
+    };
+    const baseline = {
+      deployment: "synthetic",
+      percentage: 100,
+      version: {
+        id: f.authorization.productionVersion,
+        annotations: { "workers/message": "SYNTHETIC " + f.authorization.productionCommit },
+        resources: {
+          bindings: [],
+          script_runtime: { compatibility_date: "2026-09-24", compatibility_flags: [] },
+        },
+      },
+    };
+    let reachedRelease = false;
+    await publishApproved(root, key, decision, {
+      now: () => now,
+      runner: async (_root, args) => {
+        if (args[1] === "remote")
+          return "https://github.com/olavoli/sul-global-energiaesustentabilidade";
+        if (args[1] === "branch") return decision.branch;
+        if (args[1] === "rev-parse") return f.authorization.productionCommit;
+        if (args[1] === "diff") return p.entry;
+        return "";
+      },
+      readSnapshot: async () => baseline,
+      prepare: async () => ({
+        prNumber: f.pr.number,
+        sha: f.pr.headRefOid,
+        scopeSha256: "a".repeat(64),
+        url: "https://example.org/synthetic-pr",
+      }),
+      readPR: async () => ({
+        ...f.pr,
+        headRefName: decision.branch,
+        files: allowedFiles(key).map((path) => ({ path })),
+      }),
+      execute: async () => {
+        reachedRelease = true;
+        return { simulated: true };
+      },
+    });
+    expect(reachedRelease).toBe(true);
+    expect(await readJson(root, p.approval)).toEqual(before);
+    expect(((await readJson(root, p.entry)) as typeof f.entry).editorialReviewedAt).toBeNull();
+    expect(topicEntryReviewText(entry)).toContain("no human review");
+    const topic = discoveryTopics("en").find((t) => t.term.id === entry.termId)!;
+    expect(getTopicEntry(topic.slug, "en", [entry])).toEqual(entry);
+    const beforeHead = taxonomyHead(topic, true, undefined, []),
+      afterHead = taxonomyHead(topic, true, undefined, [entry]);
+    expect(afterHead.links).toEqual(beforeHead.links);
+    expect(afterHead.meta.find((m) => "name" in m && m.name === "robots")).toEqual(
+      beforeHead.meta.find((m) => "name" in m && m.name === "robots"),
+    );
+  }));
+
+test("forged human review, altered findings, references, or missing validation cannot promote derived content", () =>
+  temporary(async (root, f) => {
+    await prepareTranslations(root, f.approval.slug, opts(fake().transport));
+    const key = "en--" + f.approval.slug,
+      p = paths(key),
+      entry = (await readJson(root, p.entry)) as typeof f.entry;
+    const evidence = await readJson(root, p.evidence),
+      record = automaticValidationSchema.parse(await readJson(root, p.approval));
+    expect(() =>
+      approvedEntry(
+        entry,
+        evidence,
+        {
+          ...f.approval,
+          slug: key,
+          contentSha256: revision(entry),
+          evidenceSha256: digest(evidence),
+        },
+        new Date(),
+      ),
+    ).toThrow("sem aprovação humana fictícia");
+    expect(() => approvedEntry(entry, evidence, undefined, new Date())).toThrow();
+    expect(() =>
+      verifyDerivedTranslation(f.entry, entry, { ...record, findings: record.findings.slice(1) }),
+    ).toThrow();
+    expect(() =>
+      verifyDerivedTranslation(
+        f.entry,
+        { ...entry, sources: [{ ...entry.sources[0], url: "https://example.org/changed" }] },
+        record,
+      ),
+    ).toThrow();
+    const bad = {
+      ...record,
+      findings: record.findings.map((v, i) => (i ? v : { ...v, targetQuote: "Forged quote" })),
+    };
+    expect(() => verifyDerivedTranslation(f.entry, entry, bad)).toThrow("ungrounded");
+    expect(() => automaticValidationSchema.parse({ ...record, humanReview: true })).toThrow();
   }));

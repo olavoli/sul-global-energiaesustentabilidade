@@ -1,12 +1,14 @@
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { append, loadBook, locked, checkBudget, durableCheckpoints } from "./ledger";
-import { fingerprint, reservation, nanos } from "./policy";
+import { fingerprint, reservation, nanos, policy } from "./policy";
 import { freeMargin, freePolicy, type FreeQuotaSource } from "./free-policy";
 import { payload, request, decode } from "./translation";
 import { cost } from "../i18n-real-pilot/budget";
 import { models, type Transport } from "../i18n-real-pilot/adapters";
 import type { Segment, Locale } from "../i18n-simulation/pipeline";
+import { meaningPayload, decodeMeaning } from "./meaning";
+import { failure } from "./errors";
 
 /** Content adapter only: the existing shared ledger and financial policies remain authoritative. */
 export async function freeSegments(
@@ -16,6 +18,7 @@ export async function freeSegments(
     revision: string;
     locale: Locale;
     segments: Segment[];
+    assessment?: { id: string; sourceQuote: string; targetQuote: string }[];
     assertCurrent(): Promise<void>;
   },
   options: {
@@ -39,8 +42,27 @@ export async function freeSegments(
     throw Error("invalid-credentials");
   if (process.env.CI === "true" && !options.persist) throw Error("durable-state-required");
   // One bounded request. Oversized entries stop at the existing input limit, never truncate.
-  const body = payload(input.segments, input.locale),
-    reserved = reservation(body);
+  const body = input.assessment
+    ? meaningPayload(input.assessment, input.locale)
+    : payload(input.segments, input.locale);
+  if (input.assessment)
+    body.messages[0].content += ` Also verify that target prose is in ${input.locale === "en" ? "English" : "Spanish"}, with correct technical terminology. Wrong or mixed language, mistranslated terminology, or ambiguity MUST be uncertain. Identifiers, equations and source citations may retain their original notation.`;
+  const decodeResult = (result: Parameters<typeof decode>[0]) => {
+    if (
+      result.usage.completion_tokens >= policy.maxOutput ||
+      [result.finish_reason, result.stop_reason].some(
+        (r) => r && !["stop", "end_turn", "eos_token"].includes(r),
+      )
+    )
+      throw Error("incomplete-response");
+    return input.assessment
+      ? {
+          translations: {} as Record<string, string>,
+          findings: decodeMeaning(result.response, input.assessment),
+        }
+      : { translations: decode(result, input.segments), findings: [] };
+  };
+  const reserved = reservation(body);
   const run = fingerprint({
     purpose: "topic-translation-v1",
     source: input.revision,
@@ -64,7 +86,7 @@ export async function freeSegments(
           fingerprint(bytes)
         )
           throw Error("translation-checkpoint-invalid");
-        return { run, translations: decode(JSON.parse(bytes), input.segments) };
+        return { run, ...decodeResult(JSON.parse(bytes)) };
       }
       const month = new Date().toISOString().slice(0, 7);
       checkBudget(book, input.identity, month, "regular", reserved);
@@ -104,6 +126,7 @@ export async function freeSegments(
           options.credentials,
           options.transport,
           true,
+          input.assessment ? body : undefined,
         );
         const calculated = nanos(
           cost("cloudflare", result.usage.prompt_tokens, result.usage.completion_tokens),
@@ -119,7 +142,7 @@ export async function freeSegments(
         if (calculated > reserved) throw Error("usage-exceeds-reservation");
         if (result.usage.neurons !== undefined && result.usage.neurons > freePolicy.callNeurons)
           throw Error("free-usage-unverifiable");
-        const translations = decode(result, input.segments);
+        const decoded = decodeResult(result);
         await input.assertCurrent();
         await mkdir(join(dir, "topic-translations"), { recursive: true });
         const bytes = JSON.stringify(result);
@@ -128,13 +151,13 @@ export async function freeSegments(
           checkpointHash: fingerprint(bytes),
           output: file,
         });
-        return { run, translations };
+        return { run, ...decoded };
       } catch (error) {
         // Retain exposure and dispatch evidence; an uncertain request is never automatically repeated.
         book = await loadBook(dir);
         if (["reserved", "running"].includes(book.runs.get(run)?.state ?? ""))
           await append(dir, book, "failed", run, {
-            code: "topic-translation-failed",
+            code: failure(error, "request", "attempted-unconfirmed").diagnostic.code,
             billingConfirmed: null,
           });
         throw error;

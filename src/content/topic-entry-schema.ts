@@ -50,7 +50,15 @@ export const topicEntrySchema = z
     locale: topicEntryLocaleSchema,
     // No default: historical records and their approval hashes remain byte-for-byte compatible.
     format: z.enum(["compact", "full"]).optional(),
-    status: z.enum(["prototype", "approved"]),
+    status: z.enum(["prototype", "approved", "validated-translation"]),
+    translationOf: z
+      .object({
+        sourceKey: id,
+        contentSha256: z.string().regex(/^[a-f0-9]{64}$/),
+        evidenceSha256: z.string().regex(/^[a-f0-9]{64}$/),
+      })
+      .strict()
+      .optional(),
     sourceCheckedAt: topicEntryDateSchema,
     editorialReviewedAt: topicEntryDateSchema.nullable(),
     title: z.string().min(3),
@@ -62,6 +70,23 @@ export const topicEntrySchema = z
     sources: z.array(sourceSchema).min(1),
   })
   .superRefine((entry, ctx) => {
+    if (
+      entry.status === "validated-translation" &&
+      (entry.locale === "pt-BR" || !entry.translationOf || entry.editorialReviewedAt !== null)
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Tradução derivada exige origem PT e não possui revisão humana EN/ES.",
+      });
+    if (
+      entry.translationOf &&
+      (entry.locale === "pt-BR" ||
+        entry.translationOf.sourceKey !== entry.termId.replace(/^tag:/, ""))
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "Origem da tradução incompatível com a identidade.",
+      });
     if (entry.format === "compact") {
       if (entry.sections.length || entry.definition.paragraphs.length !== 1)
         ctx.addIssue({
@@ -99,3 +124,5 @@ export const topicEntrySchema = z
           ctx.addIssue({ code: "custom", message: "Citação sem fonte cadastrada." });
   });
 export type TopicEntry = z.infer<typeof topicEntrySchema>;
+export const isPublishableTopicEntry = (entry: { status?: string }) =>
+  entry.status === "approved" || entry.status === "validated-translation";

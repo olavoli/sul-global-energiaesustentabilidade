@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { z } from "zod";
+import { meaningEvidenceSchema } from "../i18n-operations/editorial-policy";
 import {
   topicEntrySchema,
   topicEntryDateSchema,
@@ -41,6 +42,7 @@ export const evidenceSchema = z
         sourceKey: slugSchema,
         contentSha256: hash,
         evidenceSha256: hash,
+        sourceApprovalSha256: hash.optional(),
         run: hash,
         provider: z.literal("workers-ai-free-only"),
       })
@@ -73,6 +75,22 @@ export const approvalSchema = z
     declaration: z.string().trim().min(25),
   })
   .strict();
+export const automaticValidationSchema = z
+  .object({
+    decision: z.literal("validate-derived-translation"),
+    slug: slugSchema,
+    contentSha256: hash,
+    evidenceSha256: hash,
+    sourceApprovalSha256: hash,
+    validatedAt: z.string().datetime(),
+    method: z.literal("ai-assisted-grounded-comparison-and-language-v1"),
+    humanReview: z.literal(false),
+    certification: z.literal(false),
+    run: hash,
+    findings: meaningEvidenceSchema.shape.findings,
+  })
+  .strict();
+export const editorialRecordSchema = z.union([approvalSchema, automaticValidationSchema]);
 export const authorizationSchema = z
   .object({
     decision: z.literal("authorize-merge-and-deploy"),
@@ -141,6 +159,36 @@ export function approvedEntry(
 ): TopicEntry {
   const entry = parseEntry(raw);
   const blockers = sourceBlockers(entry, evidence, now);
+  if (automaticValidationSchema.safeParse(rawApproval).success) {
+    const record = automaticValidationSchema.parse(rawApproval),
+      proof = evidenceSchema.parse(evidence);
+    if (
+      !entry.translationOf ||
+      entry.locale === "pt-BR" ||
+      !proof.translationOrigin ||
+      record.slug !== topicEntryKey(entry.termId, entry.locale) ||
+      record.contentSha256 !== revision(entry) ||
+      record.evidenceSha256 !== digest(proof) ||
+      record.sourceApprovalSha256 !== proof.translationOrigin.sourceApprovalSha256 ||
+      entry.translationOf.contentSha256 !== proof.translationOrigin.contentSha256 ||
+      entry.translationOf.evidenceSha256 !== proof.translationOrigin.evidenceSha256 ||
+      entry.translationOf.sourceKey !== proof.translationOrigin.sourceKey ||
+      Date.parse(record.validatedAt) > +now ||
+      !record.findings.length ||
+      record.findings.some((f) => f.outcome !== "equivalent")
+    )
+      blockers.push("Validação automática ausente, divergente, futura ou inconclusiva.");
+    if (blockers.length) throw Error(blockers.join("\n"));
+    return topicEntrySchema.parse({
+      ...entry,
+      status: "validated-translation",
+      editorialReviewedAt: null,
+    });
+  }
+  if (entry.translationOf || entry.status === "validated-translation")
+    throw Error(
+      "Tradução derivada exige registro de validação automática, sem aprovação humana fictícia.",
+    );
   const approval = approvalSchema.parse(rawApproval);
   if (
     approval.slug !== topicEntryKey(entry.termId, entry.locale) ||

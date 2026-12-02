@@ -156,7 +156,15 @@ export async function main(args: string[], root = process.cwd()) {
       console.log(
         JSON.stringify(
           phase === "prepare" && r.revision && r.evidenceSha256 && !r.blockers.length
-            ? { ...r, publicationDecision: decisionTemplate(slug, r.revision, r.evidenceSha256) }
+            ? {
+                ...r,
+                publicationDecision: decisionTemplate(
+                  slug,
+                  r.revision,
+                  r.evidenceSha256,
+                  r.state === "validated-translation",
+                ),
+              }
             : r,
           null,
           2,
@@ -170,7 +178,7 @@ export async function main(args: string[], root = process.cwd()) {
   if (!mutations) {
     const report = await print();
     if (phase === "release" && (options.has("--authorization") || options.has("--pr-number"))) {
-      if (report.state !== "approved" || report.blockers.length)
+      if (!["approved", "validated-translation"].includes(report.state) || report.blockers.length)
         throw Error("Concluir homologação antes de preparar o plano de release.");
       const number = options.has("--pr-number")
         ? Number(options.get("--pr-number"))
@@ -259,12 +267,15 @@ export async function main(args: string[], root = process.cwd()) {
       await writeReport(root, slug);
     }
     if (phase === "review" && options.has("--pr")) {
-      if (report.state !== "approved")
+      if (!["approved", "validated-translation"].includes(report.state))
         throw Error("PR de release exige estado approved e declaração válida.");
       console.log(JSON.stringify(await preparePR(root, slug), null, 2));
     }
     if (phase === "release" && options.has("--execute")) {
-      if (report.state !== "approved" || !options.has("--authorization"))
+      if (
+        !["approved", "validated-translation"].includes(report.state) ||
+        !options.has("--authorization")
+      )
         throw Error("Deploy/merge bloqueados sem aprovação e autorização independente.");
       const entry = topicEntrySchema.parse(await readJson(root, p.entry));
       if (revision(entry) !== report.revision) throw Error("Revisão mudou durante a operação.");

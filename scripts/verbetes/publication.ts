@@ -23,7 +23,7 @@ import {
 export const publicationDecisionSchema = approvalSchema
   .omit({ decision: true, reviewedAt: true })
   .extend({
-    decision: z.literal("approve-and-authorize-publication"),
+    decision: z.enum(["approve-and-authorize-publication", "authorize-derived-publication"]),
     repository: z.literal(repository),
     branch: z.string().regex(/^codex\/[a-zA-Z0-9/_-]+$/),
     scope: z.array(z.string()).min(1),
@@ -34,9 +34,14 @@ export const publicationDecisionSchema = approvalSchema
   })
   .strict();
 
-export function decisionTemplate(slug: string, contentSha256: string, evidenceSha256: string) {
+export function decisionTemplate(
+  slug: string,
+  contentSha256: string,
+  evidenceSha256: string,
+  derived = false,
+) {
   return {
-    decision: "approve-and-authorize-publication",
+    decision: derived ? "authorize-derived-publication" : "approve-and-authorize-publication",
     repository,
     slug,
     contentSha256,
@@ -45,7 +50,9 @@ export function decisionTemplate(slug: string, contentSha256: string, evidenceSh
     scope: allowedFiles(slug),
     baselinePolicy: "production-equals-main",
     declaredBy: "<função ou identidade declarada>",
-    declaration: "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
+    declaration: derived
+      ? "<autorização operacional de PR, merge e deploy da tradução automaticamente validada; não é aprovação científica humana EN/ES>"
+      : "<aprovação expressa da revisão e autorização de PR, merge e deploy neste escopo>",
     authorizedAt: "<registro efetivo ISO 8601 UTC>",
     validUntil: "<validade expressamente autorizada>",
     ciRecovery: "none",
@@ -94,15 +101,29 @@ export async function publishApproved(
   const reviewedAt = new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Sao_Paulo" }).format(
     new Date(decision.authorizedAt),
   );
-  const approval = approvalSchema.parse({
-    decision: "approve-editorial-content",
-    slug,
-    contentSha256: decision.contentSha256,
-    evidenceSha256: decision.evidenceSha256,
-    declaredBy: decision.declaredBy,
-    declaration: decision.declaration,
-    reviewedAt,
-  });
+  const approval =
+    decision.decision === "authorize-derived-publication"
+      ? await readJson(root, p.approval)
+      : approvalSchema.parse({
+          decision: "approve-editorial-content",
+          slug,
+          contentSha256: decision.contentSha256,
+          evidenceSha256: decision.evidenceSha256,
+          declaredBy: decision.declaredBy,
+          declaration: decision.declaration,
+          reviewedAt,
+        });
+  if (
+    (entry as { translationOf?: unknown }).translationOf &&
+    decision.decision !== "authorize-derived-publication"
+  )
+    throw Error("Tradução derivada exige autorização operacional, sem aprovação humana fictícia.");
+  if (
+    decision.decision === "authorize-derived-publication" &&
+    (!(entry as { translationOf?: unknown }).translationOf ||
+      (approval as { decision?: string }).decision !== "validate-derived-translation")
+  )
+    throw Error("Autorização derivada exige tradução validada automaticamente.");
   const approved = approvedEntry(entry, evidence, approval, now());
   await (await import("./translation")).assertTranslationOrigin(root, slug, evidence);
   if (revision(approved) !== decision.contentSha256 || digest(evidence) !== decision.evidenceSha256)
@@ -164,7 +185,7 @@ export async function publishApproved(
     const published = JSON.parse(
       await runner(root, ["git", "show", `${baselineCommit}:${p.entry}`]),
     );
-    if (published.status === "approved")
+    if (["approved", "validated-translation"].includes(published.status))
       throw Error("Verbete já publicado; correção exige fluxo próprio.");
   }
   if ((await runner(root, ["git", "rev-parse", "origin/main"])) !== baselineCommit)

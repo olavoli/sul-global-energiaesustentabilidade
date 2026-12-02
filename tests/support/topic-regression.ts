@@ -1,7 +1,12 @@
 /** Test-only assertions. No runtime policy, publication workflow or human decision is defined here. */
 import { expect } from "bun:test";
 import proposals from "../../docs/editorial/piloto-tags-internacionais/revisoes-e-evidencias.json";
-import { topicEntryKey, type TopicEntry } from "../../src/content/topic-entry-schema";
+import {
+  topicEntryKey,
+  type TopicEntry,
+  isPublishableTopicEntry,
+} from "../../src/content/topic-entry-schema";
+import { assertTranslationOrigin } from "../../scripts/verbetes/translation";
 import {
   approvedEntry,
   digest,
@@ -45,9 +50,11 @@ export async function loadRegistryProofs(entries: readonly TopicEntry[], root = 
   for (const entry of entries.filter((e) => e.locale !== "pt-BR")) {
     const key = topicEntryKey(entry.termId, entry.locale),
       p = paths(key);
+    const evidence = await readJson(root, p.evidence);
+    await assertTranslationOrigin(root, key, evidence);
     proofs.set(key, {
       entry: await readJson(root, p.entry),
-      evidence: await readJson(root, p.evidence),
+      evidence,
       approval: await readJson(root, p.approval),
     });
   }
@@ -72,7 +79,10 @@ export function assertPreservedRegistry(
   }
   for (const entry of entries) {
     parseEntry(entry);
-    expect(entry.status, "public registry contains only approved entries").toBe("approved");
+    expect(
+      isPublishableTopicEntry(entry),
+      "public registry requires human approval or validated derivation",
+    ).toBe(true);
     if (entry.locale === "pt-BR") continue;
     assertInternationalEntry(entry, proofs, now);
   }
@@ -96,7 +106,10 @@ function assertInternationalEntry(entry: TopicEntry, proofs: RegistryProofs, now
   }
   // Reuse the official scientific, revision, evidence and approval/date checks.
   const source = parseEntry(proof.entry);
-  expect(source.status, "source file must have completed editorial transition").toBe("approved");
+  expect(
+    isPublishableTopicEntry(source),
+    "source file must have completed editorial transition",
+  ).toBe(true);
   const approved = approvedEntry(source, proof.evidence, proof.approval, now);
   expect(digest(approved), `registry equals approved source: ${key}`).toBe(digest(entry));
 }
