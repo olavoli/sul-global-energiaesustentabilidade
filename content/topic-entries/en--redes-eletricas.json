@@ -1,0 +1,34 @@
+{
+  "termId": "tag:redes-eletricas",
+  "locale": "en",
+  "format": "compact",
+  "status": "approved",
+  "sourceCheckedAt": "2026-12-01",
+  "editorialReviewedAt": "2026-12-01",
+  "title": "Power grids and flexibility",
+  "editorialClassification": "Power systems · Energy infrastructure",
+  "subtitle": "",
+  "definition": {
+    "paragraphs": [
+      "Electricity grids connect generation and consumers through transmission and distribution lines, substations, transformers, protection and control equipment. Their operation must balance supply and demand while keeping voltage and frequency within operating limits. Power-system flexibility is the ability to adjust generation, consumption or storage in response to changes, over different timescales. Flexible demand, storage, dispatchable generation and interconnections can contribute, but are not interchangeable. Network capacity and location constrain what is feasible. Planning, maintenance and coordinated operation are essential: installing more renewable generation alone does not ensure that electricity can reach users reliably."
+    ],
+    "sourceIds": [
+      "iea-grids",
+      "iea-flexibility"
+    ],
+    "title": "Scientific definition"
+  },
+  "sections": [],
+  "sources": [
+    {
+      "id": "iea-grids",
+      "citation": "International Energy Agency. Electricity Grids and Secure Energy Transitions. Paris: IEA; 2023. Revised November 2023.",
+      "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf"
+    },
+    {
+      "id": "iea-flexibility",
+      "citation": "International Energy Agency. Introduction to System Integration of Renewables. Paris: IEA; 11 March 2020.",
+      "url": "https://www.iea.org/reports/introduction-to-system-integration-of-renewables"
+    }
+  ]
+}
