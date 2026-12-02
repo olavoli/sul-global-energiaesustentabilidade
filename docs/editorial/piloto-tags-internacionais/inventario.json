@@ -1,0 +1,885 @@
+[
+  {
+    "id": "tag:redes-eletricas",
+    "key": "redes elétricas",
+    "editions": {
+      "pt-BR": {
+        "label": "redes elétricas",
+        "slug": "redes-eletricas",
+        "description": "Artigos do Sul Global sobre redes elétricas. Explore análises e explicações relacionadas a este tema."
+      },
+      "en": {
+        "label": "Power grids",
+        "slug": "power-grids",
+        "description": "Sul Global articles about Power grids. Explore related analysis and explanations."
+      },
+      "es": {
+        "label": "Redes eléctricas",
+        "slug": "redes-electricas",
+        "description": "Artículos de Sul Global sobre Redes eléctricas. Explore análisis y explicaciones relacionados."
+      }
+    },
+    "paths": {
+      "pt-BR": "/tag/redes-eletricas",
+      "en": "/en/tag/power-grids",
+      "es": "/es/tema/redes-electricas"
+    },
+    "verbete": {
+      "status": "approved",
+      "definition": {
+        "paragraphs": [
+          "Redes elétricas são conjuntos de linhas, subestações, transformadores e equipamentos de proteção e controle que conectam a geração ao consumo de eletricidade. A transmissão transporta energia entre regiões e grandes instalações; a distribuição atende os consumidores e também recebe geração conectada localmente. Sua operação exige coordenar os fluxos de potência e manter condições adequadas de tensão e frequência. No Brasil, o Sistema Interligado Nacional permite intercâmbios de energia entre subsistemas. Planejamento, manutenção e modernização das redes são necessários para integrar novas fontes e atender à demanda com segurança."
+        ],
+        "sourceIds": [
+          "ons-sin",
+          "epe-eletricidade",
+          "iea-redes"
+        ],
+        "title": "Definição científica"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "ons-sin",
+          "citation": "Operador Nacional do Sistema Elétrico. O que é o SIN [Internet]. ONS; [s.d.] [citado 2026 dez 1].",
+          "url": "https://www.ons.org.br/paginas/sobre-o-sin/o-que-e-o-sin"
+        },
+        {
+          "id": "epe-eletricidade",
+          "citation": "Empresa de Pesquisa Energética. Energia elétrica [infográfico na Internet]. ABCD Energia; [s.d.] [citado 2026 dez 1].",
+          "url": "https://www.epe.gov.br/sites-pt/abcdenergia/PublishingImages/Infogr%C3%A1ficos/eletrica.png"
+        },
+        {
+          "id": "iea-redes",
+          "citation": "International Energy Agency. Electricity grids and secure energy transitions [Internet]. Paris: IEA; 2023. Versão revisada, novembro de 2023 [citado 2026 dez 1].",
+          "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf"
+        }
+      ]
+    },
+    "articles": [
+      {
+        "slug": "o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+        "title": "O que acontece com a rede quando todo mundo instala painel solar?",
+        "path": "/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+      },
+      {
+        "slug": "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+        "title": "A inteligência artificial vai virar um problema para o sistema elétrico?",
+        "path": "/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+      },
+      {
+        "slug": "o-paradoxo-da-energia-barata",
+        "title": "O paradoxo da energia barata: Por que a conta de luz não cai apesar da revolução solar e eólica?",
+        "path": "/artigo/o-paradoxo-da-energia-barata"
+      },
+      {
+        "slug": "a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+        "title": "A Conta da Transição Energética: Entre a Geração Barata e o Sistema Complexo",
+        "path": "/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+      },
+      {
+        "slug": "a-rede-eletrica-esta-preparada-para-a-transicao-energetica",
+        "title": "A rede elétrica está preparada para a transição energética?",
+        "path": "/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+      },
+      {
+        "slug": "temos-energia-por-que-nao-conseguimos-conecta-la-a-rede",
+        "title": "Temos energia. Por que não conseguimos conectá-la à rede?",
+        "path": "/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+      }
+    ],
+    "international": [
+      {
+        "locale": "en",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "url": "/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "url": "/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "o-paradoxo-da-energia-barata",
+            "url": "/artigo/o-paradoxo-da-energia-barata",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "url": "/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-rede-eletrica-esta-preparada-para-a-transicao-energetica",
+            "url": "/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "temos-energia-por-que-nao-conseguimos-conecta-la-a-rede",
+            "url": "/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      },
+      {
+        "locale": "es",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "url": "/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "url": "/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "o-paradoxo-da-energia-barata",
+            "url": "/artigo/o-paradoxo-da-energia-barata",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "url": "/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-rede-eletrica-esta-preparada-para-a-transicao-energetica",
+            "url": "/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "temos-energia-por-que-nao-conseguimos-conecta-la-a-rede",
+            "url": "/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      }
+    ]
+  },
+  {
+    "id": "tag:armazenamento-de-energia",
+    "key": "armazenamento de energia",
+    "editions": {
+      "pt-BR": {
+        "label": "armazenamento de energia",
+        "slug": "armazenamento-de-energia",
+        "description": "Artigos do Sul Global sobre armazenamento de energia. Explore análises e explicações relacionadas a este tema."
+      },
+      "en": {
+        "label": "Energy storage",
+        "slug": "energy-storage",
+        "description": "Sul Global articles about Energy storage. Explore related analysis and explanations."
+      },
+      "es": {
+        "label": "Almacenamiento de energía",
+        "slug": "almacenamiento-de-energia",
+        "description": "Artículos de Sul Global sobre Almacenamiento de energía. Explore análisis y explicaciones relacionados."
+      }
+    },
+    "paths": {
+      "pt-BR": "/tag/armazenamento-de-energia",
+      "en": "/en/tag/energy-storage",
+      "es": "/es/tema/almacenamiento-de-energia"
+    },
+    "verbete": {
+      "status": "approved",
+      "definition": {
+        "paragraphs": [
+          "Armazenar energia é conservar energia em uma forma que permita utilizá-la mais tarde. No sistema elétrico, isso pode envolver transformar eletricidade em energia química, potencial ou térmica e depois entregá-la na forma necessária à aplicação. Baterias são uma possibilidade, não a única."
+        ],
+        "sourceIds": [
+          "doe-storage"
+        ],
+        "title": "O que significa armazenar energia?"
+      },
+      "sections": [
+        {
+          "paragraphs": [
+            "Potência, medida em kW ou MW, indica a taxa de entrega de energia. Capacidade energética, em kWh ou MWh, indica a quantidade disponível. A duração em uma descarga constante é a razão entre energia utilizável e potência.",
+            "Exemplo idealizado: um sistema com 4 MWh utilizáveis, descarregando a 1 MW, teria duração de quatro horas. Isso não informa, sozinho, tempo de resposta, eficiência ou vida útil. Energia nominal e energia efetivamente utilizável não devem ser confundidas."
+          ],
+          "sourceIds": [
+            "eia-duration"
+          ],
+          "id": "grandezas",
+          "kind": "context",
+          "title": "Potência, energia e duração"
+        },
+        {
+          "paragraphs": [
+            "Baterias armazenam energia por processos eletroquímicos. Usinas reversíveis utilizam água bombeada para um reservatório mais alto. Sistemas térmicos podem conservar calor para uso posterior. Essas soluções não são intercambiáveis sem considerar o serviço e a infraestrutura.",
+            "Armazenamento pode deslocar o uso da energia para outro horário e ajudar a equilibrar oferta e demanda. A escolha depende, entre outros fatores, da potência exigida, da duração e do local de instalação."
+          ],
+          "sourceIds": [
+            "doe-storage",
+            "epa-storage"
+          ],
+          "id": "tecnologias",
+          "kind": "applications",
+          "title": "Tecnologias para necessidades diferentes"
+        },
+        {
+          "paragraphs": [
+            "A eficiência de um ciclo completo compara a energia recuperada com a fornecida ao sistema dentro de uma fronteira definida. Há perdas de conversão e consumos auxiliares; não se deve pressupor rendimento de 100%. Comparar tecnologias exige usar fronteiras equivalentes.",
+            "Duração mede tempo de entrega; eficiência compara recuperação de energia. São grandezas diferentes."
+          ],
+          "sourceIds": [
+            "doe-storage"
+          ],
+          "id": "eficiencia",
+          "kind": "other",
+          "title": "Por que nem toda energia retorna"
+        },
+        {
+          "paragraphs": [
+            "Armazenar eletricidade não torna sua origem automaticamente renovável. As emissões associadas dependem também de como o sistema é carregado e operado. Fabricação, materiais e descarte acrescentam impactos próprios.",
+            "Um projeto deve ser avaliado pelo serviço que entrega, pelos custos e pelos efeitos ambientais ao longo de sua utilização, em vez de apenas pela capacidade anunciada."
+          ],
+          "sourceIds": [
+            "epa-storage"
+          ],
+          "id": "avaliacao",
+          "kind": "challenges",
+          "title": "Benefícios e impactos dependem da operação"
+        }
+      ],
+      "sources": [
+        {
+          "id": "doe-storage",
+          "citation": "United States Department of Energy. Solar Integration: Solar Energy and Storage Basics. Página institucional sem data de publicação indicada.",
+          "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics"
+        },
+        {
+          "id": "eia-duration",
+          "citation": "United States Energy Information Administration. Duration of utility-scale batteries depends on how they’re used. Today in Energy; 2022.",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=51798"
+        },
+        {
+          "id": "epa-storage",
+          "citation": "United States Environmental Protection Agency. Electricity Storage. Página institucional.",
+          "url": "https://www.epa.gov/energy/electricity-storage"
+        }
+      ]
+    },
+    "articles": [
+      {
+        "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+        "title": "Hidrogênio verde: onde Santa Catarina pode produzir, armazenar e consumir?",
+        "path": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+      },
+      {
+        "slug": "o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+        "title": "O que acontece com a rede quando todo mundo instala painel solar?",
+        "path": "/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+      },
+      {
+        "slug": "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+        "title": "A inteligência artificial vai virar um problema para o sistema elétrico?",
+        "path": "/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+      },
+      {
+        "slug": "a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+        "title": "A Conta da Transição Energética: Entre a Geração Barata e o Sistema Complexo",
+        "path": "/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+      },
+      {
+        "slug": "uma-bateria-precisa-mesmo-ser-pequena",
+        "title": "Uma bateria precisa mesmo ser pequena?",
+        "path": "/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+      },
+      {
+        "slug": "baterias-de-sodio-estao-chegando",
+        "title": "Baterias de sódio estão chegando. Elas vão substituir o lítio?",
+        "path": "/artigo/baterias-de-sodio-estao-chegando"
+      },
+      {
+        "slug": "por-que-armazenar-energia-e-tao-dificil",
+        "title": "Por que armazenar energia é tão difícil?",
+        "path": "/artigo/por-que-armazenar-energia-e-tao-dificil"
+      }
+    ],
+    "international": [
+      {
+        "locale": "en",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "url": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "url": "/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "url": "/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "url": "/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "uma-bateria-precisa-mesmo-ser-pequena",
+            "url": "/artigo/uma-bateria-precisa-mesmo-ser-pequena",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "baterias-de-sodio-estao-chegando",
+            "url": "/artigo/baterias-de-sodio-estao-chegando",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "por-que-armazenar-energia-e-tao-dificil",
+            "url": "/artigo/por-que-armazenar-energia-e-tao-dificil",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      },
+      {
+        "locale": "es",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "url": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "url": "/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "url": "/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "url": "/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "uma-bateria-precisa-mesmo-ser-pequena",
+            "url": "/artigo/uma-bateria-precisa-mesmo-ser-pequena",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "baterias-de-sodio-estao-chegando",
+            "url": "/artigo/baterias-de-sodio-estao-chegando",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "por-que-armazenar-energia-e-tao-dificil",
+            "url": "/artigo/por-que-armazenar-energia-e-tao-dificil",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      }
+    ]
+  },
+  {
+    "id": "tag:transicao-energetica",
+    "key": "transição energética",
+    "editions": {
+      "pt-BR": {
+        "label": "transição energética",
+        "slug": "transicao-energetica",
+        "description": "Artigos do Sul Global sobre transição energética. Explore análises e explicações relacionadas a este tema."
+      },
+      "en": {
+        "label": "Energy transition",
+        "slug": "energy-transition",
+        "description": "Sul Global articles about Energy transition. Explore related analysis and explanations."
+      },
+      "es": {
+        "label": "Transición energética",
+        "slug": "transicion-energetica",
+        "description": "Artículos de Sul Global sobre Transición energética. Explore análisis y explicaciones relacionados."
+      }
+    },
+    "paths": {
+      "pt-BR": "/tag/transicao-energetica",
+      "en": "/en/tag/energy-transition",
+      "es": "/es/tema/transicion-energetica"
+    },
+    "verbete": {
+      "status": "approved",
+      "definition": {
+        "paragraphs": [
+          "Transição energética é a transformação das formas de produzir, transportar e utilizar energia. No debate climático contemporâneo, envolve reduzir emissões e dependência de combustíveis fósseis, combinando fontes de menores emissões, eficiência e mudanças nos usos finais. Não se resume a instalar uma nova tecnologia."
+        ],
+        "sourceIds": [
+          "iea-outlook"
+        ],
+        "title": "O que é transição energética?"
+      },
+      "sections": [
+        {
+          "paragraphs": [
+            "Eletrificar usos e ampliar a geração renovável exige compatibilizar redes, armazenamento e operação. A infraestrutura precisa conectar a produção aos consumidores e responder à variação de oferta e demanda.",
+            "Por isso, comparar apenas o custo de uma usina não resolve toda a avaliação do sistema. Expansão da rede e integração das tecnologias também fazem parte das escolhas de investimento."
+          ],
+          "sourceIds": [
+            "iea-outlook"
+          ],
+          "id": "sistema",
+          "kind": "context",
+          "title": "Geração é apenas uma parte do sistema"
+        },
+        {
+          "paragraphs": [
+            "Projetos dependem de capital, regras e condições de financiamento. Uma tecnologia competitiva pode encontrar obstáculos onde o custo do capital é elevado ou há riscos difíceis de administrar.",
+            "Financiamento público, privado e cooperação internacional têm papéis distintos. A análise deve considerar tanto a viabilidade do projeto quanto acesso à energia e benefícios para a população, sem confundir anúncio de recursos com investimento realizado."
+          ],
+          "sourceIds": [
+            "iea-outlook",
+            "irena-finance"
+          ],
+          "id": "financiamento",
+          "kind": "challenges",
+          "title": "Quem financia a transformação?"
+        },
+        {
+          "paragraphs": [
+            "Os efeitos de uma mudança energética não se distribuem igualmente. A transição justa incorpora diálogo social, proteção social e trabalho decente às decisões, em vez de tratar essas questões como efeitos automáticos do crescimento tecnológico.",
+            "A orientação da OIT destaca a participação de governos, trabalhadores e empregadores. No território, a avaliação precisa tornar visíveis as pessoas afetadas, além dos equipamentos instalados."
+          ],
+          "sourceIds": [
+            "ilo-just-transition"
+          ],
+          "id": "dimensao-social",
+          "kind": "other",
+          "title": "Trabalho, território e participação"
+        },
+        {
+          "paragraphs": [
+            "Uma leitura crítica pode perguntar quais emissões são reduzidas, qual infraestrutura falta, quem financia e como os grupos afetados participam. Essas perguntas ajudam a distinguir um projeto isolado de uma transformação consistente do sistema.",
+            "Os cenários de instituições de energia descrevem caminhos condicionados a hipóteses e políticas. Não são garantias de que determinado resultado ocorrerá em um país ou região."
+          ],
+          "sourceIds": [
+            "iea-outlook",
+            "ilo-just-transition"
+          ],
+          "id": "criterios",
+          "kind": "applications",
+          "title": "Como avaliar propostas concretas"
+        }
+      ],
+      "sources": [
+        {
+          "id": "iea-outlook",
+          "citation": "International Energy Agency. World Energy Outlook 2024: executive summary. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2024/executive-summary"
+        },
+        {
+          "id": "irena-finance",
+          "citation": "International Renewable Energy Agency. World Energy Transitions Outlook 2024: 1.5°C pathway. Abu Dhabi: IRENA; 2024. Trechos sobre financiamento.",
+          "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Nov/IRENA_World_energy_transitions_outlook_2024.pdf"
+        },
+        {
+          "id": "ilo-just-transition",
+          "citation": "International Labour Organization. Guidelines for a just transition towards environmentally sustainable economies and societies for all. Página de publicação; 2 fev. 2016.",
+          "url": "https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies"
+        }
+      ]
+    },
+    "articles": [
+      {
+        "slug": "a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+        "title": "A Termodinâmica do Dinheiro: O que falta para o hidrogênio verde decolar em Santa Catarina até 2030?",
+        "path": "/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+      },
+      {
+        "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+        "title": "Hidrogênio verde: onde Santa Catarina pode produzir, armazenar e consumir?",
+        "path": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+      },
+      {
+        "slug": "hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+        "title": "Hidrogênio verde em Santa Catarina: da pesquisa à indústria, o que já é realidade?",
+        "path": "/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+      }
+    ],
+    "international": [
+      {
+        "locale": "en",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "url": "/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "url": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "url": "/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      },
+      {
+        "locale": "es",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "url": "/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "url": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "url": "/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      }
+    ]
+  },
+  {
+    "id": "tag:minerais-criticos",
+    "key": "minerais críticos",
+    "editions": {
+      "pt-BR": {
+        "label": "minerais críticos",
+        "slug": "minerais-criticos",
+        "description": "Artigos do Sul Global sobre minerais críticos. Explore análises e explicações relacionadas a este tema."
+      },
+      "en": {
+        "label": "Critical minerals",
+        "slug": "critical-minerals",
+        "description": "Sul Global articles about Critical minerals. Explore related analysis and explanations."
+      },
+      "es": {
+        "label": "Minerales críticos",
+        "slug": "minerales-criticos",
+        "description": "Artículos de Sul Global sobre Minerales críticos. Explore análisis y explicaciones relacionados."
+      }
+    },
+    "paths": {
+      "pt-BR": "/tag/minerais-criticos",
+      "en": "/en/tag/critical-minerals",
+      "es": "/es/tema/minerales-criticos"
+    },
+    "verbete": null,
+    "articles": [
+      {
+        "slug": "terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3",
+        "title": "Terras raras: o Brasil pode construir sua independência tecnológica até 2040?",
+        "path": "/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+      },
+      {
+        "slug": "terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2",
+        "title": "Terras raras: O Brasil tem os minerais, mas quem domina a tecnologia?",
+        "path": "/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+      },
+      {
+        "slug": "terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
+        "title": "Terras raras: Os 17 elementos que movem a tecnologia e colocam o Brasil no centro de uma disputa mundial",
+        "path": "/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+      },
+      {
+        "slug": "a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos",
+        "title": "A transição energética pode criar uma nova dependência mineral?",
+        "path": "/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+      },
+      {
+        "slug": "a-transicao-energetica-vai-ficar-sem-cobre",
+        "title": "A transição energética vai ficar sem cobre?"
+      }
+    ],
+    "international": [
+      {
+        "locale": "en",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3",
+            "url": "/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2",
+            "url": "/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
+            "url": "/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos",
+            "url": "/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-transicao-energetica-vai-ficar-sem-cobre",
+            "url": "/artigo/a-transicao-energetica-vai-ficar-sem-cobre",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      },
+      {
+        "locale": "es",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3",
+            "url": "/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2",
+            "url": "/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
+            "url": "/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos",
+            "url": "/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "a-transicao-energetica-vai-ficar-sem-cobre",
+            "url": "/artigo/a-transicao-energetica-vai-ficar-sem-cobre",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      }
+    ]
+  },
+  {
+    "id": "tag:hidrogenio-verde",
+    "key": "hidrogênio verde",
+    "editions": {
+      "pt-BR": {
+        "label": "hidrogênio verde",
+        "slug": "hidrogenio-verde",
+        "description": "Artigos do Sul Global sobre hidrogênio verde. Explore análises e explicações relacionadas a este tema."
+      },
+      "en": {
+        "label": "Green hydrogen",
+        "slug": "green-hydrogen",
+        "description": "Sul Global articles about Green hydrogen. Explore related analysis and explanations."
+      },
+      "es": {
+        "label": "Hidrógeno verde",
+        "slug": "hidrogeno-verde",
+        "description": "Artículos de Sul Global sobre Hidrógeno verde. Explore análisis y explicaciones relacionados."
+      }
+    },
+    "paths": {
+      "pt-BR": "/tag/hidrogenio-verde",
+      "en": "/en/tag/green-hydrogen",
+      "es": "/es/tema/hidrogeno-verde"
+    },
+    "verbete": {
+      "status": "approved",
+      "definition": {
+        "paragraphs": [
+          "Neste verbete, hidrogênio verde é o H₂ obtido por eletrólise da água com eletricidade de fontes renováveis. O termo descreve uma rota de produção; não significa ausência de impactos ambientais em toda a cadeia."
+        ],
+        "sourceIds": [
+          "doe-electrolysis",
+          "iea-emissions"
+        ],
+        "title": "O que é hidrogênio verde?"
+      },
+      "sections": [
+        {
+          "paragraphs": [
+            "No eletrolisador, a eletricidade permite separar água em hidrogênio e oxigênio. Há tecnologias com diferentes eletrólitos e condições de operação, como alcalina, membrana de troca de prótons (PEM) e óxido sólido.",
+            "A eletrólise também pode usar eletricidade não renovável. Por isso, identificar o equipamento não basta: é necessário conhecer a origem da eletricidade utilizada."
+          ],
+          "sourceIds": [
+            "doe-electrolysis"
+          ],
+          "id": "producao",
+          "kind": "production",
+          "title": "Como é produzido?"
+        },
+        {
+          "paragraphs": [
+            "O eletrolisador não emite CO₂ diretamente ao separar a água. Entretanto, a geração de eletricidade e a fabricação dos equipamentos podem gerar emissões. Avaliar o ciclo de vida exige explicitar quais etapas entram na conta.",
+            "Converter e transportar hidrogênio também requer energia. O benefício climático depende da cadeia considerada e da alternativa substituída; não pode ser inferido apenas da palavra “verde”."
+          ],
+          "sourceIds": [
+            "iea-emissions"
+          ],
+          "id": "contexto",
+          "kind": "context",
+          "title": "Emissões diretas e ciclo de vida"
+        },
+        {
+          "paragraphs": [
+            "O hidrogênio é usado no refino e como insumo para amônia e metanol. Também pode participar de rotas siderúrgicas. Substituir hidrogênio de origem fóssil por uma rota de menores emissões é uma possibilidade de descarbonização, condicionada ao processo completo.",
+            "Combustíveis derivados e armazenamento energético são outras aplicações possíveis. Sua adequação deve considerar conversões, infraestrutura e perdas de energia, em vez de pressupor que o hidrogênio seja a melhor solução para todos os usos."
+          ],
+          "sourceIds": [
+            "iea-future",
+            "iea-emissions"
+          ],
+          "id": "aplicacoes",
+          "kind": "applications",
+          "title": "Aplicações industriais"
+        },
+        {
+          "paragraphs": [
+            "Preço e origem da eletricidade, investimento em eletrolisadores e infraestrutura de entrega influenciam a viabilidade. Produção, transporte e demanda precisam ser coordenados.",
+            "O desempenho ambiental depende da avaliação da cadeia. Já a viabilidade econômica depende também de compradores e condições de mercado: uma possibilidade tecnológica não equivale a uma operação comercial confirmada."
+          ],
+          "sourceIds": [
+            "iea-future",
+            "iea-emissions"
+          ],
+          "id": "desafios",
+          "kind": "challenges",
+          "title": "Desafios técnicos, ambientais e econômicos"
+        },
+        {
+          "paragraphs": [
+            "Hipóteses ilustrativas: consumo de 52 kWh de eletricidade por kg de H₂ e preço de R$ 300/MWh. Como 1 MWh corresponde a 1.000 kWh, a parcela elétrica seria 52 × 300 ÷ 1.000 = R$ 15,60/kg.",
+            "O valor de 52 kWh/kg é uma premissa do exemplo, não um desempenho universal atribuído ao DOE ou à IEA. Assume-se que o consumo informado corresponde à energia elétrica contabilizada para a produção; consumos auxiliares não incluídos nessa fronteira exigiriam cálculo adicional.",
+            "A conta não representa o custo total: não estima investimento, financiamento, água, manutenção, armazenamento ou transporte. Tampouco é uma tarifa vigente ou proposta comercial. A referência abaixo sustenta a importância da eletricidade e do investimento, não os números hipotéticos escolhidos."
+          ],
+          "sourceIds": [
+            "iea-future"
+          ],
+          "id": "exemplo-economico",
+          "kind": "example",
+          "title": "Exemplo econômico: somente a parcela elétrica"
+        }
+      ],
+      "sources": [
+        {
+          "id": "doe-electrolysis",
+          "citation": "United States Department of Energy. Hydrogen Production: Electrolysis. Atualizado em 13 out. 2026.",
+          "url": "https://www.energy.gov/cmei/fuels/hydrogen-production-electrolysis"
+        },
+        {
+          "id": "iea-emissions",
+          "citation": "International Energy Agency. Global Hydrogen Review 2024: GHG emissions of hydrogen and its derivatives. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/global-hydrogen-review-2024/ghg-emissions-of-hydrogen-and-its-derivatives"
+        },
+        {
+          "id": "iea-future",
+          "citation": "International Energy Agency. The Future of Hydrogen. Paris: IEA; 2019. Referência de fundamentos, não de estatísticas atuais.",
+          "url": "https://www.iea.org/reports/the-future-of-hydrogen"
+        }
+      ]
+    },
+    "articles": [
+      {
+        "slug": "a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+        "title": "A Termodinâmica do Dinheiro: O que falta para o hidrogênio verde decolar em Santa Catarina até 2030?",
+        "path": "/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+      },
+      {
+        "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+        "title": "Hidrogênio verde: onde Santa Catarina pode produzir, armazenar e consumir?",
+        "path": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+      },
+      {
+        "slug": "hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+        "title": "Hidrogênio verde em Santa Catarina: da pesquisa à indústria, o que já é realidade?",
+        "path": "/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+      },
+      {
+        "slug": "por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade",
+        "title": "Por que o hidrogênio verde não vai substituir toda a eletricidade?",
+        "path": "/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+      }
+    ],
+    "international": [
+      {
+        "locale": "en",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "url": "/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "url": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "url": "/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade",
+            "url": "/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      },
+      {
+        "locale": "es",
+        "indexable": true,
+        "related": [
+          {
+            "slug": "a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "url": "/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "url": "/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "url": "/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",
+            "fullTextLocale": "pt-BR"
+          },
+          {
+            "slug": "por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade",
+            "url": "/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade",
+            "fullTextLocale": "pt-BR"
+          }
+        ],
+        "fullTranslations": []
+      }
+    ]
+  }
+]

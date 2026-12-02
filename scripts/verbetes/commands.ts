@@ -1,3 +1,4 @@
+import { topicEntryKey } from "../../src/content/topic-entry-schema";
 import { mkdir, appendFile, readFile, readdir, rm, stat, lstat, open } from "node:fs/promises";
 import { resolve, join, dirname, basename } from "node:path";
 import { createHash } from "node:crypto";
@@ -18,7 +19,7 @@ import {
   recordValidation,
   writeReport,
 } from "./store";
-import { getTagTopic } from "../../src/content/tags";
+import { workflowTopic } from "./topic";
 import {
   compareWithActiveWorker,
   assertProductionConfig,
@@ -106,6 +107,7 @@ export const localTests = [
   "scripts/verbetes/workflow.test.ts",
   "scripts/verbetes/adapters.test.ts",
   "src/content/topic-entry-compact.test.tsx",
+  "scripts/verbetes/international.test.tsx",
   "src/content/topic-entry-water-energy.test.tsx",
   "src/content/topic-entries.test.tsx",
   "src/content/topic-entries-stage3.test.tsx",
@@ -386,6 +388,8 @@ export async function executeRelease(
     await readJson(root, p.approval),
     now(),
   );
+  if (topicEntryKey(e.termId, e.locale) !== slug)
+    throw Error("Identidade do release diverge do verbete/idioma.");
   const auth = (await import("./model")).authorizationSchema.parse(rawAuthorization);
   const ledger = `.wrangler/verbetes/${slug}/release.jsonl`;
   const journal = await safePath(root, ledger, false);
@@ -428,7 +432,7 @@ export async function executeRelease(
                   "Caminho de release longo no Windows; usar checkout mais curto, sem alterar permissões ou opções globais.",
                 );
             }
-            if (!getTagTopic(slug)?.articles.length)
+            if (!workflowTopic(slug)?.articles.length)
               throw Error(
                 "Publicação exige artigo efetivamente publicado relacionado; nenhuma associação artificial.",
               );

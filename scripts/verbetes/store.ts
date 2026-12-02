@@ -1,6 +1,11 @@
 import { readFile, writeFile, mkdir, readdir, realpath, rename, lstat } from "node:fs/promises";
 import { join, resolve, relative, isAbsolute, dirname } from "node:path";
-import { topicEntrySchema, type TopicEntry } from "../../src/content/topic-entry-schema";
+import {
+  topicEntrySchema,
+  topicEntryIdentity,
+  topicEntryKey,
+  type TopicEntry,
+} from "../../src/content/topic-entry-schema";
 import { taxonomyCatalog } from "../../src/content/taxonomy-catalog";
 import { legacyTopicEntries } from "../../src/content/topic-entries-legacy";
 import {
@@ -18,6 +23,7 @@ export const managedDirectory = "content/topic-entries";
 export const generatedPath = "src/content/generated/topic-entries.ts";
 export const paths = (slug: string) => {
   slugSchema.parse(slug);
+  topicEntryIdentity(slug);
   return {
     entry: `${managedDirectory}/${slug}.json`,
     evidence: `docs/editorial/verbetes/${slug}/evidence.json`,
@@ -76,13 +82,14 @@ export async function writeJson(root: string, path: string, value: unknown, excl
 export async function inspect(root: string, slug: string, now = new Date()) {
   const p = paths(slug),
     raw = await optionalJson(root, p.entry);
-  const term = taxonomyCatalog.find((t) => t.id === "tag:" + slug);
+  const identity = topicEntryIdentity(slug);
+  const term = taxonomyCatalog.find((t) => t.kind === "tag" && t.id === "tag:" + identity.slug);
   const blockers: string[] = [];
   if (!term) blockers.push("Termo ausente na taxonomia; não criar tag automaticamente.");
   const parsed = topicEntrySchema.safeParse(raw);
   if (!parsed.success)
     blockers.push("Protótipo ausente ou incompleto; preencher conteúdo e fontes reais.");
-  if (parsed.success && parsed.data.termId !== "tag:" + slug)
+  if (parsed.success && topicEntryKey(parsed.data.termId, parsed.data.locale) !== slug)
     blockers.push("Identidade do arquivo divergente.");
   const evidence = await optionalJson(root, p.evidence),
     approval = await optionalJson(root, p.approval);
@@ -111,6 +118,7 @@ export async function inspect(root: string, slug: string, now = new Date()) {
   }
   return {
     slug,
+    locale: identity.locale,
     state: parsed.success ? parsed.data.status : "prototype-incomplete",
     revision: parsed.success ? revision(parsed.data) : null,
     evidenceSha256: evidenceSchema.safeParse(evidence).success
@@ -233,11 +241,10 @@ export async function scaffold(
   legacyIds: string[],
   format: "compact" | "full" = "full",
 ) {
-  const term = taxonomyCatalog.find(
-    (t) => t.kind === "tag" && t.id === "tag:" + slugSchema.parse(slug),
-  );
+  const identity = topicEntryIdentity(slug);
+  const term = taxonomyCatalog.find((t) => t.kind === "tag" && t.id === "tag:" + identity.slug);
   if (!term) throw Error("Tag inexistente; cadastro automático proibido.");
-  if (legacyIds.includes(term.id))
+  if (identity.locale === "pt-BR" && legacyIds.includes(term.id))
     throw Error("Verbete existente preservado; não usar como fixture ou sobrescrever.");
   const p = paths(slug);
   const titles = ["Contexto e importância", "Aplicações", "Desafios e limitações"];
@@ -247,12 +254,12 @@ export async function scaffold(
     p.entry,
     {
       termId: term.id,
-      locale: "pt-BR",
+      locale: identity.locale,
       ...(format === "compact" ? { format } : {}),
       status: "prototype",
       sourceCheckedAt: null,
       editorialReviewedAt: null,
-      title: term.editions["pt-BR"].label,
+      title: term.editions[identity.locale].label,
       editorialClassification: "",
       subtitle: "",
       definition: { title: "Definição científica", paragraphs: [], sourceIds: [] },
@@ -283,11 +290,15 @@ export async function generateManaged(root: string, check = false, now = new Dat
     const slug = name.slice(0, -5),
       p = paths(slug),
       raw = await readJson(root, p.entry);
-    if (legacyTopicEntries.some((e) => e.termId === "tag:" + slug))
+    if (legacyTopicEntries.some((e) => topicEntryKey(e.termId, e.locale) === slug))
       throw Error("Cadastro gerenciado não pode substituir verbete existente.");
-    if ((raw as { status?: string }).status === "prototype") continue;
+    const identity = raw as { termId: string; locale: TopicEntry["locale"]; status?: string };
+    if (topicEntryKey(identity.termId, identity.locale) !== slug)
+      throw Error("Identidade divergente no cadastro.");
+    if (identity.status === "prototype") continue;
     const entry = parseEntry(raw);
-    if (entry.termId !== "tag:" + slug) throw Error("Identidade divergente no cadastro.");
+    if (topicEntryKey(entry.termId, entry.locale) !== slug)
+      throw Error("Identidade divergente no cadastro.");
     const approved = approvedEntry(
       entry,
       await readJson(root, p.evidence),

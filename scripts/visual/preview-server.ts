@@ -28,7 +28,7 @@ const server = await createServer({
         "terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
     ),
   },
-  optimizeDeps: { entries: [previewEntry] },
+  optimizeDeps: { entries: [previewEntry, "scripts/visual/topic-preview-entry.tsx"] },
   plugins: [
     react(),
     tailwind(),
@@ -60,7 +60,7 @@ const server = await createServer({
             res.end(
               await server.transformIndexHtml(
                 req.url ?? "/",
-                `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Local editorial preview — NOT PUBLISHED</title></head><body><div id="root"></div><script type="module" src="/${previewEntry}"></script></body></html>`,
+                `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Local editorial preview — NOT PUBLISHED</title></head><body><div id="root"></div><script type="module" src="/${req.url?.startsWith("/__topic-review?") ? "scripts/visual/topic-preview-entry.tsx" : previewEntry}"></script></body></html>`,
               ),
             );
           } catch (error) {

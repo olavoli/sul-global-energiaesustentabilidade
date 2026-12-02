@@ -4,10 +4,12 @@ import { resolveCanonical, socialMeta, breadcrumbJsonLd } from "./seo";
 import { taxonomyAlternates, type LocalizedTopic } from "../content/taxonomy-topics";
 import type { TranslationRecord } from "../content/translation-schema";
 import { ogLocales } from "../content/i18n";
+import { getTopicEntry, topicEntries, type TopicEntry } from "../content/topic-entries";
 export function taxonomyHead(
   topic: LocalizedTopic | undefined,
   enabled = siteConfig.indexingEnabled,
   records?: readonly TranslationRecord[],
+  entries: readonly TopicEntry[] = topicEntries,
 ) {
   if (!topic)
     return {
@@ -16,8 +18,13 @@ export function taxonomyHead(
   const { locale, label, path, indexable, term } = topic;
   const editorial =
     term.kind === "tag" ? verifiedTagApproval(term.editions[locale].slug, locale)?.seo : undefined;
-  const title = editorial?.title ?? `${label} — Sul Global`;
-  const description = editorial?.description ?? topic.description;
+  const entry =
+    locale !== "pt-BR" && term.kind === "tag"
+      ? getTopicEntry(topic.slug, locale, entries)
+      : undefined;
+  const title = editorial?.title ?? `${entry?.title ?? label} — Sul Global`;
+  const description =
+    editorial?.description ?? entry?.definition.paragraphs[0] ?? topic.description;
   const home = locale === "en" ? "Home" : locale === "es" ? "Inicio" : "Início";
   return {
     meta: [

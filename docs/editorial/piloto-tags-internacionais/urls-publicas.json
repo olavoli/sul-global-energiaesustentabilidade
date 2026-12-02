@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://sulglobalenergia.com.br/en/tag/power-grids",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/en/tag/power-grids",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/en/tag/power-grids\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/es/tema/redes-electricas",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/es/tema/redes-electricas",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/es/tema/redes-electricas\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/en/tag/energy-storage",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/en/tag/energy-storage",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/en/tag/energy-storage\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/es/tema/almacenamiento-de-energia",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/es/tema/almacenamiento-de-energia",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/es/tema/almacenamiento-de-energia\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/en/tag/energy-transition",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/en/tag/energy-transition",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/en/tag/energy-transition\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/es/tema/transicion-energetica",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/es/tema/transicion-energetica",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/es/tema/transicion-energetica\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/en/tag/critical-minerals",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/en/tag/critical-minerals",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/en/tag/critical-minerals\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/es/tema/minerales-criticos",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/es/tema/minerales-criticos",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/es/tema/minerales-criticos\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/en/tag/green-hydrogen",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/en/tag/green-hydrogen",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/en/tag/green-hydrogen\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  },
+  {
+    "url": "https://sulglobalenergia.com.br/es/tema/hidrogeno-verde",
+    "status": 200,
+    "finalUrl": "https://sulglobalenergia.com.br/es/tema/hidrogeno-verde",
+    "canonical": [
+      "<link rel=\"canonical\" href=\"https://sulglobalenergia.com.br/es/tema/hidrogeno-verde\"/>"
+    ],
+    "robots": [
+      "<meta name=\"robots\" content=\"index, follow\"/>"
+    ],
+    "xRobots": null
+  }
+]

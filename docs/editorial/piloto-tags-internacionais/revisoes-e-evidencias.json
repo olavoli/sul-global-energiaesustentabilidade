@@ -1,0 +1,874 @@
+[
+  {
+    "key": "redes-eletricas:en",
+    "entry": {
+      "termId": "tag:redes-eletricas",
+      "locale": "en",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Power grids and flexibility",
+      "editorialClassification": "Power systems · Energy infrastructure",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "Electricity grids connect generation and consumers through transmission and distribution lines, substations, transformers, protection and control equipment. Their operation must balance supply and demand while keeping voltage and frequency within operating limits. Power-system flexibility is the ability to adjust generation, consumption or storage in response to changes, over different timescales. Flexible demand, storage, dispatchable generation and interconnections can contribute, but are not interchangeable. Network capacity and location constrain what is feasible. Planning, maintenance and coordinated operation are essential: installing more renewable generation alone does not ensure that electricity can reach users reliably."
+        ],
+        "sourceIds": [
+          "iea-grids",
+          "iea-flexibility"
+        ],
+        "title": "Scientific definition"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "iea-grids",
+          "citation": "International Energy Agency. Electricity Grids and Secure Energy Transitions. Paris: IEA; 2023. Revised November 2023.",
+          "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf"
+        },
+        {
+          "id": "iea-flexibility",
+          "citation": "International Energy Agency. Introduction to System Integration of Renewables. Paris: IEA; 11 March 2020.",
+          "url": "https://www.iea.org/reports/introduction-to-system-integration-of-renewables"
+        }
+      ]
+    },
+    "contentSha256": "2e902389a93306d2f5b74937fe6ffe8fb34b6665d3a80035738483e118ae16f6",
+    "evidence": {
+      "contentSha256": "2e902389a93306d2f5b74937fe6ffe8fb34b6665d3a80035738483e118ae16f6",
+      "sources": [
+        {
+          "sourceId": "iea-grids",
+          "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Grids 101: linhas, transformadores, subestações, controle, frequência e limites de conexão. Relatório de 2023; não utilizado para estatísticas atuais.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-flexibility",
+          "url": "https://www.iea.org/reports/introduction-to-system-integration-of-renewables",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Define flexibilidade em múltiplas escalas temporais e distingue geração, redes/interconexões, armazenamento e recursos distribuídos; soluções dependem do sistema.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "dc426873deee62eaf22be84a7e931b2c7ec760c239fea6330ae6a2e152237edd",
+    "validation": {
+      "words": 92,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "en--redes-eletricas",
+    "previousHashes": {
+      "contentSha256": "db9840e3682133b4b5325e7fb8479295732b84215001dfe21590459e173a6dc9",
+      "evidenceSha256": "23d2e9faa921f9e6a56ce658562c2a885e889f3bccded1a729e16a65ec09b0e3"
+    }
+  },
+  {
+    "key": "redes-eletricas:es",
+    "entry": {
+      "termId": "tag:redes-eletricas",
+      "locale": "es",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Redes eléctricas y flexibilidad",
+      "editorialClassification": "Sistemas eléctricos · Infraestructura energética",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "Las redes eléctricas conectan la generación con los consumidores mediante líneas de transmisión y distribución, subestaciones, transformadores y equipos de protección y control. Su operación debe equilibrar oferta y demanda, manteniendo la tensión y la frecuencia dentro de límites operativos. La flexibilidad del sistema eléctrico permite ajustar la generación, el consumo o el almacenamiento ante cambios, en distintas escalas temporales. La demanda flexible, el almacenamiento, la generación gestionable y las interconexiones pueden contribuir, pero no son intercambiables. La capacidad y la ubicación de las redes condicionan las soluciones. Instalar más generación renovable, por sí solo, no garantiza un suministro fiable: también hacen falta planificación, mantenimiento y operación coordinada."
+        ],
+        "sourceIds": [
+          "iea-grids",
+          "iea-flexibility"
+        ],
+        "title": "Definición científica"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "iea-grids",
+          "citation": "International Energy Agency. Electricity Grids and Secure Energy Transitions. Paris: IEA; 2023. Revised November 2023.",
+          "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf"
+        },
+        {
+          "id": "iea-flexibility",
+          "citation": "International Energy Agency. Introduction to System Integration of Renewables. Paris: IEA; 11 March 2020.",
+          "url": "https://www.iea.org/reports/introduction-to-system-integration-of-renewables"
+        }
+      ]
+    },
+    "contentSha256": "d82010319c523e945d806adeb3c9f92ba2e1b5d0f8c18ae8ea10ff57ead88e99",
+    "evidence": {
+      "contentSha256": "d82010319c523e945d806adeb3c9f92ba2e1b5d0f8c18ae8ea10ff57ead88e99",
+      "sources": [
+        {
+          "sourceId": "iea-grids",
+          "url": "https://iea.blob.core.windows.net/assets/ea2ff609-8180-4312-8de9-494bcf21696d/ElectricityGridsandSecureEnergyTransitions.pdf",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Grids 101: linhas, transformadores, subestações, controle, frequência e limites de conexão. Relatório de 2023; não utilizado para estatísticas atuais.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-flexibility",
+          "url": "https://www.iea.org/reports/introduction-to-system-integration-of-renewables",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Define flexibilidade em múltiplas escalas temporais e distingue geração, redes/interconexões, armazenamento e recursos distribuídos; soluções dependem do sistema.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "288a1a9a59c54fee79f57c0addc1bd7f9f08236f12ad1f5a2141180e93d7e606",
+    "validation": {
+      "words": 108,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "es--redes-eletricas",
+    "previousHashes": {
+      "contentSha256": "c94d31d2282dd8bf00f57149125442c15b76a00ad8fde726595bfba975900b8c",
+      "evidenceSha256": "d73d9bbb3ca8f896462646b1b9177e6f0d6fb1948d1362f068feb0a181563080"
+    }
+  },
+  {
+    "key": "armazenamento-de-energia:en",
+    "entry": {
+      "termId": "tag:armazenamento-de-energia",
+      "locale": "en",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Energy storage",
+      "editorialClassification": "Energy systems · Storage technologies",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "Energy storage retains energy for later use through electrochemical, mechanical or thermal processes. Batteries, pumped-storage hydropower and thermal stores provide different services. Power, measured in kW or MW, describes the rate of delivery; usable energy, in kWh or MWh, describes the amount available. At a constant discharge rate, duration is usable energy divided by power. Conversion and recovery involve losses. Storage can shift electricity use in time and support grid operation; it does not create energy or make the electricity used to charge it renewable. Environmental impacts depend on the technology, materials and electricity supply."
+        ],
+        "sourceIds": [
+          "doe-storage",
+          "eia-duration",
+          "epa-storage"
+        ],
+        "title": "Scientific definition"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "doe-storage",
+          "citation": "US Department of Energy. Solar Integration: Solar Energy and Storage Basics. Undated institutional resource.",
+          "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics"
+        },
+        {
+          "id": "eia-duration",
+          "citation": "US Energy Information Administration. Duration of utility-scale batteries depends on how they’re used. Today in Energy; 25 March 2022.",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=51798"
+        },
+        {
+          "id": "epa-storage",
+          "citation": "US Environmental Protection Agency. Electricity Storage. Institutional resource; updated 14 July 2026.",
+          "url": "https://www.epa.gov/energy/electricity-storage"
+        }
+      ]
+    },
+    "contentSha256": "1311a5fe557183d4e2affacf006ae068d1480077bf24564bc0362c3c5e70504a",
+    "evidence": {
+      "contentSha256": "1311a5fe557183d4e2affacf006ae068d1480077bf24564bc0362c3c5e70504a",
+      "sources": [
+        {
+          "sourceId": "doe-storage",
+          "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Seções What Is Energy Storage e Types of Energy Storage: conversão química/térmica/mecânica, perdas e funções operacionais; diferencia kW/MW de kWh/MWh.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "eia-duration",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=51798",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Define duração por capacidade energética dividida pela potência; nenhum número histórico de capacidade ou duração média foi transposto para o presente.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "epa-storage",
+          "url": "https://www.epa.gov/energy/electricity-storage",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Seção ambiental: impactos variam com tecnologia e eficiência; materiais, descarte/reciclagem e eletricidade de carga importam. Página lida na consulta inicial; uma nova tentativa de acesso falhou, sem invalidar a leitura anterior.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "fcf8051f6ebf78e4b75b068f91c5f4723a9b451c2976e35b4860460f5ca41705",
+    "validation": {
+      "words": 95,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "en--armazenamento-de-energia",
+    "previousHashes": {
+      "contentSha256": "b8791204998f2499e983cf2b40c2addf9e5d19369534c0a72efc946c772f4ea0",
+      "evidenceSha256": "a0094f10391bbac5b3fbc75ffe15c2fedef330fefe3fe8b1ac954a4b6fcc135a"
+    }
+  },
+  {
+    "key": "armazenamento-de-energia:es",
+    "entry": {
+      "termId": "tag:armazenamento-de-energia",
+      "locale": "es",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Almacenamiento de energía",
+      "editorialClassification": "Sistemas energéticos · Tecnologías de almacenamiento",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "El almacenamiento de energía permite conservar energía para utilizarla después mediante procesos electroquímicos, mecánicos o térmicos. Las baterías, las centrales hidroeléctricas de bombeo y los sistemas térmicos prestan servicios diferentes. La potencia, medida en kW o MW, expresa el ritmo de entrega; la energía útil, en kWh o MWh, indica la cantidad disponible. Con una potencia de descarga constante, la duración resulta de dividir la energía útil por esa potencia. La conversión y la recuperación implican pérdidas. El almacenamiento puede desplazar el uso de electricidad en el tiempo y apoyar la operación de la red; no crea energía ni convierte en renovable la electricidad de carga. Sus impactos dependen de la tecnología, los materiales y el suministro eléctrico."
+        ],
+        "sourceIds": [
+          "doe-storage",
+          "eia-duration",
+          "epa-storage"
+        ],
+        "title": "Definición científica"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "doe-storage",
+          "citation": "US Department of Energy. Solar Integration: Solar Energy and Storage Basics. Undated institutional resource.",
+          "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics"
+        },
+        {
+          "id": "eia-duration",
+          "citation": "US Energy Information Administration. Duration of utility-scale batteries depends on how they’re used. Today in Energy; 25 March 2022.",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=51798"
+        },
+        {
+          "id": "epa-storage",
+          "citation": "US Environmental Protection Agency. Electricity Storage. Institutional resource; updated 14 July 2026.",
+          "url": "https://www.epa.gov/energy/electricity-storage"
+        }
+      ]
+    },
+    "contentSha256": "77cf05c66cfeae31304db77a766913ba807434b164f9c6577fc573e02d37fcdd",
+    "evidence": {
+      "contentSha256": "77cf05c66cfeae31304db77a766913ba807434b164f9c6577fc573e02d37fcdd",
+      "sources": [
+        {
+          "sourceId": "doe-storage",
+          "url": "https://www.energy.gov/cmei/systems/solar-integration-solar-energy-and-storage-basics",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Seções What Is Energy Storage e Types of Energy Storage: conversão química/térmica/mecânica, perdas e funções operacionais; diferencia kW/MW de kWh/MWh.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "eia-duration",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=51798",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Define duração por capacidade energética dividida pela potência; nenhum número histórico de capacidade ou duração média foi transposto para o presente.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "epa-storage",
+          "url": "https://www.epa.gov/energy/electricity-storage",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Seção ambiental: impactos variam com tecnologia e eficiência; materiais, descarte/reciclagem e eletricidade de carga importam. Página lida na consulta inicial; uma nova tentativa de acesso falhou, sem invalidar a leitura anterior.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "d9be7315c14d3500c7b766dfc9ab26a6a725693bae3a7bc801c1dcb8d874e0ce",
+    "validation": {
+      "words": 118,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "es--armazenamento-de-energia",
+    "previousHashes": {
+      "contentSha256": "5c14d98a0f59cc0df93b4b3ab2faf007ffadaf7d62373c4c2ea745600274df89",
+      "evidenceSha256": "73d5d5490e34ff31cfc1a5fde4dd63499423730b2554e4496e1ddb6b854e8c2f"
+    }
+  },
+  {
+    "key": "transicao-energetica:en",
+    "entry": {
+      "termId": "tag:transicao-energetica",
+      "locale": "en",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Energy transition",
+      "editorialClassification": "Energy systems · Society and climate",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "Energy transition is a long-term transformation in how societies produce, transport and use energy. In current climate policy, it involves cutting greenhouse-gas emissions through efficiency, lower-emission supply and changes in demand, rather than replacing one technology alone. Grids, storage, financing and regulation influence what can be deployed and who benefits. A just transition also addresses employment, social protection and participation through social dialogue. Outcomes depend on implementation and local circumstances: an announced project or modelled scenario is not evidence that a transition has occurred or that its benefits will be shared automatically."
+        ],
+        "sourceIds": [
+          "iea-weo2024",
+          "ilo-just-transition"
+        ],
+        "title": "Scientific definition"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "iea-weo2024",
+          "citation": "International Energy Agency. World Energy Outlook 2024: Executive summary. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2024/executive-summary"
+        },
+        {
+          "id": "ilo-just-transition",
+          "citation": "International Labour Organization. Guidelines for a just transition towards environmentally sustainable economies and societies for all. Publication page; 2 February 2016.",
+          "url": "https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies"
+        }
+      ]
+    },
+    "contentSha256": "14763eaa671b64ad2ac758405225f967d104739d252872a7c00bfc281fd8d949",
+    "evidence": {
+      "contentSha256": "14763eaa671b64ad2ac758405225f967d104739d252872a7c00bfc281fd8d949",
+      "sources": [
+        {
+          "sourceId": "iea-weo2024",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2024/executive-summary",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Discute eficiência, demanda, redes, armazenamento, financiamento, regulação e centralidade das pessoas. Cenários são condicionais; não foram reproduzidas projeções quantitativas nem tratadas como fatos consumados.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "ilo-just-transition",
+          "url": "https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Sustenta trabalho decente, proteção social e diálogo entre governos, trabalhadores e empregadores. Diretrizes adotadas em 2015; a data de 2016 corresponde à página de publicação consultada.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "80b954016b1c7fd2b4574474f29c954c2ead0c08ce17d75abf060a674f4e3132",
+    "validation": {
+      "words": 92,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "en--transicao-energetica",
+    "previousHashes": {
+      "contentSha256": "52315f57b3ff542e32bd4bfe757e89b74a461c7a9d3f81d5e8d3e41158541fa7",
+      "evidenceSha256": "0b59ef6fe3f58ba061ec3d7b95ced3710e20a4faf57b08208794bd8ee671837d"
+    }
+  },
+  {
+    "key": "transicao-energetica:es",
+    "entry": {
+      "termId": "tag:transicao-energetica",
+      "locale": "es",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Transición energética",
+      "editorialClassification": "Sistemas energéticos · Sociedad y clima",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "La transición energética es una transformación a largo plazo de las formas de producir, transportar y utilizar energía. En la política climática actual, implica reducir las emisiones de gases de efecto invernadero mediante eficiencia, suministros con menores emisiones y cambios en la demanda, más allá de sustituir una tecnología por otra. Las redes, el almacenamiento, la financiación y la regulación condicionan su desarrollo y la distribución de beneficios. Una transición justa también aborda el empleo, la protección social y la participación mediante el diálogo social. Los resultados dependen de la implementación y del contexto local: anunciar un proyecto o modelizar un escenario no demuestra que la transformación haya ocurrido ni que sus beneficios se distribuyan automáticamente."
+        ],
+        "sourceIds": [
+          "iea-weo2024",
+          "ilo-just-transition"
+        ],
+        "title": "Definición científica"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "iea-weo2024",
+          "citation": "International Energy Agency. World Energy Outlook 2024: Executive summary. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2024/executive-summary"
+        },
+        {
+          "id": "ilo-just-transition",
+          "citation": "International Labour Organization. Guidelines for a just transition towards environmentally sustainable economies and societies for all. Publication page; 2 February 2016.",
+          "url": "https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies"
+        }
+      ]
+    },
+    "contentSha256": "760908d588f60b67c595908e5930c75ca321e0a687346565fcc641f018c6ba90",
+    "evidence": {
+      "contentSha256": "760908d588f60b67c595908e5930c75ca321e0a687346565fcc641f018c6ba90",
+      "sources": [
+        {
+          "sourceId": "iea-weo2024",
+          "url": "https://www.iea.org/reports/world-energy-outlook-2024/executive-summary",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Discute eficiência, demanda, redes, armazenamento, financiamento, regulação e centralidade das pessoas. Cenários são condicionais; não foram reproduzidas projeções quantitativas nem tratadas como fatos consumados.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "ilo-just-transition",
+          "url": "https://www.ilo.org/publications/guidelines-just-transition-towards-environmentally-sustainable-economies",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Sustenta trabalho decente, proteção social e diálogo entre governos, trabalhadores e empregadores. Diretrizes adotadas em 2015; a data de 2016 corresponde à página de publicação consultada.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "41eac1e0f854731e09ecbaba992d112d5b23149a79b843108031e1837180b5aa",
+    "validation": {
+      "words": 116,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "es--transicao-energetica",
+    "previousHashes": {
+      "contentSha256": "4cede9afcf9a3972a55948a1c781bc265e5373cc01fda7bc2beb00f58fdee10c",
+      "evidenceSha256": "4faa27fda837504a8c99964d3a61ee56c66527b92e14048f27ab4dafb1cc365b"
+    }
+  },
+  {
+    "key": "minerais-criticos:en",
+    "entry": {
+      "termId": "tag:minerais-criticos",
+      "locale": "en",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Critical minerals",
+      "editorialClassification": "Mineral resources · Energy supply chains",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "Critical minerals are mineral materials considered important to an economy or strategic activity whose supply is vulnerable to disruption. Criticality depends on the assessment, jurisdiction and period; it does not simply mean geological scarcity, and critical minerals are not synonymous with rare earth elements. Electricity networks, batteries and other energy technologies require different mineral inputs. Mining, processing and refining create distinct supply-chain constraints and environmental and social impacts. Recycling, material efficiency, substitution and diversified supply can reduce some vulnerabilities, but cannot remove all extraction needs or guarantee an impact-free energy transition."
+        ],
+        "sourceIds": [
+          "ec-critical-materials",
+          "iea-minerals2021",
+          "iea-recycling2024"
+        ],
+        "title": "Scientific definition"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "ec-critical-materials",
+          "citation": "European Commission. Critical raw materials. Institutional resource; undated.",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+        },
+        {
+          "id": "iea-minerals2021",
+          "citation": "International Energy Agency. The Role of Critical Minerals in Clean Energy Transitions: Executive summary. Paris: IEA; 2021.",
+          "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary"
+        },
+        {
+          "id": "iea-recycling2024",
+          "citation": "International Energy Agency. Recycling of Critical Minerals: Executive summary. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary"
+        }
+      ]
+    },
+    "contentSha256": "a4aa0e78868c40e6e0f4c9d3a8e78988dbf336e064b6590fa31f7859cf6bb5f5",
+    "evidence": {
+      "contentSha256": "a4aa0e78868c40e6e0f4c9d3a8e78988dbf336e064b6590fa31f7859cf6bb5f5",
+      "sources": [
+        {
+          "sourceId": "ec-critical-materials",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Critérios explicitados: importância econômica e risco de suprimento; listas revistas no contexto europeu, com terras raras como grupos integrantes, não equivalentes ao conjunto. Não se universaliza a lista europeia.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-minerals2021",
+          "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Distingue insumos por tecnologia, concentração de extração/refino, impactos ambientais e sociais e respostas por diversificação, substituição e eficiência; nenhuma projeção numérica reproduzida.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-recycling2024",
+          "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Reciclagem pode reduzir necessidades de mineração e vulnerabilidades, sem eliminar a necessidade de novas fontes primárias nos cenários analisados. Não se promete eliminação de impactos.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "3409d79c44c71dec9c7345e93abe6d89e307f3f1a67b25ec5186fbd0bd6603b6",
+    "validation": {
+      "words": 91,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "en--minerais-criticos",
+    "previousHashes": {
+      "contentSha256": "caa342592604b0bab3b9c050785bafa3b90af0987ea7ce777965865293e04ee5",
+      "evidenceSha256": "1466dc5546d5d2bb71d5302ee2134cd450890b2159bf40e1f7cbee52acb9140e"
+    }
+  },
+  {
+    "key": "minerais-criticos:es",
+    "entry": {
+      "termId": "tag:minerais-criticos",
+      "locale": "es",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Minerales críticos",
+      "editorialClassification": "Recursos minerales · Cadenas de suministro energético",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "Los minerales críticos son materiales minerales importantes para una economía o actividad estratégica cuyo suministro resulta vulnerable a interrupciones. La criticidad depende de la evaluación, la jurisdicción y el periodo: no equivale simplemente a escasez geológica, y los minerales críticos no son sinónimo de tierras raras. Las redes eléctricas, las baterías y otras tecnologías energéticas requieren materiales diferentes. La extracción, el procesamiento y el refinado presentan restricciones de suministro e impactos ambientales y sociales específicos. El reciclaje, la eficiencia material, la sustitución y la diversificación pueden reducir algunas vulnerabilidades, pero no eliminan todas las necesidades de extracción ni garantizan una transición sin impactos."
+        ],
+        "sourceIds": [
+          "ec-critical-materials",
+          "iea-minerals2021",
+          "iea-recycling2024"
+        ],
+        "title": "Definición científica"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "ec-critical-materials",
+          "citation": "European Commission. Critical raw materials. Institutional resource; undated.",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en"
+        },
+        {
+          "id": "iea-minerals2021",
+          "citation": "International Energy Agency. The Role of Critical Minerals in Clean Energy Transitions: Executive summary. Paris: IEA; 2021.",
+          "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary"
+        },
+        {
+          "id": "iea-recycling2024",
+          "citation": "International Energy Agency. Recycling of Critical Minerals: Executive summary. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary"
+        }
+      ]
+    },
+    "contentSha256": "1183d2e31e8cc34390e5e151b5c28d6637705ec0abee9b4370d7dcf8b7221968",
+    "evidence": {
+      "contentSha256": "1183d2e31e8cc34390e5e151b5c28d6637705ec0abee9b4370d7dcf8b7221968",
+      "sources": [
+        {
+          "sourceId": "ec-critical-materials",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials_en",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Critérios explicitados: importância econômica e risco de suprimento; listas revistas no contexto europeu, com terras raras como grupos integrantes, não equivalentes ao conjunto. Não se universaliza a lista europeia.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-minerals2021",
+          "url": "https://www.iea.org/reports/the-role-of-critical-minerals-in-clean-energy-transitions/executive-summary",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Distingue insumos por tecnologia, concentração de extração/refino, impactos ambientais e sociais e respostas por diversificação, substituição e eficiência; nenhuma projeção numérica reproduzida.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-recycling2024",
+          "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Reciclagem pode reduzir necessidades de mineração e vulnerabilidades, sem eliminar a necessidade de novas fontes primárias nos cenários analisados. Não se promete eliminação de impactos.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "397cf46824717fdb3ca3da251f0f73f3e705c42147736a2a05cadb72313b4c3b",
+    "validation": {
+      "words": 103,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "es--minerais-criticos",
+    "previousHashes": {
+      "contentSha256": "2cf883ca9cd52a11262a68f96a1c8bb3491ed9ddc919f4734af1eab4e41632a7",
+      "evidenceSha256": "57ce15feae13b062a562b168ecaf54e80aa1a09fc6df9b947122b05e59996073"
+    }
+  },
+  {
+    "key": "hidrogenio-verde:en",
+    "entry": {
+      "termId": "tag:hidrogenio-verde",
+      "locale": "en",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Green hydrogen",
+      "editorialClassification": "Hydrogen · Industrial decarbonisation",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "Green hydrogen usually refers to hydrogen produced by water electrolysis using renewable electricity. An electrolyser splits water into hydrogen and oxygen; electrolysis can also run on non-renewable power, so the electricity supply must be identified. Hydrogen can replace fossil-derived feedstocks in applications such as ammonia production. Equipment, electricity supply and transport affect costs and environmental performance. Water electrolysis does not directly emit CO₂ when splitting water, but lifecycle emissions and other impacts are not zero by definition. Suitability depends on the complete production and delivery chain and the use displaced."
+        ],
+        "sourceIds": [
+          "doe-electrolysis",
+          "iea-hydrogen-ghg2024",
+          "iea-hydrogen2019"
+        ],
+        "title": "Scientific definition"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "doe-electrolysis",
+          "citation": "US Department of Energy. Hydrogen Production: Electrolysis. Institutional resource; updated 13 October 2026.",
+          "url": "https://www.energy.gov/cmei/fuels/hydrogen-production-electrolysis"
+        },
+        {
+          "id": "iea-hydrogen-ghg2024",
+          "citation": "International Energy Agency. Global Hydrogen Review 2024: GHG emissions of hydrogen and its derivatives. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/global-hydrogen-review-2024/ghg-emissions-of-hydrogen-and-its-derivatives"
+        },
+        {
+          "id": "iea-hydrogen2019",
+          "citation": "International Energy Agency. The Future of Hydrogen. Paris: IEA; 13 June 2019.",
+          "url": "https://www.iea.org/reports/the-future-of-hydrogen"
+        }
+      ]
+    },
+    "contentSha256": "ff24417d4c431f6b97402d377987c4cd82c3d7926e4b33649603c0d4d2c76e11",
+    "evidence": {
+      "contentSha256": "ff24417d4c431f6b97402d377987c4cd82c3d7926e4b33649603c0d4d2c76e11",
+      "sources": [
+        {
+          "sourceId": "doe-electrolysis",
+          "url": "https://www.energy.gov/cmei/fuels/hydrogen-production-electrolysis",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Reação água-hidrogênio-oxigênio e tecnologias de eletrólise; a eletricidade pode ter origens distintas. Não se confunde toda eletrólise com hidrogênio renovável.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-hydrogen-ghg2024",
+          "url": "https://www.iea.org/reports/global-hydrogen-review-2024/ghg-emissions-of-hydrogen-and-its-derivatives",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Distingue emissões diretas de produção das emissões da eletricidade e dos ativos, além de transporte e conversão. Sustenta a ressalva de ciclo de vida, sem prometer impacto zero.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-hydrogen2019",
+          "url": "https://www.iea.org/reports/the-future-of-hydrogen",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Seções Keeping an eye on costs e Various uses: eletricidade, equipamentos, infraestrutura/transporte e uso industrial em amônia. Utilizado para fundamentos, não para custos ou participações de mercado atuais.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "73e6ccd8bf90aeab3db97e5fc490d8c243fa423ed7e867bfb86e6be7ed67b408",
+    "validation": {
+      "words": 90,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "en--hidrogenio-verde",
+    "previousHashes": {
+      "contentSha256": "2ca32614da8f48fb1d8fcc0c13668c3892eaf9b9c78a00726f96299b98bbf875",
+      "evidenceSha256": "9e9fa378c3176574642e364ffb7e0f2f2de7d9e71fa58569ee61f0643ad77526"
+    }
+  },
+  {
+    "key": "hidrogenio-verde:es",
+    "entry": {
+      "termId": "tag:hidrogenio-verde",
+      "locale": "es",
+      "format": "compact",
+      "status": "prototype",
+      "sourceCheckedAt": "2026-12-01",
+      "editorialReviewedAt": null,
+      "title": "Hidrógeno verde",
+      "editorialClassification": "Hidrógeno · Descarbonización industrial",
+      "subtitle": "",
+      "definition": {
+        "paragraphs": [
+          "El hidrógeno verde suele designar el hidrógeno producido por electrólisis del agua con electricidad renovable. Un electrolizador separa el agua en hidrógeno y oxígeno; también puede funcionar con electricidad no renovable, por lo que debe identificarse el suministro eléctrico. El hidrógeno puede sustituir materias primas de origen fósil en aplicaciones como la producción de amoníaco. Los equipos, la electricidad y el transporte influyen en los costes y el desempeño ambiental. La electrólisis del agua no emite CO₂ directamente al separar el agua, pero sus emisiones de ciclo de vida y otros impactos no son nulos por definición. Su idoneidad depende de toda la cadena y del uso sustituido."
+        ],
+        "sourceIds": [
+          "doe-electrolysis",
+          "iea-hydrogen-ghg2024",
+          "iea-hydrogen2019"
+        ],
+        "title": "Definición científica"
+      },
+      "sections": [],
+      "sources": [
+        {
+          "id": "doe-electrolysis",
+          "citation": "US Department of Energy. Hydrogen Production: Electrolysis. Institutional resource; updated 13 October 2026.",
+          "url": "https://www.energy.gov/cmei/fuels/hydrogen-production-electrolysis"
+        },
+        {
+          "id": "iea-hydrogen-ghg2024",
+          "citation": "International Energy Agency. Global Hydrogen Review 2024: GHG emissions of hydrogen and its derivatives. Paris: IEA; 2024.",
+          "url": "https://www.iea.org/reports/global-hydrogen-review-2024/ghg-emissions-of-hydrogen-and-its-derivatives"
+        },
+        {
+          "id": "iea-hydrogen2019",
+          "citation": "International Energy Agency. The Future of Hydrogen. Paris: IEA; 13 June 2019.",
+          "url": "https://www.iea.org/reports/the-future-of-hydrogen"
+        }
+      ]
+    },
+    "contentSha256": "5dead7c08e47d223270d0583644c4be98e7d1176f117b60760e2821238104c42",
+    "evidence": {
+      "contentSha256": "5dead7c08e47d223270d0583644c4be98e7d1176f117b60760e2821238104c42",
+      "sources": [
+        {
+          "sourceId": "doe-electrolysis",
+          "url": "https://www.energy.gov/cmei/fuels/hydrogen-production-electrolysis",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Reação água-hidrogênio-oxigênio e tecnologias de eletrólise; a eletricidade pode ter origens distintas. Não se confunde toda eletrólise com hidrogênio renovável.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-hydrogen-ghg2024",
+          "url": "https://www.iea.org/reports/global-hydrogen-review-2024/ghg-emissions-of-hydrogen-and-its-derivatives",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Distingue emissões diretas de produção das emissões da eletricidade e dos ativos, além de transporte e conversão. Sustenta a ressalva de ciclo de vida, sem prometer impacto zero.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        },
+        {
+          "sourceId": "iea-hydrogen2019",
+          "url": "https://www.iea.org/reports/the-future-of-hydrogen",
+          "checkedAt": "2026-12-01",
+          "result": "verified",
+          "checkedBy": "Codex — conferência documental assistida por IA; sem aprovação humana",
+          "evidence": "Seções Keeping an eye on costs e Various uses: eletricidade, equipamentos, infraestrutura/transporte e uso industrial em amônia. Utilizado para fundamentos, não para custos ou participações de mercado atuais.",
+          "supportedBlocks": [
+            "definicao"
+          ]
+        }
+      ],
+      "unresolvedBlockers": []
+    },
+    "evidenceSha256": "599f8bcfdd4bc614a5df18276499151a4f66c72e646c44af03fca14bef0ea843",
+    "validation": {
+      "words": 108,
+      "sourceBlockers": [],
+      "officialSchema": "passed"
+    },
+    "workflowKey": "es--hidrogenio-verde",
+    "previousHashes": {
+      "contentSha256": "d8af92333b2dfbe745cb0bae5ecd001936baa202ada6a6df276d092e88d408ce",
+      "evidenceSha256": "90eb27b487b8463b0d2b96b6e2b35b89285c11620e0e1c88c9846c9abf8d1022"
+    }
+  }
+]

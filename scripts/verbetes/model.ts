@@ -4,6 +4,7 @@ import {
   topicEntrySchema,
   topicEntryDateSchema,
   type TopicEntry,
+  topicEntryKey,
 } from "../../src/content/topic-entry-schema";
 
 export const slugSchema = z.string().regex(/^[a-z][a-z0-9-]*$/);
@@ -131,7 +132,10 @@ export function approvedEntry(
   const entry = parseEntry(raw);
   const blockers = sourceBlockers(entry, evidence, now);
   const approval = approvalSchema.parse(rawApproval);
-  if (approval.slug !== entry.termId.slice(4) || approval.contentSha256 !== revision(entry))
+  if (
+    approval.slug !== topicEntryKey(entry.termId, entry.locale) ||
+    approval.contentSha256 !== revision(entry)
+  )
     blockers.push("Aprovação não corresponde à revisão exata.");
   if (approval.evidenceSha256 !== digest(evidenceSchema.parse(evidence)))
     blockers.push("Evidências alteradas após aprovação.");
