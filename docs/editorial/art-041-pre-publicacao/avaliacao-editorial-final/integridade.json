@@ -1,0 +1,15 @@
+{
+  "before": {
+    "content/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua.mdx": "8650a0f1df445c97aaae485ac3f2c491ea0c6d44c602dae0cf38fe80caab980d",
+    "public/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero.png": "80935b58304e48ac8a46c151ccc30abb1b61c3ab1df05f4168298de79bd1a66b",
+    "public/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-1.png": "4736d9c731ffdca3f365cb4a05fe2a6a24fcf430e4470bfa61c2ea5df7c822e4",
+    "public/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-2.png": "6d2c1903264996d6c2f0a4d1b3c57fad23f64bc500f485a6c65f54c24ccb4669"
+  },
+  "after": {
+    "content/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua.mdx": "8650a0f1df445c97aaae485ac3f2c491ea0c6d44c602dae0cf38fe80caab980d",
+    "public/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero.png": "80935b58304e48ac8a46c151ccc30abb1b61c3ab1df05f4168298de79bd1a66b",
+    "public/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-1.png": "4736d9c731ffdca3f365cb4a05fe2a6a24fcf430e4470bfa61c2ea5df7c822e4",
+    "public/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-2.png": "6d2c1903264996d6c2f0a4d1b3c57fad23f64bc500f485a6c65f54c24ccb4669"
+  },
+  "identical": true
+}

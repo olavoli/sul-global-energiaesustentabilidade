@@ -41,7 +41,7 @@ const withoutCopperChanges = (h: ReturnType<typeof metadata>) => ({
   openGraph: { ...h.openGraph, "og:title": undefined, "og:description": undefined },
 });
 
-test("107 tags preservam baseline e política; somente Cobre e revisões EN/ES autorizadas alteram metadados", async () => {
+test("ART-041 acrescenta materiais e o segundo artigo de saúde pública sem mudar a política histórica", async () => {
   const proofs = await loadRegistryProofs(topicEntries);
   assertPreservedRegistry(topicEntries, proofs);
   const ptEntries = topicEntries.filter((e) => e.locale === "pt-BR");
@@ -54,7 +54,21 @@ test("107 tags preservam baseline e política; somente Cobre e revisões EN/ES a
     en: taxonomyTopics("en"),
     es: taxonomyTopics("es"),
   };
-  expect(topics).toHaveLength(107);
+  expect(topics).toHaveLength(108);
+  const art041 = getPublishedArticles().find(
+    (a) =>
+      a.slug === "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
+  )!;
+  expect(art041.tags).toEqual([
+    "sustentabilidade",
+    "materiais",
+    "saúde pública",
+    "indústria",
+    "brasil",
+  ]);
+  expect(
+    topics.filter((t) => !baseline.rows.some((r) => r.slug === t.slug)).map((t) => t.slug),
+  ).toEqual(["materiais"]);
   const changed: string[] = [];
   for (const t of topics) {
     const old = baseline.rows.find((r) => r.slug === t.slug)!;
@@ -68,10 +82,39 @@ test("107 tags preservam baseline e política; somente Cobre e revisões EN/ES a
           "https://sulglobalenergia.com.br",
         ),
       );
-    expect(t.articles.length).toBe(old.articleCount);
-    expect(hash(production(taxonomyAlternates(pt.term)))).toBe(old.taxonomyAlternatesHash);
+    if (!old) {
+      expect(t.slug).toBe("materiais");
+      expect(t.articles.map((a) => a.slug)).toEqual([art041.slug]);
+      expect(t.indexable).toBe(false);
+      expect(head.robots).toBe("noindex, follow");
+      expect(head.canonical).toEndWith("/tag/materiais");
+      expect(xml.includes("/tag/materiais</loc>")).toBe(false);
+      for (const locale of ["pt-BR", "en", "es"] as const) {
+        const topic = local[locale].find((r) => r.term.id === pt.term.id)!;
+        expect(topic.indexable).toBe(false);
+        expect(metadata(taxonomyHead(topic, true)).canonical).toEndWith(topic.path);
+      }
+      continue;
+    }
+    expect(t.articles.length).toBe(old.articleCount + (art041.tags.includes(t.name) ? 1 : 0));
+    const alternates = taxonomyAlternates(pt.term);
+    if (t.slug === "saude-publica") {
+      expect(old.articleCount).toBe(1);
+      expect(t.articles.length).toBe(2);
+      expect(alternates).toEqual([
+        { locale: "pt-BR", path: "/tag/saude-publica" },
+        { locale: "x-default", path: "/tag/saude-publica" },
+      ]);
+      expect(hash([])).toBe(old.taxonomyAlternatesHash);
+    } else expect(hash(production(alternates))).toBe(old.taxonomyAlternatesHash);
     if (hash(production(head)) !== old.headHash) changed.push(t.slug);
-    if (t.slug !== "cobre") {
+    if (t.slug === "saude-publica") {
+      expect(t.indexable).toBe(true);
+      expect(head.robots).toBe("index, follow");
+      expect(hash(production({ ...head, robots: "noindex, follow" }))).toBe(old.headHash);
+      expect(old.sitemap).toBe(false);
+      expect(xml.includes("/tag/saude-publica</loc>")).toBe(true);
+    } else if (t.slug !== "cobre") {
       expect(hash(production(head))).toBe(old.headHash);
       expect(xml.includes("/tag/" + t.slug + "</loc>")).toBe(old.sitemap);
     } else {
@@ -98,9 +141,21 @@ test("107 tags preservam baseline e política; somente Cobre e revisões EN/ES a
         expect(production(withoutCopperChanges(result.head))).toEqual(
           withoutCopperChanges(baseline.copper.taxonomyHeads[locale].head),
         );
+      } else if (t.slug === "saude-publica" && locale === "pt-BR") {
+        expect(result.indexable).toBe(true);
+        expect(result.head.robots).toBe("index, follow");
+        expect(result.head.alternates).toHaveLength(2);
+        expect(
+          hash(
+            production({
+              indexable: false,
+              head: { ...result.head, robots: "noindex, follow", alternates: [] },
+            }),
+          ),
+        ).toBe(old.taxonomyHeadHashes[locale]);
       } else expect(hash(production(result))).toBe(old.taxonomyHeadHashes[locale]);
     }
   }
-  expect(changed).toEqual(["cobre"]);
-  expect(topics.filter((t) => t.indexable)).toHaveLength(40);
+  expect(changed).toEqual(["cobre", "saude-publica"]);
+  expect(topics.filter((t) => t.indexable)).toHaveLength(41);
 });

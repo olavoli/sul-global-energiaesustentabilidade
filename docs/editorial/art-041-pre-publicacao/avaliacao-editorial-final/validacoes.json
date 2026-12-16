@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "conflictsOfInterestEvaluated": true,
+  "institutionalTiePreserved": true,
+  "initialTests": {
+    "passed": 51,
+    "failed": 1,
+    "reason": "timeout 5000ms: todos os MDX compilam sem navegação duplicada e sem gerar pontos-chave",
+    "observedMs": 10343.46
+  },
+  "sameSelectionRerun": {
+    "passed": 52,
+    "failed": 0,
+    "assertions": 463,
+    "files": 7,
+    "seconds": 4.13,
+    "timeoutsModified": false
+  },
+  "contentValidate": 0,
+  "researchValidate": 1,
+  "publishCheck": 1,
+  "diffCheck": 0,
+  "articleAndImagesUnchanged": true,
+  "statePromoted": false,
+  "deploy": false
+}

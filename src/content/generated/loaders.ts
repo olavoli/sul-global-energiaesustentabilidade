@@ -75,6 +75,8 @@ export const articleLoaders: Record<string, MdxModuleLoader> = {
   "o-que-e-potencia": () => import("../../../content/articles/o-que-e-potencia.mdx"),
   "perovskita-silicio-por-que-empilhar-duas-celulas-solares": () =>
     import("../../../content/articles/perovskita-silicio-por-que-empilhar-duas-celulas-solares.mdx"),
+  "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua": () =>
+    import("../../../content/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua.mdx"),
   "por-que-armazenar-energia-e-tao-dificil": () =>
     import("../../../content/articles/por-que-armazenar-energia-e-tao-dificil.mdx"),
   "por-que-nenhuma-maquina-e-100-eficiente": () =>

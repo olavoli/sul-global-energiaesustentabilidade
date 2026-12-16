@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-16",
+  "tests": {
+    "passed": 52,
+    "failed": 0,
+    "files": 7,
+    "assertions": 461
+  },
+  "contentGenerate": 0,
+  "contentValidate": 0,
+  "literalDisclosureMatch": true,
+  "imagesSha256Preserved": true,
+  "scientificBodyAndReferencesPreserved": true,
+  "otherMetadataPreserved": true,
+  "AiEditorialCredit": "componente existente e rota preservados",
+  "licenses": "unknown",
+  "conflictsOfInterestEvaluated": false,
+  "status": "draft",
+  "draftStage": "writing",
+  "deployment": false
+}

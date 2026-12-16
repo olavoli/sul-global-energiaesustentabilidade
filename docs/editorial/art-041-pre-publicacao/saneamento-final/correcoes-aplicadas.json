@@ -1,0 +1,82 @@
+[
+  {
+    "id": "REF-03",
+    "classification": "bibliográfica",
+    "before": "3. Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks. Water Research. 2026. Disponível em: [https://www.sciencedirect.com/science/article/pii/S0043135425020706](https://www.sciencedirect.com/science/article/pii/S0043135425020706)",
+    "after": "3. Guang Yang, Ze-hua Liu, Yun Liu, Kouji H Harada. Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks. Water Research. 2026;293:125167. doi: 10.1016/j.watres.2025.125167. Disponível em: [https://www.sciencedirect.com/science/article/pii/S0043135425020706](https://www.sciencedirect.com/science/article/pii/S0043135425020706)",
+    "reason": "Completar metadados verificáveis; periódico e ano corrigidos no item 20. Mesmo DOI/trabalho e URL original preservados.",
+    "evidence": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-3-crossref.json",
+    "confidence": "alta",
+    "authorized": true
+  },
+  {
+    "id": "REF-07",
+    "classification": "bibliográfica",
+    "before": "7. Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil. Toxics. 2026;14(2):148. Disponível em: [https://doi.org/10.3390/toxics14020148](https://doi.org/10.3390/toxics14020148)",
+    "after": "7. Juliana de Souza-Araujo, Isadhora Camargo dos Santos, Hansel David Burgos Melo, Leila Soledade Lemos, Natalia Quinete, André Henrique Rosa. Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil. Toxics. 2026;14(2):148. doi: 10.3390/toxics14020148. Disponível em: [https://doi.org/10.3390/toxics14020148](https://doi.org/10.3390/toxics14020148)",
+    "reason": "Completar metadados verificáveis; periódico e ano corrigidos no item 20. Mesmo DOI/trabalho e URL original preservados.",
+    "evidence": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-7-crossref.json",
+    "confidence": "alta",
+    "authorized": true
+  },
+  {
+    "id": "REF-08",
+    "classification": "bibliográfica",
+    "before": "8. Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs. Environmental Monitoring and Assessment. 2026. Disponível em: [https://doi.org/10.1007/s10661-026-16251-8](https://doi.org/10.1007/s10661-026-16251-8)",
+    "after": "8. Aline Barreto Graebin, Louidi Lauer Albornoz, Andréa Moura Bernardes, Marco Antônio Siqueira Rodrigues, Salatiel Wohlmuth da Silva. Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs. Environmental Monitoring and Assessment. 2027;199(1):14. Publicado online em 2 dez 2026. doi: 10.1007/s10661-026-16251-8. Disponível em: [https://doi.org/10.1007/s10661-026-16251-8](https://doi.org/10.1007/s10661-026-16251-8)",
+    "reason": "Completar metadados verificáveis; periódico e ano corrigidos no item 20. Mesmo DOI/trabalho e URL original preservados.",
+    "evidence": "docs/editorial/art-041-pre-publicacao/s10661-026-16251-8.json",
+    "confidence": "alta",
+    "authorized": true
+  },
+  {
+    "id": "REF-14",
+    "classification": "bibliográfica",
+    "before": "14. Advances in electrochemical technologies for PFAS destruction. Chemical Science. 2026. Disponível em: [https://doi.org/10.1039/D5SC09459C](https://doi.org/10.1039/D5SC09459C)",
+    "after": "14. Yuqing Dong, Shuaiyu Gao, Yuelin Zhao, Genban Sun, Jihong Yu. Advances in electrochemical technologies for PFAS destruction. Chemical Science. 2026;17(16):7843-7874. doi: 10.1039/d5sc09459c. Disponível em: [https://doi.org/10.1039/D5SC09459C](https://doi.org/10.1039/D5SC09459C)",
+    "reason": "Completar metadados verificáveis; periódico e ano corrigidos no item 20. Mesmo DOI/trabalho e URL original preservados.",
+    "evidence": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-14-crossref.json",
+    "confidence": "alta",
+    "authorized": true
+  },
+  {
+    "id": "REF-15",
+    "classification": "bibliográfica",
+    "before": "15. From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater. Science of the Total Environment. 2026. Disponível em: [https://www.sciencedirect.com/science/article/pii/S0048969726009460](https://www.sciencedirect.com/science/article/pii/S0048969726009460)",
+    "after": "15. Ijaz Ahmed, Shahid Ali Shah, Jawad Ahmad, Abid Usman Khan, Abdul Rahim Osama. From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater. Science of The Total Environment. 2026;1050:182278. doi: 10.1016/j.scitotenv.2026.182278. Disponível em: [https://www.sciencedirect.com/science/article/pii/S0048969726009460](https://www.sciencedirect.com/science/article/pii/S0048969726009460)",
+    "reason": "Completar metadados verificáveis; periódico e ano corrigidos no item 20. Mesmo DOI/trabalho e URL original preservados.",
+    "evidence": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-15-crossref.json",
+    "confidence": "alta",
+    "authorized": true
+  },
+  {
+    "id": "REF-17",
+    "classification": "bibliográfica",
+    "before": "17. U.S. Geological Survey (USGS). Per- and polyfluoroalkyl substances in United States tapwater. Environment International. 2023. Disponível em: [https://doi.org/10.1016/j.envint.2023.108033](https://doi.org/10.1016/j.envint.2023.108033)",
+    "after": "17. Kelly L. Smalling, Kristin M. Romanok, Paul M. Bradley, Mathew C. Morriss, James L. Gray, Leslie K. Kanagy, et al.. Per- and polyfluoroalkyl substances (PFAS) in United States tapwater: Comparison of underserved private-well and public-supply exposures and associated health implications. Environment International. 2023;178:108033. doi: 10.1016/j.envint.2023.108033. Disponível em: [https://doi.org/10.1016/j.envint.2023.108033](https://doi.org/10.1016/j.envint.2023.108033)",
+    "reason": "Completar metadados verificáveis; periódico e ano corrigidos no item 20. Mesmo DOI/trabalho e URL original preservados.",
+    "evidence": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-17-crossref.json",
+    "confidence": "alta",
+    "authorized": true
+  },
+  {
+    "id": "REF-20",
+    "classification": "bibliográfica",
+    "before": "20. PFAS thermal treatment approaches and enhancement. Nature Water. 2025/2026. Disponível em: [https://www.nature.com/articles/s44359-025-00122-5](https://www.nature.com/articles/s44359-025-00122-5)",
+    "after": "20. Alireza Arhami Dolatabad, Jens Blotevogel, Mohamed Ateia, Jiamin Mai, Ravi Naidu, Kurt Pennell, et al.. PFAS thermal treatment approaches and enhancement. Nature Reviews Clean Technology. 2026;2(1):38-53. doi: 10.1038/s44359-025-00122-5. Disponível em: [https://www.nature.com/articles/s44359-025-00122-5](https://www.nature.com/articles/s44359-025-00122-5)",
+    "reason": "Completar metadados verificáveis; periódico e ano corrigidos no item 20. Mesmo DOI/trabalho e URL original preservados.",
+    "evidence": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-20-crossref.json",
+    "confidence": "alta",
+    "authorized": true
+  },
+  {
+    "id": "ECON-01",
+    "classification": "editorial e científica",
+    "before": "o custo da prevenção, embora real, tende a ser significativamente menor do que o custo da remediação tardia de aquíferos contaminados, solos comprometidos e populações expostas",
+    "after": "os custos da prevenção e da remediação precisam ser avaliados conforme o contaminante, o cenário e as condições locais",
+    "reason": "Redação contextual expressamente autorizada nesta conversa; remove comparação econômica ampla sem alterar o restante da conclusão.",
+    "evidence": "Declaração do responsável nesta etapa e redação proposta no relatório anterior.",
+    "confidence": "alta",
+    "authorized": true
+  }
+]

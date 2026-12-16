@@ -1,0 +1,185 @@
+[
+  {
+    "number": 1,
+    "url": "https://www.who.int/publications/i/item/9789240123106",
+    "http": 200,
+    "final_url": "https://www.who.int/publications/i/item/9789240123106",
+    "content_type": "text/html; charset=utf-8",
+    "sample_bytes": 194350,
+    "seconds": 4.97,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 2,
+    "url": "https://doi.org/10.1787/e458e796-en",
+    "http": 403,
+    "final_url": "https://www.oecd.org/en/publications/reconciling-terminology-of-the-universe-of-per-and-polyfluoroalkyl-substances_e458e796-en.html",
+    "error": "HTTP Error 403: Forbidden",
+    "meaning": "Distinguir bloqueio de acesso de link quebrado; confrontar com consulta web."
+  },
+  {
+    "number": 3,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0043135425020706",
+    "http": 403,
+    "final_url": "https://www.sciencedirect.com/science/article/pii/S0043135425020706",
+    "error": "HTTP Error 403: Forbidden",
+    "meaning": "Distinguir bloqueio de acesso de link quebrado; confrontar com consulta web."
+  },
+  {
+    "number": 4,
+    "url": "https://publications.iarc.who.int/636",
+    "http": 200,
+    "final_url": "https://publications.iarc.who.int/636",
+    "content_type": "text/html; charset=UTF-8",
+    "sample_bytes": 39588,
+    "seconds": 2.02,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 5,
+    "url": "https://www.nationalacademies.org/read/26156/chapter/5",
+    "http": 403,
+    "final_url": "https://www.nationalacademies.org/read/26156/chapter/5",
+    "error": "HTTP Error 403: Forbidden",
+    "meaning": "Distinguir bloqueio de acesso de link quebrado; confrontar com consulta web."
+  },
+  {
+    "number": 6,
+    "url": "https://www.epa.gov/pfas/epa-pfas-drinking-water-laboratory-methods",
+    "http": 200,
+    "final_url": "https://www.epa.gov/pfas/epa-pfas-drinking-water-laboratory-methods",
+    "content_type": "text/html; charset=UTF-8",
+    "sample_bytes": 60747,
+    "seconds": 0.75,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 7,
+    "url": "https://doi.org/10.3390/toxics14020148",
+    "http": 200,
+    "final_url": "https://www.mdpi.com/2305-6304/14/2/148",
+    "content_type": "text/html;charset=utf-8",
+    "sample_bytes": 200000,
+    "seconds": 0.92,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 8,
+    "url": "https://doi.org/10.1007/s10661-026-16251-8",
+    "http": 200,
+    "final_url": "https://link.springer.com/article/10.1007/s10661-026-16251-8?error=cookies_not_supported&code=fc0f2b01-2264-4ed6-8da8-f0fc9ccb285f",
+    "content_type": "text/html; charset=utf-8",
+    "sample_bytes": 200000,
+    "seconds": 2.29,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 9,
+    "url": "https://bvs.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html",
+    "http": null,
+    "error": "Remote end closed connection without response",
+    "meaning": "Consulta inconclusiva; não declarar link inválido nem fonte verificada."
+  },
+  {
+    "number": 10,
+    "url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "http": 200,
+    "final_url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "content_type": "text/html; charset=UTF-8",
+    "sample_bytes": 66462,
+    "seconds": 1.19,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 11,
+    "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+    "http": 202,
+    "final_url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+    "content_type": "text/html; charset=UTF-8",
+    "sample_bytes": 0,
+    "seconds": 0.45,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 12,
+    "url": "https://www.pops.int/TheConvention/ThePOPs/AllPOPs/tabid/2509/",
+    "http": 200,
+    "final_url": "https://www.pops.int/TheConvention/ThePOPs/AllPOPs/tabid/2509/",
+    "content_type": "text/html; charset=utf-8",
+    "sample_bytes": 200000,
+    "seconds": 2.51,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 13,
+    "url": "https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies",
+    "http": 200,
+    "final_url": "https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies",
+    "content_type": "text/html; charset=UTF-8",
+    "sample_bytes": 62890,
+    "seconds": 0.68,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 14,
+    "url": "https://doi.org/10.1039/D5SC09459C",
+    "http": 403,
+    "final_url": "https://pubs.rsc.org/sc/article/17/16/7843-7874/1241077",
+    "error": "HTTP Error 403: Forbidden",
+    "meaning": "Distinguir bloqueio de acesso de link quebrado; confrontar com consulta web."
+  },
+  {
+    "number": 15,
+    "url": "https://www.sciencedirect.com/science/article/pii/S0048969726009460",
+    "http": 403,
+    "final_url": "https://www.sciencedirect.com/science/article/pii/S0048969726009460",
+    "error": "HTTP Error 403: Forbidden",
+    "meaning": "Distinguir bloqueio de acesso de link quebrado; confrontar com consulta web."
+  },
+  {
+    "number": 16,
+    "url": "https://www.epa.gov/pfas/interim-guidance-destruction-and-disposal-pfas-and-materials-containing-pfas",
+    "http": 200,
+    "final_url": "https://www.epa.gov/pfas/interim-guidance-destruction-and-disposal-pfas-and-materials-containing-pfas",
+    "content_type": "text/html; charset=UTF-8",
+    "sample_bytes": 58297,
+    "seconds": 0.68,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 17,
+    "url": "https://doi.org/10.1016/j.envint.2023.108033",
+    "http": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0160412023003069",
+    "content_type": "text/html;charset=UTF-8",
+    "sample_bytes": 2785,
+    "seconds": 1.04,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  },
+  {
+    "number": 18,
+    "url": "https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en",
+    "http": 429,
+    "final_url": "https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en",
+    "error": "HTTP Error 429: Too Many Requests",
+    "meaning": "Distinguir bloqueio de acesso de link quebrado; confrontar com consulta web."
+  },
+  {
+    "number": 19,
+    "url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+    "http": 429,
+    "final_url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+    "error": "HTTP Error 429: Too Many Requests",
+    "meaning": "Distinguir bloqueio de acesso de link quebrado; confrontar com consulta web."
+  },
+  {
+    "number": 20,
+    "url": "https://www.nature.com/articles/s44359-025-00122-5",
+    "http": 200,
+    "final_url": "https://www.nature.com/articles/s44359-025-00122-5?error=cookies_not_supported&code=4178083f-0986-4c70-875a-94df0baeb2bf",
+    "content_type": "text/html; charset=utf-8",
+    "sample_bytes": 200000,
+    "seconds": 3.48,
+    "meaning": "Disponibilidade HTTP; não certifica afirmações científicas."
+  }
+]

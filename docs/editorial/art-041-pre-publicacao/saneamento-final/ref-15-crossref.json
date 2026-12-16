@@ -1,0 +1,1424 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        30
+      ]
+    ],
+    "date-time": "2026-09-30T13:59:55Z",
+    "timestamp": 1790776795653,
+    "version": "4.1.0"
+  },
+  "reference-count": 106,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T00:00:00Z",
+        "timestamp": 1790812800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T00:00:00Z",
+        "timestamp": 1790812800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T00:00:00Z",
+        "timestamp": 1790812800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T00:00:00Z",
+        "timestamp": 1790812800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T00:00:00Z",
+        "timestamp": 1790812800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T00:00:00Z",
+        "timestamp": 1790812800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2026-10-01T00:00:00Z",
+        "timestamp": 1790812800000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Science of The Total Environment"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        10
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.scitotenv.2026.182278",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        31
+      ]
+    ],
+    "date-time": "2026-08-31T03:53:16Z",
+    "timestamp": 1788148396000
+  },
+  "page": "182278",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "special_numbering": "C",
+  "title": [
+    "From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater"
+  ],
+  "prefix": "10.1016",
+  "volume": "1050",
+  "author": [
+    {
+      "given": "Ijaz",
+      "family": "Ahmed",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shahid Ali",
+      "family": "Shah",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jawad",
+      "family": "Ahmad",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Abid Usman",
+      "family": "Khan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Abdul Rahim",
+      "family": "Osama",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "12",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0005",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/w12123590",
+      "article-title": "An overview of per-and polyfluoroalkyl substances (PFAS) in the environment: source, fate, risk and regulations",
+      "volume": "12",
+      "author": "Abunada",
+      "year": "2020",
+      "journal-title": "Water"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0010",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.chemosphere.2023.140463",
+      "article-title": "Environmental distribution of per-and polyfluoroalkyl substances (PFAS) on Svalbard: local sources and long-range transport to the Arctic",
+      "volume": "345",
+      "author": "Ahrens",
+      "year": "2023",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0015",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jenvman.2024.123163",
+      "article-title": "Fate, distribution, and transport dynamics of Per-and Polyfluoroalkyl Substances (PFASs) in the environment",
+      "volume": "371",
+      "author": "Alam",
+      "year": "2024",
+      "journal-title": "J. Environ. Manag."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0020",
+      "series-title": "Perfluoroalkyl Substances in the Environment",
+      "first-page": "353",
+      "article-title": "Occurrence of select perfluoroalkyl substances at US Air Force aqueous film-forming foam release sites other than fire training areas: field validation of critical fate and transport properties",
+      "author": "Anderson",
+      "year": "2018"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "931",
+      "DOI": "10.1021/acs.estlett.0c00713",
+      "article-title": "Population-wide exposure to per-and polyfluoroalkyl substances from drinking water in the United States",
+      "volume": "7",
+      "author": "Andrews",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0030",
+      "series-title": "PFAS–Forever Chemicals. Report EUT-P4-22FS-04/Institute for Biomass and Resource Efficiency",
+      "author": "Aras",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "866",
+      "DOI": "10.1016/j.chemosphere.2018.12.186",
+      "article-title": "The overlooked short- and ultrashort-chain poly- and perfluorinated substances: a review",
+      "volume": "220",
+      "author": "Ateia",
+      "year": "2019",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0040",
+      "series-title": "Evolving Regulations of Per-and Polyfluoroalkyl Substances (PFAS) and Implications for CERCLA PFOA and PFOS designations",
+      "author": "Barefoot",
+      "year": "2025"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0045",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/w16111583",
+      "article-title": "Comprehensive review of global perspectives on per- and polyfluoroalkyl compounds: occurrence, fate, and remediation in groundwater systems",
+      "volume": "16",
+      "author": "Benaafi",
+      "year": "2024",
+      "journal-title": "Water"
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "3718",
+      "DOI": "10.1021/acs.est.8b06648",
+      "article-title": "Defluorination of per-and polyfluoroalkyl substances (PFASs) with hydrated electrons: structural dependence and implications to PFAS remediation and management",
+      "volume": "53",
+      "author": "Bentel",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0055",
+      "series-title": "Forever Chemicals",
+      "first-page": "119",
+      "article-title": "Landfills as sources of PFAS contamination of soil and groundwater",
+      "author": "Bolan",
+      "year": "2021"
+    },
+    {
+      "issue": "21",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0060",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/ijerph17218020",
+      "article-title": "PFAS environmental pollution and antioxidant responses: an overview of the impact on human field",
+      "volume": "17",
+      "author": "Bonato",
+      "year": "2020",
+      "journal-title": "Int. J. Environ. Res. Public Health"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0065",
+      "first-page": "1",
+      "article-title": "PFAS: forever chemicals—persistent, bioaccumulative and mobile. Reviewing the status and the need for their phase out and remediation of contaminated sites",
+      "volume": "35",
+      "author": "Brunn",
+      "year": "2023",
+      "journal-title": "Environ. Sci. Eur."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "176",
+      "DOI": "10.1016/j.scitotenv.2017.09.065",
+      "article-title": "Assessing the potential contributions of additional retention processes to PFAS retardation in the subsurface",
+      "volume": "613",
+      "author": "Brusseau",
+      "year": "2018",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0075",
+      "doi-asserted-by": "crossref",
+      "first-page": "17",
+      "DOI": "10.1016/j.watres.2019.05.095",
+      "article-title": "The influence of surfactant and solution composition on PFAS adsorption at fluid-fluid interfaces",
+      "volume": "161",
+      "author": "Brusseau",
+      "year": "2019",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "513",
+      "DOI": "10.1002/ieam.258",
+      "article-title": "Perfluoroalkyl and polyfluoroalkyl substances in the environment: terminology, classification, and origins",
+      "volume": "7",
+      "author": "Buck",
+      "year": "2011",
+      "journal-title": "Integr. Environ. Assess. Manag."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0085",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.chemosphere.2023.138133",
+      "article-title": "Effect of pH, surface charge and soil properties on the solid–solution partitioning of perfluoroalkyl substances (PFASs) in a wide range of temperate soils",
+      "volume": "321",
+      "author": "Campos-Pereira",
+      "year": "2023",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0090",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2024.122629",
+      "article-title": "Removal of per- and polyfluoroalkyl substances (PFAS) in fixed bed anion exchange reactors: factors determining PFAS uptake capacity and models predicting PFAS breakthrough",
+      "volume": "268",
+      "author": "Cheng",
+      "year": "2025",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "16",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0095",
+      "doi-asserted-by": "crossref",
+      "first-page": "11172",
+      "DOI": "10.1021/acs.est.2c02765",
+      "article-title": "Outside the safe operating space of a new planetary boundary for per-and polyfluoroalkyl substances (PFAS)",
+      "volume": "56",
+      "author": "Cousins",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0100",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/membranes12070662",
+      "article-title": "A review on removal and destruction of per- and polyfluoroalkyl substances (PFAS) by novel membranes",
+      "volume": "12",
+      "author": "Das",
+      "year": "2022",
+      "journal-title": "Membranes"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0105",
+      "doi-asserted-by": "crossref",
+      "first-page": "729",
+      "DOI": "10.1016/j.chemosphere.2018.10.003",
+      "article-title": "Deep seepage of per-and polyfluoroalkyl substances through the soil of a firefighter training site and subsequent groundwater contamination",
+      "volume": "214",
+      "author": "Dauchy",
+      "year": "2019",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0110",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.biortech.2021.125808",
+      "article-title": "Per/polyfluoroalkyl substances production, applications and environmental impacts",
+      "volume": "341",
+      "author": "Dhore",
+      "year": "2021",
+      "journal-title": "Bioresour. Technol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0115",
+      "first-page": "911",
+      "article-title": "Regulating forever?: the EPA’s goal to remediate forever chemicals already in the environment under the Safe Drinking Water Act",
+      "volume": "92",
+      "author": "Donaldson",
+      "year": "2023",
+      "journal-title": "UMKC L. Rev."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0120",
+      "doi-asserted-by": "crossref",
+      "first-page": "158",
+      "DOI": "10.1111/wej.12616",
+      "article-title": "A combined current density technique for the electrochemical oxidation of perfluorooctanoic acid (PFOA) with boron-doped diamond",
+      "volume": "35",
+      "author": "Ensch",
+      "year": "2021",
+      "journal-title": "Water Environ. J."
+    },
+    {
+      "issue": "6580",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0125",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1126/science.abg9065",
+      "article-title": "Per-and polyfluoroalkyl substances in the environment",
+      "volume": "375",
+      "author": "Evich",
+      "year": "2022",
+      "journal-title": "Science"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0130",
+      "doi-asserted-by": "crossref",
+      "first-page": "606",
+      "DOI": "10.1002/etc.4890",
+      "article-title": "Per-and polyfluoroalkyl substance toxicity and human health review: current state of knowledge and strategies for informing future research",
+      "volume": "40",
+      "author": "Fenton",
+      "year": "2021",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0135",
+      "series-title": "Removal Efficiency of Multiple Per- and Polyfluoroalkyl Substances (PFAS) in Groundwater at a Landfill Using Granular Activated Carbon (GAC) and Anion Exchange (AIX) Column Tests",
+      "author": "Ferndahl",
+      "year": "2024"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0140",
+      "doi-asserted-by": "crossref",
+      "first-page": "1333",
+      "DOI": "10.1002/ieam.4735",
+      "article-title": "A proposed approach to defining per-and polyfluoroalkyl substances (PFAS) based on molecular structure and formula",
+      "volume": "19",
+      "author": "Gaines",
+      "year": "2023",
+      "journal-title": "Integr. Environ. Assess. Manag."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0145",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jconhyd.2020.103661",
+      "article-title": "Subsurface transport potential of perfluoroalkyl acids (PFAAs): column experiments and modeling",
+      "volume": "233",
+      "author": "Guelfo",
+      "year": "2020",
+      "journal-title": "J. Contam. Hydrol."
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0150",
+      "doi-asserted-by": "crossref",
+      "first-page": "3234",
+      "DOI": "10.1002/etc.5182",
+      "article-title": "Environmental sources, chemistry, fate, and transport of per-and polyfluoroalkyl substances: state of the science, key knowledge gaps, and recommendations presented at the August 2019 SETAC focus topic meeting",
+      "volume": "40",
+      "author": "Guelfo",
+      "year": "2021",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0155",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1029/2019WR026667",
+      "article-title": "A mathematical model for the release, transport, and retention of per- and polyfluoroalkyl substances (PFAS) in the vadose zone",
+      "volume": "56",
+      "author": "Guo",
+      "year": "2020",
+      "journal-title": "Water Resour. Res."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0160",
+      "series-title": "United States analysis of the regulatory inception of per-and polyfluoroalkyl substances (PFAS) in drinking water policy among states and review of regulatory efforts made by the Federal Environmental Protection Agency",
+      "author": "Hagarty",
+      "year": "2023"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0165",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1016/j.envpol.2017.12.030",
+      "article-title": "Review of the fate and transformation of per- and polyfluoroalkyl substances (PFASs) in landfills",
+      "volume": "235",
+      "author": "Hamid",
+      "year": "2018",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0170",
+      "doi-asserted-by": "crossref",
+      "first-page": "3283",
+      "DOI": "10.1021/acs.est.0c06906",
+      "article-title": "Hydrothermal alkaline treatment for destruction of per- and polyfluoroalkyl substances in aqueous film-forming foam",
+      "volume": "55",
+      "author": "Hao",
+      "year": "2021",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "issue": "23",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0175",
+      "doi-asserted-by": "crossref",
+      "first-page": "7251",
+      "DOI": "10.1021/es061000n",
+      "article-title": "Sorption of perfluorinated surfactants on sediments",
+      "volume": "40",
+      "author": "Higgins",
+      "year": "2006",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0180",
+      "doi-asserted-by": "crossref",
+      "first-page": "112",
+      "DOI": "10.1016/j.jconhyd.2019.02.010",
+      "article-title": "Leaching and transport of PFAS from aqueous film-forming foam (AFFF) in the unsaturated soil at a firefighting training facility under cold climatic conditions",
+      "volume": "222",
+      "author": "Høisæter",
+      "year": "2019",
+      "journal-title": "J. Contam. Hydrol."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0185",
+      "doi-asserted-by": "crossref",
+      "first-page": "321",
+      "DOI": "10.1080/10408444.2024.2415893",
+      "article-title": "United States Environmental Protection Agency’s perfluorooctanoic acid, perfluorooctane sulfonic acid, and related per-and polyfluoroalkyl substances 2024 drinking water maximum contaminant level: part 1–analysis of public comments",
+      "volume": "55",
+      "author": "Hua",
+      "year": "2025",
+      "journal-title": "Crit. Rev. Toxicol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0190",
+      "series-title": "Investigating Historic Industrial Operations as PFAS Sources in New Jersey Drinking Water",
+      "author": "Hughes",
+      "year": "2026"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0195",
+      "series-title": "Forever Chemicals: Persistent Chemicals, PFAS and Their Long-term Impact on the Environment, Health and Regulation",
+      "author": "Jean-PierreLundquist",
+      "year": "2025"
+    },
+    {
+      "issue": "40",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0200",
+      "doi-asserted-by": "crossref",
+      "first-page": "17926",
+      "DOI": "10.1021/acs.est.4c06697",
+      "article-title": "Forecasting and hindcasting PFAS concentrations in groundwater discharging to streams near a PFAS production facility",
+      "volume": "58",
+      "author": "Jensen",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0205",
+      "series-title": "Applications of Advanced Oxidation Processes (AOPs) in Drinking Water Treatment",
+      "first-page": "1",
+      "article-title": "Surface water and groundwater sources for drinking water",
+      "author": "Katsanou",
+      "year": "2017"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0210",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/aws2.1269",
+      "article-title": "Granular activated carbon adsorption of perfluoroalkyl acids from ground and surface water",
+      "volume": "4",
+      "author": "Kempisty",
+      "year": "2022",
+      "journal-title": "AWWA Water Sci."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0215",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1061/(ASCE)EE.1943-7870.0001957",
+      "article-title": "Supercritical water oxidation as an innovative technology for PFAS destruction",
+      "volume": "148",
+      "author": "Krause",
+      "year": "2022",
+      "journal-title": "J. Environ. Eng."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0220",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2021.151003",
+      "article-title": "Per-and polyfluoroalkyl substances in water and wastewater: a critical review of their global occurrence and distribution",
+      "volume": "809",
+      "author": "Kurwadkar",
+      "year": "2022",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0225",
+      "series-title": "Forever Chemicals PFAS Global Impact and Activities, Cascading Consequences of Colossal Systems Failure: Long-term Health Effects, Food-systems, Eco-systems",
+      "author": "Lee",
+      "year": "2025"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0230",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.cej.2022.139063",
+      "article-title": "PFOS destruction in a continuous supercritical water oxidation reactor",
+      "volume": "451",
+      "author": "Li",
+      "year": "2023",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0235",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envres.2022.114980",
+      "article-title": "A critical review of the occurrence, fate and treatment of per-and polyfluoroalkyl substances (PFASs) in landfills",
+      "volume": "218",
+      "author": "Li",
+      "year": "2023",
+      "journal-title": "Environ. Res."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0240",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2021.117677",
+      "article-title": "Pilot-scale field demonstration of a hybrid nanofiltration and UV-sulfite treatment train for groundwater contaminated by per- and polyfluoroalkyl substances (PFASs)",
+      "volume": "205",
+      "author": "Liu",
+      "year": "2021",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0245",
+      "doi-asserted-by": "crossref",
+      "first-page": "2245",
+      "DOI": "10.1039/D2EW00080F",
+      "article-title": "Removal of per- and polyfluoroalkyl substances from contaminated groundwater by granular activated carbon and anion exchange resins: a pilot-scale comparative assessment",
+      "volume": "8",
+      "author": "Liu",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Water Res. Technol."
+    },
+    {
+      "issue": "14",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0250",
+      "doi-asserted-by": "crossref",
+      "first-page": "6415",
+      "DOI": "10.1021/acs.est.3c06289",
+      "article-title": "Oxidative transformation of Nafion-related fluorinated ether sulfonates: comparison with legacy PFAS structures and opportunities of acidic persulfate digestion for PFAS precursor analysis",
+      "volume": "58",
+      "author": "Liu",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0255",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jhazmat.2019.121963",
+      "article-title": "Treatment train approaches for the remediation of per- and polyfluoroalkyl substances (PFAS): a critical review",
+      "volume": "386",
+      "author": "Lu",
+      "year": "2020",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0260",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1029/2021RG000765",
+      "article-title": "Per- and polyfluoroalkyl substances (PFAS) in subsurface environments: occurrence, fate, transport, and research prospect",
+      "volume": "60",
+      "author": "Lyu",
+      "year": "2022",
+      "journal-title": "Rev. Geophys."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0265",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/toxics14050374",
+      "article-title": "Toxicological effects and health impacts of per-and polyfluoroalkyl substances (PFAS) in humans",
+      "volume": "14",
+      "author": "Ma",
+      "year": "2026",
+      "journal-title": "Toxics"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0270",
+      "doi-asserted-by": "crossref",
+      "first-page": "180",
+      "DOI": "10.1093/eurpub/ckx066",
+      "article-title": "Drinking water contamination from perfluoroalkyl substances (PFAS): an ecological mortality study in the Veneto Region, Italy",
+      "volume": "28",
+      "author": "Mastrantonio",
+      "year": "2018",
+      "journal-title": "Eur. J. Pub. Health"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0275",
+      "doi-asserted-by": "crossref",
+      "first-page": "77",
+      "DOI": "10.1016/j.watres.2017.04.057",
+      "article-title": "Removal efficiency of multiple poly- and perfluoroalkyl substances (PFASs) in drinking water using granular activated carbon (GAC) and anion exchange (AE) column tests",
+      "volume": "120",
+      "author": "McCleaf",
+      "year": "2017",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0280",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2023.119688",
+      "article-title": "Drinking water nanofiltration with concentrate foam fractionation—a novel approach for removal of per- and polyfluoroalkyl substances (PFAS)",
+      "volume": "232",
+      "author": "McCleaf",
+      "year": "2023",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "1–2",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0285",
+      "doi-asserted-by": "crossref",
+      "first-page": "75",
+      "DOI": "10.1002/rem.21711",
+      "article-title": "Validation of supercritical water oxidation to destroy perfluoroalkyl acids",
+      "volume": "32",
+      "author": "McDonough",
+      "year": "2022",
+      "journal-title": "Remediat. J."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0290",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/soilsystems7020053",
+      "article-title": "Fate and transport of per- and polyfluoroalkyl substances (PFAS) at aqueous film forming foam (AFFF) discharge sites: a review",
+      "volume": "7",
+      "author": "McGarr",
+      "year": "2023",
+      "journal-title": "Soil Syst."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0295",
+      "doi-asserted-by": "crossref",
+      "first-page": "2279",
+      "DOI": "10.1021/acs.est.1c04795",
+      "article-title": "Perfluoroalkyl and polyfluoroalkyl substances in groundwater used as a source of drinking water in the eastern United States",
+      "volume": "56",
+      "author": "McMahon",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "issue": "24",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0300",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/ijerph192416397",
+      "article-title": "A review of PFAS destruction technologies",
+      "volume": "19",
+      "author": "Meegoda",
+      "year": "2022",
+      "journal-title": "Int. J. Environ. Res. Public Health"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0305",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jwpe.2021.102342",
+      "article-title": "PFAS treatment with granular activated carbon and ion exchange resin: comparing chain length, empty bed contact time, and cost",
+      "volume": "44",
+      "author": "Murray",
+      "year": "2021",
+      "journal-title": "J. Water Process Eng."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0310",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/w15010137",
+      "article-title": "PFAS in the drinking water source: analysis of the contamination levels, origin and emission rates",
+      "volume": "15",
+      "author": "Mussabek",
+      "year": "2022",
+      "journal-title": "Water"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0315",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2023.120559",
+      "article-title": "Long-term removal of perfluoroalkyl substances via activated carbon process for general advanced treatment purposes",
+      "volume": "245",
+      "author": "Nakazawa",
+      "year": "2023",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0320",
+      "doi-asserted-by": "crossref",
+      "first-page": "76",
+      "DOI": "10.1111/gwmr.12486",
+      "article-title": "Monitored natural attenuation to manage PFAS impacts to groundwater: scientific basis",
+      "volume": "41",
+      "author": "Newell",
+      "year": "2021",
+      "journal-title": "Groundw. Monit. Remediat."
+    },
+    {
+      "issue": "24",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0325",
+      "doi-asserted-by": "crossref",
+      "first-page": "15883",
+      "DOI": "10.1021/acs.est.0c05705",
+      "article-title": "Influences of chemical properties, soil properties, and solution pH on soil–water partitioning coefficients of per-and polyfluoroalkyl substances (PFASs)",
+      "volume": "54",
+      "author": "Nguyen",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0330",
+      "doi-asserted-by": "crossref",
+      "first-page": "325",
+      "DOI": "10.1016/j.envpol.2008.06.035",
+      "article-title": "Effect of cationic and anionic surfactants on the sorption and desorption of perfluorooctane sulfonate (PFOS) on natural sediments",
+      "volume": "157",
+      "author": "Pan",
+      "year": "2009",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0335",
+      "doi-asserted-by": "crossref",
+      "first-page": "368",
+      "DOI": "10.1080/10408444.2024.2446453",
+      "article-title": "United States environmental protection agency’s perfluorooctanoic acid, perfluorooctane sulfonic acid, and related per-and polyfluoroalkyl substances 2024 drinking water maximum contaminant level: part 2–fifteen misconceptions about the health hazards",
+      "volume": "55",
+      "author": "Paustenbach",
+      "year": "2025",
+      "journal-title": "Crit. Rev. Toxicol."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0340",
+      "doi-asserted-by": "crossref",
+      "first-page": "199",
+      "DOI": "10.5455/EJSRR.20250424061440",
+      "article-title": "Understanding per-and polyfluoroalkyl substances (PFAS): environmental persistence, health risks, and regulatory challenges",
+      "volume": "2",
+      "author": "Phillip",
+      "year": "2025",
+      "journal-title": "Eur. J. Sci. Res. Rev."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0345",
+      "doi-asserted-by": "crossref",
+      "first-page": "4232",
+      "DOI": "10.1038/s41467-022-31940-x",
+      "article-title": "Global analysis and prediction of fluoride in groundwater",
+      "volume": "13",
+      "author": "Podgorski",
+      "year": "2022",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0350",
+      "doi-asserted-by": "crossref",
+      "first-page": "107",
+      "DOI": "10.1016/j.chroma.2015.08.016",
+      "article-title": "Gas chromatography–tandem mass spectrometry with atmospheric pressure chemical ionization for fluorotelomer alcohols and perfluorinated sulfonamides determination",
+      "volume": "1413",
+      "author": "Portolés",
+      "year": "2015",
+      "journal-title": "J. Chromatogr. A"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0355",
+      "series-title": "Reducing Short-chain PFAS Levels in California Water Supplies",
+      "author": "Prabandham",
+      "year": "2024"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0360",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.chemosphere.2024.142663",
+      "article-title": "Per-and polyfluoroalkyl substances (PFAS) as contaminants in groundwater resources–a comprehensive review of subsurface transport processes",
+      "volume": "362",
+      "author": "Rasmusson",
+      "year": "2024",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0365",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2022.154237",
+      "article-title": "The occurrence, distribution, and risks of PFAS at AFFF-impacted sites in Finland",
+      "volume": "829",
+      "author": "Reinikainen",
+      "year": "2022",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0370",
+      "doi-asserted-by": "crossref",
+      "first-page": "146",
+      "DOI": "10.3167/ares.2021.120109",
+      "article-title": "The social life of the “forever chemical”: PFAS pollution legacies and toxic events",
+      "volume": "12",
+      "author": "Renfrew",
+      "year": "2021",
+      "journal-title": "Environ. Soc."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0375",
+      "doi-asserted-by": "crossref",
+      "first-page": "101",
+      "DOI": "10.1002/rem.21553",
+      "article-title": "A review of emerging technologies for remediation of PFASs",
+      "volume": "28",
+      "author": "Ross",
+      "year": "2018",
+      "journal-title": "Remediat. J."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0380",
+      "series-title": "Proceedings of the 8th International Contaminated Site Remediation Conference",
+      "article-title": "Understanding fate and transport of PFASs to develop effective conceptual site models",
+      "author": "Ross",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0385",
+      "series-title": "Emerging Contaminants: Fluorinated Alternatives to Existing PFAS",
+      "first-page": "6001",
+      "volume": "Vol. 56",
+      "author": "Ruan",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0390",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3389/fenvc.2024.1383185",
+      "article-title": "A review of per- and polyfluoroalkyl substances in biosolids: geographical distribution and regulations",
+      "volume": "5",
+      "author": "Saliu",
+      "year": "2024",
+      "journal-title": "Front. Environ. Chem."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0395",
+      "doi-asserted-by": "crossref",
+      "first-page": "424",
+      "DOI": "10.1016/j.cej.2017.02.107",
+      "article-title": "Electrochemical treatment of perfluorooctanoic acid and perfluorooctane sulfonate: insights into mechanisms and application to groundwater treatment",
+      "volume": "317",
+      "author": "Schaefer",
+      "year": "2017",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0400",
+      "doi-asserted-by": "crossref",
+      "first-page": "2053",
+      "DOI": "10.1021/acsestwater.2c00548",
+      "article-title": "Application of supercritical water oxidation to effectively destroy per-and polyfluoroalkyl substances in aqueous matrices",
+      "volume": "3",
+      "author": "Scheitlin",
+      "year": "2023",
+      "journal-title": "ACS EST Water"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0405",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jwpe.2024.105703",
+      "article-title": "Comparative assessment of activated carbon and anion exchange resin for short-and long-chain per-and poly-fluoroalkyl substances sorption: insight into performance and mechanism",
+      "volume": "64",
+      "author": "Shahrokhi",
+      "year": "2024",
+      "journal-title": "J. Water Process Eng."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0410",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2021.145427",
+      "article-title": "Fate and transport of per- and polyfluoroalkyl substances (PFASs) in the vadose zone",
+      "volume": "771",
+      "author": "Sharifan",
+      "year": "2021",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0415",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jconhyd.2022.103984",
+      "article-title": "Comparison of methods to estimate air-water interfacial areas for evaluating PFAS transport in the vadose zone",
+      "volume": "247",
+      "author": "Silva",
+      "year": "2022",
+      "journal-title": "J. Contam. Hydrol."
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0420",
+      "doi-asserted-by": "crossref",
+      "first-page": "5417",
+      "DOI": "10.1021/acs.est.4c04557",
+      "article-title": "Biotransforming the “forever chemicals”: trends and insights from microbiological studies on PFAS",
+      "volume": "59",
+      "author": "Skinner",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0425",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envint.2023.108033",
+      "article-title": "Per-and polyfluoroalkyl substances (PFAS) in United States tapwater: comparison of underserved private-well and public-supply exposures and associated health implications",
+      "volume": "178",
+      "author": "Smalling",
+      "year": "2023",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0430",
+      "doi-asserted-by": "crossref",
+      "first-page": "1201",
+      "DOI": "10.1021/acsestwater.2c00660",
+      "article-title": "Electrochemical oxidation for treatment of PFAS in contaminated water and fractionated foam—a pilot-scale study",
+      "volume": "3",
+      "author": "Smith",
+      "year": "2023",
+      "journal-title": "ACS EST Water"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0435",
+      "doi-asserted-by": "crossref",
+      "first-page": "2587",
+      "DOI": "10.1021/acs.est.3c10617",
+      "article-title": "The need to include a fluorine mass balance in the development of effective technologies for PFAS destruction",
+      "volume": "58",
+      "author": "Smith",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0440",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envpol.2022.119981",
+      "article-title": "Long-distance transport of per- and polyfluoroalkyl substances (PFAS) in a Swedish drinking water aquifer",
+      "volume": "311",
+      "author": "Sörengård",
+      "year": "2022",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0445",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2019.114954",
+      "article-title": "An optimization model for the treatment of perfluorocarboxylic acids considering membrane preconcentration and BDD electrooxidation",
+      "volume": "164",
+      "author": "Soriano",
+      "year": "2019",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0450",
+      "series-title": "PFAS: A New Threat to Human Health Multi-analyte Method Development and Background Levels Monitoring",
+      "author": "Stecconi",
+      "year": "2024"
+    },
+    {
+      "issue": "6723",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0455",
+      "doi-asserted-by": "crossref",
+      "first-page": "748",
+      "DOI": "10.1126/science.ado6638",
+      "article-title": "Predictions of groundwater PFAS occurrence at drinking water supply depths in the United States",
+      "volume": "386",
+      "author": "Tokranov",
+      "year": "2024",
+      "journal-title": "Science"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0460",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/aws2.1233",
+      "article-title": "Managing and treating per- and polyfluoroalkyl substances (PFAS) in membrane concentrates",
+      "volume": "3",
+      "author": "Tow",
+      "year": "2021",
+      "journal-title": "AWWA Water Sci."
+    },
+    {
+      "issue": "6608",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0465",
+      "doi-asserted-by": "crossref",
+      "first-page": "839",
+      "DOI": "10.1126/science.abm8868",
+      "article-title": "Low-temperature mineralization of perfluorocarboxylic acids",
+      "volume": "377",
+      "author": "Trang",
+      "year": "2022",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0470",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1038/s41545-025-00457-3",
+      "article-title": "Technology status to treat PFAS-contaminated water and limiting factors for their effective full-scale application",
+      "volume": "8",
+      "author": "Tshangana",
+      "year": "2025",
+      "journal-title": "Npj Clean Water"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0475",
+      "series-title": "PFAS National Primary Drinking Water Regulation. Final Rule. Federal Register, 89, 32532 (26 April 2024)",
+      "author": "U.S. Environmental Protection Agency",
+      "year": "2024"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0480",
+      "series-title": "Rescission of Regulatory Determinations and Removal of Related Provisions for Four PFAS Substances (PFHxS, PFNA, HFPO-DA (GenX), and the Mixture of These Three PFAS plus PFBS). Federal Register (20 May 2026)",
+      "author": "U.S. Environmental Protection Agency",
+      "year": "2026"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0485",
+      "series-title": "Poisoning the Well: How Forever Chemicals Contaminated America",
+      "author": "Udasin",
+      "year": "2025"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0490",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2021.148987",
+      "article-title": "Remediation and mineralization processes for per- and polyfluoroalkyl substances (PFAS) in water: a review",
+      "volume": "794",
+      "author": "Verma",
+      "year": "2021",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0495",
+      "series-title": "Per- and Polyfluoroalkyl Substances (PFAS) Environmental Impact and Their Oxidative Degradation by Optimized Photo-assisted Anodic Fenton Treatment",
+      "author": "Walker",
+      "year": "2025"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0500",
+      "doi-asserted-by": "crossref",
+      "first-page": "1834",
+      "DOI": "10.1039/D1EM00296A",
+      "article-title": "The case for a more precise definition of regulated PFAS",
+      "volume": "23",
+      "author": "Wallington",
+      "year": "2021",
+      "journal-title": "Environ. Sci. Process Impacts"
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0505",
+      "series-title": "Guidelines for Drinking-water Quality: Fourth Edition Incorporating the First and Second Addenda",
+      "author": "World Health Organization",
+      "year": "2022"
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0510",
+      "doi-asserted-by": "crossref",
+      "first-page": "630",
+      "DOI": "10.1021/acs.estlett.9b00506",
+      "article-title": "Rapid destruction and defluorination of perfluorooctanesulfonate by alkaline hydrothermal reaction",
+      "volume": "6",
+      "author": "Wu",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "10.1016/j.scitotenv.2026.182278_bb0515",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2024.176575",
+      "article-title": "Elucidating per-and polyfluoroalkyl substances (PFASs) soil-water partitioning behavior through explainable machine learning models",
+      "volume": "954",
+      "author": "Xie",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0520",
+      "doi-asserted-by": "crossref",
+      "first-page": "85",
+      "DOI": "10.1007/s11783-020-1264-7",
+      "article-title": "Recent advances in the electrochemical oxidation water treatment: spotlight on byproduct control",
+      "volume": "14",
+      "author": "Yang",
+      "year": "2020",
+      "journal-title": "Front. Environ. Sci. Eng. China"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0525",
+      "doi-asserted-by": "crossref",
+      "first-page": "775",
+      "DOI": "10.1021/acs.estlett.9b00653",
+      "article-title": "Inhibition of perchlorate formation during the electrochemical oxidation of perfluoroalkyl acid in groundwater",
+      "volume": "6",
+      "author": "Yang",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.scitotenv.2026.182278_bb0530",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/aws2.1172",
+      "article-title": "Removing per-and polyfluoroalkyl substances from groundwaters using activated carbon and ion exchange resin packed columns",
+      "volume": "2",
+      "author": "Zeng",
+      "year": "2020",
+      "journal-title": "AWWA Water Sci."
+    }
+  ],
+  "container-title": [
+    "Science of The Total Environment"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0048969726009460?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0048969726009460?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        30
+      ]
+    ],
+    "date-time": "2026-09-30T13:27:16Z",
+    "timestamp": 1790774836000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0048969726009460"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        10
+      ]
+    ]
+  },
+  "references-count": 106,
+  "alternative-id": [
+    "S0048969726009460"
+  ],
+  "URL": "https://doi.org/10.1016/j.scitotenv.2026.182278",
+  "relation": {},
+  "ISSN": [
+    "0048-9697"
+  ],
+  "issn-type": [
+    {
+      "value": "0048-9697",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        10
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Science of The Total Environment",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.scitotenv.2026.182278",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2026 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "182278"
+}

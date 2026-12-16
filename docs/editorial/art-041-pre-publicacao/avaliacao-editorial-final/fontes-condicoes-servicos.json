@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://openai.com/policies/row-terms-of-use/",
+    "document": "OpenAI Terms of Use",
+    "effective": "2026-01-01",
+    "scope": "ChatGPT para indivíduos; Content/Ownership of content, Similarity of content, responsabilidade pelos inputs",
+    "finding": "Atribui ao usuário os direitos da OpenAI sobre as saídas nos limites legais. Base para uso editorial/comercial condicionado às regras, sem exclusividade e sem garantia sobre direitos de terceiros. Não foi encontrada restrição a plano pago como condição geral de publicação de imagens.",
+    "consultedOn": "2026-12-16",
+    "evidenceType": "fonte oficial consultada pela ferramenta web; resumo delimitado, não contrato individual"
+  },
+  {
+    "url": "https://openai.com/policies/services-agreement/",
+    "document": "OpenAI Services Agreement",
+    "effective": "Updated 2025-12-01",
+    "scope": "seções 4.1, 4.3 e 4.4; serviços empresariais",
+    "finding": "Também atribui saídas ao cliente, com responsabilidade pelos inputs e possibilidade de saídas similares. Não comprova qual contrato/conta foi usado no ART-041.",
+    "consultedOn": "2026-12-16",
+    "evidenceType": "fonte oficial consultada pela ferramenta web; resumo delimitado, não contrato individual"
+  },
+  {
+    "url": "https://support.google.com/gemini/answer/14286560?hl=en",
+    "document": "Generate & edit images with Gemini Apps",
+    "effective": null,
+    "scope": "About Nano Banana 3; avisos introdutórios",
+    "finding": "Confirma modelo oficial Nano Banana 3 no Gemini Apps; remete aos termos Google e alerta sobre direitos de terceiros. Contas trabalho/escola podem ter termos diferentes. Não prova que a Hero foi gerada no Gemini Apps.",
+    "consultedOn": "2026-12-16",
+    "evidenceType": "fonte oficial consultada pela ferramenta web; resumo delimitado, não contrato individual"
+  },
+  {
+    "url": "https://policies.google.com/terms?hl=pt-BR",
+    "document": "Google Terms of Service",
+    "effective": "2026-07-30 (versão consultada)",
+    "scope": "Uso dos serviços, direitos e termos específicos",
+    "finding": "Condições gerais dependem do serviço/versão regional. Consultadas como contexto; não atribuídas automaticamente ao caso da Hero sem identificar a plataforma.",
+    "consultedOn": "2026-12-16",
+    "evidenceType": "fonte oficial consultada pela ferramenta web; resumo delimitado, não contrato individual"
+  },
+  {
+    "url": "https://aistudio.google.com/docs/terms",
+    "document": "Gemini API Additional Terms of Service",
+    "effective": "2026-03-23",
+    "scope": "Use of Generated Content; Unpaid/Paid Services",
+    "finding": "Serviço para uso profissional/empresarial; Google não reivindica propriedade do conteúdo gerado e ressalva responsabilidade pelo uso e possíveis atribuições. Plano não pago não implica proibição geral de publicação. Aplicação somente se AI Studio/API tiver sido o serviço usado; não prova uso no ART-041.",
+    "consultedOn": "2026-12-16",
+    "evidenceType": "fonte oficial consultada pela ferramenta web; resumo delimitado, não contrato individual"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "changes": [
+    {
+      "path": "content/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua.mdx",
+      "replacements": 2
+    },
+    {
+      "path": "content/research/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua.yml",
+      "replacements": 2
+    },
+    {
+      "path": "docs/editorial/art-041-pre-publicacao/referencias-finais.json",
+      "replacements": 2
+    },
+    {
+      "path": "docs/editorial/art-041-pre-publicacao/auditoria-referencias.json",
+      "replacements": 2
+    },
+    {
+      "path": "docs/editorial/art-041-pre-publicacao/auditoria-referencias.md",
+      "replacements": 2
+    }
+  ],
+  "replacement": "et al.. → et al.",
+  "metadata_preserved": true,
+  "historical_snapshots_untouched": true
+}

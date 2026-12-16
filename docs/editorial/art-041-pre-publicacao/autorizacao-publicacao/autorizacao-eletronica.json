@@ -1,0 +1,23 @@
+{
+  "registeredOn": "2026-12-16",
+  "source": "Mensagem expressa do responsável editorial: SUL GLOBAL | ART-041 — ENCERRAMENTO EDITORIAL E PUBLICAÇÃO",
+  "declaredRole": "Responsável pelo Sul Global",
+  "authorization": "Publicação das três imagens, logotipo e derivados responsivos no ART-041; conclusão editorial, PR, integração e publicação do artigo condicionados à verificação dos direitos aplicáveis e aprovação dos gates, CI e release oficiais.",
+  "electronicDeclaration": true,
+  "handwrittenSignatureRequired": false,
+  "rightsNotGranted": [
+    "Creative Commons",
+    "exclusividade",
+    "direitos de terceiros inexistentes"
+  ],
+  "scopeExclusions": [
+    "alterações em artigos anteriores",
+    "traduções pagas",
+    "infraestrutura fora do escopo"
+  ],
+  "conditions": [
+    "confirmar condições do serviço efetivamente utilizado na Hero",
+    "controles oficiais de pesquisa, conteúdo, revisão, CI e release aprovados"
+  ],
+  "publicationExecuted": false
+}

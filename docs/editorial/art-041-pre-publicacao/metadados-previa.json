@@ -1,0 +1,202 @@
+{
+  "slug": "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
+  "title": "PFAS – “Químicos eternos”: a contaminação invisível que desafia a ciência da água e a governança ambiental",
+  "subtitle": "DOSSIÊ ESPECIAL · RECURSOS NATURAIS, MATERIAIS E JUSTIÇA AMBIENTAL",
+  "excerpt": "Substâncias criadas para resistir ao tempo, à água e ao calor tornaram-se um passivo ambiental persistente.",
+  "contentType": "analysis",
+  "status": "published",
+  "draftStage": "review-ready",
+  "author": "olavo-oliveira",
+  "category": "sustentabilidade",
+  "tags": [
+    "sustentabilidade",
+    "materiais",
+    "saúde pública",
+    "indústria",
+    "brasil"
+  ],
+  "createdAt": "2026-12-16",
+  "readingTime": 21,
+  "cover": {
+    "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero.png",
+    "width": 2000,
+    "height": 1125,
+    "sources": [
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero-2000.webp",
+        "width": 2000
+      }
+    ],
+    "alt": "Ilustração conceitual de dois profissionais coletando água em um rio, com instalações industriais ao fundo e logotipo do Sul Global.",
+    "caption": "Ilustração conceitual editorial; não documenta uma coleta ou contaminação real.",
+    "credit": "Sul Global Energia e Sustentabilidade, com Nano Banana 3.0. Logotipo inserido posteriormente no Microsoft PowerPoint (PPTX).",
+    "aiProvenance": {
+      "status": "verified",
+      "year": 2026,
+      "contributions": [
+        {
+          "role": "generation",
+          "tool": "Nano Banana 3.0"
+        },
+        {
+          "role": "editing",
+          "tool": "Microsoft PowerPoint (PPTX)"
+        }
+      ]
+    },
+    "license": "Uso editorial no ART-041 autorizado pelo responsável do Sul Global Energia e Sustentabilidade, incluindo logotipo e derivados. Hero gerada no Google Gemini (gemini.google.com), plano Google AI Plus, com Nano Banana 3.0; sujeita aos Termos Google e condições Gemini: https://policies.google.com/terms e https://support.google.com/gemini/answer/14286560 . Sem licença Creative Commons, exclusividade ou concessão de direitos de terceiros."
+  },
+  "featured": false,
+  "isDemo": false,
+  "sponsored": false,
+  "sources": [
+    {
+      "title": "World Health Organization (WHO). Key ingested per- and poly-fluoroalkyl substances (PFAS) and their health effects: landscape review. Geneva: WHO; 2026.",
+      "url": "https://www.who.int/publications/i/item/9789240123106",
+      "organizationOrAuthor": "World Health Organization",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 1. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "Organisation for Economic Co-operation and Development (OECD). Reconciling Terminology of the Universe of Per- and Polyfluoroalkyl Substances: Recommendations and Practical Guidance. Paris: OECD; 2021.",
+      "url": "https://doi.org/10.1787/e458e796-en",
+      "organizationOrAuthor": "OECD",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 2. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "Guang Yang, Ze-hua Liu, Yun Liu, Kouji H Harada. Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks. Water Research. 2026;293:125167. doi: 10.1016/j.watres.2025.125167.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0043135425020706",
+      "organizationOrAuthor": "Water Research",
+      "verifiedAt": "2026-12-16",
+      "type": "academic",
+      "note": "Referência 3: dados bibliográficos completados pelo registro DOI. Escopo e limitações do conteúdo preservados no dossiê; sem alegação de leitura integral."
+    },
+    {
+      "title": "International Agency for Research on Cancer (IARC). Perfluorooctanoic Acid (PFOA) and Perfluorooctanesulfonic Acid (PFOS). IARC Monographs on the Identification of Carcinogenic Hazards to Humans, v. 135. Lyon: IARC.",
+      "url": "https://publications.iarc.who.int/636",
+      "organizationOrAuthor": "IARC",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 4. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "National Academies of Sciences, Engineering, and Medicine. Guidance on PFAS Exposure, Testing, and Clinical Follow-Up. Washington, DC: The National Academies Press; 2022.",
+      "url": "https://www.nationalacademies.org/read/26156/chapter/5",
+      "organizationOrAuthor": "National Academies of Sciences, Engineering, and Medicine",
+      "verifiedAt": "2026-12-16",
+      "type": "academic",
+      "note": "Referência original 5. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). PFAS Drinking Water Laboratory Methods. Washington, DC: EPA.",
+      "url": "https://www.epa.gov/pfas/epa-pfas-drinking-water-laboratory-methods",
+      "organizationOrAuthor": "U.S. EPA",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 6. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "Juliana de Souza-Araujo, Isadhora Camargo dos Santos, Hansel David Burgos Melo, Leila Soledade Lemos, Natalia Quinete, André Henrique Rosa. Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil. Toxics. 2026;14(2):148. doi: 10.3390/toxics14020148.",
+      "url": "https://doi.org/10.3390/toxics14020148",
+      "organizationOrAuthor": "de Souza-Araujo et al.",
+      "verifiedAt": "2026-12-16",
+      "type": "academic",
+      "note": "Referência 7: dados bibliográficos completados pelo registro DOI. Escopo e limitações do conteúdo preservados no dossiê; sem alegação de leitura integral."
+    },
+    {
+      "title": "Aline Barreto Graebin, Louidi Lauer Albornoz, Andréa Moura Bernardes, Marco Antônio Siqueira Rodrigues, Salatiel Wohlmuth da Silva. Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs. Environmental Monitoring and Assessment. 2027;199(1):14. Publicado online em 2 dez 2026. doi: 10.1007/s10661-026-16251-8.",
+      "url": "https://doi.org/10.1007/s10661-026-16251-8",
+      "organizationOrAuthor": "Graebin et al.",
+      "verifiedAt": "2026-12-16",
+      "type": "academic",
+      "note": "Referência 8: dados bibliográficos completados pelo registro DOI. Escopo e limitações do conteúdo preservados no dossiê; sem alegação de leitura integral."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 888, de 4 de maio de 2021. Altera o Anexo XX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. Diário Oficial da União.",
+      "url": "https://bvs.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html",
+      "organizationOrAuthor": "Brasil. Ministério da Saúde",
+      "verifiedAt": "2026-12-16",
+      "type": "regulatory",
+      "note": "Referência 9. Artigos 1–2 e conteúdo pertinente do Anexo XX conferidos em cópia oficial republicada do DOU hospedada pelo CEVS/RS; endereço BVS preservado, mas consulta direta continuou indisponível. Sem auditoria de toda consolidação posterior."
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). Proposed PFOA and PFOS Compliance Extension Rule. Washington, DC: EPA; 2026.",
+      "url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+      "organizationOrAuthor": "U.S. EPA",
+      "verifiedAt": "2026-12-16",
+      "type": "regulatory",
+      "note": "Referência original 10. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "European Union. Directive (EU) 2020/2184 of the European Parliament and of the Council on the quality of water intended for human consumption. Official Journal of the European Union. 2020.",
+      "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+      "organizationOrAuthor": "European Union",
+      "verifiedAt": "2026-12-16",
+      "type": "regulatory",
+      "note": "Referência 11. Artigo 25, Anexo I/B e Anexo III/B.3 conferidos em cópia do Jornal Oficial no portal legislativo britânico. EUR-Lex continuou com desafio HTTP 202; não alegar download local integral. Condições de aplicação documentadas no dossiê."
+    },
+    {
+      "title": "Stockholm Convention on Persistent Organic Pollutants (POPs). Listing of Persistent Organic Pollutants. Geneva: UNEP.",
+      "url": "https://www.pops.int/TheConvention/ThePOPs/AllPOPs/tabid/2509/",
+      "organizationOrAuthor": "Stockholm Convention / UNEP",
+      "verifiedAt": "2026-12-16",
+      "type": "regulatory",
+      "note": "Referência original 12. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). Reducing PFAS in Drinking Water with Treatment Technologies. Washington, DC: EPA.",
+      "url": "https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies",
+      "organizationOrAuthor": "U.S. EPA",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 13. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). 2026 Interim Guidance on the Destruction and Disposal of PFAS and Materials Containing PFAS. Washington, DC: EPA; 2026.",
+      "url": "https://www.epa.gov/pfas/interim-guidance-destruction-and-disposal-pfas-and-materials-containing-pfas",
+      "organizationOrAuthor": "U.S. EPA",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 16. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "European Commission. New EU-wide protections against PFAS in drinking water come into effect. Brussels: EC; 2026.",
+      "url": "https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en",
+      "organizationOrAuthor": "European Commission",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 18. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    },
+    {
+      "title": "European Food Safety Authority (EFSA). PFAS in food: EFSA assesses risks and sets tolerable intake. Parma: EFSA; 2020.",
+      "url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+      "organizationOrAuthor": "EFSA",
+      "verifiedAt": "2026-12-16",
+      "type": "official",
+      "note": "Referência original 19. Consulta bibliográfica e de trechos pertinentes; limitações individuais e propostas de correção no dossiê ART-041. Não equivale a certificação integral ou aprovação humana."
+    }
+  ],
+  "referencesInBody": true,
+  "aiAssistance": "substantial",
+  "aiDisclosureMode": "detailed",
+  "aiImageTools": [
+    "Nano Banana 3.0",
+    "Microsoft PowerPoint (PPTX)",
+    "ChatGPT"
+  ],
+  "aiDisclosure": "Criação visual: A imagem Hero foi criada pelo Sul Global Energia e Sustentabilidade com Nano Banana 3.0. O logotipo da Hero foi inserido posteriormente no Microsoft PowerPoint (PPTX). Os infográficos 1 e 2 foram criados pelo Sul Global com ChatGPT. As imagens são ilustrações conceituais editoriais, não registros fotográficos documentais de instalações ou ocorrências reais.\n\nPesquisa e revisão: A elaboração, a integração e a conferência das fontes foram assistidas por inteligência artificial. Os cenários industriais, modelos de negócio e mercados potenciais apresentados possuem caráter analítico e prospectivo, não constituindo confirmação de empreendimentos comerciais em operação. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
+  "canonicalUrl": "/artigo/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
+  "approvedAt": "2026-12-16",
+  "publishedAt": "2026-12-16"
+}

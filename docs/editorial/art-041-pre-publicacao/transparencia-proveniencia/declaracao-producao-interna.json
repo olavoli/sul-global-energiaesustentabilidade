@@ -1,0 +1,21 @@
+{
+  "recordedOn": "2026-12-16",
+  "declaredBy": "Responsável editorial, conforme função informada nesta conversa",
+  "statement": "O responsável editorial confirmou que as três imagens do ART-041 foram produzidas pelo próprio Sul Global Energia e Sustentabilidade.",
+  "productionResponsible": "Sul Global Energia e Sustentabilidade",
+  "scope": "ART-041: Hero e dois infográficos; logotipo inserido posteriormente na Hero",
+  "tools": {
+    "Hero": "Nano Banana 3.0",
+    "Logotipo — inserção": "Microsoft PowerPoint (PPTX)",
+    "Infográfico 1": "ChatGPT",
+    "Infográfico 2": "ChatGPT"
+  },
+  "evidenceNature": "declaração humana de proveniência; não é verificação contratual de licença",
+  "licenses": "unknown — inalteradas",
+  "pending": [
+    "Condições dos serviços efetivamente utilizados",
+    "Eventuais direitos de terceiros, inclusive do logotipo, quando aplicáveis"
+  ],
+  "approvedDisclosureSha256": "a678d0c8881ba14ca602159dcda5458617a02fe5423bb6a677890222ea916639",
+  "publicationAuthorized": false
+}

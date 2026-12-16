@@ -1,0 +1,1248 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ],
+    "date-time": "2026-12-02T20:03:49Z",
+    "timestamp": 1796241829400,
+    "version": "4.11.3"
+  },
+  "reference-count": 92,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T00:00:00Z",
+        "timestamp": 1796169600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2026-12-02T00:00:00Z",
+        "timestamp": 1796169600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100004263",
+      "name": "Fundação de Amparo à Pesquisa do Estado do Rio Grande do Sul",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100004263",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002322",
+      "name": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100002322",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003593",
+      "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100003593",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100004809",
+      "name": "Financiadora de Estudos e Projetos",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100004809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Universidade Federal Do Rio Grande Do Sul",
+      "id": [
+        {
+          "id": "https://ror.org/041yk2d64",
+          "id-type": "ROR",
+          "asserted-by": "crossref"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Environ Monit Assess"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    Contaminants of emerging concern (CECs) released with wastewater pose environmental and public-health risks, particularly in Brazil, where their occurrence in treated effluents remains insufficiently investigated and unregulated. This review assessed the occurrence of CECs in treated municipal wastewater in Brazil and examined national and international regulatory frameworks to identify knowledge gaps and policy priorities. A structured analysis of 242 records retrieved from Scopus® and Web of Science® identified 11 studies that met the inclusion criteria for treated domestic wastewater or municipal WWTP effluents from Brazil. Reported concentrations ranged from &lt; 0.02 µg/L for pesticides such as oxamyl-NH\n                    <jats:sub>4</jats:sub>\n                    ⁺ to a study-level mean of 319.6 µg/L for ibuprofen in treated effluent, calculated from three monthly campaign values (102.9, 116.4, and 739.5 µg/L); the maximum was reported in only one campaign and should be interpreted cautiously because it could not be independently verified in this review. Pharmaceuticals were the most frequently studied class, appearing in 9 publications; caffeine was assessed in 6 studies, whereas hormones and pesticides were addressed in 3 studies each. Although the review targeted CECs broadly, the eligible Brazilian literature was limited to a relatively narrow range of contaminant classes. No studies meeting the inclusion criteria investigated PFAS and microplastics in treated domestic wastewater, revealing substantial research gaps and underscoring the need to expand national monitoring and research efforts beyond the contaminant groups currently reported. In contrast to Brazil’s regulatory gap, international initiatives have advanced, including the EU Watch List and Directive (EU) 2024/3019, which introduces minimum targets for micropollutant removal in wastewater treatment. Strengthening monitoring programs, establishing a national database, and adopting science-based discharge policies are essential to mitigate CEC-related risks in Brazil.\n                  </jats:p>",
+  "DOI": "10.1007/s10661-026-16251-8",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ],
+    "date-time": "2026-12-02T19:09:52Z",
+    "timestamp": 1796238592000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+    "Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs"
+  ],
+  "prefix": "10.1007",
+  "volume": "199",
+  "author": [
+    {
+      "given": "Aline Barreto",
+      "family": "Graebin",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Louidi Lauer",
+      "family": "Albornoz",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Andréa Moura",
+      "family": "Bernardes",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Marco Antônio Siqueira",
+      "family": "Rodrigues",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8199-4577",
+      "authenticated-orcid": false,
+      "given": "Salatiel Wohlmuth",
+      "family": "da Silva",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        },
+        {
+          "role": "corresponding-author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "16251_CR1",
+      "unstructured": "ABRE (2021). Brasil concentra 42% do consumo de medicamentos na América Latina. Retrieved February 3, 2025, from https://www.abre.org.br/inovacao/brasil-concentra-42-do-consumo-de-medicamentos-na-america-latina/"
+    },
+    {
+      "key": "16251_CR2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scitotenv.2024.176267",
+      "volume": "954",
+      "author": "A Adeola",
+      "year": "2024",
+      "unstructured": "Adeola, A., Paramo, L., Fuoco, G., & Naccache, R. (2024). Emerging hazardous chemicals and biological pollutants in Canadian aquatic systems and remediation approaches: A comprehensive status report. Science of the Total Environment, 954, Article 176267. https://doi.org/10.1016/j.scitotenv.2024.176267",
+      "journal-title": "Science of the Total Environment"
+    },
+    {
+      "key": "16251_CR3",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Albou, E. M., Mansour, A. E., Abdaoui, A., & Boughrous, A. A. (2025). Groundwater contamination in semi-arid zones: Assessing organophosphorus and organochlorine pesticide risks from agricultural intensification in the Guir Watershed. Research in Ecology, 7(2), 32–52. https://doi.org/10.30564/re.v7i2.9082",
+      "DOI": "10.30564/re.v7i2.9082"
+    },
+    {
+      "issue": "2",
+      "key": "16251_CR4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10661-025-13638-x",
+      "volume": "197",
+      "author": "A Ali",
+      "year": "2025",
+      "unstructured": "Ali, A., Ali, N., Gu, Y., Ahmad, N., Ali, N., Ahmad, I., Khan, A., Anas, M., Rehman, H. U., Ali, A., & khan, M. I. U. (2025). Application of fertilizers improves cadmium phytoextraction efficiency of Nasturtium officinale R.Br. grown in cadmium-contaminated water. Environmental Monitoring and Assessment, 197(2), Article 192. https://doi.org/10.1007/s10661-025-13638-x",
+      "journal-title": "Environmental Monitoring and Assessment"
+    },
+    {
+      "key": "16251_CR5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.aca.2025.344152",
+      "volume": "1361",
+      "author": "M Arenas",
+      "year": "2025",
+      "unstructured": "Arenas, M., Martín, J., Santos, J. L., Aparicio, I., & Alonso, E. (2025). Automatised online SPE-LC-MS/MS method for the enantioselective determination of chiral β-blockers and antidepressants in wastewater. Analytica Chimica Acta, 1361, Article 344152. https://doi.org/10.1016/j.aca.2025.344152",
+      "journal-title": "Analytica Chimica Acta"
+    },
+    {
+      "issue": "12",
+      "key": "16251_CR6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11270-018-4036-2",
+      "volume": "229",
+      "author": "JB Arsand",
+      "year": "2018",
+      "unstructured": "Arsand, J. B., Hoff, R. B., Jank, L., Dallegrave, A., Galeazzi, C., Barreto, F., & Pizzolato, T. M. (2018). Wide-scope determination of pharmaceuticals and pesticides in water samples: Qualitative and confirmatory screening method using LC-qTOF-MS. Water, Air, and Soil Pollution, 229(12), Article 399. https://doi.org/10.1007/s11270-018-4036-2",
+      "journal-title": "Water, Air, and Soil Pollution"
+    },
+    {
+      "issue": "15",
+      "key": "16251_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "3479",
+      "DOI": "10.1007/s00216-024-05319-4",
+      "volume": "416",
+      "author": "D Barceló",
+      "year": "2024",
+      "unstructured": "Barceló, D. (2024). Microplastics in the environment: Analytical chemistry methods, sorption materials, risks and sustainable solutions. Analytical and Bioanalytical Chemistry, 416(15), 3479–3485. https://doi.org/10.1007/s00216-024-05319-4",
+      "journal-title": "Analytical and Bioanalytical Chemistry"
+    },
+    {
+      "key": "16251_CR8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1590/2318-0331.272220210132",
+      "volume": "27",
+      "author": "SK Baudisch",
+      "year": "2022",
+      "unstructured": "Baudisch, S. K., Brehm Goulart, F. A., Antonelli, J., Azevedo, J. C., & Brauko, K. M. (2022). Emergent contaminants in spring rivers and their relation to the benthic macroinvertebrates. Revista Brasileira De Recursos Hidricos, 27, Article e18. https://doi.org/10.1590/2318-0331.272220210132",
+      "journal-title": "Revista Brasileira De Recursos Hidricos"
+    },
+    {
+      "key": "16251_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "371",
+      "DOI": "10.1002/9781119904991.ch12",
+      "volume-title": "Handbook of Water Pollution",
+      "author": "SM Benny",
+      "year": "2024",
+      "unstructured": "Benny, S. M., Gupta, S. D., Ismail, S. P., & Francis, D. (2024). Pharmaceutical pollution of water bodies. Handbook of Water Pollution (pp. 371–416). John Wiley & Sons, Ltd. https://doi.org/10.1002/9781119904991.ch12"
+    },
+    {
+      "issue": "6670",
+      "key": "16251_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "512",
+      "DOI": "10.1126/science.adk8164",
+      "volume": "382",
+      "author": "G Blöschl",
+      "year": "2023",
+      "unstructured": "Blöschl, G., & Chaffe, P. L. B. (2023). Water scarcity is exacerbated in the south. Science, 382(6670), 512–513. https://doi.org/10.1126/science.adk8164",
+      "journal-title": "Science"
+    },
+    {
+      "key": "16251_CR11",
+      "unstructured": "Commission Implementing Decision (EU) 2025/439 of 28 February 2025 establishing a watch list of substances for Union-wide monitoring in the field of water policy pursuant to Directive 2008/105/EC of the European Parliament and of the Council, Official Journal of the European Union L 439, 3 March 2025. Retrieved May 20, 2026, from https://eur-lex.europa.eu/eli/dec_impl/2025/439/oj"
+    },
+    {
+      "key": "16251_CR12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/1559325815598308",
+      "author": "J Corrales",
+      "year": "2015",
+      "unstructured": "Corrales, J., Kristofco, L. A., Baylor Steele, W., Yates, B. S., Breed, C. S., Spencer Williams, E., & Brooks, B. W. (2015). Global assessment of bisphenol a in the environment: Review and analysis of its occurrence and bioaccumulation. Dose-Response. https://doi.org/10.1177/1559325815598308",
+      "journal-title": "Dose-Response"
+    },
+    {
+      "issue": "9",
+      "key": "16251_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "3629",
+      "DOI": "10.1021/acsestwater.4c00063",
+      "volume": "4",
+      "author": "LO Cossu",
+      "year": "2024",
+      "unstructured": "Cossu, L. O., De Aquino, S. F., Mota Filho, C. R., Smith, C. J., & Vignola, M. (2024). Review on pesticide contamination and drinking water treatment in Brazil: The need for improved treatment methods. ACS ES&T Water, 4(9), 3629–3644. https://doi.org/10.1021/acsestwater.4c00063",
+      "journal-title": "ACS ES&T Water"
+    },
+    {
+      "key": "16251_CR14",
+      "volume-title": "Contaminantes emergentes: Uma visão ecotoxicológica sobre o impacto dos fármacos no meio ambiente e na saúde pública",
+      "author": "AR da C. Neto",
+      "year": "2023",
+      "unstructured": "da C. Neto, A. R., Occhiutto, A. A., Martins, G. E. C., Calvelli, J. M. F. F. B., Calvelli, J. V. B., Silva, L. B. R., Pimenta, L., Moreira, L. A., de S. Santos, L. V., Azola, M. T., Nehme, T. M., & Dias, V. A. D. (2023). Contaminantes emergentes: Uma visão ecotoxicológica sobre o impacto dos fármacos no meio ambiente e na saúde pública. Atena."
+    },
+    {
+      "key": "16251_CR15",
+      "unstructured": "Dandara, L. (2022). Rational use of medicines: Researchers warn about microbial resistance. Fiocruz. Retrieved February 03, 2025, from https://fiocruz.br/noticia/2022/05/uso-racional-de-medicamentos-pesquisadores-alertam-para-resistencia-microbiana"
+    },
+    {
+      "key": "16251_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "324",
+      "DOI": "10.1016/j.scitotenv.2012.10.092",
+      "volume": "443",
+      "author": "CG Daughton",
+      "year": "2013",
+      "unstructured": "Daughton, C. G., & Ruhoy, I. S. (2013). Lower-dose prescribing: Minimizing “side effects” of pharmaceuticals on society and the environment. Science of the Total Environment, 443, 324–337. https://doi.org/10.1016/j.scitotenv.2012.10.092",
+      "journal-title": "Science of the Total Environment"
+    },
+    {
+      "issue": "Suppl 6",
+      "key": "16251_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "907",
+      "DOI": "10.1289/ehp.99107s6907",
+      "volume": "107",
+      "author": "CG Daughton",
+      "year": "1999",
+      "unstructured": "Daughton, C. G., & Ternes, T. A. (1999). Pharmaceuticals and personal care products in the environment: Agents of subtle change? Environmental Health Perspectives, 107(Suppl 6), 907–938. https://doi.org/10.1289/ehp.99107s6907",
+      "journal-title": "Environmental Health Perspectives"
+    },
+    {
+      "issue": "24",
+      "key": "16251_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "14452",
+      "DOI": "10.1007/s11356-025-36536-8",
+      "volume": "32",
+      "author": "D Dibyanshu",
+      "year": "2025",
+      "unstructured": "Dibyanshu, D., & Scheytt, T. (2025). Emerging contaminants: Assessing the release of pharmaceuticals via managed aquifer recharge. Environmental Science and Pollution Research, 32(24), 14452–14464. https://doi.org/10.1007/s11356-025-36536-8",
+      "journal-title": "Environmental Science and Pollution Research"
+    },
+    {
+      "key": "16251_CR19",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Dibyanshu, Kern, M., & Scheytt, T. (2024). Trace compounds in the urban water cycle in the Freiberg region, Germany. Frontiers in Water, 6. https://doi.org/10.3389/frwa.2024.1335766",
+      "DOI": "10.3389/frwa.2024.1335766"
+    },
+    {
+      "key": "16251_CR20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jenvman.2022.116489",
+      "volume": "325",
+      "author": "V Diniz",
+      "year": "2023",
+      "unstructured": "Diniz, V., Gasparini Fernandes Cunha, D., & Rath, S. (2023). Adsorption of recalcitrant contaminants of emerging concern onto activated carbon: A laboratory and pilot-scale study. Journal of Environmental Management, 325, Article 116489. https://doi.org/10.1016/j.jenvman.2022.116489",
+      "journal-title": "Journal of Environmental Management"
+    },
+    {
+      "issue": "2",
+      "key": "16251_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "427",
+      "DOI": "10.1021/acsestwater.3c00443",
+      "volume": "4",
+      "author": "AD DiPippa",
+      "year": "2024",
+      "unstructured": "DiPippa, A. D., & Mou, X. (2024). Meta-analysis of the distribution of pharmaceuticals and personal care products in natural streams of United States and its correlations with anthropogenic factors. ACS ES&T Water, 4(2), 427–435. https://doi.org/10.1021/acsestwater.3c00443",
+      "journal-title": "ACS ES&T Water"
+    },
+    {
+      "issue": "2",
+      "key": "16251_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "261",
+      "DOI": "10.5327/Z2176-94781629",
+      "volume": "58",
+      "author": "RMS dos Santos",
+      "year": "2023",
+      "unstructured": "dos Santos, R. M. S., Do Nascimento, R. F., Gonçalves, E. A. P., Filho, J. A. A. C., Bertrand, G. F., Napoleão, D. C., Cabral, J. J. S. P., & de Paiva, A. L. R. (2023). Anti-inflammatory drugs analysis in a wastewater sewage treatment plant and surface water in semiarid climate. Revista Brasileira De Ciencias Ambientais, 58(2), 261–272. https://doi.org/10.5327/Z2176-94781629",
+      "journal-title": "Revista Brasileira De Ciencias Ambientais"
+    },
+    {
+      "key": "#cr-split#-16251_CR23.1",
+      "unstructured": "European Union (2024). Directive"
+    },
+    {
+      "key": "#cr-split#-16251_CR23.2",
+      "unstructured": "(EU) 2024/3019 of the European Parliament and of the Council concerning urban wastewater treatment. Retrieved February 17, 2025, from https://eur-lex.europa.eu/eli/dir/2024/3019/oj"
+    },
+    {
+      "key": "16251_CR24",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Farto, C. D., Athayde Júnior, G. B., Sena, R. F., & Rosenhaim, R. (2021). Contaminantes de preocupação emergente no Brasil na década 2010–2019 – Parte II: Tecnologias de tratamento e eficiências de remoção em ETES e ETAS. Revista de Gestão de Água da América Latina, 18, e7. https://doi.org/10.21168/rega.v18e7",
+      "DOI": "10.21168/rega.v18e7"
+    },
+    {
+      "issue": "6",
+      "key": "16251_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "1199",
+      "DOI": "10.1590/s1413-41522018177703",
+      "volume": "23",
+      "author": "TC Floripes",
+      "year": "2018",
+      "unstructured": "Floripes, T. C., de Aquino, S. F., Quaresma, A. V., Afonso, R. J. C. F., Chernicharo, C. A. L., & de Souza, C. L. (2018). Occurrence of drugs and endocrine disrupters in raw and treatment sewage in the city of Belo Horizonte / MG. Brazil. Engenharia Sanitaria e Ambiental, 23(6), 1199–1211. https://doi.org/10.1590/s1413-41522018177703",
+      "journal-title": "Brazil. Engenharia Sanitaria e Ambiental"
+    },
+    {
+      "key": "16251_CR26",
+      "unstructured": "Food and Agriculture Organization of the United Nations (FAO). (2025). FAOSTAT: Production (crops) [Database]. Retrieved August 20, 2025, from https://www.fao.org/faostat/en/#data/RP."
+    },
+    {
+      "issue": "2",
+      "key": "16251_CR27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s13593-022-00762-y",
+      "volume": "42",
+      "author": "L Frey",
+      "year": "2022",
+      "unstructured": "Frey, L., Tanunchai, B., & Glaser, B. (2022). Antibiotics residues in pig slurry and manure and its environmental contamination potential. A meta-analysis. Agronomy for Sustainable Development, 42(2), Article 31. https://doi.org/10.1007/s13593-022-00762-y",
+      "journal-title": "Agronomy for Sustainable Development"
+    },
+    {
+      "key": "16251_CR28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.4136/AMBI-AGUA.2686",
+      "author": "JP Gomes",
+      "year": "2021",
+      "unstructured": "Gomes, J. P., Timo, G. O., de Paula, L. M., Costa, T. V. L., Rocha Júnior, P. R. S., de Mello, M. H., & Oliveira, J. L. D. M. (2021). Occurrence of 17α-ethinylestradiol in Paranoá lake watershed (Brasília, Brazil): Sewage, freshwater and treated water. Ambiente & Água - an Interdisciplinary Journal of Applied Science. https://doi.org/10.4136/AMBI-AGUA.2686",
+      "journal-title": "Ambiente & Água - an Interdisciplinary Journal of Applied Science"
+    },
+    {
+      "key": "16251_CR29",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Gomez, C. L., Porcel, R. E., Marinov, D., Sanseverino, I., & Lettieri, T. (2025). Selection of substances for the 5th watch list under the water framework directive. JRC Publications Repository. Retrieved February 28, 2025, from https://doi.org/10.2760/956398",
+      "DOI": "10.2760/956398"
+    },
+    {
+      "key": "16251_CR30",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Guerra da Silva, T. R., Miranda Pinto, A. E., Hauser-Davis, R. A., Matos Lopes, R., Barbosa Saraiva, V., Lugon Junior, J., & Marcião de Oliveira, M. (2024). An ecotoxicological approach for criteria and standards of sanitary effluent control in Brazil. Revista Ciência e Natura, 46, 1–20. Academic Search Premier (183671657). https://doi.org/10.5902/2179460X86291",
+      "DOI": "10.5902/2179460X86291"
+    },
+    {
+      "key": "16251_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "2",
+      "DOI": "10.1016/j.jhazmat.2014.08.074",
+      "volume": "282",
+      "author": "RU Halden",
+      "year": "2015",
+      "unstructured": "Halden, R. U. (2015). Epistemology of contaminants of emerging concern and literature meta-analysis. Journal of Hazardous Materials, 282, 2–9. https://doi.org/10.1016/j.jhazmat.2014.08.074",
+      "journal-title": "Journal of Hazardous Materials"
+    },
+    {
+      "key": "16251_CR32",
+      "doi-asserted-by": "publisher",
+      "unstructured": "He, Y., Zhang, Y., & Ju, F. (2022). Metformin contamination in global waters: Biotic and abiotic transformation, byproduct generation and toxicity, and evaluation as a pharmaceutical indicator. Retrieved August 4, 2026, from https://doi.org/10.1021/acs.est.2c02495",
+      "DOI": "10.1021/acs.est.2c02495"
+    },
+    {
+      "issue": "3",
+      "key": "16251_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "351",
+      "DOI": "10.1007/s00128-020-02942-6",
+      "volume": "105",
+      "author": "A Henderson",
+      "year": "2020",
+      "unstructured": "Henderson, A., Ng, B., Landeweer, S., Quinete, N., & Gardinali, P. (2020). Assessment of sucralose, caffeine and acetaminophen as anthropogenic tracers in aquatic systems across Florida. Bulletin of Environmental Contamination and Toxicology, 105(3), 351–357. https://doi.org/10.1007/s00128-020-02942-6",
+      "journal-title": "Bulletin of Environmental Contamination and Toxicology"
+    },
+    {
+      "issue": "1–2",
+      "key": "16251_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "5",
+      "DOI": "10.1016/S0378-4274(02)00041-3",
+      "volume": "131",
+      "author": "T Heberer",
+      "year": "2002",
+      "unstructured": "Heberer, T. (2002). Occurrence, fate, and removal of pharmaceutical residues in the aquatic environment: A review of recent research data. Toxicology Letters, 131(1–2), 5–17. https://doi.org/10.1016/S0378-4274(02)00041-3",
+      "journal-title": "Toxicology Letters"
+    },
+    {
+      "issue": "6",
+      "key": "16251_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "767",
+      "DOI": "10.3390/biology12060767",
+      "volume": "12",
+      "author": "F Impellitteri",
+      "year": "2023",
+      "unstructured": "Impellitteri, F., Multisanti, C. R., Rusanova, P., Piccione, G., Falco, F., & Faggio, C. (2023). Exploring the impact of contaminants of emerging concern on fish and invertebrates physiology in the Mediterranean Sea. Biology, 12(6), 767. https://doi.org/10.3390/biology12060767",
+      "journal-title": "Biology"
+    },
+    {
+      "key": "16251_CR36",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Intergovernmental Panel on Climate Change (IPCC). (2022). Climate change 2022: Impacts, adaptation and vulnerability: Contribution of working group II to the sixth assessment report of the intergovernmental panel on climate change [H.-O. Pörtner, D.C. Roberts, M. Tignor, E.S. Poloczanska, K. Mintenbeck, A. Alegría, M. Craig, S. Langsdorf, S. Löschke, V. Möller, A. Okem & B. Rama (Eds.)]. Cambridge University Press, pp. 1689–1816. Retrieved February 03, 2025, from https://doi.org/10.1017/9781009325844",
+      "DOI": "10.1017/9781009325844"
+    },
+    {
+      "issue": "51",
+      "key": "16251_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "21550",
+      "DOI": "10.1021/acs.est.3c06487",
+      "volume": "57",
+      "author": "X Ji",
+      "year": "2023",
+      "unstructured": "Ji, X., Liang, J., Wang, Y., Liu, X., Li, Y., Liu, Q., & Liu, R. (2023). Synthetic antioxidants as contaminants of emerging concern in indoor environments: Knowns and unknowns. Environmental Science & Technology, 57(51), 21550–21557. https://doi.org/10.1021/acs.est.3c06487",
+      "journal-title": "Environmental Science & Technology"
+    },
+    {
+      "issue": "2",
+      "key": "16251_CR38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s40899-020-00379-7",
+      "volume": "6",
+      "author": "N Joseph",
+      "year": "2020",
+      "unstructured": "Joseph, N., Ryu, D., Malano, H. M., George, B., & Sudheer, K. P. (2020). A review of the assessment of sustainable water use at continental-to-global scale. Sustainable Water Resources Management, 6(2), Article 18. https://doi.org/10.1007/s40899-020-00379-7",
+      "journal-title": "Sustainable Water Resources Management"
+    },
+    {
+      "key": "16251_CR39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.envres.2021.112609",
+      "volume": "207",
+      "author": "S Khan",
+      "year": "2022",
+      "unstructured": "Khan, S., Naushad, M., Govarthanan, M., Iqbal, J., & Alfadul, S. M. (2022). Emerging contaminants of high concern for the environment: Current trends and future research. Environmental Research, 207, Article 112609. https://doi.org/10.1016/j.envres.2021.112609",
+      "journal-title": "Environmental Research"
+    },
+    {
+      "issue": "6",
+      "key": "16251_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "1202",
+      "DOI": "10.1021/es011055j",
+      "volume": "36",
+      "author": "DW Kolpin",
+      "year": "2002",
+      "unstructured": "Kolpin, D. W., Furlong, E. T., Meyer, M. T., Thurman, E. M., Zaugg, S. D., Barber, L. B., & Buxton, H. T. (2002). Pharmaceuticals, hormones, and other organic wastewater contaminants in U.S. streams, 1999–2000: A national reconnaissance. Environmental Science & Technology, 36(6), 1202–1211. https://doi.org/10.1021/es011055j",
+      "journal-title": "Environmental Science & Technology"
+    },
+    {
+      "key": "16251_CR41",
+      "unstructured": "Legislative Assembly of the State of São Paulo, Brazil. (1976). Decree No. 8,468. Retrieved February 3, 2025, from https://www.al.sp.gov.br/repositorio/legislacao/decreto/1976/decreto-8468-08.09.1976.html"
+    },
+    {
+      "issue": "11",
+      "key": "16251_CR42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cclet.2025.110847",
+      "volume": "36",
+      "author": "X Li",
+      "year": "2025",
+      "unstructured": "Li, X., Li, L., Jiang, J., Mei, W., Wang, Z., Gao, Q., Zhou, H., Wei, L., & Zhao, Q. (2025). Seeking breakthroughs in advanced oxidation processes for waste activated sludge dewatering: A critical review of developments, bibliometrics and sustainable solutions. Chinese Chemical Letters, 36(11), Article 110847. https://doi.org/10.1016/j.cclet.2025.110847",
+      "journal-title": "Chinese Chemical Letters"
+    },
+    {
+      "key": "16251_CR43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ecoenv.2024.116420",
+      "volume": "278",
+      "author": "X Li",
+      "year": "2024",
+      "unstructured": "Li, X., Shen, X., Jiang, W., Xi, Y., & Li, S. (2024). Comprehensive review of emerging contaminants: Detection technologies, environmental impact, and management strategies. Ecotoxicology and Environmental Safety, 278, Article 116420. https://doi.org/10.1016/j.ecoenv.2024.116420",
+      "journal-title": "Ecotoxicology and Environmental Safety"
+    },
+    {
+      "issue": "8",
+      "key": "16251_CR44",
+      "doi-asserted-by": "publisher",
+      "first-page": "1709",
+      "DOI": "10.1002/etc.5684",
+      "volume": "42",
+      "author": "C Littlejohn",
+      "year": "2023",
+      "unstructured": "Littlejohn, C., Renaud, J. B., Sabourin, L., Lapen, D. R., Pappas, J. J., Tuteja, B., Hughes, D., Ussery, E., Yeung, K. K. C., & Sumarah, M. W. (2023). Environmental concentrations of the type 2 diabetes medication metformin and its transformation product guanylurea in surface water and sediment in Ontario and Quebec, Canada. Environmental Toxicology and Chemistry, 42(8), 1709–1720. https://doi.org/10.1002/etc.5684",
+      "journal-title": "Environmental Toxicology and Chemistry"
+    },
+    {
+      "issue": "36",
+      "key": "16251_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "19146",
+      "DOI": "10.1021/acs.est.5c05659",
+      "volume": "59",
+      "author": "N Liu",
+      "year": "2025",
+      "unstructured": "Liu, N., Jin, X., Johnson, A. C., Zhou, S., Liu, Y., Hou, L., Meng, F., & Wu, F. (2025). Pharmaceutical and personal care products (PPCPs) in global surface waters: Risk and drivers. Environmental Science & Technology, 59(36), 19146–19159. https://doi.org/10.1021/acs.est.5c05659",
+      "journal-title": "Environmental Science & Technology"
+    },
+    {
+      "issue": "11",
+      "key": "16251_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "4758",
+      "DOI": "10.1021/acsestwater.4c00510",
+      "volume": "4",
+      "author": "ML Low",
+      "year": "2024",
+      "unstructured": "Low, M. L., Karim, J., Abu Tahrim, N., Tan, M. Y., Lim, K. S., Yeap, S. P., Mijan, N. A., & Ramalingam, M. (2024). Advancing sustainable water quality monitoring and remediation in Malaysia: Innovative analytical solutions for detecting and removing emerging contaminants. ACS ES&T Water, 4(11), 4758–4773. https://doi.org/10.1021/acsestwater.4c00510",
+      "journal-title": "ACS ES&T Water"
+    },
+    {
+      "issue": "6",
+      "key": "16251_CR47",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jece.2025.119284",
+      "volume": "13",
+      "author": "M Mallek",
+      "year": "2025",
+      "unstructured": "Mallek, M., & Barcelo, D. (2025). Advancing water treatment and reuse technologies to address the nexus of climate change, water scarcity, and pharmaceutical contamination. Journal of Environmental Chemical Engineering, 13(6), Article 119284. https://doi.org/10.1016/j.jece.2025.119284",
+      "journal-title": "Journal of Environmental Chemical Engineering"
+    },
+    {
+      "issue": "20",
+      "key": "16251_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "5147",
+      "DOI": "10.1007/s00216-021-03481-7",
+      "volume": "413",
+      "author": "CA Marasco Júnior",
+      "year": "2021",
+      "unstructured": "Marasco Júnior, C. A., da Silva, B. F., Lamarca, R. S., & de Lima Gomes, P. C. F. (2021a). Automated method to determine pharmaceutical compounds in wastewater using on-line solid-phase extraction coupled to LC-MS/MS. Analytical and Bioanalytical Chemistry, 413(20), 5147–5160. https://doi.org/10.1007/s00216-021-03481-7",
+      "journal-title": "Analytical and Bioanalytical Chemistry"
+    },
+    {
+      "key": "16251_CR49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jchromb.2021.122896",
+      "volume": "1180",
+      "author": "CA Marasco Júnior",
+      "year": "2021",
+      "unstructured": "Marasco Júnior, C. A., Sartore, D. M., Lamarca, R. S., da Silva, B. F., Santos-Neto, Á. J., & de Lima Gomes, P. C. F. (2021b). On-line solid-phase extraction of pharmaceutical compounds from wastewater treatment plant samples using restricted access media in column-switching liquid chromatography-tandem mass spectrometry. Journal of Chromatography B, 1180, Article 122896. https://doi.org/10.1016/j.jchromb.2021.122896",
+      "journal-title": "Journal of Chromatography B"
+    },
+    {
+      "key": "16251_CR50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jpba.2024.116575",
+      "volume": "255",
+      "author": "L Mattoli",
+      "year": "2025",
+      "unstructured": "Mattoli, L., Fodaroni, G., Proietti, G., Flamini, E., Paoli, B., Massa, L., Ferrara, G. C., Giovagnoni, E., & Gianni, M. (2025). Biodegradability of dietary supplements: Advanced analytical methods to study the environmental fate of artificial sweeteners and dyes. Journal of Pharmaceutical and Biomedical Analysis, 255, Article 116575. https://doi.org/10.1016/j.jpba.2024.116575",
+      "journal-title": "Journal of Pharmaceutical and Biomedical Analysis"
+    },
+    {
+      "issue": "2",
+      "key": "16251_CR51",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3390/molecules30020364",
+      "volume": "30",
+      "author": "AK Meher",
+      "year": "2025",
+      "unstructured": "Meher, A. K., & Zarouri, A. (2025). Environmental applications of mass spectrometry for emerging contaminants. Molecules, 30(2), Article 364. https://doi.org/10.3390/molecules30020364",
+      "journal-title": "Molecules"
+    },
+    {
+      "key": "16251_CR52",
+      "unstructured": "Ministry of Health of Brazil. (2021). Ordinance No. 888. Retrieved April 2, 2025, from https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_07_05_2021.html"
+    },
+    {
+      "issue": "4",
+      "key": "16251_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "631",
+      "DOI": "10.1007/s00244-017-0425-6",
+      "volume": "73",
+      "author": "L Miranda",
+      "year": "2017",
+      "unstructured": "Miranda, L., Pereira, V. C., Machado, C. S., Torres, Y. R., dos Anjos, V. E., & Quináia, S. P. (2017). Direct determination of nimesulide in natural waters and wastewater by cathodic stripping voltammetry. Archives of Environmental Contamination and Toxicology, 73(4), 631–640. https://doi.org/10.1007/s00244-017-0425-6",
+      "journal-title": "Archives of Environmental Contamination and Toxicology"
+    },
+    {
+      "issue": "3",
+      "key": "16251_CR54",
+      "doi-asserted-by": "publisher",
+      "first-page": "614",
+      "DOI": "10.21577/0103-5053.20180232",
+      "volume": "30",
+      "author": "CC Montagner",
+      "year": "2019",
+      "unstructured": "Montagner, C. C., Sodré, F. F., Acayaba, R. D., Vidal, C., Campestrini, I., Locatelli, M. A., Pescara, I. C., Albuquerque, A. F., Umbuzeiro, G. A., & Jardim, W. F. (2019). Ten years-snapshot of the occurrence of emerging contaminants in drinking, surface and ground waters and wastewaters from São Paulo State, Brazil. Journal of the Brazilian Chemical Society, 30(3), 614–632. https://doi.org/10.21577/0103-5053.20180232",
+      "journal-title": "Journal of the Brazilian Chemical Society"
+    },
+    {
+      "issue": "4",
+      "key": "16251_CR55",
+      "doi-asserted-by": "publisher",
+      "first-page": "2311",
+      "DOI": "10.1007/s10311-022-01447-4",
+      "volume": "20",
+      "author": "N Morin-Crini",
+      "year": "2022",
+      "unstructured": "Morin-Crini, N., Lichtfouse, E., Liu, G., Balaram, V., Ribeiro, A. R. L., Lu, Z., Stock, F., Carmona, E., Teixeira, M. R., Picos-Corrales, L. A., Moreno-Piraján, J. C., Giraldo, L., Li, C., Pandey, A., Hocquet, D., Torri, G., & Crini, G. (2022). Worldwide cases of water pollution by emerging contaminants: A review. Environmental Chemistry Letters, 20(4), 2311–2338. https://doi.org/10.1007/s10311-022-01447-4",
+      "journal-title": "Environmental Chemistry Letters"
+    },
+    {
+      "key": "16251_CR56",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Mugudamani, I., Oke, S.A., Gumede, T.P., Senbore, S. (2024). Monitoring of emerging contaminants in selected wastewater treatment works around Bloemfontein, South Africa: Initiative for environmental protection. In: Xu, H. (eds) The 6th International Symposium on Water Resource and Environmental Management. WREM 2023. Environmental Science and Engineering. Springer, Cham. Retrieved February, 03, 2025, from https://doi.org/10.1007/978-3-031-55989-1_3",
+      "DOI": "10.1007/978-3-031-55989-1_3"
+    },
+    {
+      "key": "16251_CR57",
+      "unstructured": "National Environmental Council of Brazil. (2011). CONAMA Resolution No. 430. Retrieved February 3, 2025, from https://www.legisweb.com.br/legislacao/?id=114770"
+    },
+    {
+      "issue": "3",
+      "key": "16251_CR58",
+      "doi-asserted-by": "publisher",
+      "first-page": "873",
+      "DOI": "10.3390/jox14030048",
+      "volume": "14",
+      "author": "P Paíga",
+      "year": "2024",
+      "unstructured": "Paíga, P., Correia-Sá, L., Correia, M., Figueiredo, S., Vieira, J., Jorge, S., Silva, J. G., & Delerue-Matos, C. (2024). Temporal analysis of pharmaceuticals as emerging contaminants in surface water and wastewater samples: A case study. Journal of Xenobiotics, 14(3), 873–892. https://doi.org/10.3390/jox14030048",
+      "journal-title": "Journal of Xenobiotics"
+    },
+    {
+      "issue": "5",
+      "key": "16251_CR59",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jece.2021.105966",
+      "volume": "9",
+      "author": "VK Parida",
+      "year": "2021",
+      "unstructured": "Parida, V. K., Saidulu, D., Majumder, A., Srivastava, A., Gupta, B., & Gupta, A. K. (2021). Emerging contaminants in wastewater: A critical review on occurrence, existing legislations, risk assessment, and sustainable treatment alternatives. Journal of Environmental Chemical Engineering, 9(5), Article 105966. https://doi.org/10.1016/j.jece.2021.105966",
+      "journal-title": "Journal of Environmental Chemical Engineering"
+    },
+    {
+      "issue": "18",
+      "key": "16251_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "13800",
+      "DOI": "10.1007/s11356-015-4896-6",
+      "volume": "22",
+      "author": "LC Pereira",
+      "year": "2015",
+      "unstructured": "Pereira, L. C., de Souza, A. O., Bernardes, M. F. F., Pazin, M., Tasso, M. J., Pereira, P. H., & Dorta, D. J. (2015). A perspective on the potential risks of emerging contaminants to human and environmental health. Environmental Science and Pollution Research, 22(18), 13800–13823. https://doi.org/10.1007/s11356-015-4896-6",
+      "journal-title": "Environmental Science and Pollution Research"
+    },
+    {
+      "key": "16251_CR61",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1155/2022/5238033",
+      "author": "R Periyannan",
+      "year": "2022",
+      "unstructured": "Periyannan, R., Arun Prasad, J., Arulmozhi, S., Balaji, M., Gopalan, A., Banu Priya, N. R., Shanthi, P., Shanmugavadivel, G., Anukarthika, B., & Santino David Ladu, N. (2022). Pharmaceutical effluent treatment using multi-effect evaporator process. Advances in Materials Science and Engineering. https://doi.org/10.1155/2022/5238033",
+      "journal-title": "Advances in Materials Science and Engineering"
+    },
+    {
+      "key": "16251_CR62",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hazadv.2025.100662",
+      "volume": "18",
+      "author": "K Proctor",
+      "year": "2025",
+      "unstructured": "Proctor, K., Altamirano, J., & Kasprzyk-Hordern, B. (2025). Chemicals of emerging concern in wastewater treatment plants from Mendoza: Environmental study in a semiarid region of Argentina. Journal of Hazardous Materials Advances, 18, Article 100662. https://doi.org/10.1016/j.hazadv.2025.100662",
+      "journal-title": "Journal of Hazardous Materials Advances"
+    },
+    {
+      "key": "16251_CR63",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jenvman.2023.117344",
+      "volume": "332",
+      "author": "M Puri",
+      "year": "2023",
+      "unstructured": "Puri, M., Gandhi, K., & Kumar, M. S. (2023). Emerging environmental contaminants: A global perspective on policies and regulations. Journal of Environmental Management, 332, Article 117344. https://doi.org/10.1016/j.jenvman.2023.117344",
+      "journal-title": "Journal of Environmental Management"
+    },
+    {
+      "key": "16251_CR64",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Queiroz, A., Brito, P., Ribeiro, A. E., Carneiro, E. V., & Foureaux, N. S. (2022). Optimization of estradiol monitoring in raw and treated wastewater samples by response surface methodology. In Proceedings of the 22nd International Multidisciplinary Scientific GeoConference (SGEM 2022), 22(3.2), 135–144. https://doi.org/10.5593/sgem2022V/3.2/s12.16",
+      "DOI": "10.5593/sgem2022V/3.2/s12.16"
+    },
+    {
+      "key": "16251_CR65",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2020.127851",
+      "volume": "262",
+      "author": "D Ramírez-Morales",
+      "year": "2021",
+      "unstructured": "Ramírez-Morales, D., Pérez-Villanueva, M. E., Chin-Pampillo, J. S., Aguilar-Mora, P., Arias-Mora, V., & Masís-Mora, M. (2021). Pesticide occurrence and water quality assessment from an agriculturally influenced Latin-American tropical region. Chemosphere, 262, Article 127851. https://doi.org/10.1016/j.chemosphere.2020.127851",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "16251_CR66",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scitotenv.2022.160379",
+      "volume": "860",
+      "author": "H Rapp-Wright",
+      "year": "2023",
+      "unstructured": "Rapp-Wright, H., Regan, F., White, B., & Barron, L. P. (2023). A year-long study of the occurrence and risk of over 140 contaminants of emerging concern in wastewater influent, effluent and receiving waters in the Republic of Ireland. Science of the Total Environment, 860, Article 160379. https://doi.org/10.1016/j.scitotenv.2022.160379",
+      "journal-title": "Science of the Total Environment"
+    },
+    {
+      "key": "16251_CR67",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.envpol.2019.113140",
+      "volume": "255",
+      "author": "G Reichert",
+      "year": "2019",
+      "unstructured": "Reichert, G., Hilgert, S., Fuchs, S., & Azevedo, J. C. R. (2019). Emerging contaminants and antibiotic resistance in the different environmental matrices of Latin America. Environmental Pollution, 255, Article 113140. https://doi.org/10.1016/j.envpol.2019.113140",
+      "journal-title": "Environmental Pollution"
+    },
+    {
+      "issue": "20",
+      "key": "16251_CR68",
+      "doi-asserted-by": "publisher",
+      "first-page": "8184",
+      "DOI": "10.1021/acs.analchem.4c01423",
+      "volume": "96",
+      "author": "SD Richardson",
+      "year": "2024",
+      "unstructured": "Richardson, S. D., & Manasfi, T. (2024). Water analysis: Emerging contaminants and current issues. Analytical Chemistry, 96(20), 8184–8219. https://doi.org/10.1021/acs.analchem.4c01423",
+      "journal-title": "Analytical Chemistry"
+    },
+    {
+      "issue": "9",
+      "key": "16251_CR69",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10661-022-10288-1",
+      "volume": "194",
+      "author": "VS Santos",
+      "year": "2022",
+      "unstructured": "Santos, V. S., Anjos, J. S. X., de Medeiros, J. F., & Montagner, C. C. (2022). Impact of agricultural runoff and domestic sewage discharge on the spatial–temporal occurrence of emerging contaminants in an urban stream in São Paulo, Brazil. Environmental Monitoring and Assessment, 194(9), Article 637. https://doi.org/10.1007/s10661-022-10288-1",
+      "journal-title": "Environmental Monitoring and Assessment"
+    },
+    {
+      "issue": "11",
+      "key": "16251_CR70",
+      "doi-asserted-by": "publisher",
+      "first-page": "6871",
+      "DOI": "10.1007/s11356-025-36173-1",
+      "volume": "32",
+      "author": "I Seabra",
+      "year": "2025",
+      "unstructured": "Seabra, I., Malvestiti, J. A., Gasparini, B., Mendret, J., Petit, E., Dantas, R. F., & Brosillon, S. (2025). Coupled ozonation with nanofiltration and catalytic nanofiltration for the removal of micropollutants from secondary effluent. Environmental Science and Pollution Research International, 32(11), 6871–6883. https://doi.org/10.1007/s11356-025-36173-1",
+      "journal-title": "Environmental Science and Pollution Research International"
+    },
+    {
+      "issue": "4",
+      "key": "16251_CR71",
+      "doi-asserted-by": "publisher",
+      "first-page": "24",
+      "DOI": "10.56557/ajocr/2023/v8i48441",
+      "volume": "8",
+      "author": "Z Shehu",
+      "year": "2023",
+      "unstructured": "Shehu, Z., Kalu, K. M., Lamayi, D. W., Akinterinwa, A., Irimiya, A., Emmanuel, M., Kenneth, R., & Nyakairu, G. W. A. (2023). A review of global occurrence of emerging pollutants in wastewater: Present status, source/pathway, extraction and detection techniques. Asian Journal of Current Research, 8(4), 24–61. https://doi.org/10.56557/ajocr/2023/v8i48441",
+      "journal-title": "Asian Journal of Current Research"
+    },
+    {
+      "issue": "3",
+      "key": "16251_CR72",
+      "doi-asserted-by": "publisher",
+      "first-page": "702",
+      "DOI": "10.5935/1984-6835.20160053",
+      "volume": "8",
+      "author": "RF Silva",
+      "year": "2016",
+      "unstructured": "Silva, R. F., Silva, G. L., Silva, P. T. S., & Silva, V. L. (2016). Identification and quantification of emerging contaminants in sewage treatment plants. Revista Virtual De Quimica, 8(3), 702–715. https://doi.org/10.5935/1984-6835.20160053",
+      "journal-title": "Revista Virtual De Quimica"
+    },
+    {
+      "issue": "2",
+      "key": "16251_CR73",
+      "doi-asserted-by": "publisher",
+      "first-page": "100",
+      "DOI": "10.11606/issn.2316-9044.v20i2p100-133",
+      "volume": "20",
+      "author": "AFS Soares",
+      "year": "2020",
+      "unstructured": "Soares, A. F. S., & e Souza, L. P. S. (2020). Contaminação das águas de abastecimento público por poluentes emergentes e o direito à saúde. Revista de Direito Sanitário, 20(2), 100–133. https://doi.org/10.11606/issn.2316-9044.v20i2p100-133",
+      "journal-title": "Revista de Direito Sanitário"
+    },
+    {
+      "key": "16251_CR74",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2024.143199",
+      "volume": "364",
+      "author": "Y Soriano",
+      "year": "2024",
+      "unstructured": "Soriano, Y., Doñate, E., Asins, S., Andreu, V., & Picó, Y. (2024). Fingerprinting of emerging contaminants in L’Albufera natural park (Valencia, Spain): Implications for wetland ecosystem health. Chemosphere, 364, Article 143199. https://doi.org/10.1016/j.chemosphere.2024.143199",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "16251_CR75",
+      "unstructured": "State Environmental Council of Rio Grande do Sul, Brazil. (2017). CONSEMA Resolution No. 355. Retrieved February 3, 2025, from https://www.sema.rs.gov.br/upload/arquivos/201707/19110149-355-2017-criterios-e-padroes-de-emissao-de-efluentes-liquidos.pdf"
+    },
+    {
+      "key": "16251_CR76",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.marpolbul.2023.115982",
+      "volume": "199",
+      "author": "MB Sultan",
+      "year": "2024",
+      "unstructured": "Sultan, M. B., Anik, A. H., & Rahman, M. M. (2024). Emerging contaminants and their potential impacts on estuarine ecosystems: Are we aware of it? Marine Pollution Bulletin, 199, Article 115982. https://doi.org/10.1016/j.marpolbul.2023.115982",
+      "journal-title": "Marine Pollution Bulletin"
+    },
+    {
+      "issue": "6",
+      "key": "16251_CR77",
+      "doi-asserted-by": "publisher",
+      "first-page": "365",
+      "DOI": "10.1007/s10661-020-08303-4",
+      "volume": "192",
+      "author": "S Tak",
+      "year": "2020",
+      "unstructured": "Tak, S., Tiwari, A., & Vellanki, B. P. (2020). Identification of emerging contaminants and their transformation products in a moving bed biofilm reactor (MBBR)–based drinking water treatment plant around River Yamuna in India. Environmental Monitoring and Assessment, 192(6), 365. https://doi.org/10.1007/s10661-020-08303-4",
+      "journal-title": "Environmental Monitoring and Assessment"
+    },
+    {
+      "key": "16251_CR78",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.envpol.2024.125623",
+      "volume": "367",
+      "author": "IC Tanui",
+      "year": "2025",
+      "unstructured": "Tanui, I. C., Kandie, F., Krauss, M., Piotrowska, A., Finckh, S., Kiprop, A., Hollert, H., Shahid, N., Liess, M., & Brack, W. (2025). Occurrence and potential risk of steroid hormones in selected surface water and wastewater treatment plants in western Kenya. Environmental Pollution, 367, Article 125623. https://doi.org/10.1016/j.envpol.2024.125623",
+      "journal-title": "Environmental Pollution"
+    },
+    {
+      "key": "16251_CR79",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.18356/9789210026208",
+      "volume-title": "The United Nations World Water Development Report 2023: Partnerships and cooperation for water",
+      "author": "United Nations Educational, Scientific and Cultural Organization (UNESCO)",
+      "year": "2023",
+      "unstructured": "United Nations Educational, Scientific and Cultural Organization (UNESCO). (2023). The United Nations World Water Development Report 2023: Partnerships and cooperation for water. UNESCO World Water Assessment Programme."
+    },
+    {
+      "key": "16251_CR80",
+      "unstructured": "USEPA. (1972). Federal Water Pollution Control Act Amendments of 1972 (Public Law 92–500, 86 Stat. 816). U.S. Government Publishing Office. Retrieved May, 2026, from https://www.govinfo.gov/content/pkg/STATUTE-86/pdf/STATUTE-86-Pg816.pdf"
+    },
+    {
+      "key": "16251_CR81",
+      "unstructured": "USEPA. (2022). Technical support document for the final Fifth Contaminant Candidate List (CCL 5): Chemical contaminants. Retrieved April 11, 2025, from https://www.epa.gov/ccl/ccl-5-technical-support-documents"
+    },
+    {
+      "key": "16251_CR82",
+      "unstructured": "USEPA. (2024). National Pollutant Discharge Elimination System (NPDES). U.S. Environmental Protection Agency. Retrieved May, 2026, from https://www.epa.gov/npdes"
+    },
+    {
+      "issue": "11",
+      "key": "16251_CR83",
+      "doi-asserted-by": "publisher",
+      "first-page": "2670",
+      "DOI": "10.1002/wer.1621",
+      "volume": "93",
+      "author": "O von Ameln Lovison",
+      "year": "2021",
+      "unstructured": "von Ameln Lovison, O., Jank, L., de Souza, W. M., Ramalho Guerra, R., Lamas, A. E., da Costa Ballestrin, R. A., da Silva Morais Hein, C., da Silva, T. C. B., Corção, G., & Martins, A. F. (2021). Identification of pesticides in water samples by solid-phase extraction and liquid chromatography–electrospray ionization mass spectrometry. Water Environment Research, 93(11), 2670–2680. https://doi.org/10.1002/wer.1621",
+      "journal-title": "Water Environment Research"
+    },
+    {
+      "key": "16251_CR84",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11783-022-1559-y",
+      "author": "B Wang",
+      "year": "2022",
+      "unstructured": "Wang, B., & Yu, G. (2022). Emerging contaminant control: From science to action. Frontiers of Environmental Science & Engineering. https://doi.org/10.1007/s11783-022-1559-y",
+      "journal-title": "Frontiers of Environmental Science & Engineering"
+    },
+    {
+      "issue": "18",
+      "key": "16251_CR85",
+      "doi-asserted-by": "publisher",
+      "first-page": "11155",
+      "DOI": "10.1021/acs.est.0c01584",
+      "volume": "54",
+      "author": "R Wang",
+      "year": "2020",
+      "unstructured": "Wang, R., Biles, E., Li, Y., Juergens, M. D., Bowes, M. J., Jones, K. C., & Zhang, H. (2020). In situ catchment scale sampling of emerging contaminants using diffusive gradients in thin films (DGT) and traditional grab sampling: A case study of the River Thames, UK. Environmental Science & Technology, 54(18), 11155–11164. https://doi.org/10.1021/acs.est.0c01584",
+      "journal-title": "Environmental Science & Technology"
+    },
+    {
+      "key": "#cr-split#-16251_CR86.1",
+      "unstructured": "Weber, W. W. L.-C., & Schellhas, I. (2025). The new EU urban wastewater treatment directive"
+    },
+    {
+      "key": "#cr-split#-16251_CR86.2",
+      "unstructured": "(EU) 2024/3019 and its impact on the pharmaceutical and cosmetic industry in- and outside the EU. Lexology. Retrieved November 17, 2025, from https://www.lexology.com/library/detail.aspx?g=c49eb79d-2535-4965-920c-be305961c459"
+    },
+    {
+      "key": "16251_CR87",
+      "unstructured": "WHO. (2018). Guidelines on sanitation and health. Retrieved April 1, 2025, from https://www.who.int/publications/i/item/guidelines-on-sanitation-and-health"
+    },
+    {
+      "key": "16251_CR88",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.envres.2025.121754",
+      "volume": "278",
+      "author": "J Yang",
+      "year": "2025",
+      "unstructured": "Yang, J., Li, G., & Yang, Y. (2025). Identification of indigenous phorate-degrading pathways during natural attenuation of contaminated soils. Environmental Research, 278, Article 121754. https://doi.org/10.1016/j.envres.2025.121754",
+      "journal-title": "Environmental Research"
+    },
+    {
+      "issue": "5",
+      "key": "16251_CR89",
+      "doi-asserted-by": "publisher",
+      "first-page": "309",
+      "DOI": "10.3390/toxics12050309",
+      "volume": "12",
+      "author": "W Yang",
+      "year": "2024",
+      "unstructured": "Yang, W., Bu, Q., Shi, Q., Zhao, R., Huang, H., Yang, L., Tang, J., & Ma, Y. (2024). Emerging contaminants in the effluent of wastewater should be regulated: Which and to what extent? Toxics, 12(5), 309. https://doi.org/10.3390/toxics12050309",
+      "journal-title": "Toxics"
+    },
+    {
+      "issue": "8",
+      "key": "16251_CR90",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10661-023-11594-y",
+      "volume": "195",
+      "author": "W Zelalem",
+      "year": "2023",
+      "unstructured": "Zelalem, W., Anteneh, W., Mingist, M., Kibret, M., Adgo, E., Erarto, F., De Rop, J., De Cock, A., Spanoghe, P., Goethals, P. L. M., Nyssen, J., Verleyen, E., & De Vocht, A. (2023). Pesticide concentration in three selected fish species and human health risk in the Lake Tana sub-basin, Ethiopia. Environmental Monitoring and Assessment, 195(8), Article 988. https://doi.org/10.1007/s10661-023-11594-y",
+      "journal-title": "Environmental Monitoring and Assessment"
+    }
+  ],
+  "container-title": [
+    "Environmental Monitoring and Assessment"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10661-026-16251-8.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/article/10.1007/s10661-026-16251-8",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s10661-026-16251-8.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ],
+    "date-time": "2026-12-02T19:09:59Z",
+    "timestamp": 1796238599000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://link.springer.com/article/10.1007/s10661-026-16251-8"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ]
+  },
+  "references-count": 92,
+  "journal-issue": {
+    "issue": "1",
+    "published-online": {
+      "date-parts": [
+        [
+          2027,
+          1
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "16251"
+  ],
+  "URL": "https://doi.org/10.1007/s10661-026-16251-8",
+  "relation": {},
+  "ISSN": [
+    "1573-2959"
+  ],
+  "issn-type": [
+    {
+      "value": "1573-2959",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "7 January 2026",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "21 November 2026",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "2 December 2026",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "Not applicable.",
+      "order": 1,
+      "name": "Ethics",
+      "label": "Ethical approval",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Declarations"
+      }
+    },
+    {
+      "value": "All the authors declare that they consent to participate in this study.",
+      "order": 2,
+      "name": "Ethics",
+      "label": "Consent to participate",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Declarations"
+      }
+    },
+    {
+      "value": "All the authors declare that they consent to publish this study.",
+      "order": 3,
+      "name": "Ethics",
+      "label": "Consent for publication",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Declarations"
+      }
+    },
+    {
+      "value": "All authors have read, understood, and have complied as applicable with the statement on “Ethical responsibilities of Authors.”",
+      "order": 4,
+      "name": "Ethics",
+      "label": "Ethical responsibilities of Authors",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Declarations"
+      }
+    },
+    {
+      "value": "The authors declare no competing interests.",
+      "order": 5,
+      "name": "Ethics",
+      "label": "Competing interests",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Declarations"
+      }
+    }
+  ],
+  "article-number": "14"
+}

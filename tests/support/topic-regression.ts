@@ -148,15 +148,20 @@ export function assertAuthorizedTopicHead(
 
 export function assertTagSitemap(xml: string) {
   const pt = getPublishedTagTopics();
-  expect(pt).toHaveLength(107);
-  expect(pt.filter((t) => t.indexable)).toHaveLength(40);
+  expect(pt).toHaveLength(108);
+  const materials = pt.find((t) => t.slug === "materiais")!;
+  expect(materials.articles.map((a) => a.slug)).toEqual([
+    "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
+  ]);
+  expect(materials.indexable).toBe(false);
+  expect(pt.filter((t) => t.indexable)).toHaveLength(41);
   const paths = pt.filter((t) => t.indexable).map((t) => `/tag/${t.slug}`);
   for (const locale of ["en", "es"] as const) {
     const topics = discoveryTopics(locale).filter(
       (t) => t.term.kind === "tag" && t.articles.length,
     );
-    expect(topics).toHaveLength(107);
-    expect(topics.filter((t) => t.indexable)).toHaveLength(39);
+    expect(topics).toHaveLength(108);
+    expect(topics.filter((t) => t.indexable)).toHaveLength(40);
     paths.push(...topics.filter((t) => t.indexable).map((t) => t.path));
   }
   const actual = [

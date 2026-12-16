@@ -1,0 +1,38 @@
+{
+  "recordedOn": "2026-12-16",
+  "source": "Declaração expressa do responsável nesta conversa: ART-041 — Encerramento do último bloqueio e publicação",
+  "platform": "Google Gemini",
+  "url": "https://gemini.google.com/",
+  "plan": "Google AI Plus (Gemini Plus)",
+  "tool": "Nano Banana 3.0",
+  "production": "Sul Global Energia e Sustentabilidade",
+  "promptAssistance": "ChatGPT",
+  "termsConsultedOn": "2026-12-16",
+  "terms": [
+    {
+      "url": "https://policies.google.com/terms?hl=pt-BR",
+      "effective": "2026-07-30",
+      "findings": "Conteúdo original gerado sem reivindicação de propriedade pelo Google; uso sujeito aos termos, respeito à propriedade intelectual e privacidade e transparência sobre IA. Não identificada proibição específica do uso editorial/comercial declarado. A versão regional retornada pelo navegador foi Estados Unidos, mesmo com consulta em PT-BR; não se afirma reprodução integral da versão brasileira."
+    },
+    {
+      "url": "https://support.google.com/gemini/answer/14286560?hl=pt-BR",
+      "findings": "Geração e edição de imagens Gemini remetem aos termos Google e ao respeito a direitos de terceiros; uso/publicação sob responsabilidade do usuário."
+    },
+    {
+      "url": "https://one.google.com/terms-of-service",
+      "lastModified": "2026-10-01",
+      "findings": "Planos incluem benefícios de IA; condições específicas dos benefícios continuam aplicáveis. Não transforma o plano em cessão de direitos de terceiros."
+    },
+    {
+      "url": "https://policies.google.com/terms/generative-ai?hl=pt-BR",
+      "findings": "Página informa que termos adicionais de 2023 deixaram de reger usuários comuns após 22/05/2024; não usados como fundamento vigente autônomo."
+    },
+    {
+      "url": "https://openai.com/policies/row-terms-of-use/",
+      "effective": "2026-01-01",
+      "findings": "Direitos sobre saída atribuídos ao usuário nos limites legais, responsabilidade por insumos e sem exclusividade. Base dos infográficos já declarados e autorizados."
+    }
+  ],
+  "rightsBasis": "declarações e autorização eletrônica existentes + condições oficiais consultadas; não garantia de exclusividade ou licença aberta",
+  "previousAuthorization": "docs/editorial/art-041-pre-publicacao/autorizacao-publicacao/autorizacao-eletronica.json"
+}
