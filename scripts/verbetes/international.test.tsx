@@ -547,8 +547,8 @@ test("sete verbetes, hashes publicados e política das 107 tags preservados", as
     "1a47692d166f7b82e4ffbe01b22d053d3957608677222f1357c330e048856648",
   );
   const topics = getPublishedTagTopics();
-  expect(topics).toHaveLength(107);
-  expect(topics.filter((t) => t.indexable)).toHaveLength(40);
+  expect(topics).toHaveLength(108);
+  expect(topics.filter((t) => t.indexable)).toHaveLength(41);
   for (const locale of ["en", "es"] as const) {
     const topics = discoveryTopics(locale).filter(
       (t) => t.term.kind === "tag" && t.articles.length,

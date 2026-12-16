@@ -4,7 +4,7 @@
   "subtitle": "DOSSIÊ ESPECIAL · RECURSOS NATURAIS, MATERIAIS E JUSTIÇA AMBIENTAL",
   "excerpt": "Substâncias criadas para resistir ao tempo, à água e ao calor tornaram-se um passivo ambiental persistente.",
   "contentType": "analysis",
-  "status": "approved",
+  "status": "published",
   "draftStage": "review-ready",
   "author": "olavo-oliveira",
   "category": "sustentabilidade",
@@ -197,5 +197,6 @@
   ],
   "aiDisclosure": "Criação visual: A imagem Hero foi criada pelo Sul Global Energia e Sustentabilidade com Nano Banana 3.0. O logotipo da Hero foi inserido posteriormente no Microsoft PowerPoint (PPTX). Os infográficos 1 e 2 foram criados pelo Sul Global com ChatGPT. As imagens são ilustrações conceituais editoriais, não registros fotográficos documentais de instalações ou ocorrências reais.\n\nPesquisa e revisão: A elaboração, a integração e a conferência das fontes foram assistidas por inteligência artificial. Os cenários industriais, modelos de negócio e mercados potenciais apresentados possuem caráter analítico e prospectivo, não constituindo confirmação de empreendimentos comerciais em operação. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
   "canonicalUrl": "/artigo/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
-  "approvedAt": "2026-12-16"
+  "approvedAt": "2026-12-16",
+  "publishedAt": "2026-12-16"
 }

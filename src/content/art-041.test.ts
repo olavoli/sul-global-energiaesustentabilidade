@@ -28,11 +28,11 @@ const approvedHeroCredit =
   "Sul Global Energia e Sustentabilidade, com Nano Banana 3.0. Logotipo inserido posteriormente no Microsoft PowerPoint (PPTX).";
 const images = JSON.parse(readFileSync(resolve(dossier, "imagens.json"), "utf8"));
 describe("ART-041: integridade editorial e isolamento de publicação", () => {
-  test("schema e canonical válidos sem distribuir o artigo aprovado", () => {
+  test("schema e canonical válidos distribuição do artigo publicado", () => {
     expect(articleFrontmatterSchema.safeParse(metadata).success).toBe(true);
     expect(metadata.canonicalUrl).toBe(`/artigo/${slug}`);
-    expect(getArticleBySlug(slug)).toBeUndefined();
-    expect(generateSitemap(getPublishedArticles())).not.toContain(slug);
+    expect(getArticleBySlug(slug)?.slug).toBe(slug);
+    expect(generateSitemap(getPublishedArticles())).toContain(slug);
   });
   test("preserva título literal e todos os parágrafos científicos do Word", () => {
     expect(body).toContain(original.paragraphs[2].text);
@@ -116,11 +116,11 @@ describe("ART-041: integridade editorial e isolamento de publicação", () => {
       .map((t) => t.editions["pt-BR"].label.toLocaleLowerCase("pt-BR"));
     for (const tag of metadata.tags) expect(names).toContain(tag);
   });
-  test("mantém aprovação oficial, autor declarado e ausência de data de publicação", () => {
-    expect(metadata.status).toBe("approved");
+  test("mantém aprovação e publicação oficiais, autor declarado e datas", () => {
+    expect(metadata.status).toBe("published");
     expect(metadata.draftStage).toBe("review-ready");
     expect(metadata.author).toBe("olavo-oliveira");
-    expect(metadata.publishedAt).toBeUndefined();
+    expect(metadata.publishedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(metadata.approvedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(metadata.locale).toBeUndefined();
     expect(metadata.cover.license).toContain("Uso editorial no ART-041 autorizado");
