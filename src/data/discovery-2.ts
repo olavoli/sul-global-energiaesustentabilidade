@@ -381,4 +381,23 @@ export default [
         "La expansión de los centros de datos conecta inteligencia artificial, consumo de agua y electricidad, planificación territorial y justicia ambiental.",
     },
   },
+  {
+    slug: "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
+    sourceTitle:
+      "PFAS – “Químicos eternos”: a contaminação invisível que desafia a ciência da água e a governança ambiental",
+    sourceExcerpt:
+      "Substâncias criadas para resistir ao tempo, à água e ao calor tornaram-se um passivo ambiental persistente.",
+    en: {
+      title:
+        "PFAS — “Forever chemicals”: the invisible contamination challenging water science and environmental governance",
+      excerpt:
+        "Substances designed to withstand time, water and heat have become a persistent environmental burden.",
+    },
+    es: {
+      title:
+        "PFAS — «Químicos eternos»: la contaminación invisible que desafía la ciencia del agua y la gobernanza ambiental",
+      excerpt:
+        "Sustancias creadas para resistir el paso del tiempo, el agua y el calor se han convertido en un pasivo ambiental persistente.",
+    },
+  },
 ];

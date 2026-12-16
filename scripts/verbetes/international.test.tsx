@@ -112,8 +112,8 @@ for (let count = 0; count <= 10; count++) {
         const topics = discoveryTopics(locale).filter(
           (t) => t.term.kind === "tag" && t.articles.length,
         );
-        expect(topics).toHaveLength(107);
-        expect(topics.filter((t) => t.indexable)).toHaveLength(39);
+        expect(topics).toHaveLength(108);
+        expect(topics.filter((t) => t.indexable)).toHaveLength(40);
         for (const topic of topics)
           assertAuthorizedTopicHead(
             topic,
@@ -553,8 +553,8 @@ test("sete verbetes, hashes publicados e política das 107 tags preservados", as
     const topics = discoveryTopics(locale).filter(
       (t) => t.term.kind === "tag" && t.articles.length,
     );
-    expect(topics).toHaveLength(107);
-    expect(topics.filter((t) => t.indexable)).toHaveLength(39);
+    expect(topics).toHaveLength(108);
+    expect(topics.filter((t) => t.indexable)).toHaveLength(40);
     for (const t of topics)
       expect(getTopicEntry(t.slug, locale)).toEqual(
         topicEntries.find((e) => e.termId === t.term.id && e.locale === locale),

@@ -160,8 +160,8 @@ export function assertTagSitemap(xml: string) {
     const topics = discoveryTopics(locale).filter(
       (t) => t.term.kind === "tag" && t.articles.length,
     );
-    expect(topics).toHaveLength(107);
-    expect(topics.filter((t) => t.indexable)).toHaveLength(39);
+    expect(topics).toHaveLength(108);
+    expect(topics.filter((t) => t.indexable)).toHaveLength(40);
     paths.push(...topics.filter((t) => t.indexable).map((t) => t.path));
   }
   const actual = [

@@ -27,9 +27,18 @@ test("107 IDs e 321 descrições correspondem literalmente ao pacote revisado", 
   expect(new Set(tagDescriptions.map((t) => t.termId)).size).toBe(107);
   expect(tagDescriptions.map((t) => t.termId).sort()).toEqual(
     getPublishedTagTopics()
+      .filter((t) => t.slug !== "materiais")
       .map((t) => `tag:${t.slug}`)
       .sort(),
   );
+  const withoutDescription = getPublishedTagTopics().filter(
+    (t) => !tagDescriptions.some((entry) => entry.termId === `tag:${t.slug}`),
+  );
+  expect(withoutDescription.map((t) => t.slug)).toEqual(["materiais"]);
+  expect(withoutDescription[0].indexable).toBe(false);
+  expect(withoutDescription[0].articles.map((a) => a.slug)).toEqual([
+    "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
+  ]);
   for (const block of blocks) {
     const id = block.match(/\(`(tag:[^`]+)`\)/)![1];
     const term = taxonomyCatalog.find((t) => t.id === id)!;
