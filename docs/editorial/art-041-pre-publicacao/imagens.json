@@ -1,0 +1,85 @@
+[
+  {
+    "role": "hero",
+    "source": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 041\\Hero - PFAS - Químicos eternos.png",
+    "source_sha256": "80935b58304e48ac8a46c151ccc30abb1b61c3ab1df05f4168298de79bd1a66b",
+    "copy_sha256": "80935b58304e48ac8a46c151ccc30abb1b61c3ab1df05f4168298de79bd1a66b",
+    "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero.png",
+    "width": 2000,
+    "height": 1125,
+    "tool": "Nano Banana 3.0",
+    "sources": [
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero-720.webp",
+        "width": 720,
+        "bytes": 118988
+      },
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero-1200.webp",
+        "width": 1200,
+        "bytes": 295932
+      },
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-hero-2000.webp",
+        "width": 2000,
+        "bytes": 617160
+      }
+    ],
+    "original_bytes": 6633094,
+    "productionResponsible": "Sul Global Energia e Sustentabilidade",
+    "productionEvidence": "docs/editorial/art-041-pre-publicacao/transparencia-proveniencia/declaracao-producao-interna.json",
+    "productionEvidenceType": "declaração do responsável editorial; não verificação contratual"
+  },
+  {
+    "role": "infografico-1",
+    "source": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 041\\Do uso à persistência_ o percurso dos PFAS.png",
+    "source_sha256": "4736d9c731ffdca3f365cb4a05fe2a6a24fcf430e4470bfa61c2ea5df7c822e4",
+    "copy_sha256": "4736d9c731ffdca3f365cb4a05fe2a6a24fcf430e4470bfa61c2ea5df7c822e4",
+    "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-1.png",
+    "width": 941,
+    "height": 1672,
+    "tool": "ChatGPT",
+    "sources": [
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-1-720.webp",
+        "width": 720,
+        "bytes": 261652
+      },
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-1-941.webp",
+        "width": 941,
+        "bytes": 378444
+      }
+    ],
+    "original_bytes": 2409503,
+    "productionResponsible": "Sul Global Energia e Sustentabilidade",
+    "productionEvidence": "docs/editorial/art-041-pre-publicacao/transparencia-proveniencia/declaracao-producao-interna.json",
+    "productionEvidenceType": "declaração do responsável editorial; não verificação contratual"
+  },
+  {
+    "role": "infografico-2",
+    "source": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 041\\PFAS_ Remoção, Destino e Destruição.png",
+    "source_sha256": "6d2c1903264996d6c2f0a4d1b3c57fad23f64bc500f485a6c65f54c24ccb4669",
+    "copy_sha256": "6d2c1903264996d6c2f0a4d1b3c57fad23f64bc500f485a6c65f54c24ccb4669",
+    "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-2.png",
+    "width": 941,
+    "height": 1672,
+    "tool": "ChatGPT",
+    "sources": [
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-2-720.webp",
+        "width": 720,
+        "bytes": 268090
+      },
+      {
+        "src": "/images/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua/art-041-infografico-2-941.webp",
+        "width": 941,
+        "bytes": 385860
+      }
+    ],
+    "original_bytes": 2421816,
+    "productionResponsible": "Sul Global Energia e Sustentabilidade",
+    "productionEvidence": "docs/editorial/art-041-pre-publicacao/transparencia-proveniencia/declaracao-producao-interna.json",
+    "productionEvidenceType": "declaração do responsável editorial; não verificação contratual"
+  }
+]

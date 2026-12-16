@@ -1,0 +1,31 @@
+[
+  {
+    "file": "portaria-888-original.html",
+    "url": "https://bvs.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "file": "portaria-888-republicada.pdf",
+    "url": "https://cevs.rs.gov.br/upload/arquivos/202106/01150312-portaria-gm-ms-n-888-de-4-de-maio-de-2021.pdf",
+    "status": 200,
+    "final_url": "https://cevs.rs.gov.br/upload/arquivos/202106/01150312-portaria-gm-ms-n-888-de-4-de-maio-de-2021.pdf",
+    "type": "application/pdf",
+    "bytes": 273575
+  },
+  {
+    "file": "diretiva-2020-2184-oficial.pdf",
+    "url": "https://www.legislation.gov.uk/eudr/2020/2184/pdfs/eudr_20202184_adopted_en.pdf",
+    "status": 202,
+    "final_url": "https://www.legislation.gov.uk/eudr/2020/2184/pdfs/eudr_20202184_adopted_en.pdf",
+    "type": "text/html; charset=UTF-8",
+    "bytes": 0
+  },
+  {
+    "file": "diretiva-eurlex.html",
+    "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj/eng",
+    "status": 202,
+    "final_url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj/eng",
+    "type": "text/html; charset=UTF-8",
+    "bytes": 0
+  }
+]

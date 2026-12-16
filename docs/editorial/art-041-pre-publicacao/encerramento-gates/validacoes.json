@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "branch": "codex/art-041-integracao",
+  "checks": {
+    "content:generate": 0,
+    "content:validate": {
+      "exit_code": 0,
+      "warnings": 28,
+      "errors": 0
+    },
+    "tests": {
+      "passed": 52,
+      "failed": 0,
+      "files": 7,
+      "assertions": 457
+    },
+    "git diff --check": 0,
+    "research:validate": {
+      "exit_code": 1,
+      "blockers": [
+        "Perguntas abertas",
+        "Avaliação humana de conflitos de interesse",
+        "researchStatus fact-checking",
+        "Direitos das imagens não documentados",
+        "Avaliação de conflitos não declarada"
+      ]
+    },
+    "content:publish-check": {
+      "exit_code": 1,
+      "blockers": [
+        "Imagem sem licença verificável",
+        "Estado não aprovado",
+        "Ambiente oficial e URL pública exigidos"
+      ]
+    }
+  },
+  "preservation": {
+    "article_change_only": "et al.. → et al. nas referências 17 e 20",
+    "metadata_equal": true,
+    "original_images_sha256_equal": true,
+    "states": "draft/writing; fact-checking",
+    "conflictsOfInterestEvaluated": false,
+    "human_declarations_created": false,
+    "licenses_changed": false,
+    "deploy_executed": false
+  },
+  "scope_note": "TypeScript, ESLint e build aprovados na etapa anterior; não repetidos nesta rodada documental/tipográfica. Nenhuma alteração em componentes, schemas ou controles."
+}

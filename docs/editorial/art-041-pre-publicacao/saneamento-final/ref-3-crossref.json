@@ -1,0 +1,1424 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        2
+      ]
+    ],
+    "date-time": "2026-12-02T16:25:53Z",
+    "timestamp": 1796228753010,
+    "version": "4.11.3"
+  },
+  "reference-count": 84,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ],
+        "date-time": "2026-04-01T00:00:00Z",
+        "timestamp": 1775001600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ],
+        "date-time": "2026-04-01T00:00:00Z",
+        "timestamp": 1775001600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ],
+        "date-time": "2026-04-01T00:00:00Z",
+        "timestamp": 1775001600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ],
+        "date-time": "2026-04-01T00:00:00Z",
+        "timestamp": 1775001600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ],
+        "date-time": "2026-04-01T00:00:00Z",
+        "timestamp": 1775001600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ],
+        "date-time": "2026-04-01T00:00:00Z",
+        "timestamp": 1775001600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            1
+          ]
+        ],
+        "date-time": "2026-04-01T00:00:00Z",
+        "timestamp": 1775001600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100004000",
+      "name": "Guangzhou Municipal Science and Technology Program key projects",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "201904010100"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "201904010100"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100004000",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100004000",
+      "name": "Guangzhou Municipal Science and Technology Program key projects",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "201510010162"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "201510010162"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100004000",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "21107025"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21107025"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "21577040"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21577040"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100013290",
+      "name": "National Key Research and Development Program of China Stem Cell and Translational Research",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2024YFC3908500"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2024YFC3908500"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100013290",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012245",
+      "name": "Science and Technology Planning Project of Guangdong Province",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2020B121201003"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2020B121201003"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012245",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "K525018007"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "K525018007"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012226",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2025ZYGXZR008"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2025ZYGXZR008"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012226",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012166",
+      "name": "National Key Research and Development Program of China",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100012166",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Water Research"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        4
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.watres.2025.125167",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2025,
+        12,
+        13
+      ]
+    ],
+    "date-time": "2025-12-13T02:23:56Z",
+    "timestamp": 1765592636000
+  },
+  "page": "125167",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 13,
+  "special_numbering": "C",
+  "title": [
+    "Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks"
+  ],
+  "prefix": "10.1016",
+  "volume": "293",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0009-0003-4126-9647",
+      "authenticated-orcid": false,
+      "given": "Guang",
+      "family": "Yang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3293-5356",
+      "authenticated-orcid": false,
+      "given": "Ze-hua",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yun",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kouji H",
+      "family": "Harada",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "12",
+      "key": "10.1016/j.watres.2025.125167_bib0001",
+      "doi-asserted-by": "crossref",
+      "first-page": "3590",
+      "DOI": "10.3390/w12123590",
+      "article-title": "An overview of per-and polyfluoroalkyl substances (PFAS) in the environment: source, fate, risk and regulations",
+      "volume": "12",
+      "author": "Abunada",
+      "year": "2020",
+      "journal-title": "Water"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0002",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2020.141251",
+      "article-title": "Per- and polyfluoroalkyl substances in soil and sediments: occurrence, fate, remediation and future outlook",
+      "volume": "748",
+      "author": "Ahmed",
+      "year": "2020",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "23",
+      "key": "10.1016/j.watres.2025.125167_bib0003",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/su152316173",
+      "article-title": "A critical review on PFAS removal from water: removal mechanism and future challenges",
+      "volume": "15",
+      "author": "Amen",
+      "year": "2023",
+      "journal-title": "Sustainability"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0004",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envpol.2019.07.041",
+      "article-title": "Characteristic and human exposure risk assessment of per- and polyfluoroalkyl substances: a study based on indoor dust and drinking water in China",
+      "volume": "254",
+      "author": "Ao",
+      "year": "2019",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "2087",
+      "DOI": "10.1021/acsestwater.1c00168",
+      "article-title": "Fluorine mass balance analysis of effluent and sludge from Nordic countries",
+      "volume": "1",
+      "author": "Aro",
+      "year": "2021",
+      "journal-title": "ACS ES&T Water"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0006",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1016/j.chemosphere.2014.03.087",
+      "article-title": "Sorption of perfluorinated compounds onto different types of sewage sludge and assessment of its importance during wastewater treatment",
+      "volume": "111",
+      "author": "Arvaniti",
+      "year": "2014",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.watres.2025.125167_bib0007",
+      "doi-asserted-by": "crossref",
+      "first-page": "1209",
+      "DOI": "10.3390/molecules28031209",
+      "article-title": "Per-and poly-fluoroalkyl substances in Portuguese rivers: spatial-temporal monitoring",
+      "volume": "28",
+      "author": "Barbosa",
+      "year": "2023",
+      "journal-title": "Molecules"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0008",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.cej.2019.122866",
+      "article-title": "Degradation of hexafluoropropylene oxide oligomer acids as PFOA alternatives in simulated nanofiltration concentrate: effect of molecular structure",
+      "volume": "382",
+      "author": "Bao",
+      "year": "2020",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.watres.2025.125167_bib0009",
+      "doi-asserted-by": "crossref",
+      "first-page": "3442",
+      "DOI": "10.2166/wst.2021.484",
+      "article-title": "Occurrence and removal of poly/perfluoroalkyl substances (PFAS) in municipal and industrial wastewater treatment plants",
+      "volume": "84",
+      "author": "Barisci",
+      "year": "2021",
+      "journal-title": "Water Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib82",
+      "doi-asserted-by": "crossref",
+      "first-page": "111250",
+      "DOI": "10.1016/j.ecoenv.2020.111250",
+      "article-title": "Lethal and sublethal toxicity of perfluorooctanoic acid (PFOA) in chronic tests with Hyalella azteca (amphipod) and early-life stage tests with Pimephales promelas (fathead minnow)",
+      "volume": "207",
+      "author": "Bartlett",
+      "year": "2021",
+      "journal-title": "Ecotoxicol. Environ. Safe."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.watres.2025.125167_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "135",
+      "DOI": "10.1016/S0048-9697(03)00138-4",
+      "article-title": "Pharmaceuticals and personal care products (PPCPs) in surface and treated waters of Louisiana, USA and Ontario",
+      "volume": "311",
+      "author": "Boyd",
+      "year": "2003",
+      "journal-title": "Can Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0011",
+      "article-title": "Emerging PFAS alternatives: unveiling environmental fates and ecological risks",
+      "volume": "1",
+      "author": "Cheng",
+      "year": "2025",
+      "journal-title": "Energy Environ. Sustain."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.watres.2025.125167_bib0013",
+      "doi-asserted-by": "crossref",
+      "first-page": "539",
+      "DOI": "10.1007/s12403-022-00506-z",
+      "article-title": "Non-monotonic association between chlorinated polyfluorinated ether sulfonic acids exposure and the risk of overweight/obesity status in adults",
+      "volume": "15",
+      "author": "Chu",
+      "year": "2023",
+      "journal-title": "Expo Health"
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.watres.2025.125167_bib0014",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.heliyon.2019.e02316",
+      "article-title": "An investigation into per- and polyfluoroalkyl substances (PFAS) in nineteen Australian wastewater treatment plants (WWTPs)",
+      "volume": "5",
+      "author": "Coggan",
+      "year": "2019",
+      "journal-title": "Heliyon"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.chemosphere.2014.08.036",
+      "article-title": "Per- and polyfluoroalkyl substances in materials, humans and the environment",
+      "volume": "129",
+      "author": "Cousins",
+      "year": "2015",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0016",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.marpolbul.2025.118490",
+      "article-title": "What do emerging PFAS tell us that the classic ones did not? Insights from in vitro assays",
+      "volume": "221",
+      "author": "Cunha",
+      "year": "2025",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.watres.2025.125167_bib0017",
+      "doi-asserted-by": "crossref",
+      "first-page": "2012",
+      "DOI": "10.1002/etc.3750",
+      "article-title": "Aerobic biodegradation of 2 fluorotelomer sulfonamide–based aqueous film–forming foam components produces perfluoroalkyl carboxylates",
+      "volume": "36",
+      "author": "D'Agostino",
+      "year": "2017",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.watres.2025.125167_bib0018",
+      "doi-asserted-by": "crossref",
+      "first-page": "662",
+      "DOI": "10.3390/membranes12070662",
+      "article-title": "A review on removal and destruction of per-and polyfluoroalkyl substances (PFAS) by novel membranes",
+      "volume": "12",
+      "author": "Das",
+      "year": "2022",
+      "journal-title": "Membrane"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0019",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1016/j.cej.2016.01.077",
+      "article-title": "Efficient adsorption of PFOS and F53B from chrome plating wastewater and their subsequent degradation in the regeneration process",
+      "volume": "290",
+      "author": "Du",
+      "year": "2016",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0020",
+      "article-title": "Restriction on the manufacture, placing on the market and use of PFASs",
+      "year": "2024",
+      "journal-title": "Regist. restrict intent outcome - ECHA"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib85",
+      "doi-asserted-by": "crossref",
+      "first-page": "129530",
+      "DOI": "10.1016/j.chemosphere.2020.129530",
+      "article-title": "Linking pfas partitioning behavior in sewage solids to the solid characteristics, solution chemistry, and treatment processes",
+      "volume": "271",
+      "author": "Ebrahimi",
+      "year": "2021",
+      "journal-title": "Chemo."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0021",
+      "author": "EPA"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0022",
+      "author": "EPA"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0023",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2019.115381",
+      "article-title": "Removal of poly- and perfluoroalkyl substances (PFAS) from water by adsorption: role of PFAS chain length, effect of organic matter and challenges in adsorbent regeneration",
+      "volume": "171",
+      "author": "Gagliano",
+      "year": "2020",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.watres.2025.125167_bib0024",
+      "doi-asserted-by": "crossref",
+      "first-page": "353",
+      "DOI": "10.1002/ajim.23362",
+      "article-title": "Historical and current usage of per- and polyfluoroalkyl substances (PFAS): a literature review",
+      "volume": "66",
+      "author": "Gaines",
+      "year": "2023",
+      "journal-title": "Am. J. Ind. Med."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0025",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2023.120318",
+      "article-title": "Deep mining of reported emerging contaminants in China's surface water in the past decade: exposure, ecological effects and risk assessment",
+      "volume": "243",
+      "author": "Guo",
+      "year": "2023",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0026",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2023.167213",
+      "article-title": "An integrated assessment of ecological and human health risks of per-and polyfluoroalkyl substances through toxicity prediction approaches",
+      "volume": "905",
+      "author": "Hamid",
+      "year": "2023",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0027",
+      "doi-asserted-by": "crossref",
+      "first-page": "168",
+      "DOI": "10.1016/j.chemosphere.2017.05.161",
+      "article-title": "The use of carbon adsorbents for the removal of perfluoroalkyl acids from potable reuse systems",
+      "volume": "184",
+      "author": "Inyang",
+      "year": "2017",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0028",
+      "series-title": "Endocrine Disruptors in Wastewater and Sludge Treatment Process",
+      "author": "Jason",
+      "year": "2003"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0029",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2023.120289",
+      "article-title": "Occurrences and fates of per- and polyfluoralkyl substances in textile dyeing wastewater along full-scale treatment processes",
+      "volume": "242",
+      "author": "Jia",
+      "year": "2023",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.watres.2025.125167_bib0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "447",
+      "DOI": "10.1002/etc.2441",
+      "article-title": "Worldwide estimation of river concentrations of any chemical originating from sewage-treatment plants using dilution factors",
+      "volume": "33",
+      "author": "Keller",
+      "year": "2013",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0031",
+      "series-title": "Fluorinated Surfactants and Repellents",
+      "author": "Kissa",
+      "year": "2001"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.watres.2025.125167_bib0032",
+      "doi-asserted-by": "crossref",
+      "first-page": "804",
+      "DOI": "10.1016/j.jhazmat.2010.03.075",
+      "article-title": "Occurrence and removal of PPCPs in municipal and hospital wastewaters in Greece",
+      "volume": "179",
+      "author": "Kosma",
+      "year": "2010",
+      "journal-title": "J. Hazard Mater."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0033",
+      "doi-asserted-by": "crossref",
+      "first-page": "221",
+      "DOI": "10.1016/j.chemosphere.2014.01.072",
+      "article-title": "Biodegradation of perfluorooctanesulfonate (PFOS) as an emerging contaminant",
+      "volume": "109",
+      "author": "Kwon",
+      "year": "2014",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.watres.2025.125167_bib0034",
+      "doi-asserted-by": "crossref",
+      "first-page": "339",
+      "DOI": "10.1016/S0043-1354(00)00277-3",
+      "article-title": "Surface properties of sludge and their role in bioflocculation and settleability",
+      "volume": "35",
+      "author": "Liao",
+      "year": "2001",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0035",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.cej.2019.122506",
+      "article-title": "Short-chain per- and polyfluoroalkyl substances in aquatic systems: occurrence, impacts and treatment",
+      "volume": "380",
+      "author": "Li",
+      "year": "2020",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.watres.2025.125167_bib0036",
+      "doi-asserted-by": "crossref",
+      "first-page": "477",
+      "DOI": "10.1021/acs.estlett.0c00323",
+      "article-title": "Solvent suitability for HFPO-DA (“GenX” parent acid) in toxicological studies",
+      "volume": "7",
+      "author": "Liberatore",
+      "year": "2020",
+      "journal-title": "Env. Sci. Technol. Lett."
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.watres.2025.125167_bib0037",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1007/s13201-025-02644-6",
+      "article-title": "Filtration and electrical membrane-based treatment methods for PFAS-contaminated water and preparation methods for the membranes employed",
+      "volume": "15",
+      "author": "Liu",
+      "year": "2025",
+      "journal-title": "Appl. Water Sci."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0038",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.chemosphere.2022.134719",
+      "article-title": "6: 2 Chlorinated polyfluoroalkyl ether sulfonate as perfluorooctanesulfonate alternative in the electroplating industry and the receiving environment",
+      "volume": "302",
+      "author": "Liu",
+      "year": "2022",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.watres.2025.125167_bib0039",
+      "doi-asserted-by": "crossref",
+      "first-page": "6144",
+      "DOI": "10.1021/acs.est.1c02850",
+      "article-title": "Associations between novel and legacy per- and polyfluoroalkyl substances in Human serum and thyroid cancer: a case and healthy population in Shandong Province, East China",
+      "volume": "56",
+      "author": "Liu",
+      "year": "2022",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0040",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2021.117781",
+      "article-title": "Ion exchange removal and resin regeneration to treat per- and polyfluoroalkyl ether acids and other emerging PFAS in drinking water",
+      "volume": "207",
+      "author": "Liu",
+      "year": "2021",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib84",
+      "doi-asserted-by": "crossref",
+      "first-page": "116469",
+      "DOI": "10.1016/j.watres.2020.116469",
+      "article-title": "Making waves: improving removal performance of conventional wastewater treatment plants on endocrine disrupting compounds (edcs): their conjugates matter",
+      "volume": "188",
+      "author": "Liu",
+      "year": "2021",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "15",
+      "key": "10.1016/j.watres.2025.125167_bib0041",
+      "doi-asserted-by": "crossref",
+      "first-page": "19505",
+      "DOI": "10.1007/s11356-021-12901-1",
+      "article-title": "Legislation against endocrine-disrupting compounds in drinking water: essential but not enough to ensure water safety",
+      "volume": "28",
+      "author": "Liu",
+      "year": "2021",
+      "journal-title": "Environ. Sci. Pollut. Res"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.watres.2025.125167_bib0042",
+      "doi-asserted-by": "crossref",
+      "first-page": "731",
+      "DOI": "10.1016/j.scitotenv.2008.08.039",
+      "article-title": "Removal mechanisms for endocrine disrupting compounds (EDCs) in wastewater treatment — Physical means, biodegradation, and chemical advanced oxidation: a review",
+      "volume": "407",
+      "author": "Liu",
+      "year": "2009",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "24",
+      "key": "10.1016/j.watres.2025.125167_bib0043",
+      "doi-asserted-by": "crossref",
+      "first-page": "5149",
+      "DOI": "10.1016/j.scitotenv.2011.08.047",
+      "article-title": "Occurrence, fate and removal of synthetic oral contraceptives (SOCs) in the natural environment: a review",
+      "volume": "409",
+      "author": "Liu",
+      "year": "2011",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "29",
+      "key": "10.1016/j.watres.2025.125167_bib0044",
+      "doi-asserted-by": "crossref",
+      "first-page": "15481",
+      "DOI": "10.1021/acs.est.5c04092",
+      "article-title": "Interaction of layer-by-layer nanofiltration membranes and PFAS: filtration after adsorption",
+      "volume": "59",
+      "author": "Luo",
+      "year": "2025",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.watres.2025.125167_bib0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "2319",
+      "DOI": "10.1002/etc.5066",
+      "article-title": "Toxicological response of chironomus dilutus in single-chemical and binary mixture exposure experiments with 6 perfluoralkyl substances",
+      "volume": "40",
+      "author": "McCarthy",
+      "year": "2021",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0046",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ntt.2023.107174",
+      "article-title": "Sources, occurrence and toxic effects of emerging per-and polyfluoroalkyl substances (PFAS)",
+      "volume": "97",
+      "author": "Manojkumar",
+      "year": "2023",
+      "journal-title": "Neurotoxicol. Teratol."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0047",
+      "doi-asserted-by": "crossref",
+      "first-page": "8339",
+      "DOI": "10.1007/s11356-015-6019-9",
+      "article-title": "Sorption of perfluoroalkyl substances in sewage sludge",
+      "volume": "23",
+      "author": "Milinovic",
+      "year": "2016",
+      "journal-title": "Environ. Sci. Pollut. Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib86",
+      "doi-asserted-by": "crossref",
+      "first-page": "165089",
+      "DOI": "10.1016/j.scitotenv.2023.165089",
+      "article-title": "Occurrence of per- and polyfluorinated alkyl substances in wastewater treatment plants in Northern Italy",
+      "volume": "894",
+      "author": "Moneta",
+      "year": "2023",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0048",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envint.2022.107447",
+      "article-title": "Distribution, source and ecological risk of per- and polyfluoroalkyl substances in Chinese municipal wastewater treatment plants",
+      "volume": "167",
+      "author": "Mu",
+      "year": "2022",
+      "journal-title": "Env. Int."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0049",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/wer.70172",
+      "article-title": "Assessing PFAS and their precursor transformation in a landfill leachate-impacted wastewater treatment plant",
+      "volume": "97",
+      "author": "Mustafa",
+      "year": "2025",
+      "journal-title": "Water Environ. Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "103",
+      "DOI": "10.1016/j.envpol.2019.05.103",
+      "article-title": "The effect of environmentally relevant emerging per- and polyfluoroalkyl substances on the growth and antioxidant response in marine Chlorella sp",
+      "volume": "252",
+      "author": "Niu",
+      "year": "2019",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.watres.2025.125167_bib0051",
+      "doi-asserted-by": "crossref",
+      "first-page": "1236",
+      "DOI": "10.1039/C6EM00366D",
+      "article-title": "Microbial toxicity and biodegradability of perfluorooctane sulfonate (PFOS) and shorter chain perfluoroalkyl and polyfluoroalkyl substances (PFASs)",
+      "volume": "18",
+      "author": "Ochoa-Herrera",
+      "year": "2016",
+      "journal-title": "Environ. Sci. Process. Impacts"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0052",
+      "doi-asserted-by": "crossref",
+      "first-page": "2361",
+      "DOI": "10.1021/acsestwater.3c00703",
+      "article-title": "Fate of 15 PFAS in two full-scale wastewater sludge-handling systems: an interstage mass balance analysis",
+      "volume": "4",
+      "author": "Ozelcaglayan",
+      "year": "2024",
+      "journal-title": "ACS ES&T Water"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0053",
+      "series-title": "Reviews of Environmental Contamination and Toxicology",
+      "first-page": "53",
+      "volume": "196",
+      "author": "Parsons",
+      "year": "2008"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.watres.2025.125167_bib0054",
+      "first-page": "27",
+      "article-title": "Preparation of F-53 and its application in chrome mist suppression",
+      "volume": "3",
+      "author": "Plant",
+      "year": "1976",
+      "journal-title": "Mater. Prot."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.watres.2025.125167_bib0055",
+      "doi-asserted-by": "crossref",
+      "first-page": "32",
+      "DOI": "10.1021/es0512475",
+      "article-title": "Sources, fate and transport of perfluorocarboxylates",
+      "volume": "40",
+      "author": "Prevedouros",
+      "year": "2006",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0056",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1186/s12958-018-0448-5",
+      "article-title": "Water and soil pollution as determinant of water and food quality/contamination and its impact on female fertility",
+      "volume": "17",
+      "author": "Rashtian",
+      "year": "2019",
+      "journal-title": "Reprod. Biol. Endocrinol."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.watres.2025.125167_bib0057",
+      "doi-asserted-by": "crossref",
+      "first-page": "2873",
+      "DOI": "10.1021/es702866c",
+      "article-title": "Aerobic biotransformation and fate of N-ethyl perfluorooctane sulfonamidoethanol (N-EtFOSE) in activated sludge",
+      "volume": "42",
+      "author": "Rhoads",
+      "year": "2008",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "issue": "16",
+      "key": "10.1016/j.watres.2025.125167_bib0058",
+      "doi-asserted-by": "crossref",
+      "first-page": "9022",
+      "DOI": "10.1021/acs.est.7b02080",
+      "article-title": "Closing the mass balance on fluorine on papers and textiles",
+      "volume": "51",
+      "author": "Robel",
+      "year": "2017",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.watres.2025.125167_bib0059",
+      "doi-asserted-by": "crossref",
+      "first-page": "6519",
+      "DOI": "10.1021/acs.est.5b01010",
+      "article-title": "Identification of novel polyfluorinated ether sulfonates as PFOS alternatives in municipal sewage sludge in China",
+      "volume": "49",
+      "author": "Ruan",
+      "year": "2015",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.watres.2025.125167_bib0060",
+      "doi-asserted-by": "crossref",
+      "first-page": "1423",
+      "DOI": "10.1007/s11696-021-01919-x",
+      "article-title": "Removal of organic pollutants from real pharmaceutical industrial wastewater with environmentally friendly processes",
+      "volume": "76",
+      "author": "Šabić Runjavec",
+      "year": "2022",
+      "journal-title": "Chem. Pap."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.watres.2025.125167_bib0062",
+      "doi-asserted-by": "crossref",
+      "first-page": "5608",
+      "DOI": "10.1021/acs.est.0c08224",
+      "article-title": "Thermal regeneration of spent granular activated carbon presents an opportunity to break the forever PFAS cycle",
+      "volume": "55",
+      "author": "Sonmez Baghirzade",
+      "year": "2021",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.watres.2025.125167_bib0063",
+      "doi-asserted-by": "crossref",
+      "first-page": "131",
+      "DOI": "10.1038/s41370-018-0094-1",
+      "article-title": "A review of the pathways of human exposure to poly- and perfluoroalkyl substances (PFASs) and present understanding of health effects",
+      "volume": "29",
+      "author": "Sunderland",
+      "year": "2019",
+      "journal-title": "J. Expo. Sci. Env. Epidemiol."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0064",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.watres.2024.121215",
+      "article-title": "Occurrence, behaviors, and fate of per- and polyfluoroalkyl substances (PFASs) in typical municipal solid waste disposal sites",
+      "volume": "252",
+      "author": "Tang",
+      "year": "2024",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0065",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.chemosphere.2021.129551",
+      "article-title": "Occurrence and removal of 17α-ethynylestradiol (EE2) in municipal wastewater treatment plants: current status and challenges",
+      "volume": "271",
+      "author": "Tang",
+      "year": "2021",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0066",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jenvman.2021.112804",
+      "article-title": "A review of 17α-ethynylestradiol (EE2) in surface water across 32 countries: sources, concentrations, and potential estrogenic effects",
+      "volume": "292",
+      "author": "Tang",
+      "year": "2021",
+      "journal-title": "J. Env. Manage."
+    },
+    {
+      "issue": "19",
+      "key": "10.1016/j.watres.2025.125167_bib0067",
+      "doi-asserted-by": "crossref",
+      "first-page": "4075",
+      "DOI": "10.1016/j.watres.2004.07.015",
+      "article-title": "A rapid method to measure the solid–water distribution coefficient (Kd) for pharmaceuticals and musk fragrances in sewage sludge",
+      "volume": "38",
+      "author": "Ternes",
+      "year": "2004",
+      "journal-title": "Water Res."
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.watres.2025.125167_bib0068",
+      "doi-asserted-by": "crossref",
+      "first-page": "4879",
+      "DOI": "10.1007/s11164-021-04603-7",
+      "article-title": "A review of emerging PFAS contaminants: sources, fate, health risks, and a comprehensive assortment of recent sorbents for PFAS treatment by evaluating their mechanism",
+      "volume": "47",
+      "author": "Teymourian",
+      "year": "2021",
+      "journal-title": "Res. Chem. Intermed."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0069",
+      "doi-asserted-by": "crossref",
+      "first-page": "487",
+      "DOI": "10.1016/j.scitotenv.2017.06.113",
+      "article-title": "Risk assessment of triclosan released from sewage treatment plants in European rivers using a combination of risk quotient methodology and Monte Carlo simulation",
+      "volume": "603-604",
+      "author": "Thomaidi",
+      "year": "2017",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "185",
+      "DOI": "10.1016/j.tox.2012.12.013",
+      "article-title": "Adult dose-dependent behavioral and cognitive disturbances after a single neonatal PFHxS dose",
+      "volume": "304",
+      "author": "Viberg",
+      "year": "2013",
+      "journal-title": "Toxicology"
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0071",
+      "doi-asserted-by": "crossref",
+      "first-page": "107",
+      "DOI": "10.1016/j.scitotenv.2019.07.134",
+      "article-title": "Insights into removal mechanisms of bisphenol A and its analogues in municipal wastewater treatment plants",
+      "volume": "692",
+      "author": "Wang",
+      "year": "2019",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "18",
+      "key": "10.1016/j.watres.2025.125167_bib0072",
+      "doi-asserted-by": "crossref",
+      "first-page": "27352",
+      "DOI": "10.1007/s11356-021-17647-4",
+      "article-title": "Occurrence, spatial distribution, and main source identification of ten bisphenol analogues in the dry season of the Pearl River, South China",
+      "volume": "29",
+      "author": "Wang",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Pollut. Res."
+    },
+    {
+      "issue": "23",
+      "key": "10.1016/j.watres.2025.125167_bib0073",
+      "doi-asserted-by": "crossref",
+      "first-page": "15575",
+      "DOI": "10.1021/acs.est.1c06896",
+      "article-title": "A new OECD definition for per- and polyfluoroalkyl substances",
+      "volume": "55",
+      "author": "Wang",
+      "year": "2021",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.watres.2025.125167_bib0074",
+      "doi-asserted-by": "crossref",
+      "first-page": "2127",
+      "DOI": "10.1016/S0043-1354(02)00629-2",
+      "article-title": "The influence of key chemical constituents in activated sludge on surface and flocculating properties",
+      "volume": "37",
+      "author": "Wilén",
+      "year": "2003",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib83",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scitotenv.2023.164600",
+      "article-title": "Occurrence, removal and risk evaluation of ibuprofen and acetaminophen in municipal wastewater treatment plants: A critical review",
+      "volume": "891",
+      "author": "Wu",
+      "year": "2023",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0075",
+      "doi-asserted-by": "crossref",
+      "first-page": "482",
+      "DOI": "10.1016/j.watres.2017.07.024",
+      "article-title": "Emerging poly-and perfluoroalkyl substances in the aquatic environment: a review of current literature",
+      "volume": "124",
+      "author": "Xiao",
+      "year": "2017",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0076",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.envpol.2024.124511",
+      "article-title": "Immunotoxicity of legacy and alternative per-and polyfluoroalkyl substances on zebrafish larvae",
+      "volume": "358",
+      "author": "Yao",
+      "year": "2024",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.watres.2025.125167_bib0077",
+      "doi-asserted-by": "crossref",
+      "first-page": "2399",
+      "DOI": "10.1016/j.watres.2009.03.009",
+      "article-title": "Perfluorooctane sulfonate (PFOS) and perfluorooctanoic acid (PFOA) in sewage treatment plants",
+      "volume": "43",
+      "author": "Yu",
+      "year": "2009",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0078",
+      "doi-asserted-by": "crossref",
+      "first-page": "99",
+      "DOI": "10.1016/j.jhazmat.2012.04.073",
+      "article-title": "Effect of effluent organic matter on the adsorption of perfluorinated compounds onto activated carbon",
+      "volume": "225-226",
+      "author": "Yu",
+      "year": "2012",
+      "journal-title": "J Hazard Mater."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0079",
+      "doi-asserted-by": "crossref",
+      "first-page": "224",
+      "DOI": "10.1016/j.chemosphere.2016.03.062",
+      "article-title": "Biotransformation potential of 6:2 fluorotelomer sulfonate (6:2 FTSA) in aerobic and anaerobic sediment",
+      "volume": "154",
+      "author": "Zhang",
+      "year": "2016",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "issue": "50",
+      "key": "10.1016/j.watres.2025.125167_bib0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "21016",
+      "DOI": "10.1021/acs.est.3c04844",
+      "article-title": "Perfluorooctanesulfonic acid and perfluorooctanoic acid promote migration of three-dimensional colorectal cancer spheroids",
+      "volume": "57",
+      "author": "Zheng",
+      "year": "2023",
+      "journal-title": "Env. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.watres.2025.125167_bib0081",
+      "doi-asserted-by": "crossref",
+      "first-page": "453",
+      "DOI": "10.1016/j.chemosphere.2010.08.009",
+      "article-title": "Sorption of perfluorooctane sulfonate and perfluorooctanoate on activated sludge",
+      "volume": "81",
+      "author": "Zhou",
+      "year": "2010",
+      "journal-title": "Chemosphere"
+    }
+  ],
+  "container-title": [
+    "Water Research"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0043135425020706?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0043135425020706?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        21
+      ]
+    ],
+    "date-time": "2026-09-21T12:29:21Z",
+    "timestamp": 1789993761000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0043135425020706"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        4
+      ]
+    ]
+  },
+  "references-count": 84,
+  "alternative-id": [
+    "S0043135425020706"
+  ],
+  "URL": "https://doi.org/10.1016/j.watres.2025.125167",
+  "relation": {},
+  "ISSN": [
+    "0043-1354"
+  ],
+  "issn-type": [
+    {
+      "value": "0043-1354",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        4
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Water Research",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.watres.2025.125167",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2025 Elsevier Ltd. All rights are reserved, including those for text and data mining, AI training, and similar technologies.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "125167"
+}

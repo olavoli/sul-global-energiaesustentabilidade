@@ -1,0 +1,26 @@
+{
+  "registeredOn": "2026-12-16",
+  "source": "Declarações fornecidas pelo responsável editorial nesta conversa",
+  "representativeDeclared": "Olavo Oliveira",
+  "productionResponsible": "Sul Global Energia e Sustentabilidade",
+  "promptAssistance": "ChatGPT, sob orientação editorial do Sul Global; aplicável às três imagens",
+  "generationTools": {
+    "Hero": "Nano Banana 3.0",
+    "Infográfico 1": "ChatGPT",
+    "Infográfico 2": "ChatGPT"
+  },
+  "logoEditingTool": "Microsoft PowerPoint (PPTX)",
+  "provenanceStatementDate": "a preencher — preservado como recebido",
+  "conflictsStatementDate": "2026-12-16 — data explicitamente declarada",
+  "signatureStatus": "campos em aberto, sem assinatura presumida",
+  "evidenceScope": "Informação declarada sobre origem, produção e vínculos; não auditoria independente de titularidade ou publicação pública do vínculo",
+  "contractualLicenseVerified": false,
+  "exclusivityVerified": false,
+  "publicationApprovalRecorded": false,
+  "previousRecord": "docs/editorial/art-041-pre-publicacao/transparencia-proveniencia/declaracao-producao-interna.json",
+  "documents": [
+    "declaracao-proveniencia-fornecida.md",
+    "declaracao-interesses-fornecida.md",
+    "declaracao-conflitos-fornecida.md"
+  ]
+}

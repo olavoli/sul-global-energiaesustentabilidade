@@ -1,0 +1,195 @@
+{
+  "articleSlug": "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
+  "researchQuestion": "Como a diversidade dos PFAS afeta persistência, exposição, risco e a gestão do tratamento de água?",
+  "scope": "Integração fiel do Word ART-041, auditoria de referências e preparação para revisão, sem publicação.",
+  "audience": "Leitores do Sul Global Energia e Sustentabilidade.",
+  "keyQuestions": [
+    "Como distinguir persistência, bioacumulação, exposição, toxicidade e risco?",
+    "Como distinguir remoção, degradação, desfluoração e mineralização?"
+  ],
+  "requiredData": [
+    "Definições OCDE, avaliação OMS e classificação IARC",
+    "Escopo dos estudos brasileiros e marcos regulatórios",
+    "Limitações técnicas e destinação de resíduos"
+  ],
+  "requiredSourceTypes": [
+    "Documentos institucionais e regulatórios",
+    "Publicações científicas originais e revisões identificadas"
+  ],
+  "candidateSources": [
+    {
+      "title": "Yuqing Dong, Shuaiyu Gao, Yuelin Zhao, Genban Sun, Jihong Yu. Advances in electrochemical technologies for PFAS destruction. Chemical Science. 2026;17(16):7843-7874. doi: 10.1039/d5sc09459c.",
+      "url": "https://doi.org/10.1039/D5SC09459C",
+      "note": "Preservada do Word; consulta individual e limitações no dossiê."
+    },
+    {
+      "title": "Ijaz Ahmed, Shahid Ali Shah, Jawad Ahmad, Abid Usman Khan, Abdul Rahim Osama. From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater. Science of The Total Environment. 2026;1050:182278. doi: 10.1016/j.scitotenv.2026.182278.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0048969726009460",
+      "note": "Preservada do Word; consulta individual e limitações no dossiê."
+    },
+    {
+      "title": "Kelly L. Smalling, Kristin M. Romanok, Paul M. Bradley, Mathew C. Morriss, James L. Gray, Leslie K. Kanagy, et al. Per- and polyfluoroalkyl substances (PFAS) in United States tapwater: Comparison of underserved private-well and public-supply exposures and associated health implications. Environment International. 2023;178:108033. doi: 10.1016/j.envint.2023.108033.",
+      "url": "https://doi.org/10.1016/j.envint.2023.108033",
+      "note": "Preservada do Word; consulta individual e limitações no dossiê."
+    },
+    {
+      "title": "Alireza Arhami Dolatabad, Jens Blotevogel, Mohamed Ateia, Jiamin Mai, Ravi Naidu, Kurt Pennell, et al. PFAS thermal treatment approaches and enhancement. Nature Reviews Clean Technology. 2026;2(1):38-53. doi: 10.1038/s44359-025-00122-5.",
+      "url": "https://www.nature.com/articles/s44359-025-00122-5",
+      "note": "Preservada do Word; consulta individual e limitações no dossiê."
+    }
+  ],
+  "confirmedSources": [
+    {
+      "title": "World Health Organization (WHO). Key ingested per- and poly-fluoroalkyl substances (PFAS) and their health effects: landscape review. Geneva: WHO; 2026.",
+      "url": "https://www.who.int/publications/i/item/9789240123106",
+      "organization": "World Health Organization",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "Organisation for Economic Co-operation and Development (OECD). Reconciling Terminology of the Universe of Per- and Polyfluoroalkyl Substances: Recommendations and Practical Guidance. Paris: OECD; 2021.",
+      "url": "https://doi.org/10.1787/e458e796-en",
+      "organization": "OECD",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "Guang Yang, Ze-hua Liu, Yun Liu, Kouji H Harada. Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks. Water Research. 2026;293:125167. doi: 10.1016/j.watres.2025.125167.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0043135425020706",
+      "organization": "Water Research",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "International Agency for Research on Cancer (IARC). Perfluorooctanoic Acid (PFOA) and Perfluorooctanesulfonic Acid (PFOS). IARC Monographs on the Identification of Carcinogenic Hazards to Humans, v. 135. Lyon: IARC.",
+      "url": "https://publications.iarc.who.int/636",
+      "organization": "IARC",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "National Academies of Sciences, Engineering, and Medicine. Guidance on PFAS Exposure, Testing, and Clinical Follow-Up. Washington, DC: The National Academies Press; 2022.",
+      "url": "https://www.nationalacademies.org/read/26156/chapter/5",
+      "organization": "National Academies of Sciences, Engineering, and Medicine",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). PFAS Drinking Water Laboratory Methods. Washington, DC: EPA.",
+      "url": "https://www.epa.gov/pfas/epa-pfas-drinking-water-laboratory-methods",
+      "organization": "U.S. EPA",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "Juliana de Souza-Araujo, Isadhora Camargo dos Santos, Hansel David Burgos Melo, Leila Soledade Lemos, Natalia Quinete, André Henrique Rosa. Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil. Toxics. 2026;14(2):148. doi: 10.3390/toxics14020148.",
+      "url": "https://doi.org/10.3390/toxics14020148",
+      "organization": "de Souza-Araujo et al.",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "Aline Barreto Graebin, Louidi Lauer Albornoz, Andréa Moura Bernardes, Marco Antônio Siqueira Rodrigues, Salatiel Wohlmuth da Silva. Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs. Environmental Monitoring and Assessment. 2027;199(1):14. Publicado online em 2 dez 2026. doi: 10.1007/s10661-026-16251-8.",
+      "url": "https://doi.org/10.1007/s10661-026-16251-8",
+      "organization": "Graebin et al.",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). Proposed PFOA and PFOS Compliance Extension Rule. Washington, DC: EPA; 2026.",
+      "url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+      "organization": "U.S. EPA",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "Stockholm Convention on Persistent Organic Pollutants (POPs). Listing of Persistent Organic Pollutants. Geneva: UNEP.",
+      "url": "https://www.pops.int/TheConvention/ThePOPs/AllPOPs/tabid/2509/",
+      "organization": "Stockholm Convention / UNEP",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). Reducing PFAS in Drinking Water with Treatment Technologies. Washington, DC: EPA.",
+      "url": "https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies",
+      "organization": "U.S. EPA",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "U.S. Environmental Protection Agency (EPA). 2026 Interim Guidance on the Destruction and Disposal of PFAS and Materials Containing PFAS. Washington, DC: EPA; 2026.",
+      "url": "https://www.epa.gov/pfas/interim-guidance-destruction-and-disposal-pfas-and-materials-containing-pfas",
+      "organization": "U.S. EPA",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "European Commission. New EU-wide protections against PFAS in drinking water come into effect. Brussels: EC; 2026.",
+      "url": "https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en",
+      "organization": "European Commission",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "European Food Safety Authority (EFSA). PFAS in food: EFSA assesses risks and sets tolerable intake. Parma: EFSA; 2020.",
+      "url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+      "organization": "EFSA",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 888, de 4 de maio de 2021. Altera o Anexo XX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. Diário Oficial da União.",
+      "url": "https://bvs.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html",
+      "organization": "Brasil. Ministério da Saúde",
+      "verifiedAt": "2026-12-16"
+    },
+    {
+      "title": "European Union. Directive (EU) 2020/2184 of the European Parliament and of the Council on the quality of water intended for human consumption. Official Journal of the European Union. 2020.",
+      "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+      "organization": "European Union",
+      "verifiedAt": "2026-12-16"
+    }
+  ],
+  "rejectedSources": [],
+  "openQuestions": [],
+  "factChecks": [
+    {
+      "statement": "IARC classifica PFOA no Grupo 1 e PFOS no Grupo 2B, classificações de perigo, não probabilidades individuais de risco.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://publications.iarc.who.int/636"
+      ]
+    },
+    {
+      "statement": "OMS recomenda 18 PFAS e seis categorias de efeitos para avaliação posterior.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.who.int/publications/i/item/9789240123106"
+      ]
+    },
+    {
+      "statement": "Portaria GM/MS 888/2021 integra o marco de controle e vigilância da potabilidade; seu texto não comprova monitoramento nacional abrangente de todos os PFAS.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://bvs.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html",
+        "https://cevs.rs.gov.br/upload/arquivos/202106/01150312-portaria-gm-ms-n-888-de-4-de-maio-de-2021.pdf"
+      ]
+    },
+    {
+      "statement": "Diretiva 2020/2184: soma de 20 PFAS a 0,10 µg/L e PFAS Total a 0,50 µg/L, com as condições e opções do Anexo I e prazo do artigo 25.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+        "https://www.legislation.gov.uk/eudr/2020/2184/pdfs/eudr_20202184_adopted_en.pdf"
+      ]
+    }
+  ],
+  "imageRequirements": {
+    "origin": "As três imagens foram produzidas pelo Sul Global Energia e Sustentabilidade, conforme declaração expressa do responsável editorial nesta conversa. Hero: Nano Banana 3.0; logotipo inserido no Microsoft PowerPoint (PPTX); infográficos 1 e 2: ChatGPT. Evidência: docs/editorial/art-041-pre-publicacao/transparencia-proveniencia/declaracao-producao-interna.json. Complemento declarado: Hero gerada em https://gemini.google.com/, plano Google AI Plus (Gemini Plus), Nano Banana 3.0; prompts com auxílio do ChatGPT, produção Sul Global.",
+    "license": "Uso editorial no ART-041 autorizado pelo responsável do Sul Global Energia e Sustentabilidade, incluindo logotipo e derivados. Hero gerada no Google Gemini (gemini.google.com), plano Google AI Plus, com Nano Banana 3.0; sujeita aos Termos Google e condições Gemini: https://policies.google.com/terms e https://support.google.com/gemini/answer/14286560 . Sem licença Creative Commons, exclusividade ou concessão de direitos de terceiros. Infográficos: Uso editorial no ART-041 autorizado pelo responsável do Sul Global Energia e Sustentabilidade; produção com ChatGPT, conforme os Termos de Uso da OpenAI e direitos aplicáveis: https://openai.com/policies/row-terms-of-use/ . Sem exclusividade ou licença Creative Commons.",
+    "authorization": "Responsável editorial autorizou expressamente nesta conversa a publicação das três imagens do ART-041, do logotipo incorporado e dos derivados responsivos existentes, sem exigência de assinatura manuscrita. Registro: docs/editorial/art-041-pre-publicacao/autorizacao-publicacao/autorizacao-eletronica.json. Publicação condicionada às condições aplicáveis e aos gates oficiais; não concede exclusividade ou direitos de terceiros.",
+    "credit": "Produção: Sul Global Energia e Sustentabilidade. Hero: Nano Banana 3.0; logotipo inserido no Microsoft PowerPoint (PPTX); infográficos 1 e 2: ChatGPT.",
+    "alt": "Textos alternativos e descrições acessíveis inseridos.",
+    "width": 2000,
+    "height": 1125,
+    "aspectRatio": "16:9 na Hero; 941:1672 nos infográficos.",
+    "socialVersion": "Hero e derivados responsivos preservam composição.",
+    "usageRisk": "Ilustrações conceituais, sem alegação de local ou contaminação real.",
+    "isDemoConfirmed": true
+  },
+  "conflictsOfInterestEvaluated": true,
+  "editorialRisks": [
+    "Fontes 3, 14 e 15 com conferência bibliográfica e consulta de conteúdo parcial; limites preservados na auditoria.",
+    "Infográfico 1 contém simplificações conceituais documentadas; nenhuma alteração artística autorizada ou executada.",
+    "Pesquisa documental encerrada após declaração do serviço Gemini/Google AI Plus, exame dos termos e autorização eletrônica existente; limites das fontes e das imagens continuam registrados.",
+    "Avaliação humana documentada: Olavo Oliveira declara, em 16/12/2026, ser proprietário do Sul Global Energia e Sustentabilidade e não possuir outros vínculos profissionais, financiamentos, patrocínios, consultorias ou interesses comerciais relacionados ao tema, às empresas ou às tecnologias do ART-041. Fonte: docs/editorial/art-041-pre-publicacao/declaracoes-responsavel/declaracao-conflitos-fornecida.md. Declaração expressa recebida na conversa; assinatura manuscrita em aberto, sem auditoria independente ou conclusão de ausência absoluta de interesses. O vínculo institucional permanece declarado."
+  ],
+  "researchStatus": "ready-for-writing",
+  "concreteImpediments": []
+}

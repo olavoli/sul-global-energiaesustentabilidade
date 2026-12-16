@@ -1,0 +1,1307 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        11
+      ]
+    ],
+    "date-time": "2026-12-11T06:38:07Z",
+    "timestamp": 1796971087298,
+    "version": "4.11.3"
+  },
+  "reference-count": 102,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            8,
+            1
+          ]
+        ],
+        "date-time": "2023-08-01T00:00:00Z",
+        "timestamp": 1690848000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            8,
+            1
+          ]
+        ],
+        "date-time": "2023-08-01T00:00:00Z",
+        "timestamp": 1690848000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            9
+          ]
+        ],
+        "date-time": "2023-06-09T00:00:00Z",
+        "timestamp": 1686268800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Environment International"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        8
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.envint.2023.108033",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        6,
+        17
+      ]
+    ],
+    "date-time": "2023-06-17T11:03:30Z",
+    "timestamp": 1686999810000
+  },
+  "page": "108033",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 283,
+  "special_numbering": "C",
+  "title": [
+    "Per- and polyfluoroalkyl substances (PFAS) in United States tapwater: Comparison of underserved private-well and public-supply exposures and associated health implications"
+  ],
+  "prefix": "10.1016",
+  "volume": "178",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-1214-4920",
+      "authenticated-orcid": false,
+      "given": "Kelly L.",
+      "family": "Smalling",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kristin M.",
+      "family": "Romanok",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7522-8606",
+      "authenticated-orcid": false,
+      "given": "Paul M.",
+      "family": "Bradley",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mathew C.",
+      "family": "Morriss",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0807-5635",
+      "authenticated-orcid": false,
+      "given": "James L.",
+      "family": "Gray",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Leslie K.",
+      "family": "Kanagy",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6292-2612",
+      "authenticated-orcid": false,
+      "given": "Stephanie E.",
+      "family": "Gordon",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3389-8251",
+      "authenticated-orcid": false,
+      "given": "Brianna M.",
+      "family": "Williams",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0609-1559",
+      "authenticated-orcid": false,
+      "given": "Sara E.",
+      "family": "Breitmeyer",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0724-8001",
+      "authenticated-orcid": false,
+      "given": "Daniel K.",
+      "family": "Jones",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3915-9487",
+      "authenticated-orcid": false,
+      "given": "Laura A.",
+      "family": "DeCicco",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Collin A.",
+      "family": "Eagles-Smith",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1726-016X",
+      "authenticated-orcid": false,
+      "given": "Tyler",
+      "family": "Wagner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.envint.2023.108033_b0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "95",
+      "DOI": "10.1016/j.envint.2018.02.013",
+      "article-title": "Mixture effects in samples of multiple contaminants – an inter-laboratory study with manifold bioassays",
+      "volume": "114",
+      "author": "Altenburger",
+      "year": "2018",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "1599",
+      "DOI": "10.1542/peds.2009-0751",
+      "article-title": "Policy statement: drinking water from private wells and risks to children",
+      "volume": "123",
+      "author": "American Academy of Pediatrics",
+      "year": "2009",
+      "journal-title": "Pediatrics"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "931",
+      "DOI": "10.1021/acs.estlett.0c00713",
+      "article-title": "Population-wide exposure to per- and polyfluoroalkyl substances from drinking water in the United States",
+      "volume": "7",
+      "author": "Andrews",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "735",
+      "DOI": "10.1080/10408444.2016.1182117",
+      "article-title": "Perfluoroalkyl and polyfluoroalkyl substances and measures of human fertility: a systematic review",
+      "volume": "46",
+      "author": "Bach",
+      "year": "2016",
+      "journal-title": "Crit. Rev. Toxicol."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0025",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1021/acs.est.8b02172",
+      "article-title": "Degradation of PFOA substitute: GenX (HFPO–DA ammonium salt): oxidation with UV/persulfate or reduction with UV/sulfite?",
+      "author": "Bao",
+      "year": "2018",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "1313",
+      "DOI": "10.1289/ehp.1306615",
+      "article-title": "Perfluorooctanoic acid (PFOA) exposures and incident cancers among adults living near a chemical plant",
+      "volume": "121",
+      "author": "Barry",
+      "year": "2013",
+      "journal-title": "Environ. Health Perspect."
+    },
+    {
+      "issue": "15",
+      "key": "10.1016/j.envint.2023.108033_b0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "8713",
+      "DOI": "10.1021/acs.est.7b01613",
+      "article-title": "An“ EAR” on environmental surveillance and monitoring: A case study on the use of exposure-activity ratios (EARs) to prioritize sites, chemicals, and bioactivities of concern in Great Lakes waters",
+      "volume": "51",
+      "author": "Blackwell",
+      "year": "2017",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0040",
+      "doi-asserted-by": "crossref",
+      "first-page": "152565",
+      "DOI": "10.1016/j.tox.2020.152565",
+      "article-title": "Early life exposure to per- and polyfluoroalkyl substances (PFAS) and latent health outcomes: a review including the placenta as a target tissue and possible driver of peri- and postnatal effects",
+      "volume": "443",
+      "author": "Blake",
+      "year": "2020",
+      "journal-title": "Toxicology"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "359",
+      "DOI": "10.1016/j.scitotenv.2018.10.245",
+      "article-title": "Per- and polyfluoroalkyl substances in source and treated drinking waters of the United States",
+      "volume": "653",
+      "author": "Boone",
+      "year": "2019",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "13972",
+      "DOI": "10.1021/acs.est.8b04622",
+      "article-title": "Reconnaissance of Mixed Organic and Inorganic Chemicals in Private and Public Supply Tapwaters at Selected Residential and Workplace Sites in the United States",
+      "volume": "52",
+      "author": "Bradley",
+      "year": "2018",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0055",
+      "doi-asserted-by": "crossref",
+      "first-page": "70",
+      "DOI": "10.1016/j.scitotenv.2018.11.186",
+      "article-title": "Mixed-chemical exposure and predicted effects potential in wadeable southeastern USA streams",
+      "volume": "655",
+      "author": "Bradley",
+      "year": "2019",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0060",
+      "doi-asserted-by": "crossref",
+      "first-page": "137236",
+      "DOI": "10.1016/j.scitotenv.2020.137236",
+      "article-title": "Mixed organic and inorganic tapwater exposures and potential effects in greater Chicago area, USA",
+      "volume": "719",
+      "author": "Bradley",
+      "year": "2020",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0065",
+      "doi-asserted-by": "crossref",
+      "first-page": "106487",
+      "DOI": "10.1016/j.envint.2021.106487",
+      "article-title": "Public and private tapwater: Comparative analysis of contaminant exposure and potential risk, Cape Cod, Massachusetts, USA",
+      "volume": "152",
+      "author": "Bradley",
+      "year": "2021",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "147721",
+      "DOI": "10.1016/j.scitotenv.2021.147721",
+      "article-title": "Pilot-scale expanded assessment of inorganic and organic tapwater exposures and predicted effects in Puerto Rico, USA",
+      "volume": "788",
+      "author": "Bradley",
+      "year": "2021",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.envint.2023.108033_b0075",
+      "first-page": "1772",
+      "article-title": "Tapwater exposures, effects potential, and residential risk management in northern plains nations",
+      "volume": "2",
+      "author": "Bradley",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Technol. Water"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "161672",
+      "DOI": "10.1016/j.scitotenv.2023.161672",
+      "article-title": "Juxtaposition of intensive agriculture, vulnerable aquifers, and mixed chemical/microbial exposures in private-well tapwater in northeast Iowa",
+      "volume": "868",
+      "author": "Bradley",
+      "year": "2023",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0085",
+      "doi-asserted-by": "crossref",
+      "first-page": "107701",
+      "DOI": "10.1016/j.envint.2022.107701",
+      "article-title": "Bottled water contaminant exposures and potential human effects",
+      "volume": "171",
+      "author": "Bradley",
+      "year": "2023",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0090",
+      "doi-asserted-by": "crossref",
+      "first-page": "331",
+      "DOI": "10.1016/j.reprotox.2009.01.004",
+      "article-title": "Evaluation of potential reproductive and developmental toxicity of potassium perfluorohexanesulfonate in Sprague Dawley rats",
+      "volume": "27",
+      "author": "Butenhoff",
+      "year": "2009",
+      "journal-title": "Reprod. Toxicol."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.envint.2023.108033_b0095",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1371/journal.pone.0096580",
+      "article-title": "Quantifying synergy: a systematic review of mixture toxicity studies within environmental toxicology",
+      "volume": "9",
+      "author": "Cedergreen",
+      "year": "2014",
+      "journal-title": "PLoS One"
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.envint.2023.108033_b0100",
+      "doi-asserted-by": "crossref",
+      "first-page": "1621",
+      "DOI": "10.1897/07-474.1",
+      "article-title": "A review of independent action compared to concentration addition as reference models for mixtures of compounds with different molecular target sites",
+      "volume": "27",
+      "author": "Cedergreen",
+      "year": "2008",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0105",
+      "doi-asserted-by": "crossref",
+      "first-page": "1061",
+      "DOI": "10.1503/cmaj.090956",
+      "article-title": "Private drinking water supplies: challenges for public health",
+      "volume": "182",
+      "author": "Charrois",
+      "year": "2010",
+      "journal-title": "Can. Med. Assoc. J."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0110",
+      "doi-asserted-by": "crossref",
+      "first-page": "134162",
+      "DOI": "10.1016/j.scitotenv.2019.134162",
+      "article-title": "Occurrence and transport behaviors of perfluoroalkyl acids in drinking water distribution systems",
+      "volume": "697",
+      "author": "Chen",
+      "year": "2019",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0115",
+      "doi-asserted-by": "crossref",
+      "first-page": "995",
+      "DOI": "10.1016/j.scitotenv.2019.05.457",
+      "article-title": "Prioritizing chemicals of ecological concern in Great Lakes tributaries using high-throughput screening data and adverse outcome pathways",
+      "volume": "686",
+      "author": "Corsi",
+      "year": "2019",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0120",
+      "doi-asserted-by": "crossref",
+      "first-page": "13603",
+      "DOI": "10.1021/acs.est.7b03994",
+      "article-title": "Certain perfluoroalkyl and polyfluoroalkyl substances associated with aqueous film forming foam are widespread in canadian surface waters",
+      "volume": "51",
+      "author": "D’Agostino",
+      "year": "2017",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0125",
+      "unstructured": "De Cicco, L., Corsi, S.R., Villeneuve, D., Blackwell, B.R., Ankley, G.T., 2018. toxEval: Evaluation of measured concentration data using the ToxCast high-throughput screening database or a user-defined set of concentration benchmarks. R package version 1.0.0. 2018; https://rconnect.usgs.gov/toxEval_docs/."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0130",
+      "doi-asserted-by": "crossref",
+      "unstructured": "DeSimone, L.A., McMahon, P.B., Rosen, M.R., 2015. The quality of our Nation's waters: water quality in Principal Aquifers of the United States, 1991-2010. 2015; U. S. Geological Survey Circular 1360:161 10.3133/cir1360.",
+      "DOI": "10.3133/cir1360"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0135",
+      "first-page": "76",
+      "article-title": "Estimated use of water in the United States in 2015",
+      "volume": "1441",
+      "author": "Dieter",
+      "year": "2018",
+      "journal-title": "U. S. Geological Survey Circular"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0140",
+      "doi-asserted-by": "crossref",
+      "first-page": "108648",
+      "DOI": "10.1016/j.envres.2019.108648",
+      "article-title": "Human exposure to per- and polyfluoroalkyl substances (PFAS) through drinking water: a review of the recent scientific literature",
+      "volume": "177",
+      "author": "Domingo",
+      "year": "2019",
+      "journal-title": "Environ. Res."
+    },
+    {
+      "issue": "6580",
+      "key": "10.1016/j.envint.2023.108033_b0145",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1126/science.abg9065",
+      "article-title": "Per- and polyfluoroalkyl substances in the environment",
+      "volume": "375",
+      "author": "Evich",
+      "year": "2022",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0150",
+      "doi-asserted-by": "crossref",
+      "first-page": "92",
+      "DOI": "10.1111/j.1745-6592.2006.00089.x",
+      "article-title": "The chemical quality of self-supplied domestic well water in the United States",
+      "volume": "26",
+      "author": "Focazio",
+      "year": "2006",
+      "journal-title": "Ground Water Monit. Rem."
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.envint.2023.108033_b0155",
+      "doi-asserted-by": "crossref",
+      "first-page": "2345",
+      "DOI": "10.1039/D0EM00291G",
+      "article-title": "An overview of the uses of per- and polyfluoroalkyl substances (PFAS)",
+      "volume": "22",
+      "author": "Glüge",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Processes Impacts"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0160",
+      "doi-asserted-by": "crossref",
+      "first-page": "632",
+      "DOI": "10.1016/j.toxrep.2019.06.010",
+      "article-title": "Proposing new approaches for the risk characterisation of single chemicals and chemical mixtures: The source related Hazard Quotient (HQS) and Hazard Index (HIS) and the adversity specific Hazard Index (HIA)",
+      "volume": "6",
+      "author": "Goumenou",
+      "year": "2019",
+      "journal-title": "Toxicol. Rep."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0165",
+      "doi-asserted-by": "crossref",
+      "first-page": "35",
+      "DOI": "10.1186/1476-069X-12-35",
+      "article-title": "Immunotoxicity of perfluorinated alkylates: calculation of benchmark doses based on serum concentrations in children",
+      "volume": "12",
+      "author": "Grandjean",
+      "year": "2013",
+      "journal-title": "Environ. Health"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0170",
+      "first-page": "9",
+      "article-title": "PAST: paleontological statistics software package for education and data analysis",
+      "volume": "4",
+      "author": "Hammer",
+      "year": "2001",
+      "journal-title": "Palaeontol. Electron."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0175",
+      "doi-asserted-by": "crossref",
+      "first-page": "8187",
+      "DOI": "10.1021/es4018877",
+      "article-title": "Persistence of perfluoroalkyl acid precursors in AFFF-impacted groundwater and soil",
+      "volume": "47",
+      "author": "Houtz",
+      "year": "2013",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.envint.2023.108033_b0180",
+      "doi-asserted-by": "crossref",
+      "first-page": "344",
+      "DOI": "10.1021/acs.estlett.6b00260",
+      "article-title": "Detection of poly- and perfluoroalkyl substances (PFASs) in U.S. drinking water linked to industrial sites, military fire training areas, and wastewater treatment plants",
+      "volume": "3",
+      "author": "Hu",
+      "year": "2016",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.envint.2023.108033_b0185",
+      "doi-asserted-by": "crossref",
+      "first-page": "067006",
+      "DOI": "10.1289/EHP4093",
+      "article-title": "Tap water contributions to plasma concentrations of poly- and perfluoroalkyl substances (PFAS) in a nationwide prospective cohort of U.S",
+      "volume": "127",
+      "author": "Hu",
+      "year": "2019",
+      "journal-title": "Women. Environmental Health Perspectives"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0190",
+      "unstructured": "Interstate Technology Regulatory Council, 2022. PFAS — Per- and Polyfluoroalkyl Substances. 2022; https://pfas-1.itrcweb.org/."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0200",
+      "doi-asserted-by": "crossref",
+      "first-page": "1060",
+      "DOI": "10.1039/D2EM00073C",
+      "article-title": "A pilot study on extractable organofluorine and per- and polyfluoroalkyl substances (PFAS) in water from drinking water treatment plants around Taihu Lake, China: what is missed by target PFAS analysis?",
+      "volume": "24",
+      "author": "Jiao",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Processes Impacts"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.envint.2023.108033_b0205",
+      "doi-asserted-by": "crossref",
+      "first-page": "14",
+      "DOI": "10.1093/toxsci/kfm297",
+      "article-title": "Computational toxicology—a state of the science mini review",
+      "volume": "103",
+      "author": "Kavlock",
+      "year": "2008",
+      "journal-title": "Toxicol. Sci."
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.envint.2023.108033_b0210",
+      "doi-asserted-by": "crossref",
+      "first-page": "1287",
+      "DOI": "10.1021/tx3000939",
+      "article-title": "Update on EPA’s ToxCast program: providing high throughput decision support tools for chemical risk management",
+      "volume": "25",
+      "author": "Kavlock",
+      "year": "2012",
+      "journal-title": "Chem. Res. Toxicol."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0215",
+      "doi-asserted-by": "crossref",
+      "first-page": "981",
+      "DOI": "10.1021/acs.estlett.1c00750",
+      "article-title": "A comprehensive statewide spatiotemporal stream assessment of per- and polyfluoroalkyl substances (PFAS) in an agricultural region of the United States",
+      "volume": "8",
+      "author": "Kolpin",
+      "year": "2021",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0220",
+      "doi-asserted-by": "crossref",
+      "first-page": "151003",
+      "DOI": "10.1016/j.scitotenv.2021.151003",
+      "article-title": "Per- and polyfluoroalkyl substances in water and wastewater: a critical review of their global occurrence and distribution",
+      "volume": "809",
+      "author": "Kurwadkar",
+      "year": "2022",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.envint.2023.108033_b0225",
+      "doi-asserted-by": "crossref",
+      "first-page": "532",
+      "DOI": "10.1021/acs.estlett.0c00255",
+      "article-title": "Scientific basis for managing PFAS as a chemical class",
+      "volume": "7",
+      "author": "Kwiatkowski",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0230",
+      "doi-asserted-by": "crossref",
+      "first-page": "150393",
+      "DOI": "10.1016/j.scitotenv.2021.150393",
+      "article-title": "Assessment of per- and polyfluoroalkyl substances in Biscayne Bay surface waters and tap waters from South Florida",
+      "volume": "806",
+      "author": "Li",
+      "year": "2022",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0235",
+      "doi-asserted-by": "crossref",
+      "first-page": "105419",
+      "DOI": "10.1016/j.envint.2019.105419",
+      "article-title": "Legacy per- and polyfluoroalkyl substances (PFASs) and alternatives (short-chain analogues, F-53B, GenX and FC-98) in residential soils of China: Present implications of replacing legacy PFASs",
+      "volume": "135",
+      "author": "Li",
+      "year": "2020",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.envint.2023.108033_b0240",
+      "doi-asserted-by": "crossref",
+      "first-page": "e1002502",
+      "DOI": "10.1371/journal.pmed.1002502",
+      "article-title": "Perfluoroalkyl substances and changes in body weight and resting metabolic rate in response to weight-loss diets: a prospective study",
+      "volume": "15",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "PLoS Med."
+    },
+    {
+      "issue": "17",
+      "key": "10.1016/j.envint.2023.108033_b0245",
+      "doi-asserted-by": "crossref",
+      "first-page": "10070",
+      "DOI": "10.1021/acs.est.9b02867",
+      "article-title": "Urban stormwater: an overlooked pathway of extensive mixed contaminants to surface and groundwaters in the United States",
+      "volume": "53",
+      "author": "Masoner",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.envint.2023.108033_b0250",
+      "doi-asserted-by": "crossref",
+      "first-page": "1300",
+      "DOI": "10.1039/D0EW00045K",
+      "article-title": "Landfill leachate contributes per-/poly-fluoroalkyl substances (PFAS) and pharmaceuticals to municipal wastewater",
+      "volume": "6",
+      "author": "Masoner",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Water Res. Technol."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0255",
+      "doi-asserted-by": "crossref",
+      "first-page": "13",
+      "DOI": "10.1016/j.coesh.2018.08.005",
+      "article-title": "Measuring total PFASs in water: the tradeoff between selectivity and inclusivity",
+      "volume": "7",
+      "author": "McDonough",
+      "year": "2019",
+      "journal-title": "Curr. Opin. Environ. Sci. Health"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.envint.2023.108033_b0260",
+      "doi-asserted-by": "crossref",
+      "first-page": "2279",
+      "DOI": "10.1021/acs.est.1c04795",
+      "article-title": "Perfluoroalkyl and polyfluoroalkyl substances in groundwater used as a source of drinking water in the eastern United States",
+      "volume": "56",
+      "author": "McMahon",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0265",
+      "unstructured": "Meppelink, S.M., Bradley, P.M., Romanok, K.M., Kolpin, D.W., 2022. Target-chemical concentrations, exposure activity ratios, and bioassay results for assessment of mixed-organic/inorganic chemical exposures in northeast Iowa private-well tapwater, 2018-19. 2022; U.S. Geological Survey data release. 10.5066/P9IYT37H."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0270",
+      "doi-asserted-by": "crossref",
+      "first-page": "75134",
+      "DOI": "10.1007/s11356-022-23085-7",
+      "article-title": "Emerging contaminants migration from pipes used in drinking water distribution systems: a review of the scientific literature",
+      "volume": "29",
+      "author": "Mohammadi",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Pollut. Res."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0275",
+      "unstructured": "Multi-Resolution Land Characteristics Consortium. National land cover dataset (NLCD). https://search.library.wisc.edu/catalog/9910122133902121."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.envint.2023.108033_b0280",
+      "doi-asserted-by": "crossref",
+      "first-page": "6056",
+      "DOI": "10.1021/acs.est.1c03697",
+      "article-title": "Target and nontarget screening of PFAS in biosolids, composts, and other organic waste products for land application in France",
+      "volume": "56",
+      "author": "Munoz",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0285",
+      "doi-asserted-by": "crossref",
+      "first-page": "160",
+      "DOI": "10.1016/j.jhazmat.2018.11.050",
+      "article-title": "Removal of per- and polyfluoroalkyl substances using super-fine powder activated carbon and ceramic membrane filtration",
+      "volume": "366",
+      "author": "Murray",
+      "year": "2019",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0290",
+      "unstructured": "National Oceanic and Atmospheric Administration (NOAA). Coastal Change Analysis Program (C-CAP). 2022; National Oceanic and Atmospheric Administration Office for Coastal Management http://www.coast.noaa.gov/digitalcoast/data/ccapregional/."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.envint.2023.108033_b0295",
+      "doi-asserted-by": "crossref",
+      "first-page": "6380",
+      "DOI": "10.1021/acs.est.1c07949",
+      "article-title": "Ultra-short-chain PFASs in the sources of german drinking water: prevalent, overlooked, difficult to remove, and unregulated",
+      "volume": "56",
+      "author": "Neuwald",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0300",
+      "unstructured": "New Jersey Department of Environmental Protection. 2022a. New Jersey Private Well Testing Act. https://dep.nj.gov/dsr/oqa/pwta/."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0305",
+      "unstructured": "New Jersey Department of Environmental Protection.2022b. PFAS in Drinking Water. https://www.nj.gov/dep/pfas/drinking-water.html."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.envint.2023.108033_b0310",
+      "doi-asserted-by": "crossref",
+      "first-page": "202",
+      "DOI": "10.1093/toxsci/kfz201",
+      "article-title": "Utility of in vitro bioactivity as a lower bound estimate of in vivo adverse effect levels and in risk-based prioritization",
+      "volume": "173",
+      "author": "Paul Friedman",
+      "year": "2020",
+      "journal-title": "Toxicol. Sci."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0315",
+      "doi-asserted-by": "crossref",
+      "first-page": "13266",
+      "DOI": "10.1021/es402884x",
+      "article-title": "Occurrence of perfluorinated compounds in raw water from New Jersey public drinking water systems",
+      "volume": "47",
+      "author": "Post",
+      "year": "2013",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0320",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Post, G.B., 2021. Recent US State and Federal Drinking Water Guidelines for Per- And Polyfluoroalkyl Substances (PFAS). Environmental Toxicology and Chemistry 2020; n/a10.1002/etc.4863.",
+      "DOI": "10.1002/etc.4863"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0325",
+      "doi-asserted-by": "crossref",
+      "first-page": "1176",
+      "DOI": "10.1021/es020686q",
+      "article-title": "A hierarchical modeling approach for estimating national distributions of chemicals in public drinking water systems",
+      "volume": "38",
+      "author": "Qian",
+      "year": "2004",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0330",
+      "unstructured": "R Development Core Team. 2019. R: A Language and Environment for Statistical Computing. Version 3.5.2."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.envint.2023.108033_b0335",
+      "doi-asserted-by": "crossref",
+      "first-page": "1225",
+      "DOI": "10.1021/acs.chemrestox.6b00135",
+      "article-title": "ToxCast chemical landscape: paving the road to 21st century toxicology",
+      "volume": "29",
+      "author": "Richard",
+      "year": "2016",
+      "journal-title": "Chem. Res. Toxicol."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0355",
+      "unstructured": "Romanok, K.M., Bradley, P.M., Meppelink, S.M., Kolpin, D.W., 2019. Mixed Organic and Inorganic Tapwater Exposures and Predicted Effects in the Greater Chicago Area, 2017. U.S. Geological Survey data release 10.5066/P9VOOBWT."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0360",
+      "unstructured": "Romanok, K.M., Bradley, P.M., 2018a. Target-Chemical Concentration Results of Mixed-Organic/Inorganic Chemical Exposures in Puerto Rico Tapwater, 2018. 2021b; U.S. Geological Survey data release. 10.5066/P9EQS5CS."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0365",
+      "unstructured": "Romanok, K.M., Bradley, P.M., LeBlanc, D.R., 2018b. Target-Chemical Concentration Results of Mixed-Organic/Inorganic Chemical Exposures in Cape Cod, Massachusetts Tapwater, 2018. 2020; U.S. Geological Survey data release. 10.5066/P9RKZK1E."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0375",
+      "unstructured": "Romanok, K.M., Bradley, P.M., Smalling, K.L., Meppelink, S.M., McCleskey, R.B., Hladik, M.L., et al., 2023a. Target-Chemical Concentrations and Bioassay Results for Assessment of Mixed-Organic/Inorganic Chemical and Biological Exposures in Private-Well Tapwater at French Island, Wisconsin, 2021. U.S. Geological Survey data release 10.5066/P9EUBGUF."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0370",
+      "unstructured": "Romanok, K.M., Smalling, K.L., Bradley, P.M., Meppelink, S.M., McCleskey, R.B., Hladik, M.L., et al., 2023b. Target-chemical concentrations and bioassay results for assessment of mixed-organic/inorganic chemical and biological exposures in Minneapolis/St Paul, Minnesota tapwater, August 2019. U.S. Geological Survey data release 10.5066/P9YQ24QW."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0380",
+      "unstructured": "Romanok, K.M., Smalling, K.L., Bradley, P.M., McCleskey, B.R., Hladik, M.L., Gray, J.L., et al., 2022. Concentrations of organic and inorganic constituents in tapwater samples from California in 2020-21 (ver. 3, September 2022). U.S. Geological Survey data release. doi: 10.5066/P9X3XLK3."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0385",
+      "unstructured": "Romanok, K.M., Smalling, K.L., Bradley, P.M., Riddle, D.M., Kenefic, L.F., Gray, J.L., et al., 2023c. Concentrations of PFAS in tapwater collected throughout the United States, 2021-22. U.S. Geological Survey data release 10.5066/P9HIG9WI."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0340",
+      "unstructured": "Romanok, K.M., Bradley, P.M., 2018. Target-Chemical Concentrations, Exposure Activity Ratios, and Bioassay Results for Assessment of Mixed-Organic/Inorganic-Chemical Exposure in USA Tapwater, 2016. U.S. Geological Survey data release. doi: 10.5066/F7959GVJ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0345",
+      "unstructured": "Romanok K.M., Bradley, P.M. 2021. Target-Chemical Concentration Results of Mixed-Organic/Inorganic Chemical Exposures in Puerto Rico Tapwater, 2018. U.S. Geological Survey data release. https://doi.org/10.5066/P9EQS5CS."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0390",
+      "first-page": "2018",
+      "article-title": "Methods used for the collection and analysis of chemical and biological data for the Tapwater Exposure Study, United States, 2016–17",
+      "author": "Romanok",
+      "year": "2018",
+      "journal-title": "Open-File Report"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.envint.2023.108033_b0395",
+      "doi-asserted-by": "crossref",
+      "first-page": "983",
+      "DOI": "10.1021/acs.estlett.2c00502",
+      "article-title": "Presumptive contamination: a new approach to PFAS contamination based on likely sources",
+      "volume": "9",
+      "author": "Salvatore",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0400",
+      "doi-asserted-by": "crossref",
+      "first-page": "513",
+      "DOI": "10.1002/etc.3309",
+      "article-title": "Environmental surveillance and monitoring—the next frontiers for high-throughput toxicology",
+      "volume": "35",
+      "author": "Schroeder",
+      "year": "2016",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0516",
+      "unstructured": "Seawolf, S.M., Williams, B.M., Gordon, S.E., Romanok, K.M., Smalling, K.L., Bradley, P.M., and Morriss, M.C., 2023. PFAS Reconnaissance Landscape Data: U.S. Geological Survey data release, https://doi.org/10.5066/P9JF1EXH."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0405",
+      "doi-asserted-by": "crossref",
+      "first-page": "114001",
+      "DOI": "10.1289/EHP2470",
+      "article-title": "Unwell: the public health implications of unregulated drinking water",
+      "volume": "125",
+      "author": "Seltenrich",
+      "year": "2017",
+      "journal-title": "Environ. Health Perspect."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0410",
+      "doi-asserted-by": "crossref",
+      "first-page": "8106",
+      "DOI": "10.1021/es103903d",
+      "article-title": "Occurrence and fate of perfluorochemicals in soil following the land application of municipal biosolids",
+      "volume": "45",
+      "author": "Sepulvado",
+      "year": "2011",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0415",
+      "doi-asserted-by": "crossref",
+      "first-page": "151535",
+      "DOI": "10.1016/j.scitotenv.2021.151535",
+      "article-title": "Global occurrence and probabilistic environmental health hazard assessment of per- and polyfluoroalkyl substances (PFASs) in groundwater and surface waters",
+      "volume": "816",
+      "author": "Sims",
+      "year": "2022",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0420",
+      "doi-asserted-by": "crossref",
+      "first-page": "2341",
+      "DOI": "10.1039/C9EW00988D",
+      "article-title": "Mixture effects of drinking water disinfection by-products: implications for risk assessment",
+      "volume": "6",
+      "author": "Stalter",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Water Res. Technol."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0425",
+      "doi-asserted-by": "crossref",
+      "first-page": "26",
+      "DOI": "10.1016/j.ecoinf.2018.03.002",
+      "article-title": "Small values in big data: the continuing need for appropriate metadata",
+      "volume": "45",
+      "author": "Stow",
+      "year": "2018",
+      "journal-title": "Eco. Inform."
+    },
+    {
+      "issue": "19",
+      "key": "10.1016/j.envint.2023.108033_b0430",
+      "doi-asserted-by": "crossref",
+      "first-page": "11622",
+      "DOI": "10.1021/acs.est.5b01215",
+      "article-title": "Identification of Novel Perfluoroalkyl Ether Carboxylic Acids (PFECAs) and Sulfonic Acids (PFESAs) in Natural Waters Using Accurate Mass Time-of-Flight Mass Spectrometry (TOFMS)",
+      "volume": "49",
+      "author": "Strynar",
+      "year": "2015",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0435",
+      "unstructured": "Strynar, M., 2017. Standard Operating Procedure: Method for Extraction and Analysis of Perfluoroethercarboxylic acids (PFECAs) from Surface Water, Well Water and Waste Water by Ultra-High Performance Liquid Chromatography (UPLC)-Tandem Mass Spectrometry (MS/MS). 2017; EPA D-EMMD-PHCB-062-SOP-01:26."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0440",
+      "doi-asserted-by": "crossref",
+      "first-page": "131",
+      "DOI": "10.1038/s41370-018-0094-1",
+      "article-title": "A review of the pathways of human exposure to poly- and perfluoroalkyl substances (PFASs) and present understanding of health effects",
+      "volume": "29",
+      "author": "Sunderland",
+      "year": "2019",
+      "journal-title": "J. Eposure Sci. Environ. Epidemiol."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.envint.2023.108033_b0445",
+      "doi-asserted-by": "crossref",
+      "first-page": "246",
+      "DOI": "10.1021/acsestwater.2c00387",
+      "article-title": "Tracking PFAS in drinking water: a review of analytical methods and worldwide occurrence trends in tap water and bottled water",
+      "volume": "3",
+      "author": "Teymoorian",
+      "year": "2023",
+      "journal-title": "ACS ES&T Water"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0450",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tokranov, A.K., Bradley, P.M., Focazio, M.J., Kent, D.B., LeBlanc, D.R., McCoy, J.W., et al., 2021. Integrated science for the study of perfluoroalkyl and polyfluoroalkyl substances (PFAS) in the environment—A strategic science vision for the U.S. Geological Survey. 2021; U. S. Geological Survey Circular 1490:50 10.3133/cir1490.",
+      "DOI": "10.3133/cir1490"
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0460",
+      "unstructured": "U.S. Environmental Protection Agency, 2011. EPA’s National-scale Air Toxics Assessment, An Overview of Methods for EPA’s National-Scale Air Toxics Assessment. 2011; https://www.epa.gov/sites/production/files/2015-10/documents/2005-nata-tmd.pdf."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0465",
+      "unstructured": "U.S. Environmental Protection Agency. Fifth Unregulated Contaminant Monitoring Rule. 2023a; https://www.epa.gov/dwucmr/fifth-unregulated-contaminant-monitoring-rule."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0470",
+      "unstructured": "U.S. Environmental Protection Agency. Per- and Polyfluoroalkyl Substances (PFAS) Proposed PFAS National Primary Drinking Water Regulation. 2023b; https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0475",
+      "unstructured": "U.S. Environmental Protection Agency. 2023c. Private drinking water wells. https://www.epa.gov/privatewells."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0480",
+      "unstructured": "U.S. Environmental Protection Agency, 2012. Sustainable Futures / Pollution Prevention (P2) Framework Manual. EPA-748-B12-001:326 https://www.epa.gov/sustainable-futures/sustainable-futures-p2-framework-manual."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0485",
+      "unstructured": "U.S. Environmental Protection Agency. 2022a. EPA’s Drinking Water Health Advisories for PFOA and PFOS. https://www.epa.gov/sdwa/drinking-water-health-advisories-pfoa-and-pfos."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0518",
+      "unstructured": "U.S. Environmental Protection Agency, 2022b. Third Unregulated Contaminant Monitoring Rule. https://www.epa.gov/dwucmr/third-unregulated-contaminant-monitoring-rule."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0519",
+      "unstructured": "U.S. Environmental Protection Agency, 2022c. EPA’s National Center for Computational Toxicology. ToxCast Database 3 (5). https://doi.org/10.23645/epacomptox.6062623.v8."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0490",
+      "unstructured": "U.S. Environmental Protection Agency. 2020. A Review of the Reference Dose and Reference Concentration Process. https://www.epa.gov/osa/review-reference-dose-and-reference-concentration-processes."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0495",
+      "doi-asserted-by": "crossref",
+      "first-page": "242",
+      "DOI": "10.1016/j.envint.2013.08.021",
+      "article-title": "Fluorinated alternatives to long-chain perfluoroalkyl carboxylic acids (PFCAs), perfluoroalkane sulfonic acids (PFSAs) and their potential precursors",
+      "volume": "60",
+      "author": "Wang",
+      "year": "2013",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0500",
+      "doi-asserted-by": "crossref",
+      "first-page": "172",
+      "DOI": "10.1016/j.envint.2014.11.013",
+      "article-title": "Hazard assessment of fluorinated alternatives to long-chain perfluoroalkyl acids (PFAAs) and their precursors: Status quo, ongoing challenges and possible solutions",
+      "volume": "75",
+      "author": "Wang",
+      "year": "2015",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "key": "10.1016/j.envint.2023.108033_b0510",
+      "doi-asserted-by": "crossref",
+      "first-page": "6041",
+      "DOI": "10.1021/es1038563",
+      "article-title": "Modeling contaminant concentration distributions in China’s centralized source waters",
+      "volume": "45",
+      "author": "Wu",
+      "year": "2011",
+      "journal-title": "Environ. Sci. Tech."
+    },
+    {
+      "issue": "085002",
+      "key": "10.1016/j.envint.2023.108033_b0515",
+      "article-title": "The case for universal screening of private well water quality in the U.S. and testing requirements to achieve it: Evidence from arsenic",
+      "volume": "125",
+      "author": "Zheng",
+      "year": "2017",
+      "journal-title": "Environ. Health Perspect."
+    }
+  ],
+  "container-title": [
+    "Environment International"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0160412023003069?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0160412023003069?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        5,
+        10
+      ]
+    ],
+    "date-time": "2024-05-10T14:24:53Z",
+    "timestamp": 1715351093000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0160412023003069"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        8
+      ]
+    ]
+  },
+  "references-count": 102,
+  "alternative-id": [
+    "S0160412023003069"
+  ],
+  "URL": "https://doi.org/10.1016/j.envint.2023.108033",
+  "relation": {},
+  "ISSN": [
+    "0160-4120"
+  ],
+  "issn-type": [
+    {
+      "value": "0160-4120",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        8
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Per- and polyfluoroalkyl substances (PFAS) in United States tapwater: Comparison of underserved private-well and public-supply exposures and associated health implications",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Environment International",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.envint.2023.108033",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "108033"
+}

@@ -1,0 +1,461 @@
+[
+  {
+    "number": 1,
+    "original": "1. World Health Organization (WHO). Key ingested per- and poly-fluoroalkyl substances (PFAS) and their health effects: landscape review. Geneva: WHO; 2026. Disponível em: https://www.who.int/publications/i/item/9789240123106",
+    "title": "World Health Organization (WHO). Key ingested per- and poly-fluoroalkyl substances (PFAS) and their health effects: landscape review. Geneva: WHO; 2026.",
+    "url": "https://www.who.int/publications/i/item/9789240123106",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://www.who.int/publications/i/item/9789240123106",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Página OMS e conteúdo de priorização consultados: 30/07/2026, 18 PFAS e seis categorias. Não equivale a valores-guia finais.",
+    "checked_on": "2026-12-16",
+    "final_title": "World Health Organization (WHO). Key ingested per- and poly-fluoroalkyl substances (PFAS) and their health effects: landscape review. Geneva: WHO; 2026."
+  },
+  {
+    "number": 2,
+    "original": "2. Organisation for Economic Co-operation and Development (OECD). Reconciling Terminology of the Universe of Per- and Polyfluoroalkyl Substances: Recommendations and Practical Guidance. Paris: OECD; 2021. Disponível em: https://doi.org/10.1787/e458e796-en",
+    "title": "Organisation for Economic Co-operation and Development (OECD). Reconciling Terminology of the Universe of Per- and Polyfluoroalkyl Substances: Recommendations and Practical Guidance. Paris: OECD; 2021.",
+    "url": "https://doi.org/10.1787/e458e796-en",
+    "cited": true,
+    "http": 403,
+    "final_url": "https://www.oecd.org/en/publications/reconciling-terminology-of-the-universe-of-per-and-polyfluoroalkyl-substances_e458e796-en.html",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "DOI redireciona para publicação OCDE de 2021; página institucional consultada. HTTP direto bloqueado por 403.",
+    "checked_on": "2026-12-16",
+    "final_title": "Organisation for Economic Co-operation and Development (OECD). Reconciling Terminology of the Universe of Per- and Polyfluoroalkyl Substances: Recommendations and Practical Guidance. Paris: OECD; 2021."
+  },
+  {
+    "number": 3,
+    "original": "3. Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks. Water Research. 2026. Disponível em: https://www.sciencedirect.com/science/article/pii/S0043135425020706",
+    "title": "Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks. Water Research. 2026.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0043135425020706",
+    "cited": true,
+    "http": 403,
+    "final_url": "https://www.sciencedirect.com/science/article/pii/S0043135425020706",
+    "audit_status": "consulta parcial",
+    "evidence": "Registro e resumo no editor confirmam Water Research 293 (2026), 125167; DOI 10.1016/j.watres.2025.125167. Texto integral não auditado. Metadados completados nesta etapa; ver saneamento-final/evidencias-bibliograficas.json.",
+    "checked_on": "2026-12-16",
+    "final_title": "Guang Yang, Ze-hua Liu, Yun Liu, Kouji H Harada. Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks. Water Research. 2026;293:125167. doi: 10.1016/j.watres.2025.125167.",
+    "bibliographic_evidence": {
+      "number": 3,
+      "doi": "10.1016/j.watres.2025.125167",
+      "title": "Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks",
+      "authors": [
+        "Guang Yang",
+        "Ze-hua Liu",
+        "Yun Liu",
+        "Kouji H Harada"
+      ],
+      "journal": "Water Research",
+      "year_cited": 2026,
+      "volume": "293",
+      "issue": null,
+      "locator": "125167",
+      "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-3-crossref.json",
+      "provenance": "consulta de registro nesta etapa",
+      "online_publication": null,
+      "scope": "bibliographic-identity"
+    },
+    "bibliographic_status": "metadados conferidos no registro Crossref; mesmo trabalho e URL preservados"
+  },
+  {
+    "number": 4,
+    "original": "4. International Agency for Research on Cancer (IARC). Perfluorooctanoic Acid (PFOA) and Perfluorooctanesulfonic Acid (PFOS). IARC Monographs on the Identification of Carcinogenic Hazards to Humans, v. 135. Lyon: IARC. Disponível em: https://publications.iarc.who.int/636",
+    "title": "International Agency for Research on Cancer (IARC). Perfluorooctanoic Acid (PFOA) and Perfluorooctanesulfonic Acid (PFOS). IARC Monographs on the Identification of Carcinogenic Hazards to Humans, v. 135. Lyon: IARC.",
+    "url": "https://publications.iarc.who.int/636",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://publications.iarc.who.int/636",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Monografia 135, IARC, 2025. Página confirma PFOA Grupo 1 e PFOS Grupo 2B. Perigo não é probabilidade individual.",
+    "checked_on": "2026-12-16",
+    "final_title": "International Agency for Research on Cancer (IARC). Perfluorooctanoic Acid (PFOA) and Perfluorooctanesulfonic Acid (PFOS). IARC Monographs on the Identification of Carcinogenic Hazards to Humans, v. 135. Lyon: IARC."
+  },
+  {
+    "number": 5,
+    "original": "5. National Academies of Sciences, Engineering, and Medicine. Guidance on PFAS Exposure, Testing, and Clinical Follow-Up. Washington, DC: The National Academies Press; 2022. Disponível em: https://www.nationalacademies.org/read/26156/chapter/5",
+    "title": "National Academies of Sciences, Engineering, and Medicine. Guidance on PFAS Exposure, Testing, and Clinical Follow-Up. Washington, DC: The National Academies Press; 2022.",
+    "url": "https://www.nationalacademies.org/read/26156/chapter/5",
+    "cited": true,
+    "http": 403,
+    "final_url": "https://www.nationalacademies.org/read/26156/chapter/5",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Capítulo 3 da publicação NASEM de 2022 consultado. Não transformar associações e níveis de evidência em causalidade universal.",
+    "checked_on": "2026-12-16",
+    "final_title": "National Academies of Sciences, Engineering, and Medicine. Guidance on PFAS Exposure, Testing, and Clinical Follow-Up. Washington, DC: The National Academies Press; 2022."
+  },
+  {
+    "number": 6,
+    "original": "6. U.S. Environmental Protection Agency (EPA). PFAS Drinking Water Laboratory Methods. Washington, DC: EPA. Disponível em: https://www.epa.gov/pfas/epa-pfas-drinking-water-laboratory-methods",
+    "title": "U.S. Environmental Protection Agency (EPA). PFAS Drinking Water Laboratory Methods. Washington, DC: EPA.",
+    "url": "https://www.epa.gov/pfas/epa-pfas-drinking-water-laboratory-methods",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://www.epa.gov/pfas/epa-pfas-drinking-water-laboratory-methods",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Página EPA confirma métodos 533 e 537.1 e uso de LC/MS/MS. Análise direcionada não mede todos os PFAS.",
+    "checked_on": "2026-12-16",
+    "final_title": "U.S. Environmental Protection Agency (EPA). PFAS Drinking Water Laboratory Methods. Washington, DC: EPA."
+  },
+  {
+    "number": 7,
+    "original": "7. Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil. Toxics. 2026;14(2):148. Disponível em: https://doi.org/10.3390/toxics14020148",
+    "title": "Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil. Toxics. 2026;14(2):148.",
+    "url": "https://doi.org/10.3390/toxics14020148",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://www.mdpi.com/2305-6304/14/2/148",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Editor MDPI e registro Crossref confirmam autores, Toxics 14(2):148, 02/02/2026. Resumo sustenta diferenças sazonais e matrizes superficiais. Metadados completados nesta etapa; ver saneamento-final/evidencias-bibliograficas.json.",
+    "checked_on": "2026-12-16",
+    "final_title": "Juliana de Souza-Araujo, Isadhora Camargo dos Santos, Hansel David Burgos Melo, Leila Soledade Lemos, Natalia Quinete, André Henrique Rosa. Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil. Toxics. 2026;14(2):148. doi: 10.3390/toxics14020148.",
+    "bibliographic_evidence": {
+      "number": 7,
+      "doi": "10.3390/toxics14020148",
+      "title": "Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil",
+      "authors": [
+        "Juliana de Souza-Araujo",
+        "Isadhora Camargo dos Santos",
+        "Hansel David Burgos Melo",
+        "Leila Soledade Lemos",
+        "Natalia Quinete",
+        "André Henrique Rosa"
+      ],
+      "journal": "Toxics",
+      "year_cited": 2026,
+      "volume": "14",
+      "issue": "2",
+      "locator": "148",
+      "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-7-crossref.json",
+      "provenance": "consulta de registro nesta etapa",
+      "online_publication": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            2
+          ]
+        ]
+      },
+      "scope": "bibliographic-identity"
+    },
+    "bibliographic_status": "metadados conferidos no registro Crossref; mesmo trabalho e URL preservados"
+  },
+  {
+    "number": 8,
+    "original": "8. Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs. Environmental Monitoring and Assessment. 2026. Disponível em: https://doi.org/10.1007/s10661-026-16251-8",
+    "title": "Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs. Environmental Monitoring and Assessment. 2026.",
+    "url": "https://doi.org/10.1007/s10661-026-16251-8",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://link.springer.com/article/10.1007/s10661-026-16251-8?error=cookies_not_supported&code=fc0f2b01-2264-4ed6-8da8-f0fc9ccb285f",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Editor Springer confirma publicação online em 02/12/2026, volume 199, artigo 14 (2027). Recorte não encontrou estudos elegíveis; não significa ausência universal no Brasil. Metadados completados nesta etapa; ver saneamento-final/evidencias-bibliograficas.json.",
+    "checked_on": "2026-12-16",
+    "final_title": "Aline Barreto Graebin, Louidi Lauer Albornoz, Andréa Moura Bernardes, Marco Antônio Siqueira Rodrigues, Salatiel Wohlmuth da Silva. Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs. Environmental Monitoring and Assessment. 2027;199(1):14. Publicado online em 2 dez 2026. doi: 10.1007/s10661-026-16251-8.",
+    "bibliographic_evidence": {
+      "number": 8,
+      "doi": "10.1007/s10661-026-16251-8",
+      "title": "Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs",
+      "authors": [
+        "Aline Barreto Graebin",
+        "Louidi Lauer Albornoz",
+        "Andréa Moura Bernardes",
+        "Marco Antônio Siqueira Rodrigues",
+        "Salatiel Wohlmuth da Silva"
+      ],
+      "journal": "Environmental Monitoring and Assessment",
+      "year_cited": 2027,
+      "volume": "199",
+      "issue": "1",
+      "locator": "14",
+      "source": "docs/editorial/art-041-pre-publicacao/s10661-026-16251-8.json",
+      "provenance": "registro primário obtido na integração inicial em 16/12/2026; nova consulta limitada por HTTP 429",
+      "online_publication": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            2
+          ]
+        ]
+      },
+      "scope": "bibliographic-identity"
+    },
+    "bibliographic_status": "metadados conferidos no registro Crossref; mesmo trabalho e URL preservados"
+  },
+  {
+    "number": 9,
+    "original": "9. Brasil. Ministério da Saúde. Portaria GM/MS nº 888, de 4 de maio de 2021. Altera o Anexo XX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. Diário Oficial da União. Disponível em: https://bvs.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html",
+    "title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 888, de 4 de maio de 2021. Altera o Anexo XX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. Diário Oficial da União.",
+    "url": "https://bvs.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_24_05_2021_rep.html",
+    "cited": true,
+    "http": null,
+    "final_url": null,
+    "audit_status": "conteúdo pertinente confirmado em cópia governamental",
+    "evidence": "DOU republicado em 24/05/2021, cópia CEVS/RS: artigos 1–2 e Anexo 9, páginas 23–26. Não encontrados PFAS/PFOA/PFOS nessa versão. Não demonstra ausência em toda a legislação brasileira ou alterações posteriores. BVS direto indisponível.",
+    "checked_on": "2026-12-16",
+    "final_title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 888, de 4 de maio de 2021. Altera o Anexo XX da Portaria de Consolidação GM/MS nº 5, de 28 de setembro de 2017. Diário Oficial da União."
+  },
+  {
+    "number": 10,
+    "original": "10. U.S. Environmental Protection Agency (EPA). Proposed PFOA and PFOS Compliance Extension Rule. Washington, DC: EPA; 2026. Disponível em: https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "title": "U.S. Environmental Protection Agency (EPA). Proposed PFOA and PFOS Compliance Extension Rule. Washington, DC: EPA; 2026.",
+    "url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://www.epa.gov/sdwa/proposed-pfoa-and-pfos-compliance-extension-rule",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Página EPA confirma proposta anunciada em 18/05/2026. Manter distinção entre proposta e regra implementada.",
+    "checked_on": "2026-12-16",
+    "final_title": "U.S. Environmental Protection Agency (EPA). Proposed PFOA and PFOS Compliance Extension Rule. Washington, DC: EPA; 2026."
+  },
+  {
+    "number": 11,
+    "original": "11. European Union. Directive (EU) 2020/2184 of the European Parliament and of the Council on the quality of water intended for human consumption. Official Journal of the European Union. 2020. Disponível em: https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+    "title": "European Union. Directive (EU) 2020/2184 of the European Parliament and of the Council on the quality of water intended for human consumption. Official Journal of the European Union. 2020.",
+    "url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+    "cited": true,
+    "http": 202,
+    "final_url": "https://eur-lex.europa.eu/eli/dir/2020/2184/oj",
+    "audit_status": "conteúdo pertinente confirmado em cópia oficial",
+    "evidence": "Jornal Oficial da UE, cópia legislation.gov.uk consultada pela ferramenta web: art.25 p.32, Anexo I/B p.38, Anexo III/B.3 p.53. 12/01/2026; PFAS Total 0,50 µg/L e Sum of PFAS 0,10 µg/L, com condições e escolhas previstas. EUR-Lex/download local retornaram 202 sem conteúdo; não equivalem a acesso integral direto bem-sucedido.",
+    "checked_on": "2026-12-16",
+    "final_title": "European Union. Directive (EU) 2020/2184 of the European Parliament and of the Council on the quality of water intended for human consumption. Official Journal of the European Union. 2020."
+  },
+  {
+    "number": 12,
+    "original": "12. Stockholm Convention on Persistent Organic Pollutants (POPs). Listing of Persistent Organic Pollutants. Geneva: UNEP. Disponível em: https://www.pops.int/TheConvention/ThePOPs/AllPOPs/tabid/2509/",
+    "title": "Stockholm Convention on Persistent Organic Pollutants (POPs). Listing of Persistent Organic Pollutants. Geneva: UNEP.",
+    "url": "https://www.pops.int/TheConvention/ThePOPs/AllPOPs/tabid/2509/",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://www.pops.int/TheConvention/ThePOPs/AllPOPs/tabid/2509/",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Lista institucional consultada; PFOS, PFOA e PFHxS devem ser tratados conforme inscrições, exceções e finalidades específicas.",
+    "checked_on": "2026-12-16",
+    "final_title": "Stockholm Convention on Persistent Organic Pollutants (POPs). Listing of Persistent Organic Pollutants. Geneva: UNEP."
+  },
+  {
+    "number": 13,
+    "original": "13. U.S. Environmental Protection Agency (EPA). Reducing PFAS in Drinking Water with Treatment Technologies. Washington, DC: EPA. Disponível em: https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies",
+    "title": "U.S. Environmental Protection Agency (EPA). Reducing PFAS in Drinking Water with Treatment Technologies. Washington, DC: EPA.",
+    "url": "https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://www.epa.gov/sciencematters/reducing-pfas-drinking-water-treatment-technologies",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Página EPA de 23/08/2018 consultada: carvão, resinas e membranas; desempenho depende da matriz e do composto.",
+    "checked_on": "2026-12-16",
+    "final_title": "U.S. Environmental Protection Agency (EPA). Reducing PFAS in Drinking Water with Treatment Technologies. Washington, DC: EPA."
+  },
+  {
+    "number": 14,
+    "original": "14. Advances in electrochemical technologies for PFAS destruction. Chemical Science. 2026. Disponível em: https://doi.org/10.1039/D5SC09459C",
+    "title": "Advances in electrochemical technologies for PFAS destruction. Chemical Science. 2026.",
+    "url": "https://doi.org/10.1039/D5SC09459C",
+    "cited": true,
+    "http": 403,
+    "final_url": "https://pubs.rsc.org/sc/article/17/16/7843-7874/1241077",
+    "audit_status": "consulta parcial",
+    "evidence": "DOI/Crossref e registro bibliográfico confirmam Dong et al., Chemical Science 17(16):7843–7874, 2026. Consulta ao texto do editor parcial; não declarar auditoria integral. Metadados completados nesta etapa; ver saneamento-final/evidencias-bibliograficas.json.",
+    "checked_on": "2026-12-16",
+    "final_title": "Yuqing Dong, Shuaiyu Gao, Yuelin Zhao, Genban Sun, Jihong Yu. Advances in electrochemical technologies for PFAS destruction. Chemical Science. 2026;17(16):7843-7874. doi: 10.1039/d5sc09459c.",
+    "bibliographic_evidence": {
+      "number": 14,
+      "doi": "10.1039/d5sc09459c",
+      "title": "Advances in electrochemical technologies for PFAS destruction",
+      "authors": [
+        "Yuqing Dong",
+        "Shuaiyu Gao",
+        "Yuelin Zhao",
+        "Genban Sun",
+        "Jihong Yu"
+      ],
+      "journal": "Chemical Science",
+      "year_cited": 2026,
+      "volume": "17",
+      "issue": "16",
+      "locator": "7843-7874",
+      "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-14-crossref.json",
+      "provenance": "consulta de registro nesta etapa",
+      "online_publication": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "scope": "bibliographic-identity"
+    },
+    "bibliographic_status": "metadados conferidos no registro Crossref; mesmo trabalho e URL preservados"
+  },
+  {
+    "number": 15,
+    "original": "15. From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater. Science of the Total Environment. 2026. Disponível em: https://www.sciencedirect.com/science/article/pii/S0048969726009460",
+    "title": "From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater. Science of the Total Environment. 2026.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0048969726009460",
+    "cited": true,
+    "http": 403,
+    "final_url": "https://www.sciencedirect.com/science/article/pii/S0048969726009460",
+    "audit_status": "consulta parcial",
+    "evidence": "PII e registro PubMed confirmam Ahmed et al., Science of the Total Environment 1050:182278, 2026; DOI 10.1016/j.scitotenv.2026.182278. Texto integral não auditado. Metadados completados nesta etapa; ver saneamento-final/evidencias-bibliograficas.json.",
+    "checked_on": "2026-12-16",
+    "final_title": "Ijaz Ahmed, Shahid Ali Shah, Jawad Ahmad, Abid Usman Khan, Abdul Rahim Osama. From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater. Science of The Total Environment. 2026;1050:182278. doi: 10.1016/j.scitotenv.2026.182278.",
+    "bibliographic_evidence": {
+      "number": 15,
+      "doi": "10.1016/j.scitotenv.2026.182278",
+      "title": "From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater",
+      "authors": [
+        "Ijaz Ahmed",
+        "Shahid Ali Shah",
+        "Jawad Ahmad",
+        "Abid Usman Khan",
+        "Abdul Rahim Osama"
+      ],
+      "journal": "Science of The Total Environment",
+      "year_cited": 2026,
+      "volume": "1050",
+      "issue": null,
+      "locator": "182278",
+      "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-15-crossref.json",
+      "provenance": "consulta de registro nesta etapa",
+      "online_publication": null,
+      "scope": "bibliographic-identity"
+    },
+    "bibliographic_status": "metadados conferidos no registro Crossref; mesmo trabalho e URL preservados"
+  },
+  {
+    "number": 16,
+    "original": "16. U.S. Environmental Protection Agency (EPA). 2026 Interim Guidance on the Destruction and Disposal of PFAS and Materials Containing PFAS. Washington, DC: EPA; 2026. Disponível em: https://www.epa.gov/pfas/interim-guidance-destruction-and-disposal-pfas-and-materials-containing-pfas",
+    "title": "U.S. Environmental Protection Agency (EPA). 2026 Interim Guidance on the Destruction and Disposal of PFAS and Materials Containing PFAS. Washington, DC: EPA; 2026.",
+    "url": "https://www.epa.gov/pfas/interim-guidance-destruction-and-disposal-pfas-and-materials-containing-pfas",
+    "cited": true,
+    "http": 200,
+    "final_url": "https://www.epa.gov/pfas/interim-guidance-destruction-and-disposal-pfas-and-materials-containing-pfas",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Página EPA confirma orientação provisória de 2026, não vinculante, e incertezas de destruição e destinação.",
+    "checked_on": "2026-12-16",
+    "final_title": "U.S. Environmental Protection Agency (EPA). 2026 Interim Guidance on the Destruction and Disposal of PFAS and Materials Containing PFAS. Washington, DC: EPA; 2026."
+  },
+  {
+    "number": 17,
+    "original": "17. U.S. Geological Survey (USGS). Per- and polyfluoroalkyl substances in United States tapwater. Environment International. 2023. Disponível em: https://doi.org/10.1016/j.envint.2023.108033",
+    "title": "U.S. Geological Survey (USGS). Per- and polyfluoroalkyl substances in United States tapwater. Environment International. 2023.",
+    "url": "https://doi.org/10.1016/j.envint.2023.108033",
+    "cited": false,
+    "http": 200,
+    "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0160412023003069",
+    "audit_status": "consulta parcial",
+    "evidence": "Crossref confirma Environment International 178:108033, 2023; título e autoria no Word estão abreviados. Leitura complementar, sem citação no corpo. Metadados completados nesta etapa; ver saneamento-final/evidencias-bibliograficas.json.",
+    "checked_on": "2026-12-16",
+    "final_title": "Kelly L. Smalling, Kristin M. Romanok, Paul M. Bradley, Mathew C. Morriss, James L. Gray, Leslie K. Kanagy, et al. Per- and polyfluoroalkyl substances (PFAS) in United States tapwater: Comparison of underserved private-well and public-supply exposures and associated health implications. Environment International. 2023;178:108033. doi: 10.1016/j.envint.2023.108033.",
+    "bibliographic_evidence": {
+      "number": 17,
+      "doi": "10.1016/j.envint.2023.108033",
+      "title": "Per- and polyfluoroalkyl substances (PFAS) in United States tapwater: Comparison of underserved private-well and public-supply exposures and associated health implications",
+      "authors": [
+        "Kelly L. Smalling",
+        "Kristin M. Romanok",
+        "Paul M. Bradley",
+        "Mathew C. Morriss",
+        "James L. Gray",
+        "Leslie K. Kanagy",
+        "Stephanie E. Gordon",
+        "Brianna M. Williams",
+        "Sara E. Breitmeyer",
+        "Daniel K. Jones",
+        "Laura A. DeCicco",
+        "Collin A. Eagles-Smith",
+        "Tyler Wagner"
+      ],
+      "journal": "Environment International",
+      "year_cited": 2023,
+      "volume": "178",
+      "issue": null,
+      "locator": "108033",
+      "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-17-crossref.json",
+      "provenance": "consulta de registro nesta etapa",
+      "online_publication": null,
+      "scope": "bibliographic-identity"
+    },
+    "bibliographic_status": "metadados conferidos no registro Crossref; mesmo trabalho e URL preservados"
+  },
+  {
+    "number": 18,
+    "original": "18. European Commission. New EU-wide protections against PFAS in drinking water come into effect. Brussels: EC; 2026. Disponível em: https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en",
+    "title": "European Commission. New EU-wide protections against PFAS in drinking water come into effect. Brussels: EC; 2026.",
+    "url": "https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en",
+    "cited": false,
+    "http": 429,
+    "final_url": "https://environment.ec.europa.eu/news/new-eu-rules-limit-pfas-drinking-water-2026-01-12_en",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Página da Comissão consultada sobre obrigações europeias a partir de janeiro de 2026; consulta HTTP automatizada recebeu 429.",
+    "checked_on": "2026-12-16",
+    "final_title": "European Commission. New EU-wide protections against PFAS in drinking water come into effect. Brussels: EC; 2026."
+  },
+  {
+    "number": 19,
+    "original": "19. European Food Safety Authority (EFSA). PFAS in food: EFSA assesses risks and sets tolerable intake. Parma: EFSA; 2020. Disponível em: https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+    "title": "European Food Safety Authority (EFSA). PFAS in food: EFSA assesses risks and sets tolerable intake. Parma: EFSA; 2020.",
+    "url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+    "cited": false,
+    "http": 429,
+    "final_url": "https://www.efsa.europa.eu/en/news/pfas-food-efsa-assesses-risks-and-sets-tolerable-intake",
+    "audit_status": "consulta delimitada realizada",
+    "evidence": "Página EFSA de 2020 consultada. Não extrapolar o valor tolerável de um conjunto de compostos para todos os PFAS; leitura complementar.",
+    "checked_on": "2026-12-16",
+    "final_title": "European Food Safety Authority (EFSA). PFAS in food: EFSA assesses risks and sets tolerable intake. Parma: EFSA; 2020."
+  },
+  {
+    "number": 20,
+    "original": "20. PFAS thermal treatment approaches and enhancement. Nature Water. 2025/2026. Disponível em: https://www.nature.com/articles/s44359-025-00122-5",
+    "title": "PFAS thermal treatment approaches and enhancement. Nature Water. 2025/2026.",
+    "url": "https://www.nature.com/articles/s44359-025-00122-5",
+    "cited": false,
+    "http": 200,
+    "final_url": "https://www.nature.com/articles/s44359-025-00122-5?error=cookies_not_supported&code=4178083f-0986-4c70-875a-94df0baeb2bf",
+    "audit_status": "metadados corrigidos",
+    "evidence": "DOI confirma Nature Reviews Clean Technology. 2026;2(1):38–53. Não se trata de Nature Water. Mesmo trabalho preservado.",
+    "checked_on": "2026-12-16",
+    "final_title": "Alireza Arhami Dolatabad, Jens Blotevogel, Mohamed Ateia, Jiamin Mai, Ravi Naidu, Kurt Pennell, et al. PFAS thermal treatment approaches and enhancement. Nature Reviews Clean Technology. 2026;2(1):38-53. doi: 10.1038/s44359-025-00122-5.",
+    "bibliographic_evidence": {
+      "number": 20,
+      "doi": "10.1038/s44359-025-00122-5",
+      "title": "PFAS thermal treatment approaches and enhancement",
+      "authors": [
+        "Alireza Arhami Dolatabad",
+        "Jens Blotevogel",
+        "Mohamed Ateia",
+        "Jiamin Mai",
+        "Ravi Naidu",
+        "Kurt Pennell",
+        "Joseph J. Pignatello",
+        "Anthony Rappe",
+        "Mohammednoor Altarawneh",
+        "Lloyd Winchell",
+        "Xuejia Zhang",
+        "Feng Xiao"
+      ],
+      "journal": "Nature Reviews Clean Technology",
+      "year_cited": 2026,
+      "volume": "2",
+      "issue": "1",
+      "locator": "38-53",
+      "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-20-crossref.json",
+      "provenance": "consulta de registro nesta etapa",
+      "online_publication": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            5
+          ]
+        ]
+      },
+      "scope": "bibliographic-identity"
+    },
+    "bibliographic_status": "metadados conferidos no registro Crossref; mesmo trabalho e URL preservados"
+  }
+]

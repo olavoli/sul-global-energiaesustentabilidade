@@ -1,0 +1,1171 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        6
+      ]
+    ],
+    "date-time": "2026-11-06T21:59:00Z",
+    "timestamp": 1794002340889,
+    "version": "4.8.0"
+  },
+  "reference-count": 74,
+  "publisher": "MDPI AG",
+  "issue": "2",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            2
+          ]
+        ],
+        "date-time": "2026-02-02T00:00:00Z",
+        "timestamp": 1769990400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100001807",
+      "name": "FAPESP—Support and Research Foundation of the State of São Paulo",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2024/16955-4"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2024/16955-4"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001807",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001807",
+      "name": "FAPESP—Support and Research Foundation of the State of São Paulo",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2023/15847-0"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2023/15847-0"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001807",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001807",
+      "name": "FAPESP—Support and Research Foundation of the State of São Paulo",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2023/15967-6"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2023/15967-6"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001807",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001807",
+      "name": "FAPESP—Support and Research Foundation of the State of São Paulo",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2022/14797-7"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022/14797-7"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001807",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001807",
+      "name": "FAPESP—Support and Research Foundation of the State of São Paulo",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2022/00985-6"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022/00985-6"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001807",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001807",
+      "name": "FAPESP—Support and Research Foundation of the State of São Paulo",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2021/11549-0"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2021/11549-0"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001807",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "HRD-1547798"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "HRD-1547798"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000001",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100000001",
+      "name": "National Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "HRD-2111661"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "HRD-2111661"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100000001",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Toxics"
+  ],
+  "abstract": "<jats:p>This study assesses the presence and distribution of per- and polyfluoroalkyl substances (PFAS) and polybrominated diphenyl ethers (PBDEs) in the surface waters of the Itupararanga Reservoir and the Sorocaba River, Brazil. Samples collected during the dry and rainy seasons were analyzed to determine their composition, spatial distribution, and seasonal variability. Results indicate the ubiquitous presence of PFAS, with significantly higher concentrations in the dry season, suggesting point sources of contamination, such as industrial and domestic discharges. Perfluorobutanoic acid (PFBA), Perfluorooctane sulfonate (PFOS), and Perfluorooctanoic acid (PFOA) were the predominant compounds, while 6:2 Fluorotelomer sulfonate (6-2FTS) stood out for its abundance in areas with industrial activity. For PBDEs, marked seasonal variability was observed, with higher concentrations during the rainy season, suggesting the mobilization of these compounds by surface runoff. BDE-209 was the most abundant congener, representing over 58% of the total concentration of PBDEs detected. Concentrations of PFAS and PBDEs in the study area are comparable to those reported globally, although there are differences associated with industrial practices and local environmental dynamics. The increased presence of short-chain PFAS and Deca-BDEs highlights the need for ongoing monitoring and the implementation of regulatory measures to mitigate contamination in water sources used for human consumption.</jats:p>",
+  "DOI": "10.3390/toxics14020148",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        2
+      ]
+    ],
+    "date-time": "2026-02-02T09:48:08Z",
+    "timestamp": 1770025688000
+  },
+  "page": "148",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 3,
+  "title": [
+    "Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil"
+  ],
+  "prefix": "10.3390",
+  "volume": "14",
+  "author": [
+    {
+      "given": "Juliana de",
+      "family": "Souza-Araujo",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Institute of Science and Technology, São Paulo State University (UNESP), Av. Três de Março, 511, Alto da Boa Vista, Sorocaba 18087-180, SP, Brazil"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Isadhora Camargo dos",
+      "family": "Santos",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Science and Technology, São Paulo State University (UNESP), Av. Três de Março, 511, Alto da Boa Vista, Sorocaba 18087-180, SP, Brazil"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1513-7806",
+      "authenticated-orcid": false,
+      "given": "Hansel David Burgos",
+      "family": "Melo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Science and Technology, São Paulo State University (UNESP), Av. Três de Março, 511, Alto da Boa Vista, Sorocaba 18087-180, SP, Brazil"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Leila Soledade",
+      "family": "Lemos",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Environment, Department of Chemistry and Biochemistry, Florida International University, Biscayne Bay Campus, 3000 NE 151st Street, North Miami, FL 33181, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9486-2995",
+      "authenticated-orcid": false,
+      "given": "Natalia",
+      "family": "Quinete",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Environment, Department of Chemistry and Biochemistry, Florida International University, Biscayne Bay Campus, 3000 NE 151st Street, North Miami, FL 33181, USA"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2042-018X",
+      "authenticated-orcid": false,
+      "given": "André Henrique",
+      "family": "Rosa",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Science and Technology, São Paulo State University (UNESP), Av. Três de Março, 511, Alto da Boa Vista, Sorocaba 18087-180, SP, Brazil"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "1968",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        2
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref_1",
+      "unstructured": "OECD (The Organisation for Economic Co-operation and Development) (2018). Toward a New Comprehensive Global Database of Per- and Polyfluoroalkyl Substances (PFASs): Summary Report on Updating the OECD 2007 List of Per- and Polyfluoroalkyl Substances (PFASs), OECD Publishing. Available online: https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/05/summary-report-on-the-new-comprehensive-global-database-of-per-and-polyfluoroalkyl-substances-pfass_73d72705/1a14ad6c-en.pdf."
+    },
+    {
+      "key": "ref_2",
+      "doi-asserted-by": "crossref",
+      "first-page": "126361",
+      "DOI": "10.1016/j.jhazmat.2021.126361",
+      "article-title": "Per and polyfluoroalkyl substances (PFAS) as a contaminant of emerging concern in surface water: A transboundary review of their occurrences and toxicity effects",
+      "volume": "419",
+      "author": "Podder",
+      "year": "2021",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "ref_3",
+      "first-page": "3749",
+      "article-title": "A rapid method for the determination of brominated flame retardant concentrations in plastics and textiles entering the waste stream",
+      "volume": "40",
+      "author": "Abdallah",
+      "year": "2018",
+      "journal-title": "J. Sep. Sci."
+    },
+    {
+      "key": "ref_4",
+      "doi-asserted-by": "crossref",
+      "first-page": "1138",
+      "DOI": "10.1016/j.scitotenv.2017.08.173",
+      "article-title": "Brominated flame retardants in black plastic kitchen utensils: Concentrations and human exposure implications",
+      "volume": "610–611",
+      "author": "Kuang",
+      "year": "2018",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_5",
+      "doi-asserted-by": "crossref",
+      "first-page": "131",
+      "DOI": "10.1038/s41370-018-0094-1",
+      "article-title": "A review of the pathways of human exposure to poly- and perfluoroalkyl substances (PFASs) and present understanding of health effects",
+      "volume": "29",
+      "author": "Sunderland",
+      "year": "2019",
+      "journal-title": "J. Expo. Sci. Environ. Epidemiol."
+    },
+    {
+      "key": "ref_6",
+      "doi-asserted-by": "crossref",
+      "first-page": "067016",
+      "DOI": "10.1289/EHP641",
+      "article-title": "Perfluoroalkyl substances during pregnancy and offspring weight and adiposity at birth: Examining mediation by maternal fasting glucose in the Healthy Start Study",
+      "volume": "125",
+      "author": "Starling",
+      "year": "2017",
+      "journal-title": "Environ. Health Perspect."
+    },
+    {
+      "key": "ref_7",
+      "doi-asserted-by": "crossref",
+      "first-page": "105355",
+      "DOI": "10.1016/j.envint.2019.105355",
+      "article-title": "Prenatal exposure to 11 perfluoroalkyl substances and fetal growth: A large-scale, prospective birth cohort study",
+      "volume": "136",
+      "author": "Kashino",
+      "year": "2020",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "key": "ref_8",
+      "doi-asserted-by": "crossref",
+      "first-page": "105",
+      "DOI": "10.1007/s40618-016-0572-z",
+      "article-title": "Thyroid disruption by perfluorooctane sulfonate (PFOS) and perfluorooctanoate (PFOA)",
+      "volume": "40",
+      "author": "Coperchini",
+      "year": "2017",
+      "journal-title": "J. Endocrinol. Investig."
+    },
+    {
+      "key": "ref_9",
+      "unstructured": "IARC (International Agency for Research on Cancer) (2016). Perfluorooctanoic Acid."
+    },
+    {
+      "key": "ref_10",
+      "doi-asserted-by": "crossref",
+      "first-page": "330",
+      "DOI": "10.1016/S1474-4422(13)70278-3",
+      "article-title": "Neurobehavioural effects of developmental toxicity",
+      "volume": "13",
+      "author": "Grandjean",
+      "year": "2014",
+      "journal-title": "Lancet Neurol."
+    },
+    {
+      "key": "ref_11",
+      "doi-asserted-by": "crossref",
+      "first-page": "087008",
+      "DOI": "10.1289/EHP826",
+      "article-title": "A human mixture risk assessment for neurodevelopmental toxicity associated with polybrominated diphenyl ethers used as flame retardants",
+      "volume": "125",
+      "author": "Martin",
+      "year": "2017",
+      "journal-title": "Environ. Health Perspect."
+    },
+    {
+      "key": "ref_12",
+      "doi-asserted-by": "crossref",
+      "first-page": "37866",
+      "DOI": "10.1007/s11356-020-09913-8",
+      "article-title": "Structural studies on the endocrine-disrupting role of polybrominated diphenyl ethers (PBDEs) in thyroid diseases",
+      "volume": "27",
+      "author": "Sheikh",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Pollut. Res."
+    },
+    {
+      "key": "ref_13",
+      "doi-asserted-by": "crossref",
+      "first-page": "318",
+      "DOI": "10.1289/ehp.0901332",
+      "article-title": "House dust concentrations of organophosphate flame retardants in relation to hormone levels and semen quality parameters",
+      "volume": "118",
+      "author": "Meeker",
+      "year": "2010",
+      "journal-title": "Environ. Health Perspect."
+    },
+    {
+      "key": "ref_14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Arowolo, O., Pilsner, J.R., Sergeyev, O., and Suvorov, A. (2022). Mechanisms of male reproductive toxicity of polybrominated diphenyl ethers. Int. J. Mol. Sci., 23.",
+      "DOI": "10.20944/preprints202210.0230.v1"
+    },
+    {
+      "key": "ref_15",
+      "doi-asserted-by": "crossref",
+      "first-page": "122028",
+      "DOI": "10.1016/j.envpol.2023.122028",
+      "article-title": "Brominated flame retardants in breast milk from the United States: First detection of bromophenols in U.S. breast milk",
+      "volume": "334",
+      "author": "Schreder",
+      "year": "2023",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "ref_16",
+      "doi-asserted-by": "crossref",
+      "first-page": "139597",
+      "DOI": "10.1016/j.chemosphere.2023.139597",
+      "article-title": "Polybrominated diphenyl ethers (PBDEs), polychlorinated biphenyls (PCBs), organochlorine pesticides (OCPs) in human breast milk from Colombia: A probabilistic risk assessment approach",
+      "volume": "339",
+      "author": "Codling",
+      "year": "2023",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_17",
+      "unstructured": "Mach, V., and Straková, J. (2020). Forever Chemicals Round and Round: Contamination of Water Bodies with Perfluorinated Substances and Brominated Flame Retardants in the Prague Area, Arnika—Toxics Waste Program."
+    },
+    {
+      "key": "ref_18",
+      "unstructured": "AMAP (Arctic Monitoring and Assessment Programme) (2021). POPs and Chemicals of Emerging Arctic Concern: Influence of Climate Change, Summary for Policy-Makers."
+    },
+    {
+      "key": "ref_19",
+      "doi-asserted-by": "crossref",
+      "first-page": "141622",
+      "DOI": "10.1016/j.scitotenv.2020.141622",
+      "article-title": "Perfluoroalkyl substances (PFAS) in surface water and sediments from two urban watersheds in Nevada, USA",
+      "volume": "751",
+      "author": "Bai",
+      "year": "2021",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_20",
+      "doi-asserted-by": "crossref",
+      "first-page": "9077",
+      "DOI": "10.1021/es902185u",
+      "article-title": "Current use brominated flame retardants in water, sediment, and fish from English lakes",
+      "volume": "43",
+      "author": "Harrad",
+      "year": "2009",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "ref_21",
+      "doi-asserted-by": "crossref",
+      "first-page": "479",
+      "DOI": "10.1016/j.chemosphere.2015.12.034",
+      "article-title": "Brominated flame retardants (BFRs): A review on environmental contamination in China",
+      "volume": "150",
+      "author": "Yu",
+      "year": "2016",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_22",
+      "doi-asserted-by": "crossref",
+      "first-page": "101683",
+      "DOI": "10.1016/j.jwpe.2020.101683",
+      "article-title": "A review on the sources, occurrence and health risks of per /poly fluoroalkyl substances (PFAS) arising from the manufacture and disposal of electric and electronic products",
+      "volume": "38",
+      "author": "Garg",
+      "year": "2020",
+      "journal-title": "J. Water Process Eng."
+    },
+    {
+      "key": "ref_23",
+      "unstructured": "USEPA (United States Environmental Protection Agency) (2025, December 29). Navigation Panel to PFAS Structure Lists, Available online: https://comptox.epa.gov/dashboard/chemical-lists/pfasstruct."
+    },
+    {
+      "key": "ref_24",
+      "doi-asserted-by": "crossref",
+      "first-page": "132674",
+      "DOI": "10.1016/j.chemosphere.2021.132674",
+      "article-title": "Brazilian overview of per- and polyfluoroalkyl substances listed as persistent organic pollutants in the Stockholm Convention",
+      "volume": "291",
+      "author": "Torres",
+      "year": "2022",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_25",
+      "doi-asserted-by": "crossref",
+      "first-page": "863",
+      "DOI": "10.1016/j.chemosphere.2009.07.079",
+      "article-title": "Specific profiles of perfluorinated compounds in surface and drinking waters and accumulation in mussels, fish, and dolphins from southeastern Brazil",
+      "volume": "77",
+      "author": "Quinete",
+      "year": "2009",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_26",
+      "doi-asserted-by": "crossref",
+      "first-page": "653",
+      "DOI": "10.1021/acs.est.5b04544",
+      "article-title": "Is ongoing sulfluramid use in South America a significant source of perfluorooctanesulfonate (PFOS)? Production inventories, environmental fate, and local occurrence",
+      "volume": "50",
+      "author": "Leonel",
+      "year": "2016",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "ref_27",
+      "doi-asserted-by": "crossref",
+      "first-page": "143",
+      "DOI": "10.1016/j.scitotenv.2015.08.034",
+      "article-title": "Perfluoroalkyl substances assessment in drinking waters from Brazil, France and Spain",
+      "volume": "539",
+      "author": "Schwanz",
+      "year": "2016",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_28",
+      "doi-asserted-by": "crossref",
+      "first-page": "1436",
+      "DOI": "10.1016/j.envpol.2018.07.122",
+      "article-title": "Sulfluramid use in Brazilian agriculture: A source of per and polyfluoroalkyl substances (PFASs) to the environment",
+      "volume": "242",
+      "author": "Nascimento",
+      "year": "2018",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "ref_29",
+      "doi-asserted-by": "crossref",
+      "first-page": "6159",
+      "DOI": "10.1007/s11356-022-22603-x",
+      "article-title": "Occurrence and distribution of per and polyfluoroalkyl substances (PFAS) in surface and groundwaters in an urbanized and agricultural area, southern Brazil",
+      "volume": "30",
+      "author": "Stefano",
+      "year": "2023",
+      "journal-title": "Environ. Sci. Pollut. Res."
+    },
+    {
+      "key": "ref_30",
+      "doi-asserted-by": "crossref",
+      "first-page": "141444",
+      "DOI": "10.1016/j.chemosphere.2024.141444",
+      "article-title": "Occurrence of antibiotics, hormones and PFAs in surface water from a Nile tilapia aquaculture facility in a Brazilian hydroelectric reservoir",
+      "volume": "352",
+      "author": "Rodrigues",
+      "year": "2024",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_31",
+      "doi-asserted-by": "crossref",
+      "first-page": "174586",
+      "DOI": "10.1016/j.scitotenv.2024.174586",
+      "article-title": "Occurrence and potential ecological risks of PFAS in Pampulha Lake, Brazil, a UNESCO World Heritage site",
+      "volume": "948",
+      "author": "Starling",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_32",
+      "doi-asserted-by": "crossref",
+      "first-page": "60",
+      "DOI": "10.1016/j.envint.2009.10.001",
+      "article-title": "Anthropogenic and naturally produced organobrominated compounds in marine mammals from Brazil",
+      "volume": "36",
+      "author": "Dorneles",
+      "year": "2010",
+      "journal-title": "Environ. Int."
+    },
+    {
+      "key": "ref_33",
+      "doi-asserted-by": "crossref",
+      "first-page": "440",
+      "DOI": "10.1016/j.marpolbul.2010.11.021",
+      "article-title": "Specific profiles of polybrominated diphenylethers (PBDEs) and polychlorinated biphenyls (PCBs) in fish and tucuxi dolphins from the estuary of Paraíba do Sul River, Southeastern Brazil",
+      "volume": "62",
+      "author": "Quinete",
+      "year": "2011",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_34",
+      "doi-asserted-by": "crossref",
+      "first-page": "2666",
+      "DOI": "10.1016/j.marpolbul.2011.09.024",
+      "article-title": "PBDEs in the blubber of marine mammals from coastal areas of São Paulo, Brazil, southwestern Atlantic",
+      "volume": "62",
+      "author": "Yogui",
+      "year": "2011",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_35",
+      "doi-asserted-by": "crossref",
+      "first-page": "741",
+      "DOI": "10.1016/j.chemosphere.2011.10.049",
+      "article-title": "Contamination by chlorinated pesticides, PCBs and PBDEs in Atlantic spotted dolphin (Stenella frontalis) in western South Atlantic",
+      "volume": "86",
+      "author": "Leonel",
+      "year": "2012",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_36",
+      "doi-asserted-by": "crossref",
+      "first-page": "405",
+      "DOI": "10.1016/j.scitotenv.2014.06.003",
+      "article-title": "PBDE levels in franciscana dolphin (Pontoporia blainvillei): Temporal trend and geographical comparison",
+      "volume": "493",
+      "author": "Leonel",
+      "year": "2014",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_37",
+      "doi-asserted-by": "crossref",
+      "first-page": "662",
+      "DOI": "10.1016/j.marpolbul.2011.12.020",
+      "article-title": "PCBs, PBDEs and organochlorine pesticides in crabs Hepatus pudibundus and Callinectes danae from Santos Bay, State of São Paulo, Brazil",
+      "volume": "64",
+      "author": "Taniguchi",
+      "year": "2012",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_38",
+      "first-page": "42",
+      "article-title": "Organochlorine pesticides, PCBs, and PBDEs in liver and muscle tissues of Paralonchurus brasiliensis, Trichiurus lepturus and Cathorops spixii in Santos Bay and surrounding area, São Paulo, Brazil",
+      "volume": "16",
+      "author": "Taniguchi",
+      "year": "2017",
+      "journal-title": "Reg. Stud. Mar. Sci."
+    },
+    {
+      "key": "ref_39",
+      "doi-asserted-by": "crossref",
+      "first-page": "396",
+      "DOI": "10.1016/j.marpolbul.2013.09.042",
+      "article-title": "Polybrominated diphenyl ethers in fat samples from White chinned Petrels (Procellaria aequinoctialis) and Spectacled Petrels (P. conspicillata) off southern Brazil",
+      "volume": "77",
+      "author": "Cipro",
+      "year": "2013",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_40",
+      "doi-asserted-by": "crossref",
+      "first-page": "261",
+      "DOI": "10.1007/s00128-013-1026-3",
+      "article-title": "Polybrominated Diphenyl Ethers (PBDEs) and Polychlorinated Biphenyls (PCBs) in mussels and two fish species from the estuary of the Guanabara Bay, Southeastern Brazil",
+      "volume": "91",
+      "author": "Montone",
+      "year": "2013",
+      "journal-title": "Bull. Environ. Contam. Toxicol."
+    },
+    {
+      "key": "ref_41",
+      "doi-asserted-by": "crossref",
+      "first-page": "947",
+      "DOI": "10.1016/j.marpolbul.2015.10.039",
+      "article-title": "An assessment of PCB and PBDE contamination in two tropical dolphin species from the Southeastern Brazilian coast",
+      "volume": "101",
+      "author": "Lavandier",
+      "year": "2015",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_42",
+      "doi-asserted-by": "crossref",
+      "first-page": "442",
+      "DOI": "10.1016/j.envpol.2015.10.013",
+      "article-title": "PCB and PBDE levels in a highly threatened dolphin species from the Southeastern Brazilian coast",
+      "volume": "208",
+      "author": "Lavandier",
+      "year": "2016",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "ref_43",
+      "doi-asserted-by": "crossref",
+      "first-page": "2435",
+      "DOI": "10.1016/j.chemosphere.2012.11.001",
+      "article-title": "Polychlorinated biphenyls (PCBs) and polybrominated diphenyl ethers (PBDEs) in three fish species from an estuary in the southeastern coast of Brazil",
+      "volume": "90",
+      "author": "Lavandier",
+      "year": "2013",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_44",
+      "doi-asserted-by": "crossref",
+      "first-page": "591",
+      "DOI": "10.1016/j.marpolbul.2014.05.032",
+      "article-title": "Persistent organic pollutants in liver of Brazilian sharpnose shark (Rhizoprionodon lalandii) from southeastern coast of Brazil",
+      "volume": "86",
+      "author": "Cascaes",
+      "year": "2014",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_45",
+      "doi-asserted-by": "crossref",
+      "first-page": "167349",
+      "DOI": "10.1016/j.scitotenv.2023.167349",
+      "article-title": "Concentrations and legislative aspects of PBDEs in plastic of waste electrical and electronic equipment in Brazil",
+      "volume": "906",
+      "author": "Macedo",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_46",
+      "first-page": "51",
+      "article-title": "A bacia do rio Sorocaba: Caracterização e principais impactos",
+      "volume": "3",
+      "author": "Smith",
+      "year": "2005",
+      "journal-title": "Rev. Cient. Imapes"
+    },
+    {
+      "key": "ref_47",
+      "doi-asserted-by": "crossref",
+      "first-page": "150393",
+      "DOI": "10.1016/j.scitotenv.2021.150393",
+      "article-title": "Assessment of per and polyfluoroalkyl substances in Biscayne Bay surface waters and tap waters from South Florida",
+      "volume": "806",
+      "author": "Li",
+      "year": "2022",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_48",
+      "doi-asserted-by": "crossref",
+      "first-page": "194",
+      "DOI": "10.1016/j.envpol.2013.04.001",
+      "article-title": "Occurrence and risk assessment of organophosphorus and brominated flame retardants in the River Aire (UK)",
+      "volume": "179",
+      "author": "Cristale",
+      "year": "2013",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "ref_49",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.chroma.2012.04.013",
+      "article-title": "Gas chromatography/mass spectrometry comprehensive analysis of organophosphorus, brominated flame retardants, by products and formulation intermediates in water",
+      "volume": "1241",
+      "author": "Cristale",
+      "year": "2012",
+      "journal-title": "J. Chromatogr. A"
+    },
+    {
+      "key": "ref_50",
+      "doi-asserted-by": "crossref",
+      "first-page": "135834",
+      "DOI": "10.1016/j.scitotenv.2019.135834",
+      "article-title": "Perfluoroalkyl substances and brominated flame retardants in landfill-related air, soil, and groundwater from Ireland",
+      "volume": "705",
+      "author": "Harrad",
+      "year": "2020",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_51",
+      "doi-asserted-by": "crossref",
+      "first-page": "340",
+      "DOI": "10.1038/s41561-024-01402-8",
+      "article-title": "Underestimated burden of per and polyfluoroalkyl substances in global surface waters and groundwaters",
+      "volume": "17",
+      "author": "Gilbert",
+      "year": "2024",
+      "journal-title": "Nat. Geosci."
+    },
+    {
+      "key": "ref_52",
+      "doi-asserted-by": "crossref",
+      "first-page": "159144",
+      "DOI": "10.1016/j.scitotenv.2022.159144",
+      "article-title": "Spatial distribution, compositional profile, sources, ecological and human health risks of legacy and emerging per and polyfluoroalkyl substances (PFASs) in freshwater reservoirs of Punjab, Pakistan",
+      "volume": "856",
+      "author": "Riaz",
+      "year": "2023",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_53",
+      "doi-asserted-by": "crossref",
+      "first-page": "3243",
+      "DOI": "10.1016/j.envpol.2010.07.019",
+      "article-title": "Distribution and sources of polyfluoroalkyl substances (PFAS) in the River Rhine watershed",
+      "volume": "158",
+      "author": "Ahrens",
+      "year": "2010",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "ref_54",
+      "doi-asserted-by": "crossref",
+      "first-page": "3634",
+      "DOI": "10.1016/j.envpol.2011.07.028",
+      "article-title": "Biogeochemical dynamics of perfluorinated alkyl acids and sulfonates in the River Seine (Paris, France) under contrasting hydrological conditions",
+      "volume": "159",
+      "author": "Labadie",
+      "year": "2011",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "ref_55",
+      "doi-asserted-by": "crossref",
+      "first-page": "255",
+      "DOI": "10.1016/j.marpolbul.2009.09.013",
+      "article-title": "Sources of polyfluoroalkyl compounds in the North Sea, Baltic Sea and Norwegian Sea: Evidence from their spatial distribution in surface water",
+      "volume": "60",
+      "author": "Ahrens",
+      "year": "2010",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_56",
+      "doi-asserted-by": "crossref",
+      "first-page": "2011",
+      "DOI": "10.1897/07-659.1",
+      "article-title": "Concentrations and patterns of perfluoroalkyl acids in Georgia, USA surface waters near and distant to a major use source",
+      "volume": "27",
+      "author": "Konwick",
+      "year": "2008",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "key": "ref_57",
+      "doi-asserted-by": "crossref",
+      "first-page": "55",
+      "DOI": "10.1016/j.ecoenv.2015.02.006",
+      "article-title": "Occurrence, distribution and risk assessment of polychlorinated biphenyls and polybrominated diphenyl ethers in nine water sources",
+      "volume": "115",
+      "author": "Yang",
+      "year": "2015",
+      "journal-title": "Ecotoxicol. Environ. Saf."
+    },
+    {
+      "key": "ref_58",
+      "doi-asserted-by": "crossref",
+      "first-page": "106",
+      "DOI": "10.1016/j.marpolbul.2018.02.017",
+      "article-title": "Polybrominated diphenyl ethers (PBDEs) in water, surface sediment, and suspended particulate matter from the Yellow River, China: Levels, spatial and seasonal distribution, and source contribution",
+      "volume": "129",
+      "author": "Pei",
+      "year": "2018",
+      "journal-title": "Mar. Pollut. Bull."
+    },
+    {
+      "key": "ref_59",
+      "doi-asserted-by": "crossref",
+      "first-page": "388",
+      "DOI": "10.1016/j.scitotenv.2018.08.204",
+      "article-title": "Characterization of polybrominated diphenyl ethers (PBDEs) in various aqueous samples in Taiwan",
+      "volume": "649",
+      "author": "Trinh",
+      "year": "2019",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_60",
+      "doi-asserted-by": "crossref",
+      "first-page": "5168",
+      "DOI": "10.1007/s11356-013-1503-6",
+      "article-title": "Occurrence of polybrominated diphenyl ethers (PBDEs) and 2,2′,4,4′,5,5′ hexabromobiphenyl (BB 153) in water samples from the Diep River, Cape Town, South Africa",
+      "volume": "20",
+      "author": "Daso",
+      "year": "2013",
+      "journal-title": "Environ. Sci. Pollut. Res. Int."
+    },
+    {
+      "key": "ref_61",
+      "doi-asserted-by": "crossref",
+      "first-page": "41",
+      "DOI": "10.1016/j.chemosphere.2014.03.028",
+      "article-title": "Polybrominated diphenyl ethers (PBDEs) in English freshwater lakes, 2008–2012",
+      "volume": "110",
+      "author": "Yang",
+      "year": "2014",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_62",
+      "doi-asserted-by": "crossref",
+      "first-page": "13777",
+      "DOI": "10.1021/acs.est.5b02611",
+      "article-title": "Concentrations, Trends, and Air–Water Exchange of PAHs and PBDEs Derived from Passive Samplers in Lake Superior in 2011",
+      "volume": "49",
+      "author": "Ruge",
+      "year": "2015",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "ref_63",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Olutona, G.O., Oyekunle, J.A., Ogunfowokan, A.O., and Fatoki, O.S. (2017). Concentrations of Polybrominated Diphenyl Ethers (PBDEs) in Water from Asunle Stream, Ile-Ife, Nigeria. Toxics, 5.",
+      "DOI": "10.3390/toxics5020013"
+    },
+    {
+      "key": "ref_64",
+      "doi-asserted-by": "crossref",
+      "first-page": "244",
+      "DOI": "10.1007/s10661-021-09038-6",
+      "article-title": "Levels of Polybrominated Diphenyl Ethers (PBDEs) in Water and Sediment from Open City Drains in Makurdi Metropolitan Area, North Central Nigeria",
+      "volume": "193",
+      "author": "Tongu",
+      "year": "2021",
+      "journal-title": "Environ. Monit. Assess."
+    },
+    {
+      "key": "ref_65",
+      "doi-asserted-by": "crossref",
+      "first-page": "1229",
+      "DOI": "10.1007/s40201-021-00656-3",
+      "article-title": "Polybrominated Diphenyl Ethers in the Environmental Systems: A Review",
+      "volume": "19",
+      "author": "Ohoro",
+      "year": "2021",
+      "journal-title": "J. Environ. Health Sci. Eng."
+    },
+    {
+      "key": "ref_66",
+      "doi-asserted-by": "crossref",
+      "first-page": "888",
+      "DOI": "10.1016/j.chemosphere.2012.03.098",
+      "article-title": "Assessment of Characteristic Distribution of PCDD/Fs and BFRs in Sludge Generated at Municipal and Industrial Wastewater Treatment Plants",
+      "volume": "88",
+      "author": "Hwang",
+      "year": "2012",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "ref_67",
+      "doi-asserted-by": "crossref",
+      "first-page": "571",
+      "DOI": "10.1016/j.scitotenv.2016.03.013",
+      "article-title": "Polybrominated Diphenyl Ethers in Dissolved and Suspended Phases of Seawater and in Surface Sediment from Jiaozhou Bay, North China",
+      "volume": "557",
+      "author": "Ju",
+      "year": "2016",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "ref_68",
+      "doi-asserted-by": "crossref",
+      "first-page": "12779",
+      "DOI": "10.1021/acs.est.6b04046",
+      "article-title": "Polybrominated Diphenyl Ethers (PBDEs) in Surface Soils across Five Asian Countries: Levels, Spatial Distribution, and Source Contribution",
+      "volume": "50",
+      "author": "Li",
+      "year": "2016",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "ref_69",
+      "doi-asserted-by": "crossref",
+      "first-page": "48122",
+      "DOI": "10.1007/s11356-024-34388-2",
+      "article-title": "Polybrominated diphenyl ethers in indoor dust from Brazil: Assessing demographic differences and human health exposure",
+      "volume": "31",
+      "author": "Rosa",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Pollut. Res. Int."
+    },
+    {
+      "key": "ref_70",
+      "doi-asserted-by": "crossref",
+      "first-page": "122963",
+      "DOI": "10.1016/j.envres.2025.122963",
+      "article-title": "PBDE concentrations in wastes from construction and demolition, soft furnishings, and end of life vehicles in Brazil",
+      "volume": "287",
+      "author": "Cardoso",
+      "year": "2025",
+      "journal-title": "Environ. Res."
+    },
+    {
+      "key": "ref_71",
+      "unstructured": "USEPA (United States Environmental Protection Agency) (2025, December 29). Per and Polyfluoroalkyl Substances (PFAS) Final PFAS National Primary Drinking Water Regulation, Available online: https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas."
+    },
+    {
+      "key": "ref_72",
+      "unstructured": "EU (European Union) (2025, December 29). Commission Delegated Regulation (EU) 2020/784 of 8 April 2020 Amending Annex I to Regulation (EU) 2019/1021 of the European Parliament and of the Council as Regards the Listing of Perfluorooctanoic Acid (PFOA), Its Salts and PFOA Related Compounds. Official Journal of the European Union: L 188I. Available online: https://eur-lex.europa.eu/eli/reg_del/2020/784/oj."
+    },
+    {
+      "key": "ref_73",
+      "unstructured": "EU (European Union) (2025, December 29). Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on Persistent Organic Pollutants (recast). Official Journal of the European Union: L 169. Available online: https://eur-lex.europa.eu/eli/reg/2019/1021/oj/eng."
+    },
+    {
+      "key": "ref_74",
+      "unstructured": "HEPA (Heads of EPA Australia and New Zealand) (2025, December 29). Draft PFAS National Environmental Management Plan Version 3.0, Available online: https://www.waternz.org.nz/Attachment?Action=Download&Attachment_id=5498."
+    }
+  ],
+  "container-title": [
+    "Toxics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.mdpi.com/2305-6304/14/2/148/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        2
+      ]
+    ],
+    "date-time": "2026-02-02T10:16:56Z",
+    "timestamp": 1770027416000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.mdpi.com/2305-6304/14/2/148"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        2
+      ]
+    ]
+  },
+  "references-count": 74,
+  "journal-issue": {
+    "issue": "2",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          2
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "toxics14020148"
+  ],
+  "URL": "https://doi.org/10.3390/toxics14020148",
+  "relation": {},
+  "ISSN": [
+    "2305-6304"
+  ],
+  "issn-type": [
+    {
+      "value": "2305-6304",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        2
+      ]
+    ]
+  }
+}

@@ -1,0 +1,2130 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ],
+    "date-time": "2026-12-14T03:17:41Z",
+    "timestamp": 1797218261598,
+    "version": "4.11.3"
+  },
+  "reference-count": 186,
+  "publisher": "Royal Society of Chemistry (RSC)",
+  "issue": "16",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            16
+          ]
+        ],
+        "date-time": "2026-03-16T00:00:00Z",
+        "timestamp": 1773619200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 74,
+      "URL": "http://creativecommons.org/licenses/by-nc/3.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "rsc.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Chem. Sci."
+  ],
+  "abstract": "<jats:p>This review systematically summarizes electrochemical oxidation, reduction, and combined technologies, highlighting AI-enabled high-throughput screening and bifunctional material design for complete PFAS mineralization.</jats:p>",
+  "DOI": "10.1039/d5sc09459c",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        3,
+        16
+      ]
+    ],
+    "date-time": "2026-03-16T12:01:32Z",
+    "timestamp": 1773662492000
+  },
+  "page": "7843-7874",
+  "update-policy": "https://doi.org/10.1039/rsc_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 15,
+  "title": [
+    "Advances in electrochemical technologies for PFAS destruction"
+  ],
+  "prefix": "10.1039",
+  "volume": "17",
+  "author": [
+    {
+      "given": "Yuqing",
+      "family": "Dong",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Beijing Key Laboratory of Energy Conversion and Storage Materials, College of Chemistry, Beijing Normal University, Beijing 100875, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shuaiyu",
+      "family": "Gao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Beijing Key Laboratory of Energy Conversion and Storage Materials, College of Chemistry, Beijing Normal University, Beijing 100875, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yuelin",
+      "family": "Zhao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Beijing Key Laboratory of Energy Conversion and Storage Materials, College of Chemistry, Beijing Normal University, Beijing 100875, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9005-8123",
+      "authenticated-orcid": false,
+      "given": "Genban",
+      "family": "Sun",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Beijing Key Laboratory of Energy Conversion and Storage Materials, College of Chemistry, Beijing Normal University, Beijing 100875, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1615-5034",
+      "authenticated-orcid": false,
+      "given": "Jihong",
+      "family": "Yu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Beijing Key Laboratory of Energy Conversion and Storage Materials, College of Chemistry, Beijing Normal University, Beijing 100875, China"
+        },
+        {
+          "name": "State Key Laboratory of Inorganic Synthesis and Preparative Chemistry, College of Chemistry, International Center of Future Science, Jilin University, Changchun 130012, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "292",
+  "published-online": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "D5SC09459C/cit1/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "119911",
+      "DOI": "10.1016/j.apcatb.2021.119911",
+      "volume": "286",
+      "author": "Wang",
+      "year": "2021",
+      "journal-title": "Appl. Catal., B"
+    },
+    {
+      "key": "D5SC09459C/cit2/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "124136",
+      "DOI": "10.1016/j.apcatb.2024.124136",
+      "volume": "355",
+      "author": "Yin",
+      "year": "2024",
+      "journal-title": "Appl. Catal., Bc"
+    },
+    {
+      "key": "D5SC09459C/cit3/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "3402",
+      "DOI": "10.1021/jacs.4c14261",
+      "volume": "147",
+      "author": "Liao",
+      "year": "2025",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit4/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "19014",
+      "DOI": "10.1038/s41598-021-98715-0",
+      "volume": "11",
+      "author": "Ko",
+      "year": "2021",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "D5SC09459C/cit5/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "182",
+      "DOI": "10.1016/j.watres.2017.03.035",
+      "volume": "116",
+      "author": "Song",
+      "year": "2017",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit6/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "170",
+      "DOI": "10.1016/j.jhazmat.2015.04.024",
+      "volume": "295",
+      "author": "Schaefer",
+      "year": "2015",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit7/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10689",
+      "DOI": "10.1021/acs.est.8b02726",
+      "volume": "52",
+      "author": "Schaefer",
+      "year": "2018",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit8/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "132205",
+      "DOI": "10.1016/j.chemosphere.2021.132205",
+      "volume": "287",
+      "author": "Hou",
+      "year": "2022",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "D5SC09459C/cit9/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "9508",
+      "DOI": "10.1021/jacs.2c10963",
+      "volume": "145",
+      "author": "Román Santiago",
+      "year": "2023",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit10/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "133457",
+      "DOI": "10.1016/j.seppur.2025.133457",
+      "volume": "372",
+      "author": "Beyioku",
+      "year": "2025",
+      "journal-title": "Sep. Purif. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit11/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "132797",
+      "DOI": "10.1016/j.seppur.2025.132797",
+      "volume": "367",
+      "author": "Ahmad",
+      "year": "2025",
+      "journal-title": "Sep. Purif. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit12/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1260",
+      "DOI": "10.1021/acs.est.0c06825",
+      "volume": "55",
+      "author": "Hu",
+      "year": "2021",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit13/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "148987",
+      "DOI": "10.1016/j.scitotenv.2021.148987",
+      "volume": "794",
+      "author": "Verma",
+      "year": "2021",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "D5SC09459C/cit14/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "173736",
+      "DOI": "10.1016/j.scitotenv.2024.173736",
+      "volume": "942",
+      "author": "Samuel",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "D5SC09459C/cit15/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "e202201006",
+      "DOI": "10.1002/celc.202201006",
+      "volume": "10",
+      "author": "Gogoi",
+      "year": "2022",
+      "journal-title": "ChemElectroChem"
+    },
+    {
+      "key": "D5SC09459C/cit16/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "106621",
+      "DOI": "10.1016/j.jwpe.2024.106621",
+      "volume": "69",
+      "author": "Menezes",
+      "year": "2025",
+      "journal-title": "J. Water Process Eng."
+    },
+    {
+      "key": "D5SC09459C/cit17/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "174223",
+      "DOI": "10.1016/j.scitotenv.2024.174223",
+      "volume": "946",
+      "author": "Liu",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "D5SC09459C/cit18/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "114614",
+      "DOI": "10.1016/j.inoche.2025.114614",
+      "volume": "178",
+      "author": "Singh",
+      "year": "2025",
+      "journal-title": "Inorg. Chem. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit19/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "158161",
+      "DOI": "10.1016/j.cej.2024.158161",
+      "volume": "502",
+      "author": "Jiang",
+      "year": "2024",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit20/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "8321",
+      "DOI": "10.1038/s41467-024-52630-w",
+      "volume": "15",
+      "author": "Kim",
+      "year": "2024",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit21/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "15627",
+      "DOI": "10.1039/D4RA02448F",
+      "volume": "14",
+      "author": "Lin",
+      "year": "2024",
+      "journal-title": "RSC Adv."
+    },
+    {
+      "key": "D5SC09459C/cit22/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "14341",
+      "DOI": "10.1021/es402987t",
+      "volume": "47",
+      "author": "Niu",
+      "year": "2013",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit23/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "e202201136",
+      "DOI": "10.1002/cssc.202201136",
+      "volume": "15",
+      "author": "FitzGerald",
+      "year": "2022",
+      "journal-title": "ChemSusChem"
+    },
+    {
+      "key": "D5SC09459C/cit24/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "8939",
+      "DOI": "10.1021/acs.est.4c08571",
+      "volume": "59",
+      "author": "Junker",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit25/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "100943",
+      "DOI": "10.1016/j.coche.2023.100943",
+      "volume": "41",
+      "author": "Arana Juve",
+      "year": "2023",
+      "journal-title": "Curr. Opin. Chem. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit26/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1308",
+      "DOI": "10.3390/catal13091308",
+      "volume": "13",
+      "author": "Chen",
+      "year": "2023",
+      "journal-title": "Catalysts"
+    },
+    {
+      "key": "D5SC09459C/cit27/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "11895",
+      "DOI": "10.1039/D3CC03176D",
+      "volume": "59",
+      "author": "Wilsey",
+      "year": "2023",
+      "journal-title": "Chem. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit28/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "114653",
+      "DOI": "10.1016/j.colsurfb.2025.114653",
+      "volume": "252",
+      "author": "Dube",
+      "year": "2025",
+      "journal-title": "Colloids Surf., B"
+    },
+    {
+      "key": "D5SC09459C/cit29/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "132895",
+      "DOI": "10.1016/j.cej.2021.132895",
+      "volume": "430",
+      "author": "Sharma",
+      "year": "2022",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit30/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "16577",
+      "DOI": "10.1021/acscatal.4c04523",
+      "volume": "14",
+      "author": "Meng",
+      "year": "2024",
+      "journal-title": "ACS Catal."
+    },
+    {
+      "key": "D5SC09459C/cit31/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2597",
+      "DOI": "10.1021/acs.est.0c06881",
+      "volume": "55",
+      "author": "Lin",
+      "year": "2021",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit32/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "17",
+      "DOI": "10.1016/j.electacta.2012.04.145",
+      "volume": "77",
+      "author": "Zhuo",
+      "year": "2012",
+      "journal-title": "Electrochim. Acta"
+    },
+    {
+      "key": "D5SC09459C/cit33/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "101655",
+      "DOI": "10.1016/j.eti.2021.101655",
+      "volume": "23",
+      "author": "Sukeesan",
+      "year": "2021",
+      "journal-title": "Environ. Technol. Innovation"
+    },
+    {
+      "key": "D5SC09459C/cit34/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "13039",
+      "DOI": "10.1021/es4034414",
+      "volume": "47",
+      "author": "Lin",
+      "year": "2013",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit35/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "33913",
+      "DOI": "10.1021/acsami.9b10449",
+      "volume": "11",
+      "author": "Su",
+      "year": "2019",
+      "journal-title": "ACS Appl. Mater. Interfaces"
+    },
+    {
+      "key": "D5SC09459C/cit36/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "296",
+      "DOI": "10.1016/j.cej.2017.01.105",
+      "volume": "316",
+      "author": "Yang",
+      "year": "2017",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit37/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "118148",
+      "DOI": "10.1016/j.watres.2022.118148",
+      "volume": "213",
+      "author": "Duinslaeger",
+      "year": "2022",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit38/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "127587",
+      "DOI": "10.1016/j.chemosphere.2020.127587",
+      "volume": "260",
+      "author": "Duan",
+      "year": "2020",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "D5SC09459C/cit39/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10954",
+      "DOI": "10.1021/acs.est.0c03800",
+      "volume": "54",
+      "author": "Huang",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit40/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "27390",
+      "DOI": "10.1021/jacs.3c08352",
+      "volume": "145",
+      "author": "Sinha",
+      "year": "2023",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit41/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10687",
+      "DOI": "10.1021/jacs.4c00443",
+      "volume": "146",
+      "author": "Calvillo Solís",
+      "year": "2024",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit42/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "9416",
+      "DOI": "10.1021/acs.est.3c02025",
+      "volume": "57",
+      "author": "Song",
+      "year": "2023",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit43/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "136283",
+      "DOI": "10.1016/j.jhazmat.2024.136283",
+      "volume": "480",
+      "author": "Hu",
+      "year": "2024",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit44/1",
+      "first-page": "100130",
+      "volume": "7",
+      "author": "Zenobio",
+      "year": "2022",
+      "journal-title": "J. Hazard. Mater. Adv."
+    },
+    {
+      "key": "D5SC09459C/cit45/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "124049",
+      "DOI": "10.1016/j.watres.2025.124049",
+      "volume": "284",
+      "author": "Jiang",
+      "year": "2025",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit46/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "14637",
+      "DOI": "10.1021/acs.est.5c01046",
+      "volume": "59",
+      "author": "Loganathan",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit47/1",
+      "first-page": "144",
+      "volume": "6",
+      "author": "Wang",
+      "year": "2020",
+      "journal-title": "Environ. Sci.:Water Res. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit48/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "171738",
+      "DOI": "10.1016/j.scitotenv.2024.171738",
+      "volume": "926",
+      "author": "de Souza",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "D5SC09459C/cit49/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "3718",
+      "DOI": "10.1021/acs.est.8b06648",
+      "volume": "53",
+      "author": "Bentel",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit50/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "96",
+      "DOI": "10.1021/acsestengg.3c00216",
+      "volume": "4",
+      "author": "Biswas",
+      "year": "2023",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "D5SC09459C/cit51/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "248",
+      "DOI": "10.1016/j.cej.2017.10.131",
+      "volume": "335",
+      "author": "Blotevogel",
+      "year": "2018",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit52/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "44532",
+      "DOI": "10.1021/acsomega.4c06612",
+      "volume": "9",
+      "author": "Mohamed",
+      "year": "2024",
+      "journal-title": "ACS Omega"
+    },
+    {
+      "key": "D5SC09459C/cit53/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "7578",
+      "DOI": "10.1021/acs.est.2c08182",
+      "volume": "57",
+      "author": "Wang",
+      "year": "2023",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit54/1",
+      "first-page": "13929",
+      "volume": "431",
+      "author": "Wang",
+      "year": "2022",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit55/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "275",
+      "DOI": "10.1016/j.psep.2022.09.080",
+      "volume": "168",
+      "author": "Ma",
+      "year": "2022",
+      "journal-title": "Process Saf. Environ. Prot."
+    },
+    {
+      "key": "D5SC09459C/cit56/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "124182",
+      "DOI": "10.1016/j.watres.2025.124182",
+      "volume": "286",
+      "author": "Zhang",
+      "year": "2025",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit57/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10027",
+      "DOI": "10.1021/acs.jpcc.5c00542",
+      "volume": "129",
+      "author": "Raghavan",
+      "year": "2025",
+      "journal-title": "J. Phys. Chem. C"
+    },
+    {
+      "key": "D5SC09459C/cit58/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "e202402440",
+      "DOI": "10.1002/anie.202402440",
+      "volume": "63",
+      "author": "Wang",
+      "year": "2024",
+      "journal-title": "Angew. Chem., Int. Ed."
+    },
+    {
+      "key": "D5SC09459C/cit59/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "133260",
+      "DOI": "10.1016/j.jhazmat.2023.133260",
+      "volume": "465",
+      "author": "Chen",
+      "year": "2024",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit60/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "626",
+      "DOI": "10.1021/acs.estlett.4c01081",
+      "volume": "12",
+      "author": "Yan",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "D5SC09459C/cit61/1",
+      "first-page": "272",
+      "volume": "10",
+      "author": "Ackerman Grunfeld",
+      "year": "2024",
+      "journal-title": "Environ. Sci.:Water Res. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit62/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "337",
+      "DOI": "10.1016/j.jcis.2020.11.071",
+      "volume": "585",
+      "author": "Willemsen",
+      "year": "2021",
+      "journal-title": "J. Colloid Interface Sci."
+    },
+    {
+      "key": "D5SC09459C/cit63/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10632",
+      "DOI": "10.1039/D4NR04995K",
+      "volume": "17",
+      "author": "Lamb",
+      "year": "2025",
+      "journal-title": "Nanoscale"
+    },
+    {
+      "key": "D5SC09459C/cit64/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "128137",
+      "DOI": "10.1016/j.jhazmat.2021.128137",
+      "volume": "428",
+      "author": "Kancharla",
+      "year": "2022",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit65/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "85",
+      "DOI": "10.1007/s11783-020-1264-7",
+      "volume": "14",
+      "author": "Yang",
+      "year": "2020",
+      "journal-title": "Front. Environ. Sci. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit66/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "22766",
+      "DOI": "10.1021/acs.est.4c08442",
+      "volume": "58",
+      "author": "Wang",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit67/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "31003",
+      "DOI": "10.1038/s41598-025-16395-6",
+      "volume": "15",
+      "author": "Ecke",
+      "year": "2025",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "D5SC09459C/cit68/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "4631",
+      "DOI": "10.1021/acs.est.9b07113",
+      "volume": "54",
+      "author": "Zhang",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit69/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "82",
+      "DOI": "10.1038/s41545-025-00509-8",
+      "volume": "8",
+      "author": "Xu",
+      "year": "2025",
+      "journal-title": "npj Clean Water"
+    },
+    {
+      "key": "D5SC09459C/cit70/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "e202511389",
+      "DOI": "10.1002/anie.202511389",
+      "volume": "64",
+      "author": "Xu",
+      "year": "2025",
+      "journal-title": "Angew. Chem., Int. Ed."
+    },
+    {
+      "key": "D5SC09459C/cit71/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "41",
+      "DOI": "10.1038/s41545-025-00457-3",
+      "volume": "8",
+      "author": "Tshangana",
+      "year": "2025",
+      "journal-title": "npj Clean Water"
+    },
+    {
+      "key": "D5SC09459C/cit72/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10",
+      "DOI": "10.1038/s44454-025-00008-y",
+      "volume": "1",
+      "author": "Sun",
+      "year": "2025",
+      "journal-title": "npj Emerg. Contam."
+    },
+    {
+      "key": "D5SC09459C/cit73/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "33754",
+      "DOI": "10.1021/jacs.5c09722",
+      "volume": "147",
+      "author": "Chen",
+      "year": "2025",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit74/1",
+      "first-page": "11266",
+      "volume": "146",
+      "author": "Xia",
+      "year": "2024",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit75/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "6300",
+      "DOI": "10.1021/acs.est.8b00487",
+      "volume": "52",
+      "author": "Zhang",
+      "year": "2018",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit76/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2500744",
+      "DOI": "10.1002/aenm.202500744",
+      "volume": "15",
+      "author": "Fu",
+      "year": "2025",
+      "journal-title": "Adv. Energy Mater."
+    },
+    {
+      "key": "D5SC09459C/cit77/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "6526",
+      "DOI": "10.1038/s41467-025-61819-6",
+      "volume": "16",
+      "author": "Araki",
+      "year": "2025",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit78/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "8464",
+      "DOI": "10.1021/acs.est.1c01251",
+      "volume": "55",
+      "author": "Garcia",
+      "year": "2021",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit79/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "5279",
+      "DOI": "10.1021/acs.jpclett.1c01134",
+      "volume": "12",
+      "author": "Zhang",
+      "year": "2021",
+      "journal-title": "J. Phys. Chem. Lett."
+    },
+    {
+      "key": "D5SC09459C/cit80/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "17899",
+      "DOI": "10.1021/acs.est.5c06300",
+      "volume": "59",
+      "author": "Ding",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit81/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "21023",
+      "DOI": "10.1038/s41598-025-07386-8",
+      "volume": "15",
+      "author": "Wang",
+      "year": "2025",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "D5SC09459C/cit82/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "13564",
+      "DOI": "10.1039/D5SC01624J",
+      "volume": "16",
+      "author": "Yaghoobian",
+      "year": "2025",
+      "journal-title": "Chem. Sci."
+    },
+    {
+      "key": "D5SC09459C/cit83/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "8672",
+      "DOI": "10.1021/acs.est.9b00797",
+      "volume": "53",
+      "author": "Zhang",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit84/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "41584",
+      "DOI": "10.1021/acsami.1c10136",
+      "volume": "13",
+      "author": "Ding",
+      "year": "2021",
+      "journal-title": "ACS Appl. Mater. Interfaces"
+    },
+    {
+      "key": "D5SC09459C/cit85/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1480",
+      "DOI": "10.1038/s41557-025-01855-3",
+      "volume": "17",
+      "author": "Hattori",
+      "year": "2025",
+      "journal-title": "Nat. Chem."
+    },
+    {
+      "key": "D5SC09459C/cit86/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "731",
+      "DOI": "10.1021/sc400047q",
+      "volume": "1",
+      "author": "Huang",
+      "year": "2013",
+      "journal-title": "ACS Sustainable Chem. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit87/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "20160",
+      "DOI": "10.1021/acs.est.4c05913",
+      "volume": "58",
+      "author": "Wang",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit88/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "32537",
+      "DOI": "10.1021/jacs.5c06438",
+      "volume": "147",
+      "author": "Yang",
+      "year": "2025",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit89/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "3058",
+      "DOI": "10.1016/j.scib.2025.07.007",
+      "volume": "70",
+      "author": "Shi",
+      "year": "2025",
+      "journal-title": "Sci. Bull."
+    },
+    {
+      "key": "D5SC09459C/cit90/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "960",
+      "DOI": "10.1021/acs.analchem.6b04189",
+      "volume": "89",
+      "author": "Wang",
+      "year": "2016",
+      "journal-title": "Anal. Chem."
+    },
+    {
+      "key": "D5SC09459C/cit91/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "17952",
+      "DOI": "10.1021/acs.est.5c04748",
+      "volume": "59",
+      "author": "Ahmadi",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit92/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "728",
+      "DOI": "10.1016/j.jechem.2025.07.015",
+      "volume": "110",
+      "author": "Wang",
+      "year": "2025",
+      "journal-title": "J. Energy Chem."
+    },
+    {
+      "key": "D5SC09459C/cit93/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "16653",
+      "DOI": "10.1038/s41598-022-21209-0",
+      "volume": "12",
+      "author": "Rittiruam",
+      "year": "2022",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "D5SC09459C/cit94/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "21832",
+      "DOI": "10.1021/jacs.5c04689",
+      "volume": "147",
+      "author": "Pezoulas",
+      "year": "2025",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit95/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "11749",
+      "DOI": "10.1021/acscatal.3c06293",
+      "volume": "14",
+      "author": "Benavides-Hernández",
+      "year": "2024",
+      "journal-title": "ACS Catal."
+    },
+    {
+      "key": "D5SC09459C/cit96/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "6225",
+      "DOI": "10.1021/jacs.3c14213",
+      "volume": "146",
+      "author": "He",
+      "year": "2024",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit97/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "9811",
+      "DOI": "10.1021/jacs.3c14487",
+      "volume": "146",
+      "author": "Liang",
+      "year": "2024",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit98/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "3538",
+      "DOI": "10.1038/s41467-025-58492-0",
+      "volume": "16",
+      "author": "Lea-Smith",
+      "year": "2025",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit99/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "100993",
+      "DOI": "10.1016/j.nxmate.2025.100993",
+      "volume": "9",
+      "author": "Wang",
+      "year": "2025",
+      "journal-title": "Next Mater."
+    },
+    {
+      "key": "D5SC09459C/cit100/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "25347",
+      "DOI": "10.1038/s41598-025-07124-0",
+      "volume": "15",
+      "author": "Dikmen",
+      "year": "2025",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "D5SC09459C/cit101/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "119419",
+      "DOI": "10.1016/j.compstruct.2025.119419",
+      "volume": "372",
+      "author": "Peivaste",
+      "year": "2025",
+      "journal-title": "Compos. Struct."
+    },
+    {
+      "key": "D5SC09459C/cit102/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "655",
+      "DOI": "10.1038/s41578-020-00255-y",
+      "volume": "6",
+      "author": "Batra",
+      "year": "2020",
+      "journal-title": "Nat. Rev. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit103/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "85",
+      "DOI": "10.1038/s41545-025-00514-x",
+      "volume": "8",
+      "author": "Iroegbu",
+      "year": "2025",
+      "journal-title": "npj Clean Water"
+    },
+    {
+      "key": "D5SC09459C/cit104/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10918",
+      "DOI": "10.1038/s41467-024-55320-9",
+      "volume": "15",
+      "author": "Jeong",
+      "year": "2024",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit105/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "9439",
+      "DOI": "10.1038/s41598-025-93854-0",
+      "volume": "15",
+      "author": "Ismail",
+      "year": "2025",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "D5SC09459C/cit106/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "416",
+      "DOI": "10.1038/s41467-024-52842-0",
+      "volume": "16",
+      "author": "Muta",
+      "year": "2025",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit107/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "18990",
+      "DOI": "10.1021/acs.est.5c03819",
+      "volume": "59",
+      "author": "Chen",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit108/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1972",
+      "DOI": "10.1038/s41467-025-57272-0",
+      "volume": "16",
+      "author": "Liang",
+      "year": "2025",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "D5SC09459C/cit109/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "22542",
+      "DOI": "10.1021/jacs.5c02851",
+      "volume": "147",
+      "author": "Nandy",
+      "year": "2025",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit110/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "15754",
+      "DOI": "10.1021/acscatal.5c03945",
+      "volume": "15",
+      "author": "Yin",
+      "year": "2025",
+      "journal-title": "ACS Catal."
+    },
+    {
+      "key": "D5SC09459C/cit111/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2542",
+      "DOI": "10.1021/acs.est.3c07435",
+      "volume": "58",
+      "author": "Chen",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit112/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "26141",
+      "DOI": "10.1038/s41598-025-11051-5",
+      "volume": "15",
+      "author": "Wu",
+      "year": "2025",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "D5SC09459C/cit113/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "114990",
+      "DOI": "10.1016/j.jece.2024.114990",
+      "volume": "13",
+      "author": "Tan",
+      "year": "2025",
+      "journal-title": "J. Environ. Chem. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit114/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "138109",
+      "DOI": "10.1016/j.chemosphere.2023.138109",
+      "volume": "321",
+      "author": "Mirabediny",
+      "year": "2023",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "D5SC09459C/cit115/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "14815",
+      "DOI": "10.1021/acs.est.0c06212",
+      "volume": "54",
+      "author": "Radjenovic",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit116/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "100865",
+      "DOI": "10.1016/j.coelec.2021.100865",
+      "volume": "30",
+      "author": "McBeath",
+      "year": "2021",
+      "journal-title": "Curr. Opin. Electrochem."
+    },
+    {
+      "key": "D5SC09459C/cit117/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "127083",
+      "DOI": "10.1016/j.cej.2020.127083",
+      "volume": "406",
+      "author": "Giannakis",
+      "year": "2021",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit118/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "138352",
+      "DOI": "10.1016/j.cej.2022.138352",
+      "volume": "450",
+      "author": "Gar Alalm",
+      "year": "2022",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit119/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "148925",
+      "DOI": "10.1016/j.cej.2024.148925",
+      "volume": "482",
+      "author": "López-Vázquez",
+      "year": "2024",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit120/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "128886",
+      "DOI": "10.1016/j.jhazmat.2022.128886",
+      "volume": "434",
+      "author": "Veciana",
+      "year": "2022",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit121/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "424",
+      "DOI": "10.1016/j.cej.2017.02.107",
+      "volume": "317",
+      "author": "Schaefer",
+      "year": "2017",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit122/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "131804",
+      "DOI": "10.1016/j.chemosphere.2021.131804",
+      "volume": "286",
+      "author": "Wang",
+      "year": "2022",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "D5SC09459C/cit123/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "14409",
+      "DOI": "10.1021/acs.est.2c02906",
+      "volume": "56",
+      "author": "Chen",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit124/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "130459",
+      "DOI": "10.1016/j.seppur.2024.130459",
+      "volume": "359",
+      "author": "Zhao",
+      "year": "2025",
+      "journal-title": "Sep. Purif. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit125/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "123606",
+      "DOI": "10.1016/j.jhazmat.2020.123606",
+      "volume": "403",
+      "author": "Pierpaoli",
+      "year": "2021",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit126/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "278",
+      "DOI": "10.1016/j.apcatb.2013.02.013",
+      "volume": "136–137",
+      "author": "Zhao",
+      "year": "2013",
+      "journal-title": "Appl. Catal., B"
+    },
+    {
+      "key": "D5SC09459C/cit127/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "117044",
+      "DOI": "10.1016/j.jece.2025.117044",
+      "volume": "13",
+      "author": "Tasca",
+      "year": "2025",
+      "journal-title": "J. Environ. Chem. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit128/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "236",
+      "DOI": "10.1016/j.chemosphere.2017.12.088",
+      "volume": "195",
+      "author": "Bu",
+      "year": "2018",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "D5SC09459C/cit129/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "122280",
+      "DOI": "10.1016/j.cej.2019.122280",
+      "volume": "379",
+      "author": "Zhuo",
+      "year": "2020",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit130/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "5195",
+      "DOI": "10.1021/acs.est.8b06130",
+      "volume": "53",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit131/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "118103",
+      "DOI": "10.1016/j.envres.2024.118103",
+      "volume": "246",
+      "author": "Asadi Zeidabadi",
+      "year": "2024",
+      "journal-title": "Environ. Res."
+    },
+    {
+      "key": "D5SC09459C/cit132/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "132686",
+      "DOI": "10.1016/j.cej.2021.132686",
+      "volume": "430",
+      "author": "Olvera-Vargas",
+      "year": "2022",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit133/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2281",
+      "DOI": "10.1016/j.watres.2012.01.053",
+      "volume": "46",
+      "author": "Lin",
+      "year": "2012",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit134/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "358",
+      "DOI": "10.1016/j.electacta.2016.07.005",
+      "volume": "213",
+      "author": "Zhuo",
+      "year": "2016",
+      "journal-title": "Electrochim. Acta"
+    },
+    {
+      "key": "D5SC09459C/cit135/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1058",
+      "DOI": "10.1016/j.cej.2018.07.210",
+      "volume": "354",
+      "author": "Lin",
+      "year": "2018",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit136/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10191",
+      "DOI": "10.1021/es302148z",
+      "volume": "46",
+      "author": "Niu",
+      "year": "2012",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit137/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "504",
+      "DOI": "10.1021/acs.estlett.9b00397",
+      "volume": "6",
+      "author": "Le",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "D5SC09459C/cit138/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2973",
+      "DOI": "10.1021/es1024542",
+      "volume": "45",
+      "author": "Zhuo",
+      "year": "2011",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit139/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "4745",
+      "DOI": "10.1021/acs.est.4c09423",
+      "volume": "59",
+      "author": "Liang",
+      "year": "2025",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit140/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "113495",
+      "DOI": "10.1016/j.jece.2024.113495",
+      "volume": "12",
+      "author": "Gomri",
+      "year": "2024",
+      "journal-title": "J. Environ. Chem. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit141/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1145",
+      "DOI": "10.1016/j.molliq.2016.06.093",
+      "volume": "221",
+      "author": "Zhang",
+      "year": "2016",
+      "journal-title": "J. Mol. Liq."
+    },
+    {
+      "key": "D5SC09459C/cit142/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "235",
+      "DOI": "10.1016/j.jelechem.2017.07.018",
+      "volume": "801",
+      "author": "Zhuo",
+      "year": "2017",
+      "journal-title": "J. Electroanal. Chem."
+    },
+    {
+      "key": "D5SC09459C/cit143/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "228",
+      "DOI": "10.1016/j.cej.2017.07.033",
+      "volume": "328",
+      "author": "Niu",
+      "year": "2017",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit144/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1733",
+      "DOI": "10.1016/j.jes.2014.06.014",
+      "volume": "26",
+      "author": "Zhuo",
+      "year": "2014",
+      "journal-title": "J. Environ. Sci."
+    },
+    {
+      "key": "D5SC09459C/cit145/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "115415",
+      "DOI": "10.1016/j.jelechem.2021.115415",
+      "volume": "895",
+      "author": "Marks",
+      "year": "2021",
+      "journal-title": "J. Electroanal. Chem."
+    },
+    {
+      "key": "D5SC09459C/cit146/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "151255",
+      "DOI": "10.1016/j.cej.2024.151355",
+      "volume": "489",
+      "author": "Saleh",
+      "year": "2024",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit147/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "113789",
+      "DOI": "10.1016/j.microc.2025.113789",
+      "volume": "213",
+      "author": "Li",
+      "year": "2025",
+      "journal-title": "Microchem. J."
+    },
+    {
+      "key": "D5SC09459C/cit148/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "115403",
+      "DOI": "10.1016/j.jcat.2024.115403",
+      "volume": "431",
+      "author": "Meng",
+      "year": "2024",
+      "journal-title": "J. Catal."
+    },
+    {
+      "key": "D5SC09459C/cit149/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "107192",
+      "DOI": "10.1016/j.jece.2022.107192",
+      "volume": "10",
+      "author": "Nienhauser",
+      "year": "2022",
+      "journal-title": "J. Environ. Chem. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit150/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "139691",
+      "DOI": "10.1016/j.jclepro.2023.139691",
+      "volume": "433",
+      "author": "Luo",
+      "year": "2023",
+      "journal-title": "J. Cleaner Prod."
+    },
+    {
+      "key": "D5SC09459C/cit151/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1578",
+      "DOI": "10.1021/cs4003244",
+      "volume": "3",
+      "author": "Stahl",
+      "year": "2013",
+      "journal-title": "ACS Catal."
+    },
+    {
+      "key": "D5SC09459C/cit152/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "147443",
+      "DOI": "10.1016/j.cej.2023.147443",
+      "volume": "478",
+      "author": "Li",
+      "year": "2023",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit153/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "144270",
+      "DOI": "10.1016/j.cej.2023.144270",
+      "volume": "470",
+      "author": "Han",
+      "year": "2023",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "D5SC09459C/cit154/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "126953",
+      "DOI": "10.1016/j.jhazmat.2021.126953",
+      "volume": "422",
+      "author": "Zhu",
+      "year": "2022",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit155/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "122625",
+      "DOI": "10.1016/j.watres.2024.122625",
+      "volume": "268",
+      "author": "Zhang",
+      "year": "2025",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit156/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "168415",
+      "DOI": "10.1016/j.scitotenv.2023.168415",
+      "volume": "908",
+      "author": "Hughes",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "D5SC09459C/cit157/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "131028",
+      "DOI": "10.1016/j.jhazmat.2023.131028",
+      "volume": "450",
+      "author": "Li",
+      "year": "2023",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit158/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "3752",
+      "DOI": "10.1021/acs.est.9b05565",
+      "volume": "54",
+      "author": "Cui",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit159/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "137943",
+      "DOI": "10.1016/j.jhazmat.2025.137943",
+      "volume": "491",
+      "author": "Yin",
+      "year": "2025",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit160/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "11932",
+      "DOI": "10.1021/acs.est.9b04352",
+      "volume": "53",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit161/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "15",
+      "DOI": "10.1038/s44221-025-00449-0",
+      "volume": "3",
+      "author": "Tan",
+      "year": "2025",
+      "journal-title": "Nat. Water"
+    },
+    {
+      "key": "D5SC09459C/cit162/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "11449",
+      "DOI": "10.1021/jacs.3c03471",
+      "volume": "145",
+      "author": "Doi",
+      "year": "2023",
+      "journal-title": "J. Am. Chem. Soc."
+    },
+    {
+      "key": "D5SC09459C/cit163/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "289",
+      "DOI": "10.1021/acs.estlett.8b00122",
+      "volume": "5",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "D5SC09459C/cit164/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "101014",
+      "DOI": "10.1016/j.coche.2024.101014",
+      "volume": "44",
+      "author": "King",
+      "year": "2024",
+      "journal-title": "Curr. Opin. Chem. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit165/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "123499",
+      "DOI": "10.1016/j.watres.2025.123499",
+      "volume": "279",
+      "author": "Wu",
+      "year": "2025",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit166/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "42",
+      "DOI": "10.1007/s11270-024-07632-1",
+      "volume": "236",
+      "author": "Zhang",
+      "year": "2024",
+      "journal-title": "Water, Air, Soil Pollut."
+    },
+    {
+      "key": "D5SC09459C/cit167/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "142879",
+      "DOI": "10.1016/j.chemosphere.2024.142879",
+      "volume": "363",
+      "author": "Saleh",
+      "year": "2024",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "D5SC09459C/cit168/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "123302",
+      "DOI": "10.1016/j.watres.2025.123302",
+      "volume": "277",
+      "author": "Ma",
+      "year": "2025",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit169/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "136624",
+      "DOI": "10.1016/j.jhazmat.2024.136624",
+      "volume": "484",
+      "author": "Zeidabadi",
+      "year": "2025",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit170/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "298",
+      "DOI": "10.1016/j.psep.2017.04.031",
+      "volume": "112",
+      "author": "Ong",
+      "year": "2017",
+      "journal-title": "Process Saf. Environ. Prot."
+    },
+    {
+      "key": "D5SC09459C/cit171/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2095",
+      "DOI": "10.1007/s11783-025-1998-3",
+      "volume": "19",
+      "author": "Mian",
+      "year": "2025",
+      "journal-title": "Front. Environ. Sci. Eng."
+    },
+    {
+      "key": "D5SC09459C/cit172/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "101465",
+      "DOI": "10.1016/j.gsd.2025.101465",
+      "volume": "30",
+      "author": "Priyadarshini",
+      "year": "2025",
+      "journal-title": "Groundw. Sustain. Dev."
+    },
+    {
+      "key": "D5SC09459C/cit173/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "126452",
+      "DOI": "10.1016/j.jhazmat.2021.126452",
+      "volume": "419",
+      "author": "Chen",
+      "year": "2021",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "D5SC09459C/cit174/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "124818",
+      "DOI": "10.1016/j.jenvman.2025.124818",
+      "volume": "379",
+      "author": "Yousefi",
+      "year": "2025",
+      "journal-title": "J. Environ. Manage."
+    },
+    {
+      "key": "D5SC09459C/cit175/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "139635",
+      "DOI": "10.1016/j.electacta.2021.139635",
+      "volume": "403",
+      "author": "Román Santiago",
+      "year": "2022",
+      "journal-title": "Electrochim. Acta"
+    },
+    {
+      "key": "D5SC09459C/cit176/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1021/acs.estlett.2c00897",
+      "volume": "10",
+      "author": "Wan",
+      "year": "2022",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "D5SC09459C/cit177/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "147723",
+      "DOI": "10.1016/j.scitotenv.2021.147723",
+      "volume": "788",
+      "author": "Shi",
+      "year": "2021",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "D5SC09459C/cit178/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "147",
+      "DOI": "10.1016/j.watres.2017.01.043",
+      "volume": "112",
+      "author": "Soriano",
+      "year": "2017",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "D5SC09459C/cit179/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "172184",
+      "DOI": "10.1016/j.scitotenv.2024.172184",
+      "volume": "927",
+      "author": "Trzcinski",
+      "year": "2024",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "D5SC09459C/cit180/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "138268",
+      "DOI": "10.1016/j.chemosphere.2023.138268",
+      "volume": "323",
+      "author": "Trzcinski",
+      "year": "2023",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "D5SC09459C/cit181/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "131908",
+      "DOI": "10.1016/j.seppur.2025.131908",
+      "volume": "362",
+      "author": "Hieu Nhu",
+      "year": "2025",
+      "journal-title": "Sep. Purif.\nTechnol."
+    },
+    {
+      "key": "D5SC09459C/cit182/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "261",
+      "DOI": "10.1039/D4NA00626G",
+      "volume": "7",
+      "author": "Gomri",
+      "year": "2025",
+      "journal-title": "Nanoscale Adv."
+    },
+    {
+      "key": "D5SC09459C/cit183/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "10668",
+      "DOI": "10.1021/acs.est.0c02773",
+      "volume": "54",
+      "author": "Rao",
+      "year": "2020",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "D5SC09459C/cit184/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "8287",
+      "DOI": "10.1039/D4RA08214A",
+      "volume": "15",
+      "author": "Meng",
+      "year": "2025",
+      "journal-title": "RSC Adv."
+    },
+    {
+      "key": "D5SC09459C/cit185/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "19946",
+      "DOI": "10.1007/s11356-024-32449-0",
+      "volume": "31",
+      "author": "Trzcinski",
+      "year": "2024",
+      "journal-title": "Environ. Sci. Pollut. Res."
+    },
+    {
+      "key": "D5SC09459C/cit186/1",
+      "doi-asserted-by": "crossref",
+      "first-page": "2004635",
+      "DOI": "10.1002/adfm.202004635",
+      "volume": "30",
+      "author": "Kim",
+      "year": "2020",
+      "journal-title": "Adv. Funct. Mater."
+    }
+  ],
+  "container-title": [
+    "Chemical Science"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "http://pubs.rsc.org/en/content/articlepdf/2026/SC/D5SC09459C",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        2
+      ]
+    ],
+    "date-time": "2026-07-02T04:00:16Z",
+    "timestamp": 1782964816000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://pubs.rsc.org/sc/article/17/16/7843-7874/1241077"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  },
+  "references-count": 186,
+  "journal-issue": {
+    "issue": "16",
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          29
+        ]
+      ]
+    }
+  },
+  "URL": "https://doi.org/10.1039/d5sc09459c",
+  "relation": {
+    "has-review": [
+      {
+        "id-type": "doi",
+        "id": "10.1039/D5SC09459C/v1/decision1",
+        "asserted-by": "object"
+      },
+      {
+        "id-type": "doi",
+        "id": "10.1039/D5SC09459C/v1/review1",
+        "asserted-by": "object"
+      },
+      {
+        "id-type": "doi",
+        "id": "10.1039/D5SC09459C/v1/review2",
+        "asserted-by": "object"
+      },
+      {
+        "id-type": "doi",
+        "id": "10.1039/D5SC09459C/v2/decision1",
+        "asserted-by": "object"
+      },
+      {
+        "id-type": "doi",
+        "id": "10.1039/D5SC09459C/v2/response1",
+        "asserted-by": "object"
+      },
+      {
+        "id-type": "doi",
+        "id": "10.1039/D5SC09459C/v2/review2",
+        "asserted-by": "object"
+      },
+      {
+        "id-type": "doi",
+        "id": "10.1039/D5SC09459C/v2/review1",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "2041-6520",
+    "2041-6539"
+  ],
+  "issn-type": [
+    {
+      "value": "2041-6520",
+      "type": "print"
+    },
+    {
+      "value": "2041-6539",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026
+      ]
+    ]
+  }
+}

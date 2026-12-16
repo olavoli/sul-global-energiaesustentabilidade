@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-16",
+  "branch": "codex/art-041-integracao",
+  "checks": {
+    "content:generate": {
+      "exit_code": 0
+    },
+    "content:validate": {
+      "exit_code": 0,
+      "warnings": 28,
+      "art041_warning": "licença da imagem desconhecida"
+    },
+    "testes-direcionados": {
+      "exit_code": 0,
+      "passed": 52,
+      "failed": 0,
+      "files": 7,
+      "assertions": 457
+    },
+    "typecheck": {
+      "exit_code": 0
+    },
+    "ESLint": {
+      "exit_code": 0
+    },
+    "build": {
+      "exit_code": 0,
+      "artifact_exists": true
+    },
+    "content:publish-check": {
+      "exit_code": 1,
+      "expected_blockers": [
+        "Imagem sem licença verificável",
+        "Estado não aprovado",
+        "Ambiente oficial de publicação não configurado nesta prévia"
+      ]
+    },
+    "research:validate": {
+      "exit_code": 1,
+      "blockers": [
+        "Perguntas abertas",
+        "Conflitos de interesse sem declaração humana",
+        "researchStatus fact-checking",
+        "Direitos das imagens sem documentação"
+      ]
+    },
+    "git diff --check": {
+      "exit_code": 0
+    },
+    "renderizacao": {
+      "exit_code": 0,
+      "widths": [
+        1440,
+        768,
+        390
+      ],
+      "http": 200,
+      "horizontal_overflow": false,
+      "javascript_errors": 0,
+      "loaded_images_per_viewport": 3,
+      "scope": "prévia local com componentes MDX; não publicação nem smoke de produção"
+    }
+  },
+  "publication_performed": false,
+  "states_promoted": false
+}

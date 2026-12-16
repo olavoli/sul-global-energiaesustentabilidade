@@ -1,0 +1,29 @@
+{
+  "tracked_files_changed_since_snapshot": [
+    "src/content/generated/articles.ts",
+    "content/articles/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua.mdx"
+  ],
+  "images": [
+    {
+      "role": "hero",
+      "sha256": "80935b58304e48ac8a46c151ccc30abb1b61c3ab1df05f4168298de79bd1a66b",
+      "original_preserved": true,
+      "provenance": "Nano Banana 3.0",
+      "publication_rights": "não comprovados documentalmente; licença unknown preservada"
+    },
+    {
+      "role": "infografico-1",
+      "sha256": "4736d9c731ffdca3f365cb4a05fe2a6a24fcf430e4470bfa61c2ea5df7c822e4",
+      "original_preserved": true,
+      "provenance": "ChatGPT",
+      "publication_rights": "não comprovados documentalmente; licença unknown preservada"
+    },
+    {
+      "role": "infografico-2",
+      "sha256": "6d2c1903264996d6c2f0a4d1b3c57fad23f64bc500f485a6c65f54c24ccb4669",
+      "original_preserved": true,
+      "provenance": "ChatGPT",
+      "publication_rights": "não comprovados documentalmente; licença unknown preservada"
+    }
+  ]
+}

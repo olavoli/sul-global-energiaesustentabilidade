@@ -1,0 +1,194 @@
+[
+  {
+    "number": 3,
+    "doi": "10.1016/j.watres.2025.125167",
+    "title": "Wastewater treatment plants as sinks and sources of PFASs: A global comparative review of occurrence, removal, and risks",
+    "authors": [
+      "Guang Yang",
+      "Ze-hua Liu",
+      "Yun Liu",
+      "Kouji H Harada"
+    ],
+    "journal": "Water Research",
+    "year_cited": 2026,
+    "volume": "293",
+    "issue": null,
+    "locator": "125167",
+    "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-3-crossref.json",
+    "provenance": "consulta de registro nesta etapa",
+    "online_publication": null,
+    "scope": "bibliographic-identity"
+  },
+  {
+    "number": 7,
+    "doi": "10.3390/toxics14020148",
+    "title": "Assessment of Per- and Poly-Fluoroalkyl Substances (PFAS) and Polybrominated Diphenyl Ethers (PBDEs) in Surface Waters Used for Urban Water Supply in Brazil",
+    "authors": [
+      "Juliana de Souza-Araujo",
+      "Isadhora Camargo dos Santos",
+      "Hansel David Burgos Melo",
+      "Leila Soledade Lemos",
+      "Natalia Quinete",
+      "André Henrique Rosa"
+    ],
+    "journal": "Toxics",
+    "year_cited": 2026,
+    "volume": "14",
+    "issue": "2",
+    "locator": "148",
+    "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-7-crossref.json",
+    "provenance": "consulta de registro nesta etapa",
+    "online_publication": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          2
+        ]
+      ]
+    },
+    "scope": "bibliographic-identity"
+  },
+  {
+    "number": 8,
+    "doi": "10.1007/s10661-026-16251-8",
+    "title": "Contaminants of emerging concern in treated municipal wastewater in Brazil: occurrence, research gaps, and regulatory needs",
+    "authors": [
+      "Aline Barreto Graebin",
+      "Louidi Lauer Albornoz",
+      "Andréa Moura Bernardes",
+      "Marco Antônio Siqueira Rodrigues",
+      "Salatiel Wohlmuth da Silva"
+    ],
+    "journal": "Environmental Monitoring and Assessment",
+    "year_cited": 2027,
+    "volume": "199",
+    "issue": "1",
+    "locator": "14",
+    "source": "docs/editorial/art-041-pre-publicacao/s10661-026-16251-8.json",
+    "provenance": "registro primário obtido na integração inicial em 16/12/2026; nova consulta limitada por HTTP 429",
+    "online_publication": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    },
+    "scope": "bibliographic-identity"
+  },
+  {
+    "number": 14,
+    "doi": "10.1039/d5sc09459c",
+    "title": "Advances in electrochemical technologies for PFAS destruction",
+    "authors": [
+      "Yuqing Dong",
+      "Shuaiyu Gao",
+      "Yuelin Zhao",
+      "Genban Sun",
+      "Jihong Yu"
+    ],
+    "journal": "Chemical Science",
+    "year_cited": 2026,
+    "volume": "17",
+    "issue": "16",
+    "locator": "7843-7874",
+    "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-14-crossref.json",
+    "provenance": "consulta de registro nesta etapa",
+    "online_publication": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "scope": "bibliographic-identity"
+  },
+  {
+    "number": 15,
+    "doi": "10.1016/j.scitotenv.2026.182278",
+    "title": "From forever to fluoride: A critical review of per- and polyfluoroalkyl substance (PFAS) occurrence, fate, and the transition from sequestration to destruction-based remediation in groundwater",
+    "authors": [
+      "Ijaz Ahmed",
+      "Shahid Ali Shah",
+      "Jawad Ahmad",
+      "Abid Usman Khan",
+      "Abdul Rahim Osama"
+    ],
+    "journal": "Science of The Total Environment",
+    "year_cited": 2026,
+    "volume": "1050",
+    "issue": null,
+    "locator": "182278",
+    "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-15-crossref.json",
+    "provenance": "consulta de registro nesta etapa",
+    "online_publication": null,
+    "scope": "bibliographic-identity"
+  },
+  {
+    "number": 17,
+    "doi": "10.1016/j.envint.2023.108033",
+    "title": "Per- and polyfluoroalkyl substances (PFAS) in United States tapwater: Comparison of underserved private-well and public-supply exposures and associated health implications",
+    "authors": [
+      "Kelly L. Smalling",
+      "Kristin M. Romanok",
+      "Paul M. Bradley",
+      "Mathew C. Morriss",
+      "James L. Gray",
+      "Leslie K. Kanagy",
+      "Stephanie E. Gordon",
+      "Brianna M. Williams",
+      "Sara E. Breitmeyer",
+      "Daniel K. Jones",
+      "Laura A. DeCicco",
+      "Collin A. Eagles-Smith",
+      "Tyler Wagner"
+    ],
+    "journal": "Environment International",
+    "year_cited": 2023,
+    "volume": "178",
+    "issue": null,
+    "locator": "108033",
+    "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-17-crossref.json",
+    "provenance": "consulta de registro nesta etapa",
+    "online_publication": null,
+    "scope": "bibliographic-identity"
+  },
+  {
+    "number": 20,
+    "doi": "10.1038/s44359-025-00122-5",
+    "title": "PFAS thermal treatment approaches and enhancement",
+    "authors": [
+      "Alireza Arhami Dolatabad",
+      "Jens Blotevogel",
+      "Mohamed Ateia",
+      "Jiamin Mai",
+      "Ravi Naidu",
+      "Kurt Pennell",
+      "Joseph J. Pignatello",
+      "Anthony Rappe",
+      "Mohammednoor Altarawneh",
+      "Lloyd Winchell",
+      "Xuejia Zhang",
+      "Feng Xiao"
+    ],
+    "journal": "Nature Reviews Clean Technology",
+    "year_cited": 2026,
+    "volume": "2",
+    "issue": "1",
+    "locator": "38-53",
+    "source": "docs/editorial/art-041-pre-publicacao/saneamento-final/ref-20-crossref.json",
+    "provenance": "consulta de registro nesta etapa",
+    "online_publication": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          5
+        ]
+      ]
+    },
+    "scope": "bibliographic-identity"
+  }
+]

@@ -1,0 +1,2178 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        15
+      ]
+    ],
+    "date-time": "2026-12-15T01:31:52Z",
+    "timestamp": 1797298312058,
+    "version": "4.11.3"
+  },
+  "reference-count": 182,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            5
+          ]
+        ],
+        "date-time": "2026-01-05T00:00:00Z",
+        "timestamp": 1767571200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            5
+          ]
+        ],
+        "date-time": "2026-01-05T00:00:00Z",
+        "timestamp": 1767571200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Nat. Rev. Clean Technol."
+  ],
+  "DOI": "10.1038/s44359-025-00122-5",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        5
+      ]
+    ],
+    "date-time": "2026-01-05T09:02:27Z",
+    "timestamp": 1767603747000
+  },
+  "page": "38-53",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 30,
+  "title": [
+    "PFAS thermal treatment approaches and enhancement"
+  ],
+  "prefix": "10.1038",
+  "volume": "2",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-8740-0757",
+      "authenticated-orcid": false,
+      "given": "Alireza",
+      "family": "Arhami Dolatabad",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2740-836X",
+      "authenticated-orcid": false,
+      "given": "Jens",
+      "family": "Blotevogel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-3524-5513",
+      "authenticated-orcid": false,
+      "given": "Mohamed",
+      "family": "Ateia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jiamin",
+      "family": "Mai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5529-8690",
+      "authenticated-orcid": false,
+      "given": "Ravi",
+      "family": "Naidu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kurt",
+      "family": "Pennell",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joseph J.",
+      "family": "Pignatello",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anthony",
+      "family": "Rappe",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mohammednoor",
+      "family": "Altarawneh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lloyd",
+      "family": "Winchell",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xuejia",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5686-6055",
+      "authenticated-orcid": false,
+      "given": "Feng",
+      "family": "Xiao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        5
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "122_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "2508",
+      "DOI": "10.1021/acs.est.6b04806",
+      "volume": "51",
+      "author": "Z Wang",
+      "year": "2017",
+      "unstructured": "Wang, Z., DeWitt, J. C., Higgins, C. P. & Cousins, I. T. A never-ending story of per- and polyfluoroalkyl substances (PFASs)? Environ. Sci. Technol. 51, 2508–2518 (2017).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "513",
+      "DOI": "10.1002/ieam.258",
+      "volume": "7",
+      "author": "RC Buck",
+      "year": "2011",
+      "unstructured": "Buck, R. C. et al. Perfluoroalkyl and polyfluoroalkyl substances in the environment: terminology, classification, and origins. Integr. Env. Assess. Manag. 7, 513–541 (2011).",
+      "journal-title": "Integr. Env. Assess. Manag."
+    },
+    {
+      "key": "122_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "32",
+      "DOI": "10.1021/es0512475",
+      "volume": "40",
+      "author": "K Prevedouros",
+      "year": "2006",
+      "unstructured": "Prevedouros, K., Cousins, I. T., Buck, R. C. & Korzeniowski, S. H. Sources, fate and transport of perfluorocarboxylates. Environ. Sci. Technol. 40, 32–44 (2006).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "2047",
+      "DOI": "10.1021/acs.est.6b05843",
+      "volume": "51",
+      "author": "KA Barzen-Hanson",
+      "year": "2017",
+      "unstructured": "Barzen-Hanson, K. A. et al. Discovery of 40 classes of per- and polyfluoroalkyl substances in historical aqueous film-forming foams (AFFFs) and AFFF-impacted groundwater. Environ. Sci. Technol. 51, 2047–2057 (2017).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "5024",
+      "DOI": "10.1021/acs.est.5b06237",
+      "volume": "50",
+      "author": "JR Lang",
+      "year": "2016",
+      "unstructured": "Lang, J. R., Allred, B. M., Peaslee, G. F., Field, J. A. & Barlaz, M. A. Release of per- and polyfluoroalkyl substances (PFASs) from carpet and clothing in model anaerobic landfill reactors. Environ. Sci. Technol. 50, 5024–5032 (2016).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "538",
+      "DOI": "10.1021/acs.estlett.1c00240",
+      "volume": "8",
+      "author": "HD Whitehead",
+      "year": "2021",
+      "unstructured": "Whitehead, H. D. et al. Fluorinated compounds in North American cosmetics. Environ. Sci. Tech. Lett. 8, 538–544 (2021).",
+      "journal-title": "Environ. Sci. Tech. Lett."
+    },
+    {
+      "key": "122_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "3925",
+      "DOI": "10.1016/j.watres.2011.04.052",
+      "volume": "45",
+      "author": "S Takagi",
+      "year": "2011",
+      "unstructured": "Takagi, S. et al. Fate of perfluorooctanesulfonate and perfluorooctanoate in drinking water treatment processes. Water Res. 45, 3925–3932 (2011).",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "122_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "1708",
+      "DOI": "10.1021/es201662b",
+      "volume": "46",
+      "author": "C Eschauzier",
+      "year": "2012",
+      "unstructured": "Eschauzier, C., Beerendonk, E., Scholte-Veenendaal, P. & de Voogt, P. Impact of treatment processes on the removal of perfluoroalkyl acids from the drinking water production chain. Environ. Sci. Technol. 46, 1708–1715 (2012).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "1037",
+      "DOI": "10.1016/j.chemosphere.2015.03.022",
+      "volume": "138",
+      "author": "S Mejia Avendano",
+      "year": "2015",
+      "unstructured": "Mejia Avendano, S., Zhong, G. & Liu, J. Comment on “Biodegradation of perfluorooctanesulfonate (PFOS) as an emerging contaminant”. Chemosphere 138, 1037–1038 (2015).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "2399",
+      "DOI": "10.1016/j.watres.2009.03.009",
+      "volume": "43",
+      "author": "J Yu",
+      "year": "2009",
+      "unstructured": "Yu, J., Hu, J. Y., Tanaka, S. & Fujii, S. Perfluorooctane sulfonate (PFOS) and perfluorooctanoic acid (PFOA) in sewage treatment plants. Water Res. 43, 2399–2408 (2009).",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "122_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "1339",
+      "DOI": "10.1021/es001834k",
+      "volume": "35",
+      "author": "JP Giesy",
+      "year": "2001",
+      "unstructured": "Giesy, J. P. & Kannan, K. Global distribution of perfluorooctane sulfonate in wildlife. Environ. Sci. Technol. 35, 1339–1342 (2001).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "11575",
+      "DOI": "10.1021/es303400f",
+      "volume": "46",
+      "author": "AK Greaves",
+      "year": "2012",
+      "unstructured": "Greaves, A. K., Letcher, R. J., Sonne, C., Dietz, R. & Born, E. W. Tissue-specific concentrations and patterns of perfluoroalkyl carboxylates and sulfonates in East Greenland polar bears. Environ. Sci. Technol. 46, 11575–11583 (2012).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "1335",
+      "DOI": "10.1016/j.envpol.2019.06.035",
+      "volume": "252",
+      "author": "G Boisvert",
+      "year": "2019",
+      "unstructured": "Boisvert, G., Sonne, C., Riget, F. F., Dietz, R. & Letcher, R. J. Bioaccumulation and biomagnification of perfluoroalkyl acids and precursors in East Greenland polar bears and their ringed seal prey. Environ. Pollut. 252, 1335–1343 (2019).",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "122_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "995",
+      "DOI": "10.1021/es070895g",
+      "volume": "42",
+      "author": "JM Conder",
+      "year": "2008",
+      "unstructured": "Conder, J. M., Hoke, R. A., De Wolf, W., Russell, M. H. & Buck, R. C. Are PFCAs bioaccumulative? A critical review and comparison with regulatory criteria and persistent lipophilic compounds. Environ. Sci. Technol. 42, 995–1003 (2008).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "1005",
+      "DOI": "10.1021/acs.est.9b04906",
+      "volume": "54",
+      "author": "XW Song",
+      "year": "2020",
+      "unstructured": "Song, X. W., Vestergren, R., Shi, Y. L. & Cai, Y. Q. A matrix-correction approach to estimate the bioaccumulation potential of emerging PFASs. Environ. Sci. Technol. 54, 1005–1013 (2020).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "10951",
+      "DOI": "10.1021/acs.est.9b00927",
+      "volume": "53",
+      "author": "HA Langberg",
+      "year": "2019",
+      "unstructured": "Langberg, H. A. et al. Bioaccumulation of fluorotelomer sulfonates and perfluoroalkyl acids in marine organisms living in aqueous film-forming foam impacted waters. Environ. Sci. Technol. 53, 10951–10960 (2019).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "13390",
+      "DOI": "10.1021/acs.est.9b02533",
+      "volume": "53",
+      "author": "R Gronnestad",
+      "year": "2019",
+      "unstructured": "Gronnestad, R. et al. Levels, patterns, and biomagnification potential of perfluoroalkyl substances in a terrestrial food chain in a Nordic skiing area. Environ. Sci. Technol. 53, 13390–13397 (2019).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR18",
+      "unstructured": "Fourth National Report on Human Exposure to Environmental Chemicals. Updated Tables, March 2021: Volume Three: Analysis of Pooled Serum Samples for Select Chemicals, NHANES 2005–2016. National Center for Environmental Health https://stacks.cdc.gov/view/cdc/105344 (2014)."
+    },
+    {
+      "key": "122_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "366",
+      "DOI": "10.1093/toxsci/kfm128",
+      "volume": "99",
+      "author": "C Lau",
+      "year": "2007",
+      "unstructured": "Lau, C. et al. Perfluoroalkyl acids: a review of monitoring and toxicological findings. Toxicol. Sci. 99, 366–394 (2007).",
+      "journal-title": "Toxicol. Sci."
+    },
+    {
+      "key": "122_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "391",
+      "DOI": "10.1001/jama.2011.2034",
+      "volume": "307",
+      "author": "P Grandjean",
+      "year": "2012",
+      "unstructured": "Grandjean, P. et al. Serum vaccine antibody concentrations in children exposed to perfluorinated compounds. JAMA 307, 391–397 (2012).",
+      "journal-title": "JAMA"
+    },
+    {
+      "key": "122_CR21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.2105018118",
+      "volume": "118",
+      "author": "C Beans",
+      "year": "2021",
+      "unstructured": "Beans, C. How “forever chemicals” might impair the immune system. Proc. Natl Acad. Sci. USA 118, e2105018118 (2021).",
+      "journal-title": "Proc. Natl Acad. Sci. USA"
+    },
+    {
+      "key": "122_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "606",
+      "DOI": "10.1002/etc.4890",
+      "volume": "40",
+      "author": "SE Fenton",
+      "year": "2021",
+      "unstructured": "Fenton, S. E. et al. Per- and polyfluoroalkyl substance toxicity and human health review: current state of knowledge and strategies for informing future research. Environ. Toxicol. Chem. 40, 606–630 (2021).",
+      "journal-title": "Environ. Toxicol. Chem."
+    },
+    {
+      "key": "122_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "1762",
+      "DOI": "10.1289/ehp.1001898",
+      "volume": "118",
+      "author": "K Hoffman",
+      "year": "2010",
+      "unstructured": "Hoffman, K., Webster, T. F., Weisskopf, M. G., Weinberg, J. & Vieira, V. M. Exposure to polyfluoroalkyl chemicals and attention deficit/hyperactivity disorder in U.S. children 12–15 years of age. Environ. Health Persp. 118, 1762–1767 (2010).",
+      "journal-title": "Environ. Health Persp."
+    },
+    {
+      "key": "122_CR24",
+      "unstructured": "Per- and polyfluoroalkyl substances (PFAS). Final PFAS National Primary Drinking Water Regulation. United States Environmental Protection Agency https://www.epa.gov/sdwa/and-polyfluoroalkyl-substances-pfas (2025)."
+    },
+    {
+      "key": "122_CR25",
+      "unstructured": "Designation of PFOA and PFOS as hazardous substances under CERCLA Release Reporting Requirements Factsheet. United States Environmental Protection Agency https://www.epa.gov/epcra/designation-pfoa-and-pfos-hazardous-substances-under-cercla-release-reporting-requirements (2024)."
+    },
+    {
+      "key": "122_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "1004",
+      "DOI": "10.1038/s44221-023-00164-8",
+      "volume": "1",
+      "author": "F Xiao",
+      "year": "2023",
+      "unstructured": "Xiao, F. et al. Cross-national challenges and strategies for PFAS regulatory compliance in water infrastructure. Nat. Water 1, 1004–1015 (2023).",
+      "journal-title": "Nat. Water"
+    },
+    {
+      "key": "122_CR27",
+      "unstructured": "Per- and polyfluoroalkyl substances (PFAS). European Food Safety Authority https://www.efsa.europa.eu/en/topics/per-and-polyfluoroalkyl-substances-pfas (2024)."
+    },
+    {
+      "key": "122_CR28",
+      "unstructured": "Directive (EU) 2020/2184 of the European Parliament and of the Council of 16 December 2020 on the quality of water intended for human consumption. Access to European Union law https://eur-lex.europa.eu/eli/dir/2020/2184/oj (2020)."
+    },
+    {
+      "key": "122_CR29",
+      "unstructured": "Guidelines for Canadian drinking water quality: guideline technical document — perfluorooctanoic acid (PFOA) Government of Canada https://publications.aws.tpsgc-pwgsc.cloud-nuage.canada.ca/site/eng/9.858757/publication.html (2018)."
+    },
+    {
+      "key": "122_CR30",
+      "unstructured": "Guidelines for Canadian drinking water quality: guideline technical document — perfluorooctane sulfonate (PFOS) Government of Canada https://open.canada.ca/data/en/info/e94c83cb-e311-4d31-a0aa-0c4611ba43e8 (2022)."
+    },
+    {
+      "key": "122_CR31",
+      "unstructured": "Standards for drinking water quality (GB 5749-2022). Ministry of Health of the PR China https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=99E9C17E3547A3C0CE2FD1FFD9F2F7BE [in Chinese] (2022)."
+    },
+    {
+      "key": "122_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "256",
+      "DOI": "10.1126/science.ado5019",
+      "volume": "385",
+      "author": "M Ateia",
+      "year": "2024",
+      "unstructured": "Ateia, M. & Scheringer, M. From “forever chemicals” to fluorine-free alternatives. Science 385, 256–258 (2024).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "122_CR33",
+      "unstructured": "PFAS national primary drinking water regulation rulemaking. United States Environmental Protection Agency https://www.epa.gov/system/files/documents/2023-03/Pre-Publication%20Federal%20Register%20Notice_PFAS%20NPDWR_NPRM_Final_3.13.23.pdf (2023)."
+    },
+    {
+      "key": "122_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "107900",
+      "DOI": "10.1016/j.jece.2022.107900",
+      "volume": "10",
+      "author": "A Urtiaga",
+      "year": "2022",
+      "unstructured": "Urtiaga, A., Gomez-Lavin, S. & Soriano, A. Electrochemical treatment of municipal landfill leachates and implications for poly-and perfluoroalkyl substances (PFAS) removal. J. Environ. Chem. Eng. 10, 107900 (2022).",
+      "journal-title": "J. Environ. Chem. Eng."
+    },
+    {
+      "key": "122_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "2704",
+      "DOI": "10.1039/D0EW00377H",
+      "volume": "6",
+      "author": "CE Schaefer",
+      "year": "2020",
+      "unstructured": "Schaefer, C. E. et al. Electrochemical treatment of poly- and perfluoroalkyl substances in brines. Environ. Sci. Water Res. Technol. 6, 2704–2712 (2020).",
+      "journal-title": "Environ. Sci. Water Res. Technol."
+    },
+    {
+      "key": "122_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "424",
+      "DOI": "10.1016/j.cej.2017.02.107",
+      "volume": "317",
+      "author": "CE Schaefer",
+      "year": "2017",
+      "unstructured": "Schaefer, C. E. et al. Electrochemical treatment of perfluorooctanoic acid and perfluorooctane sulfonate: insights into mechanisms and application to groundwater treatment. Chem. Eng. J. 317, 424–432 (2017).",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "122_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "100509",
+      "DOI": "10.1016/j.ceja.2023.100509",
+      "volume": "15",
+      "author": "T Shende",
+      "year": "2023",
+      "unstructured": "Shende, T., Andaluri, G. & Suri, R. Chain-length dependent ultrasonic degradation of perfluoroalkyl substances. Chem. Eng. J. Adv. 15, 100509 (2023).",
+      "journal-title": "Chem. Eng. J. Adv."
+    },
+    {
+      "key": "122_CR38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ultsonch.2020.105196",
+      "volume": "68",
+      "author": "R James Wood",
+      "year": "2020",
+      "unstructured": "James Wood, R. et al. Ultrasonic degradation of perfluorooctane sulfonic acid (PFOS) correlated with sonochemical and sonoluminescence characterisation. Ultrason. Sonochem. 68, 105196 (2020).",
+      "journal-title": "Ultrason. Sonochem."
+    },
+    {
+      "key": "122_CR39",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2022.129580",
+      "volume": "439",
+      "author": "FQ Liu",
+      "year": "2022",
+      "unstructured": "Liu, F. Q., Guan, X. H. & Xiao, F. Photodegradation of per- and polyfluoroalkyl substances in water: a review of fundamentals and applications. J. Hazard. Mater. 439, 129580 (2022).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "705",
+      "DOI": "10.1021/acs.estlett.3c00363",
+      "volume": "10",
+      "author": "M Qanbarzadeh",
+      "year": "2023",
+      "unstructured": "Qanbarzadeh, M. et al. An ultraviolet/boron nitride photocatalytic process efficiently degrades poly-/perfluoroalkyl substances in complex water matrices. Environ. Sci. Tech. Lett. 10, 705–710 (2023).",
+      "journal-title": "Environ. Sci. Tech. Lett."
+    },
+    {
+      "key": "122_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "6425",
+      "DOI": "10.1021/acs.est.3c10584",
+      "volume": "58",
+      "author": "CK Amador",
+      "year": "2024",
+      "unstructured": "Amador, C. K., Vyas, S. & Strathmann, T. J. Kinetic model for predicting perfluoroalkyl acid degradation during UV-sulfite treatment. Environ. Sci. Technol. 58, 6425–6434 (2024).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR42",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ultsonch.2022.106063",
+      "volume": "88",
+      "author": "JA Kewalramani",
+      "year": "2022",
+      "unstructured": "Kewalramani, J. A., Wang, B., Marsh, R. W., Meegoda, J. N. & Rodriguez Freire, L. Coupled high and low-frequency ultrasound remediation of PFAS-contaminated soils. Ultrason. Sonochem. 88, 106063 (2022).",
+      "journal-title": "Ultrason. Sonochem."
+    },
+    {
+      "key": "122_CR43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.coesh.2023.100459",
+      "volume": "33",
+      "author": "Y Kang",
+      "year": "2023",
+      "unstructured": "Kang, Y., Birch, Q. T., Nadagouda, M. N. & Dionysiou, D. D. Advanced destruction technologies for PFAS in soils: progress and challenges. Curr. Opin. Environ. Sci. Health 33, 100459 (2023).",
+      "journal-title": "Curr. Opin. Environ. Sci. Health"
+    },
+    {
+      "key": "122_CR44",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.hazl.2025.100163",
+      "volume": "6",
+      "author": "P Srivastava",
+      "year": "2025",
+      "unstructured": "Srivastava, P. & Macdonald, B. PFAS in biosolids: insights into current and future challenges. J. Hazard. Mater. Lett. 6, 100163 (2025).",
+      "journal-title": "J. Hazard. Mater. Lett."
+    },
+    {
+      "key": "122_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "198",
+      "DOI": "10.1021/acsestengg.1c00335",
+      "volume": "2",
+      "author": "A Alinezhad",
+      "year": "2022",
+      "unstructured": "Alinezhad, A. et al. An investigation of thermal air degradation and pyrolysis of per- and polyfluoroalkyl substances and aqueous film-forming foams in soil. ACS ES&T Eng. 2, 198–209 (2022).",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "122_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "309",
+      "DOI": "10.1080/10962247.2021.2009935",
+      "volume": "72",
+      "author": "ED Thoma",
+      "year": "2022",
+      "unstructured": "Thoma, E. D. et al. Pyrolysis processing of PFAS-impacted biosolids, a pilot study. J. Air Waste Manag. Assoc. 72, 309–318 (2022).",
+      "journal-title": "J. Air Waste Manag. Assoc."
+    },
+    {
+      "key": "122_CR47",
+      "doi-asserted-by": "publisher",
+      "first-page": "219",
+      "DOI": "10.1016/j.wasman.2023.04.008",
+      "volume": "164",
+      "author": "T Fournie",
+      "year": "2023",
+      "unstructured": "Fournie, T., Rashwan, T. L., Switzer, C. & Gerhard, J. I. Smouldering to treat PFAS in sewage sludge. Waste Manag. 164, 219–227 (2023).",
+      "journal-title": "Waste Manag."
+    },
+    {
+      "key": "122_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "12631",
+      "DOI": "10.1021/acs.est.0c03058",
+      "volume": "54",
+      "author": "AL Duchesne",
+      "year": "2020",
+      "unstructured": "Duchesne, A. L. et al. Remediation of PFAS-contaminated soil and granular activated carbon by smoldering combustion. Environ. Sci. Technol. 54, 12631–12640 (2020).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR49",
+      "doi-asserted-by": "publisher",
+      "first-page": "77",
+      "DOI": "10.1002/rem.21623",
+      "volume": "29",
+      "author": "E Crownover",
+      "year": "2019",
+      "unstructured": "Crownover, E., Oberle, D., Kluger, M. & Heron, G. Perfluoroalkyl and polyfluoroalkyl substances thermal desorption evaluation. Remediation 29, 77–81 (2019).",
+      "journal-title": "Remediation"
+    },
+    {
+      "key": "122_CR50",
+      "doi-asserted-by": "publisher",
+      "first-page": "231",
+      "DOI": "10.1002/rem.21735",
+      "volume": "32",
+      "author": "R DiStefano",
+      "year": "2023",
+      "unstructured": "DiStefano, R., Feliciano, T., Mimna, R. A., Redding, A. M. & Matthis, J. Thermal destruction of PFAS during full-scale reactivation of PFAS-laden granular activated carbon. Remediation 32, 231–238 (2023).",
+      "journal-title": "Remediation"
+    },
+    {
+      "key": "122_CR51",
+      "doi-asserted-by": "publisher",
+      "first-page": "9080",
+      "DOI": "10.1021/acs.iecr.1c01504",
+      "volume": "60",
+      "author": "NH Weber",
+      "year": "2021",
+      "unstructured": "Weber, N. H. et al. Kinetics of decomposition of PFOS relevant to thermal desorption remediation of soils. Ind. Eng. Chem. Res. 60, 9080–9087 (2021).",
+      "journal-title": "Ind. Eng. Chem. Res."
+    },
+    {
+      "key": "122_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "638",
+      "DOI": "10.1039/D0EW00763C",
+      "volume": "7",
+      "author": "S Kundu",
+      "year": "2021",
+      "unstructured": "Kundu, S. et al. Removal of PFASs from biosolids using a semi-pilot scale pyrolysis reactor and the application of biosolids derived biochar for the removal of PFASs from contaminated water. Environ. Sci. Water Res. Technol. 7, 638–649 (2021).",
+      "journal-title": "Environ. Sci. Water Res. Technol."
+    },
+    {
+      "key": "122_CR53",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2021.130834",
+      "volume": "279",
+      "author": "BR Pinkard",
+      "year": "2021",
+      "unstructured": "Pinkard, B. R., Shetty, S., Stritzinger, D., Bellona, C. & Novosselov, I. V. Destruction of perfluorooctanesulfonate (PFOS) in a batch supercritical water oxidation reactor. Chemosphere 279, 130834 (2021).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2023.132264",
+      "volume": "460",
+      "author": "SD Chiang",
+      "year": "2023",
+      "unstructured": "Chiang, S. D. et al. Supercritical water oxidation for the destruction of spent media wastes generated from PFAS treatment. J. Hazard. Mater. 460, 132264 (2023).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR55",
+      "doi-asserted-by": "publisher",
+      "first-page": "1286",
+      "DOI": "10.1021/acsestwater.2c00614",
+      "volume": "3",
+      "author": "M Yang",
+      "year": "2023",
+      "unstructured": "Yang, M. et al. Experimental and theoretical insight of perfluorooctanoic acid destruction by alkaline hydrothermal treatment enhanced with zero-valent iron in biochar. ACS ES&T Water 3, 1286–1293 (2023).",
+      "journal-title": "ACS ES&T Water"
+    },
+    {
+      "key": "122_CR56",
+      "doi-asserted-by": "publisher",
+      "first-page": "11375",
+      "DOI": "10.1021/acs.est.9b02964",
+      "volume": "53",
+      "author": "RK Singh",
+      "year": "2019",
+      "unstructured": "Singh, R. K. et al. Rapid removal of poly- and perfluorinated compounds from investigation-derived waste (IDW) in a pilot-scale plasma reactor. Environ. Sci. Technol. 53, 11375–11382 (2019).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR57",
+      "doi-asserted-by": "publisher",
+      "first-page": "6957",
+      "DOI": "10.1021/acs.est.0c00961",
+      "volume": "54",
+      "author": "R Tenorio",
+      "year": "2020",
+      "unstructured": "Tenorio, R. et al. Destruction of per- and polyfluoroalkyl substances (PFASs) in aqueous film-forming foam (AFFF) with UV-sulfite photoreductive treatment. Environ. Sci. Technol. 54, 6957–6967 (2020).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2022.135888",
+      "volume": "307",
+      "author": "J Li",
+      "year": "2022",
+      "unstructured": "Li, J., Pinkard, B. R., Wang, S. & Novosselov, I. V. Review: hydrothermal treatment of per- and polyfluoroalkyl substances (PFAS). Chemosphere 307, 135888 (2022).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR59",
+      "doi-asserted-by": "publisher",
+      "first-page": "343",
+      "DOI": "10.1021/acs.estlett.0c00114",
+      "volume": "7",
+      "author": "F Xiao",
+      "year": "2020",
+      "unstructured": "Xiao, F. et al. Thermal stability and decomposition of perfluoroalkyl substances on spent granular activated carbon. Environ. Sci. Tech. Lett. 7, 343–350 (2020).",
+      "journal-title": "Environ. Sci. Tech. Lett."
+    },
+    {
+      "key": "122_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "308",
+      "DOI": "10.1021/acs.estlett.3c00064",
+      "volume": "10",
+      "author": "CP West",
+      "year": "2023",
+      "unstructured": "West, C. P., Brown, H. M. & Fedick, P. W. Molecular characterization of the thermal degradation of per- and polyfluoroalkyl substances in aqueous film-forming foams via temperature-programmed thermal desorption-pyrolysis-direct analysis in real time-mass spectrometry. Environ. Sci. Tech. Lett. 10, 308–315 (2023).",
+      "journal-title": "Environ. Sci. Tech. Lett."
+    },
+    {
+      "key": "122_CR61",
+      "doi-asserted-by": "publisher",
+      "first-page": "5608",
+      "DOI": "10.1021/acs.est.0c08224",
+      "volume": "55",
+      "author": "BS Baghirzade",
+      "year": "2021",
+      "unstructured": "Baghirzade, B. S. et al. Thermal regeneration of spent granular activated carbon presents an opportunity to break the forever PFAS cycle. Environ. Sci. Technol. 55, 5608–5619 (2021).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR62",
+      "doi-asserted-by": "publisher",
+      "first-page": "1370",
+      "DOI": "10.1021/acsestengg.3c00114",
+      "volume": "3",
+      "author": "F Xiao",
+      "year": "2023",
+      "unstructured": "Xiao, F., Sasi, P. C., Alinezhad, A., Sun, R. & Abdulmalik Ali, M. Thermal phase transition and rapid degradation of forever chemicals (PFAS) in spent media using induction heating. ACS ES&T Eng. 3, 1370–1380 (2023).",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "122_CR63",
+      "doi-asserted-by": "publisher",
+      "first-page": "866",
+      "DOI": "10.1016/j.chemosphere.2018.12.186",
+      "volume": "220",
+      "author": "M Ateia",
+      "year": "2019",
+      "unstructured": "Ateia, M., Maroli, A., Tharayil, N. & Karanfil, T. The overlooked short- and ultrashort-chain poly- and perfluorinated substances: a review. Chemosphere 220, 866–882 (2019).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR64",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cej.2022.141235",
+      "volume": "457",
+      "author": "J Blotevogel",
+      "year": "2023",
+      "unstructured": "Blotevogel, J., Giraud, R. J. & Rappé, A. K. Incinerability of PFOA and HFPO-DA: mechanisms, kinetics, and thermal stability ranking. Chem. Eng. J. 457, 141235 (2023).",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "122_CR65",
+      "doi-asserted-by": "publisher",
+      "first-page": "1308",
+      "DOI": "10.1021/acsestengg.3c00098",
+      "volume": "3",
+      "author": "EP Shields",
+      "year": "2023",
+      "unstructured": "Shields, E. P. et al. Pilot-scale thermal destruction of per- and polyfluoroalkyl substances in a legacy aqueous film forming foam. ACS ES&T Eng. 3, 1308–1317 (2023).",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "122_CR66",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2024.143403",
+      "volume": "365",
+      "author": "HJ Gehrmann",
+      "year": "2024",
+      "unstructured": "Gehrmann, H. J. et al. Mineralization of fluoropolymers from combustion in a pilot plant under representative European municipal and hazardous waste combustor conditions. Chemosphere 365, 143403 (2024).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR67",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/wer.11009",
+      "volume": "96",
+      "author": "LJ Winchell",
+      "year": "2024",
+      "unstructured": "Winchell, L. J. et al. Fate of perfluoroalkyl and polyfluoroalkyl substances (PFAS) through two full-scale wastewater sludge incinerators. Water Environ. Res. 96, e11009 (2024).",
+      "journal-title": "Water Environ. Res."
+    },
+    {
+      "key": "122_CR68",
+      "unstructured": "Strandberg, J. et al. PFAS in waste residuals from Swedish incineration plants: a systematic investigation. IVL https://www.ivl.se/download/18.556fc7e17c75c849331b76d/1636533451380/B2422%20PFAS%20from%20Swedish%20Waste%20Incineration%20Plants.pdf (2021)."
+    },
+    {
+      "key": "122_CR69",
+      "unstructured": "Wohlin, D. Analysis of PFAS in ash from incineration facilities from Sweden. Orebro Universitet https://www.diva-portal.org/smash/get/diva2:1473805/FULLTEXT01.pdf (2021)."
+    },
+    {
+      "key": "122_CR70",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scitotenv.2021.148468",
+      "volume": "795",
+      "author": "S Liu",
+      "year": "2021",
+      "unstructured": "Liu, S. et al. Perfluoroalkyl substances (PFASs) in leachate, fly ash, and bottom ash from waste incineration plants: implications for the environmental release of PFAS. Sci. Total Environ. 795, 148468 (2021).",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "122_CR71",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2021.131685",
+      "volume": "286",
+      "author": "M Altarawneh",
+      "year": "2022",
+      "unstructured": "Altarawneh, M., Almatarneh, M. H. & Dlugogorski, B. Z. Thermal decomposition of perfluorinated carboxylic acids: kinetic model and theoretical requirements for PFAS incineration. Chemosphere 286, 131685 (2022).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR72",
+      "doi-asserted-by": "publisher",
+      "first-page": "162357",
+      "DOI": "10.1016/j.scitotenv.2023.162357",
+      "volume": "874",
+      "author": "BA Seay",
+      "year": "2023",
+      "unstructured": "Seay, B. A. et al. Per- and polyfluoroalkyl substances fate and transport at a wastewater treatment plant with a collocated sewage sludge incinerator. Sci. Total Environ. 874, 162357 (2023).",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "122_CR73",
+      "doi-asserted-by": "publisher",
+      "first-page": "5362",
+      "DOI": "10.1021/acs.jpca.4c01909",
+      "volume": "128",
+      "author": "NH Weber",
+      "year": "2024",
+      "unstructured": "Weber, N. H. et al. Formation of products of incomplete destruction (PID) from the thermal oxidative decomposition of perfluorooctanoic acid (PFOA): measurement, modeling, and reaction pathways. J. Phys. Chem. A 128, 5362–5373 (2024).",
+      "journal-title": "J. Phys. Chem. A"
+    },
+    {
+      "key": "122_CR74",
+      "doi-asserted-by": "publisher",
+      "first-page": "5453",
+      "DOI": "10.1021/acs.iecr.2c00339",
+      "volume": "61",
+      "author": "NH Weber",
+      "year": "2022",
+      "unstructured": "Weber, N. H. et al. Modeling and experimental study on the thermal decomposition of perfluorooctanesulfonic acid (PFOS) in an α-alumina reactor. Ind. Eng. Chem. Res. 61, 5453–5463 (2022).",
+      "journal-title": "Ind. Eng. Chem. Res."
+    },
+    {
+      "key": "122_CR75",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ces.2023.118924",
+      "volume": "278",
+      "author": "NH Weber",
+      "year": "2023",
+      "unstructured": "Weber, N. H. et al. Thermal decomposition of PFOA: influence of reactor and reaction conditions on product formation. Chem. Eng. Sci. 278, 118924 (2023).",
+      "journal-title": "Chem. Eng. Sci."
+    },
+    {
+      "key": "122_CR76",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2022.129313",
+      "volume": "436",
+      "author": "B Yao",
+      "year": "2022",
+      "unstructured": "Yao, B. et al. The first quantitative investigation of compounds generated from PFAS, PFAS-containing aqueous film-forming foams and commercial fluorosurfactants in pyrolytic processes. J. Hazard. Mater. 436, 129313 (2022).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR77",
+      "doi-asserted-by": "publisher",
+      "first-page": "3800",
+      "DOI": "10.1021/ac049667k",
+      "volume": "76",
+      "author": "PJ Krusic",
+      "year": "2004",
+      "unstructured": "Krusic, P. J. & Roe, D. C. Gas-phase NMR technique for studying the thermolysis of materials: thermal decomposition of ammonium perfluorooctanoate. Anal. Chem. 76, 3800–3803 (2004).",
+      "journal-title": "Anal. Chem."
+    },
+    {
+      "key": "122_CR78",
+      "doi-asserted-by": "publisher",
+      "first-page": "8796",
+      "DOI": "10.1021/acs.est.3c00294",
+      "volume": "57",
+      "author": "A Alinezhad",
+      "year": "2023",
+      "unstructured": "Alinezhad, A. et al. Mechanistic investigations of thermal decomposition of perfluoroalkyl ether carboxylic acids and short-chain perfluoroalkyl carboxylic acids. Environ. Sci. Technol. 57, 8796–8807 (2023).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR79",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.watres.2021.117271",
+      "volume": "200",
+      "author": "PC Sasi",
+      "year": "2021",
+      "unstructured": "Sasi, P. C. et al. Effect of granular activated carbon and other porous materials on thermal decomposition of per- and polyfluoroalkyl substances: mechanisms and implications for water purification. Water Res. 200, 117271 (2021).",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "122_CR80",
+      "doi-asserted-by": "publisher",
+      "first-page": "9885",
+      "DOI": "10.1021/acs.est.1c02125",
+      "volume": "55",
+      "author": "F Xiao",
+      "year": "2021",
+      "unstructured": "Xiao, F. et al. Thermal decomposition of anionic, awitterionic, and cationic polyfluoroalkyl substances in aqueous film-forming foams. Environ. Sci. Technol. 55, 9885–9894 (2021).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR81",
+      "doi-asserted-by": "publisher",
+      "first-page": "6179",
+      "DOI": "10.1021/acs.est.2c08210",
+      "volume": "57",
+      "author": "J Wang",
+      "year": "2023",
+      "unstructured": "Wang, J., Song, M., Abusallout, I. & Hanigan, D. Thermal decomposition of two gaseous perfluorocarboxylic acids: products and mechanisms. Environ. Sci. Technol. 57, 6179–6187 (2023).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR82",
+      "doi-asserted-by": "publisher",
+      "first-page": "21360",
+      "DOI": "10.1007/s11356-022-23714-1",
+      "volume": "30",
+      "author": "MA Adi",
+      "year": "2023",
+      "unstructured": "Adi, M. A. & Altarawneh, M. Formation of perfluorocarboxylic acids (PFCAs) from thermolysis of Teflon model compound. Environ. Sci. Pollut. Res. Int. 30, 21360–21367 (2023).",
+      "journal-title": "Environ. Sci. Pollut. Res. Int."
+    },
+    {
+      "key": "122_CR83",
+      "unstructured": "AR5 synthesis report: climate change 2014. Intergovernmental Panel on Climate Change https://www.ipcc.ch/report/ar5/syr/ (2014)."
+    },
+    {
+      "key": "122_CR84",
+      "doi-asserted-by": "publisher",
+      "first-page": "910",
+      "DOI": "10.1021/acsestengg.4c00726",
+      "volume": "5",
+      "author": "J Blotevogel",
+      "year": "2025",
+      "unstructured": "Blotevogel, J., Joyce, J., Hill, O. & Rappe, A. Headgroup dependence and kinetic bottlenecks of gas-phase thermal pfas destruction. ACS ES&T Eng. 5, 910–921 (2025).",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "122_CR85",
+      "unstructured": "Troxler, W. L. et al. PFAS destruction by a hazardous waste incinerator: testing results. United States Environmental Protection Agency https://cfpub.epa.gov/si/si_public_record_Report.cfm?dirEntryId=367138&Lab=CEMM (2025)."
+    },
+    {
+      "key": "122_CR86",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2025.139322",
+      "volume": "496",
+      "author": "AA Dolatabad",
+      "year": "2025",
+      "unstructured": "Dolatabad, A. A. et al. Thermal decomposition of fluoropolymers: stability, decomposition products, and possible PFAS release. J. Hazard. Mater. 496, 139322 (2025).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR87",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ceja.2022.100421",
+      "volume": "13",
+      "author": "S Verma",
+      "year": "2023",
+      "unstructured": "Verma, S., Lee, T., Sahle-Demessie, E., Ateia, M. & Nadagouda, M. N. Recent advances on PFAS degradation via thermal and nonthermal methods. Chem. Eng. J. Adv. 13, 100421 (2023).",
+      "journal-title": "Chem. Eng. J. Adv."
+    },
+    {
+      "key": "122_CR88",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scitotenv.2024.172658",
+      "volume": "932",
+      "author": "K Weitz",
+      "year": "2024",
+      "unstructured": "Weitz, K. et al. Review of per- and poly-fluoroalkyl treatment in combustion-based thermal waste systems in the United States. Sci. Total Environ. 932, 172658 (2024).",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "122_CR89",
+      "first-page": "196",
+      "volume": "24",
+      "author": "GK Longendyke",
+      "year": "2022",
+      "unstructured": "Longendyke, G. K., Katel, S. & Wang, Y. X. PFAS fate and destruction mechanisms during thermal treatment: a comprehensive review. Environ. Sci. Proc. Imp. 24, 196–208 (2022).",
+      "journal-title": "Environ. Sci. Proc. Imp."
+    },
+    {
+      "key": "122_CR90",
+      "doi-asserted-by": "publisher",
+      "first-page": "5355",
+      "DOI": "10.1021/acs.est.2c02251",
+      "volume": "56",
+      "author": "J Wang",
+      "year": "2022",
+      "unstructured": "Wang, J. et al. Critical review of thermal decomposition of per- and polyfluoroalkyl substances: mechanisms and implications for thermal treatment processes. Environ. Sci. Technol. 56, 5355–5370 (2022).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR91",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jwpe.2025.106990",
+      "volume": "70",
+      "author": "AA Dolatabad",
+      "year": "2025",
+      "unstructured": "Dolatabad, A. A., Mai, J., Zhang, X. & XIao, F. Fluorine mass flow in long-chain perfluoroalkyl carboxylic acids during thermal regeneration of granular activated carbon. J. Water Process. Eng. 70, 106990 (2025).",
+      "journal-title": "J. Water Process. Eng."
+    },
+    {
+      "key": "122_CR92",
+      "doi-asserted-by": "publisher",
+      "first-page": "22417",
+      "DOI": "10.1021/acs.est.4c05782",
+      "volume": "58",
+      "author": "RZ Sun",
+      "year": "2024",
+      "unstructured": "Sun, R. Z. et al. New insights into thermal degradation products of long-chain per- and polyfluoroalkyl substances (PFAS) and their mineralization enhancement using additives. Environ. Sci. Technol. 58, 22417–22430 (2024).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR93",
+      "doi-asserted-by": "publisher",
+      "first-page": "21295",
+      "DOI": "10.1021/acs.est.4c08544",
+      "volume": "58",
+      "author": "Y Ye",
+      "year": "2024",
+      "unstructured": "Ye, Y. et al. Release of volatile per- and polyfluoroalkyl substances from plant fiber-based food packaging and municipal solid waste to gas under simulated landfill conditions. Environ. Sci. Technol. 58, 21295–21304 (2024).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR94",
+      "doi-asserted-by": "publisher",
+      "first-page": "730",
+      "DOI": "10.1021/acs.estlett.4c00364",
+      "volume": "11",
+      "author": "AM Lin",
+      "year": "2024",
+      "unstructured": "Lin, A. M. et al. Landfill gas: a major pathway for neutral per- and polyfluoroalkyl substance (PFAS) release. Environ. Sci. Technol. Lett. 11, 730–737 (2024).",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "122_CR95",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jwpe.2025.107508",
+      "volume": "72",
+      "author": "A Rahman",
+      "year": "2025",
+      "unstructured": "Rahman, A. et al. Understanding dynamics of PFAS in biosolids processed through composting, thermal drying and high temperature pyrolysis. J. Water Process. Eng. 72, 107508 (2025).",
+      "journal-title": "J. Water Process. Eng."
+    },
+    {
+      "key": "122_CR96",
+      "doi-asserted-by": "publisher",
+      "first-page": "425",
+      "DOI": "10.1021/acs.estlett.3c00161",
+      "volume": "10",
+      "author": "O Soker",
+      "year": "2023",
+      "unstructured": "Soker, O., Hao, S. L., Trewyn, B. G., Higgins, C. P. & Strathmann, T. J. Application of hydrothermal alkaline treatment to spent granular activated carbon: destruction of adsorbed PFASs and adsorbent regeneration. Environ. Sci. Technol. Lett. 10, 425–430 (2023).",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "122_CR97",
+      "doi-asserted-by": "publisher",
+      "first-page": "6647",
+      "DOI": "10.1021/acs.est.2c00654",
+      "volume": "56",
+      "author": "S Hao",
+      "year": "2022",
+      "unstructured": "Hao, S., Choi, Y. J., Deeb, R. A., Strathmann, T. J. & Higgins, C. P. Application of hydrothermal alkaline treatment for destruction of per- and polyfluoroalkyl substances in contaminated groundwater and soil. Environ. Sci. Technol. 56, 6647–6657 (2022).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR98",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.envpol.2021.117276",
+      "volume": "285",
+      "author": "WL Zhang",
+      "year": "2021",
+      "unstructured": "Zhang, W. L. & Liang, Y. N. Effects of hydrothermal treatments on destruction of per- and polyfluoroalkyl substances in sewage sludge. Environ. Pollut. 285, 117276 (2021).",
+      "journal-title": "Environ. Pollut."
+    },
+    {
+      "key": "122_CR99",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cej.2022.139063",
+      "volume": "451",
+      "author": "JN Li",
+      "year": "2023",
+      "unstructured": "Li, J. N., Austin, C., Moore, S., Pinkard, B. R. & Novosselov, I. V. PFOS destruction in a continuous supercritical water oxidation reactor. Chem. Eng. J. 451, 139063 (2023).",
+      "journal-title": "Chem. Eng. J."
+    },
+    {
+      "key": "122_CR100",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1061/(ASCE)EE.1943-7870.0001957",
+      "volume": "148",
+      "author": "MJ Krause",
+      "year": "2022",
+      "unstructured": "Krause, M. J. et al. Supercritical water oxidation as an innovative technology for PFAS destruction. J. Environ. Eng. 148, 1–8 (2022).",
+      "journal-title": "J. Environ. Eng."
+    },
+    {
+      "key": "122_CR101",
+      "doi-asserted-by": "publisher",
+      "first-page": "18",
+      "DOI": "10.1111/gwmr.12619",
+      "volume": "43",
+      "author": "C Divine",
+      "year": "2023",
+      "unstructured": "Divine, C., March, L., Kalra, S. S. & Hurst, J. Sonolysis and super critical water oxidation (SCWO): development maturity and potential for destroying PFAS. Ground Water Monit. Remed. 43, 18–33 (2023).",
+      "journal-title": "Ground Water Monit. Remed."
+    },
+    {
+      "key": "122_CR102",
+      "doi-asserted-by": "publisher",
+      "first-page": "144165",
+      "DOI": "10.1016/j.chemosphere.2025.144165",
+      "volume": "373",
+      "author": "T Murakami",
+      "year": "2025",
+      "unstructured": "Murakami, T., Saito, N., Matsukami, H., Takaoka, M. & Fujimori, T. Destruction of perfluorooctanoic acid (PFOA) and perfluorooctadecanoic acid (PFOcDA) by incineration: analysis of the by-products and their characteristics. Chemosphere 373, 144165 (2025).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR103",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2019.124615",
+      "volume": "238",
+      "author": "MY Khan",
+      "year": "2020",
+      "unstructured": "Khan, M. Y., So, S. & da Silva, G. Decomposition kinetics of perfluorinated sulfonic acids. Chemosphere 238, 124615 (2020).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR104",
+      "unstructured": "Other Test Method 50 (OTM-50): Sampling and analysis of volatile fluorinated compounds from stationary sources using passivated stainless-steel canisters. United States Environmental Protection Agency https://www.epa.gov/system/files/documents/2024-01/otm-50-release-1_0.pdf (2024)."
+    },
+    {
+      "key": "122_CR105",
+      "doi-asserted-by": "publisher",
+      "first-page": "10089",
+      "DOI": "10.1021/acs.est.2c08960",
+      "volume": "57",
+      "author": "S Bjorklund",
+      "year": "2023",
+      "unstructured": "Bjorklund, S., Weidemann, E. & Jansson, S. Emission of per- and polyfluoroalkyl substances from a waste-to-energy plant horizontal line occurrence in ashes, treated process water, and first observation in flue gas. Environ. Sci. Technol. 57, 10089–10095 (2023).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR106",
+      "unstructured": "Toraman, H. E. EGEE 439: Alternative fuels from biomass sources: Biomass pyrolysis. Penn State College of earth and Mineral Sciences https://www.e-education.psu.edu/egee439/node/537 (2024)."
+    },
+    {
+      "key": "122_CR107",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scitotenv.2020.137335",
+      "volume": "718",
+      "author": "E Sormo",
+      "year": "2020",
+      "unstructured": "Sormo, E. et al. Waste timber pyrolysis in a medium-scale unit: emission budgets and biochar quality. Sci. Total Environ. 718, 137335 (2020).",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "122_CR108",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2021.127351",
+      "volume": "424",
+      "author": "GY Chen",
+      "year": "2022",
+      "unstructured": "Chen, G. Y. et al. Products distribution and pollutants releasing characteristics during pyrolysis of waste tires under different thermal process. J. Hazard. Mater. 424, 127351 (2022).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR109",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2020.123820",
+      "volume": "401",
+      "author": "WJ Liu",
+      "year": "2021",
+      "unstructured": "Liu, W. J., Shao, Z. G. & Xu, Y. Emission characteristics of nitrogen and sulfur containing pollutants during the pyrolysis of oily sludge with and without catalysis. J. Hazard. Mater. 401, 123820 (2021).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR110",
+      "doi-asserted-by": "publisher",
+      "first-page": "10832",
+      "DOI": "10.1002/er.5741",
+      "volume": "44",
+      "author": "J Bobek-Nagy",
+      "year": "2020",
+      "unstructured": "Bobek-Nagy, J. et al. Catalytic co-pyrolysis of packaging plastic and wood waste to achieve H2-rich syngas. Int. J. Energ. Res. 44, 10832–10845 (2020).",
+      "journal-title": "Int. J. Energ. Res."
+    },
+    {
+      "key": "122_CR111",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/wer.10715",
+      "volume": "94",
+      "author": "LJ Winchell",
+      "year": "2022",
+      "unstructured": "Winchell, L. J. et al. High-temperature technology survey and comparison among incineration, pyrolysis, and gasification systems for water resource recovery facilities. Water Environ. Res. 94, e10715 (2022).",
+      "journal-title": "Water Environ. Res."
+    },
+    {
+      "key": "122_CR112",
+      "doi-asserted-by": "publisher",
+      "first-page": "386",
+      "DOI": "10.1039/D2EW00677D",
+      "volume": "9",
+      "author": "P McNamara",
+      "year": "2023",
+      "unstructured": "McNamara, P. et al. Pyrolysis transports, and transforms, PFAS from biosolids to py-liquid. Environ. Sci. Water Res. Technol. 9, 386–395 (2023).",
+      "journal-title": "Sci. Water Res. Technol."
+    },
+    {
+      "key": "122_CR113",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Winchell, L. J. et al. Fate of biosolids-bound PFAS through pyrolysis coupled with thermal oxidation for air emissions control. Water Environ. Res. https://doi.org/10.1002/wer.11149 (2024).",
+      "DOI": "10.1002/wer.11149"
+    },
+    {
+      "key": "122_CR114",
+      "doi-asserted-by": "publisher",
+      "first-page": "826",
+      "DOI": "10.1002/wer.1483",
+      "volume": "93",
+      "author": "LJ Winchell",
+      "year": "2021",
+      "unstructured": "Winchell, L. J. et al. Per- and polyfluoroalkyl substances thermal destruction at water resource recovery facilities: a state of the science review. Water Environ. Res. 93, 826–843 (2021).",
+      "journal-title": "Water Environ. Res."
+    },
+    {
+      "key": "122_CR115",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2023.131447",
+      "volume": "454",
+      "author": "E Sormo",
+      "year": "2023",
+      "unstructured": "Sormo, E. et al. The decomposition and emission factors of a wide range of PFAS in diverse, contaminated organic waste fractions undergoing dry pyrolysis. J. Hazard. Mater. 454, 131447 (2023).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR116",
+      "doi-asserted-by": "publisher",
+      "first-page": "108",
+      "DOI": "10.1021/jasms.4c00357",
+      "volume": "36",
+      "author": "K Litvanova",
+      "year": "2025",
+      "unstructured": "Litvanova, K., Klemetsrud, B., Xiao, F. & Kubatova, A. Investigation of real-time gaseous thermal decomposition products of representative per- and polyfluoroalkyl substances (PFAS). J. Am. Soc. Mass. Spectrom. 36, 108–118 (2025).",
+      "journal-title": "J. Am. Soc. Mass. Spectrom."
+    },
+    {
+      "key": "122_CR117",
+      "doi-asserted-by": "publisher",
+      "first-page": "668",
+      "DOI": "10.1021/acs.estlett.5c00192",
+      "volume": "12",
+      "author": "N Stavinski",
+      "year": "2025",
+      "unstructured": "Stavinski, N. et al. Unraveling hidden infrared spectral signatures in PFAS thermal degradation with two-dimensional correlation spectroscopy. Environ. Sci. Technol. Lett. 12, 668–676 (2025).",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "122_CR118",
+      "doi-asserted-by": "publisher",
+      "first-page": "5871",
+      "DOI": "10.1021/es803483s",
+      "volume": "43",
+      "author": "C Switzer",
+      "year": "2009",
+      "unstructured": "Switzer, C., Pironi, P., Gerhard, J. I., Rein, G. & Torero, J. L. Self-sustaining smoldering combustion: a novel remediation process for non-aqueous-phase liquids in porous media. Environ. Sci. Technol. 43, 5871–5877 (2009).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR119",
+      "unstructured": "Major, D. Demonstration of smoldering combustion treatment of PFAS-impacted investigation-derived waste. SERDP/ESTCP https://serdp-estcp.mil/projects/details/f72ddebf-217b-466f-8e68-afe857bbe983 (2019)."
+    },
+    {
+      "key": "122_CR120",
+      "doi-asserted-by": "publisher",
+      "first-page": "2801",
+      "DOI": "10.1080/00102202.2022.2041000",
+      "volume": "195",
+      "author": "YY Chen",
+      "year": "2023",
+      "unstructured": "Chen, Y. Y., Liang, Z. R., Lin, S. R. & Huang, X. Y. Limits of sustaining a flame above smoldering woody biomass. Combust. Sci. Technol. 195, 2801–2819 (2023).",
+      "journal-title": "Combust. Sci. Technol."
+    },
+    {
+      "key": "122_CR121",
+      "doi-asserted-by": "publisher",
+      "first-page": "5063",
+      "DOI": "10.2298/TSCI230131142P",
+      "volume": "27",
+      "author": "P Palamba",
+      "year": "2023",
+      "unstructured": "Palamba, P. & Werdhani, A. S. Experimental study of 1-D downward-opposed smoldering combustion of tropical peat and effect of excess air on the transition from smoldering to flaming. Therm. Sci. 27, 5063–5074 (2023).",
+      "journal-title": "Therm. Sci."
+    },
+    {
+      "key": "122_CR122",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Feeney, R. J., Nicotri, P. J. & Janke, D. S. Overview of thermal desorption technology. Naval Facilities Engineering Service Center https://apps.dtic.mil/sti/tr/pdf/ADA352083.pdf (1998).",
+      "DOI": "10.21236/ADA352083"
+    },
+    {
+      "key": "122_CR123",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2020.123892",
+      "volume": "401",
+      "author": "N Bolan",
+      "year": "2021",
+      "unstructured": "Bolan, N. et al. Remediation of poly-and perfluoroalkyl substances (PFAS) contaminated soils — to mobilize or to immobilize or to degrade? J. Hazard. Mater. 401, 123892 (2021).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR124",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pone.0234476",
+      "volume": "15",
+      "author": "M Sörengård",
+      "year": "2020",
+      "unstructured": "Sörengård, M., Lindh, A. & Ahrens, L. Thermal desorption as a high removal remediation technique for soils contaminated with per-and polyfluoroalkyl substances (PFASs). PLoS ONE 15, e0234476 (2020).",
+      "journal-title": "PLoS ONE"
+    },
+    {
+      "key": "122_CR125",
+      "doi-asserted-by": "publisher",
+      "first-page": "2332",
+      "DOI": "10.1021/acs.jced.9b00922",
+      "volume": "65",
+      "author": "M Zhang",
+      "year": "2020",
+      "unstructured": "Zhang, M., Yamada, K., Bourguet, S., Guelfo, J. & Suuberg, E. M. Vapor pressure of nine perfluoroalkyl substances (PFASs) determined using the Knudsen effusion method. J. Chem. Eng. Data 65, 2332–2342 (2020).",
+      "journal-title": "J. Chem. Eng. Data"
+    },
+    {
+      "key": "122_CR126",
+      "unstructured": "Barranco, F. Evaluation of indirect thermal desorption coupled with thermal oxidation to treat solid PFAS-impacted investigation-derived waste. SERDP/ESTCP https://serdp-estcp.mil/projects/details/3bd7f8ca-aafc-48a6-9390-bb5d1d90ea50 (2024)."
+    },
+    {
+      "key": "122_CR127",
+      "doi-asserted-by": "publisher",
+      "first-page": "193",
+      "DOI": "10.1021/acsestengg.2c00271",
+      "volume": "3",
+      "author": "Z Wang",
+      "year": "2023",
+      "unstructured": "Wang, Z., Alinezhad, A., Sun, R., Xiao, F. & Pignatello, J. J. Pre- and postapplication thermal treatment strategies for sorption enhancement and reactivation of biochars for removal of per- and polyfluoroalkyl substances from water. ACS ES&T Eng. 3, 193–200 (2023).",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "122_CR128",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/sciadv.adt3363",
+      "volume": "11",
+      "author": "MG Xu",
+      "year": "2025",
+      "unstructured": "Xu, M. G. et al. Direct measurement of fluorocarbon radicals in the thermal destruction of perfluorohexanoic acid using photoionization mass spectrometry. Sci. Adv. 11, eadt3363 (2025).",
+      "journal-title": "Sci. Adv."
+    },
+    {
+      "key": "122_CR129",
+      "doi-asserted-by": "publisher",
+      "first-page": "11162",
+      "DOI": "10.1021/acs.est.3c09795",
+      "volume": "58",
+      "author": "C Abou-Khalil",
+      "year": "2024",
+      "unstructured": "Abou-Khalil, C. et al. Enhancing the thermal mineralization of perfluorooctanesulfonate on granular activated carbon using alkali and alkaline-earth metal additives. Environ. Sci. Technol. 58, 11162–11174 (2024).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR130",
+      "doi-asserted-by": "publisher",
+      "first-page": "293",
+      "DOI": "10.1021/ie50579a021",
+      "volume": "50",
+      "author": "KE Lunde",
+      "year": "1958",
+      "unstructured": "Lunde, K. E. Performance of equipment for control of fluoride emissions. Ind. Eng. Chem. 50, 293–298 (1958).",
+      "journal-title": "Ind. Eng. Chem."
+    },
+    {
+      "key": "122_CR131",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2024.142631",
+      "volume": "362",
+      "author": "KD Hughey",
+      "year": "2024",
+      "unstructured": "Hughey, K. D. et al. PFAS remediation: evaluating the infrared spectra of complex gaseous mixtures to determine the efficacy of thermal decomposition of PFAS. Chemosphere 362, 142631 (2024).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR132",
+      "unstructured": "Carbonyl fluoride. PubChem https://pubchem.ncbi.nlm.nih.gov/compound/Carbonyl-fluoride (2023)."
+    },
+    {
+      "key": "122_CR133",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2020.128256",
+      "volume": "263",
+      "author": "M Altarawneh",
+      "year": "2021",
+      "unstructured": "Altarawneh, M. A chemical kinetic model for the decomposition of perfluorinated sulfonic acids. Chemosphere 263, 128256 (2021).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR134",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2021.133118",
+      "volume": "289",
+      "author": "MA Adi",
+      "year": "2022",
+      "unstructured": "Adi, M. A. & Altarawneh, M. Thermal decomposition of heptafluoropropylene-oxide-dimer acid (GenX). Chemosphere 289, 133118 (2022).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR135",
+      "doi-asserted-by": "publisher",
+      "first-page": "321",
+      "DOI": "10.1038/35085548",
+      "volume": "412",
+      "author": "DA Ellis",
+      "year": "2001",
+      "unstructured": "Ellis, D. A., Mabury, S. A., Martin, J. W. & Muir, D. C. G. Thermolysis of fluoropolymers as a potential source of halogenated organic acids in the environment. Nature 412, 321–324 (2001).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "122_CR136",
+      "doi-asserted-by": "publisher",
+      "first-page": "1779",
+      "DOI": "10.1021/cr9411482",
+      "volume": "96",
+      "author": "H Sawada",
+      "year": "1996",
+      "unstructured": "Sawada, H. Fluorinated peroxides. Chem. Rev. 96, 1779–1808 (1996).",
+      "journal-title": "Chem. Rev."
+    },
+    {
+      "key": "122_CR137",
+      "doi-asserted-by": "publisher",
+      "first-page": "485",
+      "DOI": "10.1016/j.cplett.2004.12.070",
+      "volume": "402",
+      "author": "S Mitov",
+      "year": "2005",
+      "unstructured": "Mitov, S., Panchenko, A. & Roduner, E. Comparative DFT study of non-fluorinated and perfluorinated alkyl and alkyl-peroxy radicals. Chem. Phys. Lett. 402, 485–490 (2005).",
+      "journal-title": "Chem. Phys. Lett."
+    },
+    {
+      "key": "122_CR138",
+      "doi-asserted-by": "publisher",
+      "first-page": "835",
+      "DOI": "10.1002/kin.550150812",
+      "volume": "15",
+      "author": "L Pasteris",
+      "year": "1983",
+      "unstructured": "Pasteris, L., Oexler, E. V. & Staricco, E. H. Reaction of CF3 radicals with H2O and D2O. Int. J. Chem. Kinet. 15, 835–844 (1983).",
+      "journal-title": "Int. J. Chem. Kinet."
+    },
+    {
+      "key": "122_CR139",
+      "doi-asserted-by": "publisher",
+      "first-page": "2049",
+      "DOI": "10.1063/1.1696246",
+      "volume": "42",
+      "author": "E Tschuikow-Roux",
+      "year": "1965",
+      "unstructured": "Tschuikow-Roux, E. & Martell, J. E. Thermal decomposition of fluoroform in a single-pulse shock tube. I. J. Chem. Phys. 42, 2049–2056 (1965).",
+      "journal-title": "J. Chem. Phys."
+    },
+    {
+      "key": "122_CR140",
+      "doi-asserted-by": "publisher",
+      "first-page": "1030",
+      "DOI": "10.1016/j.chemosphere.2017.06.096",
+      "volume": "185",
+      "author": "C Baduel",
+      "year": "2017",
+      "unstructured": "Baduel, C., Mueller, J. F., Rotander, A., Corfield, J. & Gomez-Ramos, M. J. Discovery of novel per- and polyfluoroalkyl substances (PFASs) at a fire fighting training ground and preliminary investigation of their fate and mobility. Chemosphere 185, 1030–1038 (2017).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR141",
+      "doi-asserted-by": "publisher",
+      "first-page": "8187",
+      "DOI": "10.1021/es4018877",
+      "volume": "47",
+      "author": "EF Houtz",
+      "year": "2013",
+      "unstructured": "Houtz, E. F., Higgins, C. P., Field, J. A. & Sedlak, D. L. Persistence of perfluoroalkyl acid precursors in AFFF-impacted groundwater and soil. Environ. Sci. Technol. 47, 8187–8195 (2013).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR142",
+      "doi-asserted-by": "publisher",
+      "first-page": "313",
+      "DOI": "10.1021/acs.est.0c04473",
+      "volume": "55",
+      "author": "A Nickerson",
+      "year": "2021",
+      "unstructured": "Nickerson, A. et al. Spatial trends of anionic, zwitterionic, and cationic PFASs at an AFFF-impacted site. Environ. Sci. Technol. 55, 313–323 (2021).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR143",
+      "doi-asserted-by": "publisher",
+      "first-page": "191",
+      "DOI": "10.1016/j.wasman.2020.03.034",
+      "volume": "107",
+      "author": "HM Solo-Gabriele",
+      "year": "2020",
+      "unstructured": "Solo-Gabriele, H. M., Jones, A. S., Lindstrom, A. B. & Lang, J. R. Waste type, incineration, and aeration are associated with per- and polyfluoroalkyl levels in landfill leachates. Waste Manag. 107, 191–200 (2020).",
+      "journal-title": "Waste Manag."
+    },
+    {
+      "key": "122_CR144",
+      "doi-asserted-by": "publisher",
+      "first-page": "6056",
+      "DOI": "10.1021/acs.est.1c03697",
+      "volume": "56",
+      "author": "G Munoz",
+      "year": "2022",
+      "unstructured": "Munoz, G. et al. Target and nontarget screening of PFAS in biosolids, composts,and other organic waste products for land application in France. Environ. Sci. Technol. 56, 6056–6068 (2022).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR145",
+      "doi-asserted-by": "publisher",
+      "first-page": "3825",
+      "DOI": "10.1021/acs.est.2c06189",
+      "volume": "57",
+      "author": "JT Thompson",
+      "year": "2023",
+      "unstructured": "Thompson, J. T. et al. Underestimation of per- and polyfluoroalkyl substances in biosolids: precursor transformation during conventional treatment. Environ. Sci. Technol. 57, 3825–3832 (2023).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR146",
+      "doi-asserted-by": "publisher",
+      "first-page": "382",
+      "DOI": "10.1021/acs.estlett.8b00266",
+      "volume": "5",
+      "author": "F Xiao",
+      "year": "2018",
+      "unstructured": "Xiao, F., Hanson, R. A., Golovko, S. A., Golovko, M. Y. & Arnold, W. A. PFOA and PFOS are generated from zwitterionic and cationic precursor compounds during water disinfection with chlorine or ozone. Environ. Sci. Technol. Lett. 5, 382–388 (2018).",
+      "journal-title": "Environ. Sci. Technol. Lett."
+    },
+    {
+      "key": "122_CR147",
+      "doi-asserted-by": "publisher",
+      "first-page": "3699",
+      "DOI": "10.1021/acs.est.1c07608",
+      "volume": "56",
+      "author": "ZK Liu",
+      "year": "2022",
+      "unstructured": "Liu, Z. K. et al. Accelerated degradation of perfluorosulfonates and perfluorocarboxylates by UV/sulfite plus iodide: reaction mechanisms and system efficiencies. Environ. Sci. Technol. 56, 3699–3709 (2022).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR148",
+      "doi-asserted-by": "publisher",
+      "first-page": "8053",
+      "DOI": "10.1021/acs.est.2c08689",
+      "volume": "57",
+      "author": "N Gonda",
+      "year": "2023",
+      "unstructured": "Gonda, N., Choyke, S., Schaefer, C., Higgins, C. P. & Voelker, B. Hydroxyl radical transformations of perfluoroalkyl acid (PFAA) precursors in aqueous film forming foams (AFFFs). Environ. Sci. Technol. 57, 8053–8064 (2023).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR149",
+      "doi-asserted-by": "publisher",
+      "first-page": "2731",
+      "DOI": "10.1021/acs.est.8b07031",
+      "volume": "53",
+      "author": "RK Singh",
+      "year": "2019",
+      "unstructured": "Singh, R. K. et al. Breakdown products from perfluorinated alkyl substances (PFAS) degradation in a plasma-based water treatment process. Environ. Sci. Technol. 53, 2731–2738 (2019).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR150",
+      "doi-asserted-by": "publisher",
+      "first-page": "1756",
+      "DOI": "10.1021/acs.est.4c05059",
+      "volume": "59",
+      "author": "RZ Sun",
+      "year": "2025",
+      "unstructured": "Sun, R. Z., Bhat, A. P., Arnold, W. A. & Xiao, F. Investigation of transformation pathways of polyfluoroalkyl substances during chlorine disinfection. Environ. Sci. Technol. 59, 1756–1768 (2025).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR151",
+      "doi-asserted-by": "publisher",
+      "first-page": "9923",
+      "DOI": "10.1021/acs.est.6b00140",
+      "volume": "50",
+      "author": "S Mejia-Avendano",
+      "year": "2016",
+      "unstructured": "Mejia-Avendano, S., Vo Duy, S., Sauve, S. & Liu, J. Generation of perfluoroalkyl acids from aerobic biotransformation of quaternary ammonium polyfluoroalkyl surfactants. Environ. Sci. Technol. 50, 9923–9932 (2016).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR152",
+      "doi-asserted-by": "publisher",
+      "first-page": "7378",
+      "DOI": "10.1021/acs.est.0c01644",
+      "volume": "54",
+      "author": "B Jin",
+      "year": "2020",
+      "unstructured": "Jin, B., Mallula, S., Golovko, S. A., Golovko, M. Y. & Xiao, F. In vivo generation of PFOA, PFOS, and other compounds from cationic and zwitterionic per- and polyfluoroalkyl substances in a terrestrial invertebrate (Lumbricus terrestris). Environ. Sci. Technol. 54, 7378–7387 (2020).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR153",
+      "doi-asserted-by": "publisher",
+      "first-page": "5592",
+      "DOI": "10.1021/acs.est.2c07178",
+      "volume": "57",
+      "author": "BJ Ruyle",
+      "year": "2023",
+      "unstructured": "Ruyle, B. J. et al. Nitrifying microorganisms linked to biotransformation of perfluoroalkyl sulfonamido precursors from legacy aqueous film-forming foams. Environ. Sci. Technol. 57, 5592–5602 (2023).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR154",
+      "doi-asserted-by": "publisher",
+      "first-page": "15478",
+      "DOI": "10.1021/acs.est.2c00261",
+      "volume": "56",
+      "author": "EK Cook",
+      "year": "2022",
+      "unstructured": "Cook, E. K. et al. Biological and chemical transformation of the six-carbon polyfluoroalkyl substance N-dimethyl ammonio propyl perfluorohexane sulfonamide (AmPr-FHxSA). Environ. Sci. Technol. 56, 15478–15488 (2022).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR155",
+      "doi-asserted-by": "publisher",
+      "first-page": "7442",
+      "DOI": "10.1021/acs.est.2c07395",
+      "volume": "57",
+      "author": "M Liu",
+      "year": "2023",
+      "unstructured": "Liu, M. et al. High persistence of novel polyfluoroalkyl betaines in aerobic soils. Environ. Sci. Technol. 57, 7442–7453 (2023).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR156",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2021.129859",
+      "volume": "272",
+      "author": "TP Riedel",
+      "year": "2021",
+      "unstructured": "Riedel, T. P. et al. Low temperature thermal treatment of gas-phase fluorotelomer alcohols by calcium oxide. Chemosphere 272, 129859 (2021).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR157",
+      "doi-asserted-by": "publisher",
+      "first-page": "5672",
+      "DOI": "10.1021/es506234b",
+      "volume": "49",
+      "author": "F Wang",
+      "year": "2015",
+      "unstructured": "Wang, F., Lu, X., Li, X. Y. & Shih, K. Effectiveness and mechanisms of defluorination of perfluorinated alkyl substances by calcium compounds during waste thermal treatment. Environ. Sci. Technol. 49, 5672–5680 (2015).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR158",
+      "doi-asserted-by": "publisher",
+      "first-page": "525",
+      "DOI": "10.1080/10962247.2023.2210103",
+      "volume": "73",
+      "author": "EP Shields",
+      "year": "2023",
+      "unstructured": "Shields, E. P. & Wallace, M. A. G. Low temperature destruction of gas-phase per- and polyfluoroalkyl substances using an alumina-based catalyst. J. Air Waste Manag. Assoc. 73, 525–532 (2023).",
+      "journal-title": "J. Air Waste Manag. Assoc."
+    },
+    {
+      "key": "122_CR159",
+      "doi-asserted-by": "publisher",
+      "first-page": "3283",
+      "DOI": "10.1021/acs.est.0c06906",
+      "volume": "55",
+      "author": "S Hao",
+      "year": "2021",
+      "unstructured": "Hao, S. et al. Hydrothermal alkaline treatment for destruction of per- and polyfluoroalkyl substances in aqueous film-forming foam. Environ. Sci. Technol. 55, 3283–3295 (2021).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR160",
+      "doi-asserted-by": "publisher",
+      "first-page": "839",
+      "DOI": "10.1126/science.abm8868",
+      "volume": "377",
+      "author": "B Trang",
+      "year": "2022",
+      "unstructured": "Trang, B. et al. Low-temperature mineralization of perfluorocarboxylic acids. Science 377, 839–845 (2022).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "122_CR161",
+      "doi-asserted-by": "publisher",
+      "first-page": "389",
+      "DOI": "10.1021/acsestengg.4c00535",
+      "volume": "5",
+      "author": "AA Dolatabad",
+      "year": "2024",
+      "unstructured": "Dolatabad, A. A. et al. Thermal degradation of long-chain fluorinated greenhouse gases: stability, byproducts, and remediation approaches. ACS ES&T Eng. 5, 389–401 (2024).",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "122_CR162",
+      "doi-asserted-by": "publisher",
+      "first-page": "15146",
+      "DOI": "10.1021/acs.iecr.2c02463",
+      "volume": "61",
+      "author": "NH Weber",
+      "year": "2022",
+      "unstructured": "Weber, N. H. et al. Thermal decomposition of perfluorooctanesulfonic acid (PFOS) in the presence of water vapor. Ind. Eng. Chem. Res. 61, 15146–15155 (2022).",
+      "journal-title": "Ind. Eng. Chem. Res."
+    },
+    {
+      "key": "122_CR163",
+      "doi-asserted-by": "publisher",
+      "first-page": "5343",
+      "DOI": "10.1021/acs.jpca.5c01170",
+      "volume": "129",
+      "author": "CL Rocchio",
+      "year": "2025",
+      "unstructured": "Rocchio, C. L., Pennell, K. D. & Goldsmith, C. F. Computational investigation of the reaction mechanism for the thermal treatment of hexafluoropropylene oxide dimer acid (GenX). J. Phys. Chem. A 129, 5343–5358 (2025).",
+      "journal-title": "J. Phys. Chem. A"
+    },
+    {
+      "key": "122_CR164",
+      "doi-asserted-by": "publisher",
+      "first-page": "249",
+      "DOI": "10.1016/0166-9834(83)80027-X",
+      "volume": "7",
+      "author": "DL Trimm",
+      "year": "1983",
+      "unstructured": "Trimm, D. L. Catalytic combustion (review). Appl. Catal. 7, 249–282 (1983).",
+      "journal-title": "Appl. Catal."
+    },
+    {
+      "key": "122_CR165",
+      "doi-asserted-by": "publisher",
+      "first-page": "71",
+      "DOI": "10.1016/S0920-5861(03)00217-7",
+      "volume": "83",
+      "author": "M Lyubovsky",
+      "year": "2003",
+      "unstructured": "Lyubovsky, M. et al. Catalytic combustion over platinum group catalysts: fuel-lean versus fuel-rich operation. Catal. Today 83, 71–84 (2003).",
+      "journal-title": "Catal. Today"
+    },
+    {
+      "key": "122_CR166",
+      "doi-asserted-by": "publisher",
+      "first-page": "21850",
+      "DOI": "10.1021/acs.est.4c06805",
+      "volume": "58",
+      "author": "JL Wang",
+      "year": "2024",
+      "unstructured": "Wang, J. L. et al. Pyrolysis of two perfluoroalkanesulfonates (PFSAs) and PFSA-laden granular activated carbon (GAC): decomposition mechanisms and the role of GAC. Environ. Sci. Technol. 58, 21850–21860 (2024).",
+      "journal-title": "Environ. Sci. Technol."
+    },
+    {
+      "key": "122_CR167",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2024.135737",
+      "volume": "479",
+      "author": "JL Wang",
+      "year": "2024",
+      "unstructured": "Wang, J. L. et al. Thermal transformations of perfluorooctanoic acid (PFOA): mechanisms, volatile organofluorine emissions, and implications to thermal regeneration of granular activated carbon. J. Hazard. Mater. 479, 135737 (2024).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR168",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.watres.2019.115381",
+      "volume": "171",
+      "author": "E Gagliano",
+      "year": "2020",
+      "unstructured": "Gagliano, E., Sgroi, M., Falciglia, P. P., Vagliasindi, F. G. A. & Roccaro, P. Removal of poly- and perfluoroalkyl substances (PFAS) from water by adsorption: role of PFAS chain length, effect of organic matter and challenges in adsorbent regeneration. Water Res. 171, 115381 (2020).",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "122_CR169",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.watres.2021.117121",
+      "volume": "198",
+      "author": "E Gagliano",
+      "year": "2021",
+      "unstructured": "Gagliano, E., Falciglia, P. P., Zaker, Y., Karanfil, T. & Roccaro, P. Microwave regeneration of granular activated carbon saturated with PFAS. Water Res. 198, 117121 (2021).",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "122_CR170",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.watres.2020.116219",
+      "volume": "185",
+      "author": "F Li",
+      "year": "2020",
+      "unstructured": "Li, F. et al. A concentrate-and-destroy technique for degradation of perfluorooctanoic acid in water using a new adsorptive photocatalyst. Water Res. 185, 116219 (2020).",
+      "journal-title": "Water Res."
+    },
+    {
+      "key": "122_CR171",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.scitotenv.2021.148124",
+      "volume": "791",
+      "author": "ST Tian",
+      "year": "2021",
+      "unstructured": "Tian, S. T. et al. A ‘concentrate-&-destroy’ technology for enhanced removal and destruction of per- and polyfluoroalkyl substances in municipal landfill leachate. Sci. Total Environ. 791, 148124 (2021).",
+      "journal-title": "Sci. Total Environ."
+    },
+    {
+      "key": "122_CR172",
+      "doi-asserted-by": "publisher",
+      "first-page": "1391",
+      "DOI": "10.1021/acsestengg.4c00004",
+      "volume": "4",
+      "author": "Q Zhang",
+      "year": "2024",
+      "unstructured": "Zhang, Q. et al. Catalytic degradation of hexafluoropropylene oxide trimeric acid during the hydrothermal regeneration of spent activated carbon. ACS ES&T Eng. 4, 1391–1400 (2024).",
+      "journal-title": "ACS ES&T Eng."
+    },
+    {
+      "key": "122_CR173",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2024.134429",
+      "volume": "471",
+      "author": "M Vakili",
+      "year": "2024",
+      "unstructured": "Vakili, M. et al. Regeneration of exhausted adsorbents after PFAS adsorption: A critical review. J. Hazard. Mater. 471, 134429 (2024).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR174",
+      "doi-asserted-by": "publisher",
+      "first-page": "120623",
+      "DOI": "10.1016/j.ces.2024.120623",
+      "volume": "300",
+      "author": "E Ranjbar",
+      "year": "2024",
+      "unstructured": "Ranjbar, E., Ahmadi, F. & Baghdadi, M. Regeneration of perfluorooctane sulfonic acid (PFOS) loaded granular activated carbon using organic/inorganic mixed solutions. Chem. Eng. Sci. 300, 120623 (2024).",
+      "journal-title": "Chem. Eng. Sci."
+    },
+    {
+      "key": "122_CR175",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.chemosphere.2024.143986",
+      "volume": "370",
+      "author": "T Didenko",
+      "year": "2025",
+      "unstructured": "Didenko, T. et al. Regeneration of PFAS-laden granular activated carbon by modified supercritical CO2 extraction. Chemosphere 370, 143986 (2025).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR176",
+      "volume": "10",
+      "author": "RZ Sun",
+      "year": "2023",
+      "unstructured": "Sun, R. Z., Sasi, P. C., Alinezhad, A. & Xiao, F. Sorptive removal of per- and polyfluoroalkyl substances (PFAS) in organic-free water, surface water, and landfill leachate and thermal reactivation of spent sorbents. J. Hazard. Mater. Adv. 10, 100311 (2023).",
+      "journal-title": "J. Hazard. Mater. Adv."
+    },
+    {
+      "key": "122_CR177",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2024.134955",
+      "volume": "476",
+      "author": "JY Wen",
+      "year": "2024",
+      "unstructured": "Wen, J. Y., Neha, S., Biller, P., Kristensen, K. & Vergeynst, L. Detection of volatile hydroperfluoroalkanes during hydrothermal liquefaction of perfluoroalkyl carboxylic acids at circumneutral pH. J. Hazard. Mater. 476, 134955 (2024).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR178",
+      "doi-asserted-by": "publisher",
+      "first-page": "347",
+      "DOI": "10.1111/j.1539-6924.1987.tb00470.x",
+      "volume": "7",
+      "author": "AH Smith",
+      "year": "1987",
+      "unstructured": "Smith, A. H. Infant exposure assessment for breast milk dioxins and furans derived from waste incineration emissions. Risk Anal. 7, 347–353 (1987).",
+      "journal-title": "Risk Anal."
+    },
+    {
+      "key": "122_CR179",
+      "doi-asserted-by": "publisher",
+      "first-page": "1337",
+      "DOI": "10.1016/S0045-6535(03)00252-2",
+      "volume": "54",
+      "author": "G Mininni",
+      "year": "2004",
+      "unstructured": "Mininni, G., Sbrilli, A., Guerriero, E. & Rotatori, M. Dioxins and furans formation in pilot incineration tests of sewage sludge spiked with organic chlorine. Chemosphere 54, 1337–1350 (2004).",
+      "journal-title": "Chemosphere"
+    },
+    {
+      "key": "122_CR180",
+      "doi-asserted-by": "publisher",
+      "first-page": "739",
+      "DOI": "10.1016/j.wasman.2008.04.004",
+      "volume": "29",
+      "author": "AM Cunliffe",
+      "year": "2009",
+      "unstructured": "Cunliffe, A. M. & Williams, P. T. De-novo formation of dioxins and furans and the memory effect in waste incineration flue gases. Waste Manag. 29, 739–748 (2009).",
+      "journal-title": "Waste Manag."
+    },
+    {
+      "key": "122_CR181",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jhazmat.2023.133384",
+      "volume": "465",
+      "author": "SV Ajay",
+      "year": "2024",
+      "unstructured": "Ajay, S. V. & Prathish, K. P. Dioxins emissions from bio-medical waste incineration: a systematic review on emission factors, inventories, trends and health risk studies. J. Hazard. Mater. 465, 133384 (2024).",
+      "journal-title": "J. Hazard. Mater."
+    },
+    {
+      "key": "122_CR182",
+      "unstructured": "PFAS Thermal Treatment Database. United States Environmental Protection Agency https://www.epa.gov/chemical-research/pfas-thermal-treatment-database-pfastt (2024)."
+    }
+  ],
+  "container-title": [
+    "Nature Reviews Clean Technology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s44359-025-00122-5.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s44359-025-00122-5",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s44359-025-00122-5.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        20
+      ]
+    ],
+    "date-time": "2026-01-20T13:02:08Z",
+    "timestamp": 1768914128000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/s44359-025-00122-5"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        5
+      ]
+    ]
+  },
+  "references-count": 182,
+  "journal-issue": {
+    "issue": "1",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          1
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "122"
+  ],
+  "URL": "https://doi.org/10.1038/s44359-025-00122-5",
+  "relation": {},
+  "ISSN": [
+    "3005-0685"
+  ],
+  "issn-type": [
+    {
+      "value": "3005-0685",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        5
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "7 November 2025",
+      "order": 1,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "5 January 2026",
+      "order": 2,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "L.W. is an employee of Brown and Caldwell, an environmental engineering and consulting firm specializing in water and wastewater treatment and environmental remediation; Brown and Caldwell is not an equipment vendor. M.A. is an employee of AECOM Technical Services, which is not an equipment vendor. K.P. reports a relationship with Pennell Environmental LLC for consulting and expert advice, which is not an equipment vendor. The other authors declare no competing interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ]
+}
