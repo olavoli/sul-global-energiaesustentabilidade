@@ -149,3 +149,23 @@ draft route/feed/sitemap exclusions and existing full EN/ES edition checks.
 The official `smoke:preview` and `smoke:i18n` execute the compiled Worker fetch
 entrypoint locally under Bun without remote bindings, providing an additional
 existing artifact/SSR gate despite the standalone workerd preview limitation.
+
+
+## Editorial international entry pages (proposal, December 2026)
+
+`/en` and `/es` retain the localized discovery catalog, filters, article-language
+labels and existing full-article URLs. They now also carry equivalent institutional
+editorial introductions. Spanish is owner-supplied; English is a faithful adaptation
+submitted for review, not a recorded human approval.
+
+Only the clean, indexable EN/ES entry pages advertise reciprocal EN/ES alternates.
+This does not change article, category or tag alternates. The Portuguese homepage
+is not declared an equivalent of these introductions; no x-default is invented.
+Filtered variants keep noindex/follow and the clean canonical. Non-production
+indexing remains blocked. CollectionPage/ItemList describes actual catalog links,
+not nonexistent complete translations. Native details keeps the longer context in
+the server HTML while preserving a compact first screen.
+
+See `editorial/international-entry-pages/relatorio.md` and `textos-revisao.md` for
+HTTP evidence, the complete copy, review status and validation limits. No claim is
+made that this change resolves Google's indexing decisions.

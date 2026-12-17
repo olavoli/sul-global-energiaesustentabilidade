@@ -1,0 +1,206 @@
+[
+  {
+    "locale": "en",
+    "dark": false,
+    "styles": [
+      {
+        "text": "Sul Global – Energy, Science and Sustainabili",
+        "color": [
+          11,
+          20,
+          13
+        ],
+        "bg": [
+          251,
+          248,
+          241
+        ],
+        "outline": "none",
+        "ratio": 17.676028306444227
+      },
+      {
+        "text": "Sul Global – Energy and Sustainability is a B",
+        "color": [
+          78,
+          89,
+          79
+        ],
+        "bg": [
+          251,
+          248,
+          241
+        ],
+        "outline": "none",
+        "ratio": 6.908723843150704
+      },
+      {
+        "text": "About Sul Global and this collection",
+        "color": [
+          0,
+          63,
+          36
+        ],
+        "bg": [
+          251,
+          248,
+          241
+        ],
+        "outline": "solid",
+        "ratio": 11.40180567989086
+      }
+    ]
+  },
+  {
+    "locale": "en",
+    "dark": true,
+    "styles": [
+      {
+        "text": "Sul Global – Energy, Science and Sustainabili",
+        "color": [
+          244,
+          242,
+          234
+        ],
+        "bg": [
+          7,
+          16,
+          9
+        ],
+        "outline": "none",
+        "ratio": 17.234528977729124
+      },
+      {
+        "text": "Sul Global – Energy and Sustainability is a B",
+        "color": [
+          169,
+          164,
+          151
+        ],
+        "bg": [
+          7,
+          16,
+          9
+        ],
+        "outline": "none",
+        "ratio": 7.767544115694207
+      },
+      {
+        "text": "About Sul Global and this collection",
+        "color": [
+          116,
+          208,
+          121
+        ],
+        "bg": [
+          7,
+          16,
+          9
+        ],
+        "outline": "solid",
+        "ratio": 10.156466312015537
+      }
+    ]
+  },
+  {
+    "locale": "es",
+    "dark": false,
+    "styles": [
+      {
+        "text": "Sul Global – Energía, Ciencia y Sostenibilida",
+        "color": [
+          11,
+          20,
+          13
+        ],
+        "bg": [
+          251,
+          248,
+          241
+        ],
+        "outline": "none",
+        "ratio": 17.676028306444227
+      },
+      {
+        "text": "Sul Global – Energía y Sostenibilidad es una ",
+        "color": [
+          78,
+          89,
+          79
+        ],
+        "bg": [
+          251,
+          248,
+          241
+        ],
+        "outline": "none",
+        "ratio": 6.908723843150704
+      },
+      {
+        "text": "Sobre Sul Global y esta colección",
+        "color": [
+          0,
+          63,
+          36
+        ],
+        "bg": [
+          251,
+          248,
+          241
+        ],
+        "outline": "solid",
+        "ratio": 11.40180567989086
+      }
+    ]
+  },
+  {
+    "locale": "es",
+    "dark": true,
+    "styles": [
+      {
+        "text": "Sul Global – Energía, Ciencia y Sostenibilida",
+        "color": [
+          244,
+          242,
+          234
+        ],
+        "bg": [
+          7,
+          16,
+          9
+        ],
+        "outline": "none",
+        "ratio": 17.234528977729124
+      },
+      {
+        "text": "Sul Global – Energía y Sostenibilidad es una ",
+        "color": [
+          169,
+          164,
+          151
+        ],
+        "bg": [
+          7,
+          16,
+          9
+        ],
+        "outline": "none",
+        "ratio": 7.767544115694207
+      },
+      {
+        "text": "Sobre Sul Global y esta colección",
+        "color": [
+          116,
+          208,
+          121
+        ],
+        "bg": [
+          7,
+          16,
+          9
+        ],
+        "outline": "solid",
+        "ratio": 10.156466312015537
+      }
+    ]
+  }
+]

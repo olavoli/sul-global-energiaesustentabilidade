@@ -1,0 +1,1024 @@
+{
+  "en": {
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "author",
+        "content": "Sul Global Energia e Sustentabilidade"
+      },
+      {
+        "name": "google-adsense-account",
+        "content": "ca-pub-2626435516434249"
+      },
+      {
+        "name": "theme-color",
+        "content": "#0f2a1f"
+      },
+      {
+        "name": "description",
+        "content": "Science, energy and sustainability from a Global South perspective. Explore research, technology and environmental analysis with sources and regional context."
+      },
+      {
+        "name": "robots",
+        "content": "noindex, nofollow"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Sul Global Energia e Sustentabilidade"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_US"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "property": "og:title",
+        "content": "Sul Global – Energy, Science and Sustainability"
+      },
+      {
+        "property": "og:description",
+        "content": "Science, energy and sustainability from a Global South perspective. Explore research, technology and environmental analysis with sources and regional context."
+      },
+      {
+        "property": "og:url",
+        "content": "http://127.0.0.1:8170/en"
+      },
+      {
+        "property": "og:image",
+        "content": "http://127.0.0.1:8170/images/social/sul-global-editorial-placeholder.svg"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Sul Global – Energy, Science and Sustainability"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Science, energy and sustainability from a Global South perspective. Explore research, technology and environmental analysis with sources and regional context."
+      },
+      {
+        "name": "twitter:image",
+        "content": "http://127.0.0.1:8170/images/social/sul-global-editorial-placeholder.svg"
+      },
+      {
+        "name": "twitter:image:alt",
+        "content": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento"
+      }
+    ],
+    "links": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/brand/sul-global-energia-sustentabilidade.png"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/styles-C9o_Y3h0.css",
+        "data-precedence": "default"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Inter+Tight:wght@400;500;600;700&display=swap",
+        "data-precedence": "default"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-fXS0z8AZ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/jsx-runtime-DGeXAQPT.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/preload-helper-zJ_50EbN.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/repository-A5BVDe2p.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/dist-DZ9vX8_X.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/button-Dfp_Q4so.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/link-DzmrRV0y.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/lazyRouteComponent-BHKvG_1V.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/utils-DXalBF5w.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/x-BeloYb1Y.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/react-dom-A1DxuVez.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/schemas-CbL-jjbm.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ArticleCard-wWQQmcPT.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/editorial-CiGImdaI.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/environment-DJi6SsYy.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/site-p76G5jPd.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/i18n-CBzXCRR3.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/discovery-ZBFCPkGG.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/taxonomy-topics-DBjDDfP9.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/schema-sqORAQiU.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/categories-xtqO49nv.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/seo-DBO2rNlq.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/_language-Caf4XWxm.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/DiscoveryCard-Be8n2VGI.js"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon.ico",
+        "type": "image/x-icon"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon-16x16.png",
+        "type": "image/png",
+        "sizes": "16x16"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon-32x32.png",
+        "type": "image/png",
+        "sizes": "32x32"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/apple-touch-icon.png",
+        "sizes": "180x180"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": "anonymous"
+      },
+      {
+        "rel": "canonical",
+        "href": "http://127.0.0.1:8170/en"
+      }
+    ],
+    "structured": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "url": "http://127.0.0.1:8170/en",
+        "name": "Sul Global – Energy, Science and Sustainability",
+        "description": "Science, energy and sustainability from a Global South perspective. Explore research, technology and environmental analysis with sources and regional context.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Sul Global Energia e Sustentabilidade",
+          "url": "http://127.0.0.1:8170/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sul Global Energia e Sustentabilidade",
+          "url": "http://127.0.0.1:8170/"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": 41,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "PFAS — “Forever chemicals”: the invisible contamination challenging water science and environmental governance",
+              "url": "http://127.0.0.1:8170/artigo/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Is artificial intelligence thirsty? The struggle for water and energy in the new geography of data centers",
+              "url": "http://127.0.0.1:8170/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "The thermodynamics of money: what must change for green hydrogen to take off in Santa Catarina by 2030?",
+              "url": "http://127.0.0.1:8170/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Green hydrogen: where can Santa Catarina produce, store and consume it?",
+              "url": "http://127.0.0.1:8170/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Green hydrogen in Santa Catarina: what is already happening in research and industry?",
+              "url": "http://127.0.0.1:8170/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "Just Energy Transition in Santa Catarina: who restores the territory and builds the future after coal?",
+              "url": "http://127.0.0.1:8170/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "Rare earths: can Brazil build technological independence by 2040?",
+              "url": "http://127.0.0.1:8170/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "Rare earths: Brazil has the minerals, but who controls the technology?",
+              "url": "http://127.0.0.1:8170/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "Rare earths: the 17 elements driving technology and putting Brazil at the centre of a global contest",
+              "url": "http://127.0.0.1:8170/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "Agrivoltaics: can we harvest food and electricity on the same land?",
+              "url": "http://127.0.0.1:8170/artigo/agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "Did the pandemic save Brazil’s public health system?",
+              "url": "http://127.0.0.1:8170/artigo/a-pandemia-salvou-o-sus"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "The machine that turns waste heat into electricity",
+              "url": "http://127.0.0.1:8170/artigo/a-maquina-que-transforma-calor-desperdicado-em-eletricidade"
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "name": "A just energy transition in Santa Catarina: who pays and who decides the coal region’s future? — Part 2",
+              "url": "http://127.0.0.1:8170/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "name": "A just energy transition in Santa Catarina: jobs and cities after coal — Part 1",
+              "url": "http://127.0.0.1:8170/artigo/transicao-energetica-justa-em-santa-catarina-empregos-e-cidades-depois-do-carvao"
+            },
+            {
+              "@type": "ListItem",
+              "position": 15,
+              "name": "Can electricity be generated by day and by night?",
+              "url": "http://127.0.0.1:8170/artigo/e-possivel-produzir-eletricidade-de-dia-e-de-noite"
+            },
+            {
+              "@type": "ListItem",
+              "position": 16,
+              "name": "Can a house be cooled without air conditioning?",
+              "url": "http://127.0.0.1:8170/artigo/e-possivel-resfriar-uma-casa-sem-ar-condicionado"
+            },
+            {
+              "@type": "ListItem",
+              "position": 17,
+              "name": "What happens to the grid when everyone installs solar panels?",
+              "url": "http://127.0.0.1:8170/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+            },
+            {
+              "@type": "ListItem",
+              "position": 18,
+              "name": "The chimney that generates electricity from the Sun’s heat",
+              "url": "http://127.0.0.1:8170/artigo/a-chamine-que-produz-eletricidade-com-o-calor-do-sol"
+            },
+            {
+              "@type": "ListItem",
+              "position": 19,
+              "name": "Air conditioning without a compressor",
+              "url": "http://127.0.0.1:8170/artigo/o-ar-condicionado-que-funciona-sem-compressor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 20,
+              "name": "The water pump that needs no electricity",
+              "url": "http://127.0.0.1:8170/artigo/a-bomba-dagua-que-nao-precisa-de-eletricidade"
+            },
+            {
+              "@type": "ListItem",
+              "position": 21,
+              "name": "Will artificial intelligence become a problem for the electricity system?",
+              "url": "http://127.0.0.1:8170/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+            },
+            {
+              "@type": "ListItem",
+              "position": 22,
+              "name": "Is nuclear energy making a comeback?",
+              "url": "http://127.0.0.1:8170/artigo/a-energia-nuclear-esta-voltando"
+            },
+            {
+              "@type": "ListItem",
+              "position": 23,
+              "name": "The cheap energy paradox: why are electricity bills not falling despite the solar and wind revolution?",
+              "url": "http://127.0.0.1:8170/artigo/o-paradoxo-da-energia-barata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 24,
+              "name": "The energy transition’s bill: cheap generation, complex systems",
+              "url": "http://127.0.0.1:8170/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+            },
+            {
+              "@type": "ListItem",
+              "position": 25,
+              "name": "Will the energy transition increase water consumption?",
+              "url": "http://127.0.0.1:8170/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+            },
+            {
+              "@type": "ListItem",
+              "position": 26,
+              "name": "Could the energy transition create a new dependence on minerals?",
+              "url": "http://127.0.0.1:8170/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 27,
+              "name": "Why will green hydrogen not replace all electricity?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+            },
+            {
+              "@type": "ListItem",
+              "position": 28,
+              "name": "Is the electricity grid ready for the energy transition?",
+              "url": "http://127.0.0.1:8170/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 29,
+              "name": "Why do solar and wind farms have to cut generation?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao"
+            },
+            {
+              "@type": "ListItem",
+              "position": 30,
+              "name": "Will the energy transition run out of copper?",
+              "url": "http://127.0.0.1:8170/artigo/a-transicao-energetica-vai-ficar-sem-cobre"
+            },
+            {
+              "@type": "ListItem",
+              "position": 31,
+              "name": "Next-generation geothermal energy: can we tap the Earth’s heat in more places?",
+              "url": "http://127.0.0.1:8170/artigo/geotermia-de-nova-geracao"
+            },
+            {
+              "@type": "ListItem",
+              "position": 32,
+              "name": "What happens when a solar panel reaches the end of its life?",
+              "url": "http://127.0.0.1:8170/artigo/o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+            },
+            {
+              "@type": "ListItem",
+              "position": 33,
+              "name": "Perovskite and silicon: why stack two solar cells?",
+              "url": "http://127.0.0.1:8170/artigo/perovskita-silicio-por-que-empilhar-duas-celulas-solares"
+            },
+            {
+              "@type": "ListItem",
+              "position": 34,
+              "name": "We have energy. Why can we not connect it to the grid?",
+              "url": "http://127.0.0.1:8170/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+            },
+            {
+              "@type": "ListItem",
+              "position": 35,
+              "name": "Does a battery really have to be small?",
+              "url": "http://127.0.0.1:8170/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+            },
+            {
+              "@type": "ListItem",
+              "position": 36,
+              "name": "Sodium batteries are arriving. Will they replace lithium?",
+              "url": "http://127.0.0.1:8170/artigo/baterias-de-sodio-estao-chegando"
+            },
+            {
+              "@type": "ListItem",
+              "position": 37,
+              "name": "Nuclear fusion is closer. But closer to what?",
+              "url": "http://127.0.0.1:8170/artigo/fusao-nuclear-esta-mais-perto-mas-perto-de-que"
+            },
+            {
+              "@type": "ListItem",
+              "position": 38,
+              "name": "What is power and why is it not the same as energy?",
+              "url": "http://127.0.0.1:8170/en/article/o-que-e-potencia"
+            },
+            {
+              "@type": "ListItem",
+              "position": 39,
+              "name": "Why is storing energy so difficult?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-armazenar-energia-e-tao-dificil"
+            },
+            {
+              "@type": "ListItem",
+              "position": 40,
+              "name": "Why is no machine 100% efficient?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-nenhuma-maquina-e-100-eficiente"
+            },
+            {
+              "@type": "ListItem",
+              "position": 41,
+              "name": "What is energy?",
+              "url": "http://127.0.0.1:8170/artigo/o-que-e-energia"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "es": {
+    "meta": [
+      {
+        "charset": "utf-8"
+      },
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "author",
+        "content": "Sul Global Energia e Sustentabilidade"
+      },
+      {
+        "name": "google-adsense-account",
+        "content": "ca-pub-2626435516434249"
+      },
+      {
+        "name": "theme-color",
+        "content": "#0f2a1f"
+      },
+      {
+        "name": "description",
+        "content": "Ciencia, energía y sostenibilidad desde el Sur Global. Explore divulgación científica, tecnología y análisis ambiental con fuentes y contexto regional."
+      },
+      {
+        "name": "robots",
+        "content": "noindex, nofollow"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Sul Global Energia e Sustentabilidade"
+      },
+      {
+        "property": "og:locale",
+        "content": "es_ES"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "property": "og:title",
+        "content": "Sul Global – Energía, Ciencia y Sostenibilidad"
+      },
+      {
+        "property": "og:description",
+        "content": "Ciencia, energía y sostenibilidad desde el Sur Global. Explore divulgación científica, tecnología y análisis ambiental con fuentes y contexto regional."
+      },
+      {
+        "property": "og:url",
+        "content": "http://127.0.0.1:8170/es"
+      },
+      {
+        "property": "og:image",
+        "content": "http://127.0.0.1:8170/images/social/sul-global-editorial-placeholder.svg"
+      },
+      {
+        "property": "og:image:alt",
+        "content": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "name": "twitter:card",
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "content": "Sul Global – Energía, Ciencia y Sostenibilidad"
+      },
+      {
+        "name": "twitter:description",
+        "content": "Ciencia, energía y sostenibilidad desde el Sur Global. Explore divulgación científica, tecnología y análisis ambiental con fuentes y contexto regional."
+      },
+      {
+        "name": "twitter:image",
+        "content": "http://127.0.0.1:8170/images/social/sul-global-editorial-placeholder.svg"
+      },
+      {
+        "name": "twitter:image:alt",
+        "content": "Sul Global Energia e Sustentabilidade — energia, ciência e desenvolvimento"
+      }
+    ],
+    "links": [
+      {
+        "rel": "preload",
+        "as": "image",
+        "href": "/images/brand/sul-global-energia-sustentabilidade.png"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "/assets/styles-C9o_Y3h0.css",
+        "data-precedence": "default"
+      },
+      {
+        "rel": "stylesheet",
+        "href": "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Inter+Tight:wght@400;500;600;700&display=swap",
+        "data-precedence": "default"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/index-fXS0z8AZ.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/jsx-runtime-DGeXAQPT.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/preload-helper-zJ_50EbN.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/repository-A5BVDe2p.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/dist-DZ9vX8_X.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/button-Dfp_Q4so.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/link-DzmrRV0y.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/lazyRouteComponent-BHKvG_1V.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/utils-DXalBF5w.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/x-BeloYb1Y.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/react-dom-A1DxuVez.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/schemas-CbL-jjbm.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/ArticleCard-wWQQmcPT.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/editorial-CiGImdaI.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/environment-DJi6SsYy.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/site-p76G5jPd.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/i18n-CBzXCRR3.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/discovery-ZBFCPkGG.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/taxonomy-topics-DBjDDfP9.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/schema-sqORAQiU.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/categories-xtqO49nv.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/seo-DBO2rNlq.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/_language-Caf4XWxm.js"
+      },
+      {
+        "rel": "modulepreload",
+        "href": "/assets/DiscoveryCard-Be8n2VGI.js"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon.ico",
+        "type": "image/x-icon"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon-16x16.png",
+        "type": "image/png",
+        "sizes": "16x16"
+      },
+      {
+        "rel": "icon",
+        "href": "/favicon-32x32.png",
+        "type": "image/png",
+        "sizes": "32x32"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/apple-touch-icon.png",
+        "sizes": "180x180"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": "anonymous"
+      },
+      {
+        "rel": "canonical",
+        "href": "http://127.0.0.1:8170/es"
+      }
+    ],
+    "structured": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "url": "http://127.0.0.1:8170/es",
+        "name": "Sul Global – Energía, Ciencia y Sostenibilidad",
+        "description": "Ciencia, energía y sostenibilidad desde el Sur Global. Explore divulgación científica, tecnología y análisis ambiental con fuentes y contexto regional.",
+        "inLanguage": "es",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Sul Global Energia e Sustentabilidade",
+          "url": "http://127.0.0.1:8170/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sul Global Energia e Sustentabilidade",
+          "url": "http://127.0.0.1:8170/"
+        },
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": 41,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "PFAS — «Químicos eternos»: la contaminación invisible que desafía la ciencia del agua y la gobernanza ambiental",
+              "url": "http://127.0.0.1:8170/artigo/pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "¿La inteligencia artificial tiene sed? La disputa por agua y energía en la nueva geografía de los centros de datos",
+              "url": "http://127.0.0.1:8170/artigo/a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "La termodinámica del dinero: ¿qué falta para que el hidrógeno verde despegue en Santa Catarina hacia 2030?",
+              "url": "http://127.0.0.1:8170/artigo/a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Hidrógeno verde: ¿dónde puede Santa Catarina producirlo, almacenarlo y consumirlo?",
+              "url": "http://127.0.0.1:8170/artigo/hidrogenio-verde-onde-santa-catarina-pode-produzir-armazenar-e-consumir"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Hidrógeno verde en Santa Catarina: ¿qué es ya una realidad en la investigación y la industria?",
+              "url": "http://127.0.0.1:8170/artigo/hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "Transición Energética Justa en Santa Catarina: ¿quién recupera el territorio y construye el futuro después del carbón?",
+              "url": "http://127.0.0.1:8170/artigo/transicao-energetica-justa-em-santa-catarina-quem-recupera-o-territorio-e-constroi-o-futuro-depois-do-carvao-parte-3"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "Tierras raras: ¿puede Brasil construir su independencia tecnológica para 2040?",
+              "url": "http://127.0.0.1:8170/artigo/terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "Tierras raras: Brasil tiene los minerales, pero ¿quién domina la tecnología?",
+              "url": "http://127.0.0.1:8170/artigo/terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "Tierras raras: los 17 elementos que impulsan la tecnología y sitúan a Brasil en el centro de una disputa mundial",
+              "url": "http://127.0.0.1:8170/artigo/terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "Agrivoltaica: ¿es posible cosechar alimentos y electricidad en la misma tierra?",
+              "url": "http://127.0.0.1:8170/artigo/agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "¿La pandemia salvó al sistema público de salud de Brasil?",
+              "url": "http://127.0.0.1:8170/artigo/a-pandemia-salvou-o-sus"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "La máquina que convierte el calor residual en electricidad",
+              "url": "http://127.0.0.1:8170/artigo/a-maquina-que-transforma-calor-desperdicado-em-eletricidade"
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "name": "Transición energética justa en Santa Catarina: ¿quién paga y quién decide el futuro de la región carbonífera? — Parte 2",
+              "url": "http://127.0.0.1:8170/artigo/transicao-energetica-justa-em-santa-catarina-quem-paga-a-conta-e-quem-decide-o-futuro-da-regiao-carbonifera-parte-2"
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "name": "Transición energética justa en Santa Catarina: empleos y ciudades después del carbón — Parte 1",
+              "url": "http://127.0.0.1:8170/artigo/transicao-energetica-justa-em-santa-catarina-empregos-e-cidades-depois-do-carvao"
+            },
+            {
+              "@type": "ListItem",
+              "position": 15,
+              "name": "¿Es posible producir electricidad de día y de noche?",
+              "url": "http://127.0.0.1:8170/artigo/e-possivel-produzir-eletricidade-de-dia-e-de-noite"
+            },
+            {
+              "@type": "ListItem",
+              "position": 16,
+              "name": "¿Es posible enfriar una casa sin aire acondicionado?",
+              "url": "http://127.0.0.1:8170/artigo/e-possivel-resfriar-uma-casa-sem-ar-condicionado"
+            },
+            {
+              "@type": "ListItem",
+              "position": 17,
+              "name": "¿Qué ocurre en la red cuando todos instalan paneles solares?",
+              "url": "http://127.0.0.1:8170/artigo/o-que-acontece-com-a-rede-quando-todo-mundo-instala-painel-solar"
+            },
+            {
+              "@type": "ListItem",
+              "position": 18,
+              "name": "La chimenea que produce electricidad con el calor del Sol",
+              "url": "http://127.0.0.1:8170/artigo/a-chamine-que-produz-eletricidade-com-o-calor-do-sol"
+            },
+            {
+              "@type": "ListItem",
+              "position": 19,
+              "name": "El aire acondicionado que funciona sin compresor",
+              "url": "http://127.0.0.1:8170/artigo/o-ar-condicionado-que-funciona-sem-compressor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 20,
+              "name": "La bomba de agua que no necesita electricidad",
+              "url": "http://127.0.0.1:8170/artigo/a-bomba-dagua-que-nao-precisa-de-eletricidade"
+            },
+            {
+              "@type": "ListItem",
+              "position": 21,
+              "name": "¿La inteligencia artificial se convertirá en un problema para el sistema eléctrico?",
+              "url": "http://127.0.0.1:8170/artigo/a-inteligencia-artificial-vai-virar-um-problema-para-o-sistema-eletrico"
+            },
+            {
+              "@type": "ListItem",
+              "position": 22,
+              "name": "¿Está regresando la energía nuclear?",
+              "url": "http://127.0.0.1:8170/artigo/a-energia-nuclear-esta-voltando"
+            },
+            {
+              "@type": "ListItem",
+              "position": 23,
+              "name": "La paradoja de la energía barata: ¿por qué no baja la factura de luz pese a la revolución solar y eólica?",
+              "url": "http://127.0.0.1:8170/artigo/o-paradoxo-da-energia-barata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 24,
+              "name": "La factura de la transición energética: entre la generación barata y un sistema complejo",
+              "url": "http://127.0.0.1:8170/artigo/a-conta-da-transicao-energetica-entre-a-geracao-barata-e-o-sistema-complexo"
+            },
+            {
+              "@type": "ListItem",
+              "position": 25,
+              "name": "¿La transición energética aumentará el consumo de agua?",
+              "url": "http://127.0.0.1:8170/artigo/a-transicao-energetica-vai-aumentar-o-consumo-de-agua"
+            },
+            {
+              "@type": "ListItem",
+              "position": 26,
+              "name": "¿La transición energética puede crear una nueva dependencia mineral?",
+              "url": "http://127.0.0.1:8170/artigo/a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 27,
+              "name": "¿Por qué el hidrógeno verde no sustituirá toda la electricidad?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-o-hidrogenio-verde-nao-vai-substituir-toda-a-eletricidade"
+            },
+            {
+              "@type": "ListItem",
+              "position": 28,
+              "name": "¿Está preparada la red eléctrica para la transición energética?",
+              "url": "http://127.0.0.1:8170/artigo/a-rede-eletrica-esta-preparada-para-a-transicao-energetica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 29,
+              "name": "¿Por qué las centrales solares y eólicas deben reducir su generación?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao"
+            },
+            {
+              "@type": "ListItem",
+              "position": 30,
+              "name": "¿La transición energética se quedará sin cobre?",
+              "url": "http://127.0.0.1:8170/artigo/a-transicao-energetica-vai-ficar-sem-cobre"
+            },
+            {
+              "@type": "ListItem",
+              "position": 31,
+              "name": "Geotermia de nueva generación: ¿podemos aprovechar el calor de la Tierra en más lugares?",
+              "url": "http://127.0.0.1:8170/artigo/geotermia-de-nova-geracao"
+            },
+            {
+              "@type": "ListItem",
+              "position": 32,
+              "name": "¿Qué ocurre cuando un panel solar llega al final de su vida útil?",
+              "url": "http://127.0.0.1:8170/artigo/o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+            },
+            {
+              "@type": "ListItem",
+              "position": 33,
+              "name": "Perovskita y silicio: ¿por qué apilar dos células solares?",
+              "url": "http://127.0.0.1:8170/artigo/perovskita-silicio-por-que-empilhar-duas-celulas-solares"
+            },
+            {
+              "@type": "ListItem",
+              "position": 34,
+              "name": "Tenemos energía. ¿Por qué no podemos conectarla a la red?",
+              "url": "http://127.0.0.1:8170/artigo/temos-energia-por-que-nao-conseguimos-conecta-la-a-rede"
+            },
+            {
+              "@type": "ListItem",
+              "position": 35,
+              "name": "¿Una batería realmente tiene que ser pequeña?",
+              "url": "http://127.0.0.1:8170/artigo/uma-bateria-precisa-mesmo-ser-pequena"
+            },
+            {
+              "@type": "ListItem",
+              "position": 36,
+              "name": "Llegan las baterías de sodio. ¿Sustituirán al litio?",
+              "url": "http://127.0.0.1:8170/artigo/baterias-de-sodio-estao-chegando"
+            },
+            {
+              "@type": "ListItem",
+              "position": 37,
+              "name": "La fusión nuclear está más cerca. ¿Pero de qué?",
+              "url": "http://127.0.0.1:8170/artigo/fusao-nuclear-esta-mais-perto-mas-perto-de-que"
+            },
+            {
+              "@type": "ListItem",
+              "position": 38,
+              "name": "¿Qué es la potencia y por qué no es lo mismo que energía?",
+              "url": "http://127.0.0.1:8170/es/articulo/o-que-e-potencia"
+            },
+            {
+              "@type": "ListItem",
+              "position": 39,
+              "name": "¿Por qué es tan difícil almacenar energía?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-armazenar-energia-e-tao-dificil"
+            },
+            {
+              "@type": "ListItem",
+              "position": 40,
+              "name": "¿Por qué ninguna máquina es 100 % eficiente?",
+              "url": "http://127.0.0.1:8170/artigo/por-que-nenhuma-maquina-e-100-eficiente"
+            },
+            {
+              "@type": "ListItem",
+              "position": 41,
+              "name": "¿Qué es la energía?",
+              "url": "http://127.0.0.1:8170/artigo/o-que-e-energia"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

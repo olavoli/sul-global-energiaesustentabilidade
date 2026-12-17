@@ -81,7 +81,14 @@ test("discovery topics deduplicate sources and retain empty/single-tag indexing 
 test("discovery SEO is self-canonical, indexable only without filters, and never claims article hreflang equivalence", () => {
   for (const locale of ["en", "es"] as const) {
     const head = discoveryHead(locale, false, true);
-    expect(head.links).toHaveLength(1);
+    expect(head.links).toHaveLength(3);
+    expect(head.links.filter((l) => l.rel === "alternate").map((l) => l.href)).toEqual([
+      expect.stringMatching(/\/en$/),
+      expect.stringMatching(/\/es$/),
+    ]);
+    expect(
+      head.links.some((l) => "hrefLang" in l && ["pt-BR", "x-default"].includes(l.hrefLang ?? "")),
+    ).toBe(false);
     expect(head.links[0].href).toEndWith(`/${locale}`);
     expect(head.meta).toContainEqual({ name: "robots", content: "index, follow" });
     expect(discoveryHead(locale, true, true).meta).toContainEqual({
