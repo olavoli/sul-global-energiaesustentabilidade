@@ -1,4 +1,6 @@
-# Páginas editoriais /en e /es — revisão para PR
+# Páginas editoriais /en e /es — revisão inicial para PR
+
+> Registro da primeira revisão. A decisão editorial e as evidências atualizadas estão em [revisao-final.md](revisao-final.md).
 
 Data: 17/12/2026. Base: `b5dffd9103bc4d0fcc683b306fc0c720a3b19765`.
 Branch: `codex/internacional-editorial-seo`. Sem merge, deploy, inferências ou custos de tradução.

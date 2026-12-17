@@ -46,7 +46,23 @@ for (const locale of ["en", "es"] as const) {
     expect(html.match(/<h1(?:\s|>)/g)).toHaveLength(1);
     expect(html).toContain(copy.title);
     expect(html).toContain(copy.subtitle);
-    for (const text of [...copy.introduction, ...copy.sections.flatMap((s) => [...s.paragraphs])]) {
+    const regionalParagraph = copy.sections[0].paragraphs[0];
+    const sentenceEnd = regionalParagraph.indexOf(". ") + 1;
+    const lead = regionalParagraph.slice(0, sentenceEnd);
+    const remainder = regionalParagraph.slice(sentenceEnd).trimStart();
+    expect(lead.length).toBeGreaterThan(0);
+    expect(lead.split(/\s+/).length).toBeLessThanOrEqual(25);
+    expect(html.indexOf(lead)).toBeLessThan(html.indexOf("<details"));
+    expect(html.indexOf(copy.introduction[1])).toBeGreaterThan(html.indexOf("<details"));
+    expect(html.indexOf(remainder)).toBeGreaterThan(html.indexOf("<details"));
+    for (const text of [
+      lead,
+      remainder,
+      ...copy.introduction,
+      ...copy.sections.flatMap((section, index) =>
+        index === 0 ? section.paragraphs.slice(1) : [...section.paragraphs],
+      ),
+    ]) {
       expect(html.split(text)).toHaveLength(2);
     }
     expect(html.match(/<details[^>]*>/)?.[0]).not.toMatch(/\sopen(?:[=>\s])/);

@@ -155,8 +155,9 @@ existing artifact/SSR gate despite the standalone workerd preview limitation.
 
 `/en` and `/es` retain the localized discovery catalog, filters, article-language
 labels and existing full-article URLs. They now also carry equivalent institutional
-editorial introductions. Spanish is owner-supplied; English is a faithful adaptation
-submitted for review, not a recorded human approval.
+editorial introductions. Spanish is owner-supplied; English is a faithful adaptation. Both received
+favourable editorial review on 17 December 2026; the five requested English
+refinements are recorded in the review package. Merge/deploy remain unauthorised.
 
 Only the clean, indexable EN/ES entry pages advertise reciprocal EN/ES alternates.
 This does not change article, category or tag alternates. The Portuguese homepage

@@ -1,6 +1,6 @@
 # Textos para revisão editorial
 
-ES: texto fornecido pelo responsável nesta conversa, preservado integralmente. EN: proposta de adaptação fiel, ainda não identificada como aprovada. Não houve inferência externa ou tradução paga. Na página, o segundo parágrafo institucional funciona como abertura curta; os demais aparecem em detalhes nativos, presentes integralmente no SSR.
+ES: texto fornecido pelo responsável, preservado integralmente. EN e ES receberam parecer editorial favorável em 17/12/2026, com cinco refinamentos estilísticos EN expressamente solicitados e incorporados. Não houve inferência externa ou tradução paga. Na página, a primeira frase já existente sobre a importância da América Latina, África e Ásia aparece antes do details; o restante desse parágrafo fica no contexto, sem repetição. A apresentação institucional e os demais parágrafos permanecem integralmente no SSR. O texto abaixo segue a ordem documental original para facilitar a conferência. Merge e deploy continuam sem autorização.
 
 # Sul Global – Energía, Ciencia y Sostenibilidad
 
@@ -44,13 +44,13 @@ Le invitamos a descubrir las transformaciones que están configurando nuestro fu
 
 The future of energy, science and sustainability cannot be understood from a single geographical or economic perspective. Climate change, technological innovation, environmental degradation and growing demand for natural resources are interconnected challenges that cross national borders, yet affect each society differently.
 
-Sul Global – Energy and Sustainability is a Brazilian digital editorial platform dedicated to science communication, technological advances, environmental analysis and the relationships between energy, society and sustainable development.
+Sul Global – Energy and Sustainability is a Brazilian digital publication dedicated to science communication, technological advances, environmental analysis and the relationships between energy, society and sustainable development.
 
-Our editorial approach connects scientific knowledge with the challenges facing contemporary societies. From renewable energy and advanced materials to water security, industrial decarbonisation and environmental governance, we examine how scientific discoveries and technological change influence everyday life, economic development and public decisions.
+Our editorial approach connects scientific knowledge with the challenges facing contemporary societies. From renewable energy and advanced materials to water security, industrial decarbonisation and environmental governance, we examine how scientific discoveries and technological change influence everyday life, economic development and public decision-making.
 
 ### Why the Global South matters
 
-Latin America, Africa and Asia occupy a strategic position in the transformation of the global economy. These regions bring together significant natural resources, biodiversity, scientific and industrial capabilities, and a wide range of social realities.
+Latin America, Africa and Asia occupy a strategic position in the transformation of the global economy. These regions bring together significant natural resources, biodiversity, scientific and industrial capabilities, and diverse socioeconomic contexts.
 
 Yet access to technology, investment, infrastructure and the benefits of sustainable development remains unequal.
 
@@ -68,8 +68,8 @@ We believe that science communication can contribute to better-informed public d
 
 ### Explore our English-language collection
 
-This section offers English editorial titles and summaries of articles published by Sul Global. Each publication identifies the language in which the full article is available.
+This section offers English-language titles and editorial summaries of articles published by Sul Global. Each publication identifies the language in which the full article is available.
 
-Readers can explore our collection by category, topic or keyword, and access the original articles, their scientific references and their visual materials.
+Readers can explore our collection by category, topic or keyword, and access the original articles, their scientific references and accompanying visual materials.
 
 We invite you to explore the transformations shaping our shared future, with particular attention to the knowledge, challenges and opportunities emerging from the Global South.

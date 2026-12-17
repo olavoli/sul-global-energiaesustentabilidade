@@ -10,21 +10,21 @@ export interface InternationalEntryCopy {
   seoDescription: string;
 }
 
-/** ES: owner-supplied text. EN: faithful proposal for human review; no approval is inferred. */
+/** ES: owner-supplied text preserved. EN: favourable editorial review with five requested refinements. */
 export const internationalEntryCopy = {
   en: {
     title: "Sul Global – Energy, Science and Sustainability",
     subtitle: "Understanding a changing world from the Global South",
     introduction: [
       "The future of energy, science and sustainability cannot be understood from a single geographical or economic perspective. Climate change, technological innovation, environmental degradation and growing demand for natural resources are interconnected challenges that cross national borders, yet affect each society differently.",
-      "Sul Global – Energy and Sustainability is a Brazilian digital editorial platform dedicated to science communication, technological advances, environmental analysis and the relationships between energy, society and sustainable development.",
-      "Our editorial approach connects scientific knowledge with the challenges facing contemporary societies. From renewable energy and advanced materials to water security, industrial decarbonisation and environmental governance, we examine how scientific discoveries and technological change influence everyday life, economic development and public decisions.",
+      "Sul Global – Energy and Sustainability is a Brazilian digital publication dedicated to science communication, technological advances, environmental analysis and the relationships between energy, society and sustainable development.",
+      "Our editorial approach connects scientific knowledge with the challenges facing contemporary societies. From renewable energy and advanced materials to water security, industrial decarbonisation and environmental governance, we examine how scientific discoveries and technological change influence everyday life, economic development and public decision-making.",
     ],
     sections: [
       {
         title: "Why the Global South matters",
         paragraphs: [
-          "Latin America, Africa and Asia occupy a strategic position in the transformation of the global economy. These regions bring together significant natural resources, biodiversity, scientific and industrial capabilities, and a wide range of social realities.",
+          "Latin America, Africa and Asia occupy a strategic position in the transformation of the global economy. These regions bring together significant natural resources, biodiversity, scientific and industrial capabilities, and diverse socioeconomic contexts.",
           "Yet access to technology, investment, infrastructure and the benefits of sustainable development remains unequal.",
           "Understanding the energy transition therefore means looking beyond indicators of renewable electricity generation or emissions reductions. It also means examining who controls technology supply chains, how natural resources are managed, where environmental impacts are concentrated and how the benefits of innovation are distributed.",
           "From Brazil and Latin America to China, India, Southeast Asia and African countries, Sul Global seeks to broaden the geographical scope of scientific and environmental debate, connecting these regions with developments in Europe and North America.",
@@ -41,8 +41,8 @@ export const internationalEntryCopy = {
       {
         title: "Explore our English-language collection",
         paragraphs: [
-          "This section offers English editorial titles and summaries of articles published by Sul Global. Each publication identifies the language in which the full article is available.",
-          "Readers can explore our collection by category, topic or keyword, and access the original articles, their scientific references and their visual materials.",
+          "This section offers English-language titles and editorial summaries of articles published by Sul Global. Each publication identifies the language in which the full article is available.",
+          "Readers can explore our collection by category, topic or keyword, and access the original articles, their scientific references and accompanying visual materials.",
           "We invite you to explore the transformations shaping our shared future, with particular attention to the knowledge, challenges and opportunities emerging from the Global South.",
         ],
       },

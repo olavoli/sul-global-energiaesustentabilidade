@@ -18,15 +18,18 @@ export function TranslationCatalog({
   const topics = discoveryTopics(locale).filter((t) => t.articles.length > 0);
   const en = locale === "en";
   const editorial = internationalEntryCopy[locale];
+  // Promote one existing sentence, keeping its remainder in the full context without duplication.
+  const regionalParagraph = editorial.sections[0].paragraphs[0];
+  const sentenceEnd = regionalParagraph.indexOf(". ") + 1;
+  const regionalLead = regionalParagraph.slice(0, sentenceEnd);
+  const regionalRemainder = regionalParagraph.slice(sentenceEnd).trimStart();
   return (
     <section className="mx-auto max-w-7xl px-4 py-8 md:py-10" lang={locale}>
       <header className="max-w-4xl">
         <h1 className="font-serif text-3xl font-bold leading-tight md:text-4xl">
           {editorial.title}
         </h1>
-        <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
-          {editorial.introduction[1]}
-        </p>
+        <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">{regionalLead}</p>
       </header>
       <details className="mt-4 max-w-3xl border-b border-border pb-4">
         <summary className="cursor-pointer rounded-sm py-2 text-sm font-medium text-primary underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
@@ -36,26 +39,24 @@ export function TranslationCatalog({
           <h2 id={`editorial-context-${locale}`} className="font-serif text-2xl font-semibold">
             {editorial.subtitle}
           </h2>
-          {editorial.introduction
-            .filter((_, index) => index !== 1)
-            .map((paragraph) => (
-              <p key={paragraph} className="mt-4 leading-relaxed">
-                {paragraph}
-              </p>
-            ))}
-          {editorial.sections.map((section) => (
+          {editorial.introduction.map((paragraph) => (
+            <p key={paragraph} className="mt-4 leading-relaxed">
+              {paragraph}
+            </p>
+          ))}
+          {editorial.sections.map((section, sectionIndex) => (
             <section key={section.title} className="mt-6">
               <h3 className="font-serif text-xl font-semibold">{section.title}</h3>
-              {section.paragraphs.map((paragraph) => (
+              {section.paragraphs.map((paragraph, paragraphIndex) => (
                 <p key={paragraph} className="mt-3 leading-relaxed">
-                  {paragraph}
+                  {sectionIndex === 0 && paragraphIndex === 0 ? regionalRemainder : paragraph}
                 </p>
               ))}
             </section>
           ))}
           <p className="mt-6 text-sm text-muted-foreground">
             {en
-              ? "These are localized summaries, not full translations. Each card identifies the language of the full article. For Portuguese articles, you can use your browser’s translation feature. Images may contain Portuguese text."
+              ? "These are localised summaries, not full translations. Each card identifies the language of the full article. For Portuguese articles, you can use your browser’s translation feature. Images may contain Portuguese text."
               : "Estos son resúmenes localizados, no traducciones completas. Cada tarjeta indica el idioma del artículo completo. Para los artículos en portugués, puede utilizar la traducción del navegador. Las imágenes pueden contener texto en portugués."}{" "}
             <a href="/" lang="pt-BR" className="underline">
               Português

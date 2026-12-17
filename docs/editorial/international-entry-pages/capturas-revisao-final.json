@@ -1,0 +1,312 @@
+{
+  "views": [
+    {
+      "locale": "en",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "lang": "en",
+      "robots": "index, follow",
+      "canonical": "https://sulglobalenergia.com.br/en",
+      "detailsOpen": false,
+      "cards": 41,
+      "lead": "Latin America, Africa and Asia occupy a strategic position in the transformation of the global economy.",
+      "detailsTop": 237,
+      "firstCardTop": 549,
+      "openedOverflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "lang": "en",
+      "robots": "index, follow",
+      "canonical": "https://sulglobalenergia.com.br/en",
+      "detailsOpen": false,
+      "cards": 41,
+      "lead": "Latin America, Africa and Asia occupy a strategic position in the transformation of the global economy.",
+      "detailsTop": 282,
+      "firstCardTop": 665,
+      "openedOverflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "lang": "en",
+      "robots": "index, follow",
+      "canonical": "https://sulglobalenergia.com.br/en",
+      "detailsOpen": false,
+      "cards": 41,
+      "lead": "Latin America, Africa and Asia occupy a strategic position in the transformation of the global economy.",
+      "detailsTop": 348.5,
+      "firstCardTop": 845.5,
+      "openedOverflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "locale": "es",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "lang": "es",
+      "robots": "index, follow",
+      "canonical": "https://sulglobalenergia.com.br/es",
+      "detailsOpen": false,
+      "cards": 41,
+      "lead": "América Latina, África y Asia ocupan una posición estratégica en la transformación de la economía mundial.",
+      "detailsTop": 237,
+      "firstCardTop": 549,
+      "openedOverflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "locale": "es",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "lang": "es",
+      "robots": "index, follow",
+      "canonical": "https://sulglobalenergia.com.br/es",
+      "detailsOpen": false,
+      "cards": 41,
+      "lead": "América Latina, África y Asia ocupan una posición estratégica en la transformación de la economía mundial.",
+      "detailsTop": 308,
+      "firstCardTop": 691,
+      "openedOverflow": false,
+      "keyboard": true,
+      "errors": []
+    },
+    {
+      "locale": "es",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "lang": "es",
+      "robots": "index, follow",
+      "canonical": "https://sulglobalenergia.com.br/es",
+      "detailsOpen": false,
+      "cards": 41,
+      "lead": "América Latina, África y Asia ocupan una posición estratégica en la transformación de la economía mundial.",
+      "detailsTop": 348.5,
+      "firstCardTop": 895.5,
+      "openedOverflow": false,
+      "keyboard": true,
+      "errors": []
+    }
+  ],
+  "contrast": [
+    {
+      "locale": "en",
+      "dark": false,
+      "styles": [
+        {
+          "text": "Sul Global – Energy, Science and Sustainabili",
+          "color": [
+            11,
+            20,
+            13
+          ],
+          "bg": [
+            251,
+            248,
+            241
+          ],
+          "outline": "none",
+          "ratio": 17.676028306444227
+        },
+        {
+          "text": "Latin America, Africa and Asia occupy a strat",
+          "color": [
+            78,
+            89,
+            79
+          ],
+          "bg": [
+            251,
+            248,
+            241
+          ],
+          "outline": "none",
+          "ratio": 6.908723843150704
+        },
+        {
+          "text": "About Sul Global and this collection",
+          "color": [
+            0,
+            63,
+            36
+          ],
+          "bg": [
+            251,
+            248,
+            241
+          ],
+          "outline": "solid",
+          "ratio": 11.40180567989086
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "dark": true,
+      "styles": [
+        {
+          "text": "Sul Global – Energy, Science and Sustainabili",
+          "color": [
+            244,
+            242,
+            234
+          ],
+          "bg": [
+            7,
+            16,
+            9
+          ],
+          "outline": "none",
+          "ratio": 17.234528977729124
+        },
+        {
+          "text": "Latin America, Africa and Asia occupy a strat",
+          "color": [
+            169,
+            164,
+            151
+          ],
+          "bg": [
+            7,
+            16,
+            9
+          ],
+          "outline": "none",
+          "ratio": 7.767544115694207
+        },
+        {
+          "text": "About Sul Global and this collection",
+          "color": [
+            116,
+            208,
+            121
+          ],
+          "bg": [
+            7,
+            16,
+            9
+          ],
+          "outline": "solid",
+          "ratio": 10.156466312015537
+        }
+      ]
+    },
+    {
+      "locale": "es",
+      "dark": false,
+      "styles": [
+        {
+          "text": "Sul Global – Energía, Ciencia y Sostenibilida",
+          "color": [
+            11,
+            20,
+            13
+          ],
+          "bg": [
+            251,
+            248,
+            241
+          ],
+          "outline": "none",
+          "ratio": 17.676028306444227
+        },
+        {
+          "text": "América Latina, África y Asia ocupan una posi",
+          "color": [
+            78,
+            89,
+            79
+          ],
+          "bg": [
+            251,
+            248,
+            241
+          ],
+          "outline": "none",
+          "ratio": 6.908723843150704
+        },
+        {
+          "text": "Sobre Sul Global y esta colección",
+          "color": [
+            0,
+            63,
+            36
+          ],
+          "bg": [
+            251,
+            248,
+            241
+          ],
+          "outline": "solid",
+          "ratio": 11.40180567989086
+        }
+      ]
+    },
+    {
+      "locale": "es",
+      "dark": true,
+      "styles": [
+        {
+          "text": "Sul Global – Energía, Ciencia y Sostenibilida",
+          "color": [
+            244,
+            242,
+            234
+          ],
+          "bg": [
+            7,
+            16,
+            9
+          ],
+          "outline": "none",
+          "ratio": 17.234528977729124
+        },
+        {
+          "text": "América Latina, África y Asia ocupan una posi",
+          "color": [
+            169,
+            164,
+            151
+          ],
+          "bg": [
+            7,
+            16,
+            9
+          ],
+          "outline": "none",
+          "ratio": 7.767544115694207
+        },
+        {
+          "text": "Sobre Sul Global y esta colección",
+          "color": [
+            116,
+            208,
+            121
+          ],
+          "bg": [
+            7,
+            16,
+            9
+          ],
+          "outline": "solid",
+          "ratio": 10.156466312015537
+        }
+      ]
+    }
+  ]
+}
