@@ -112,7 +112,7 @@ for (const locale of ["en", "es"]) {
   );
   // Only the equivalent editorial entry pages may be alternates; never invent article editions.
   const entryAlternates = (catalog.match(/<link\b[^>]*\bhref[Ll]ang="[^"]*"[^>]*>/g) ?? []).map(
-    (tag) => ({
+    (tag: string) => ({
       locale: tag.match(/\bhref[Ll]ang="([^"]*)"/)?.[1],
       href: tag.match(/\bhref="([^"]*)"/)?.[1],
     }),
