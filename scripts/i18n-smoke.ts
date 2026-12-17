@@ -105,12 +105,25 @@ for (const locale of ["en", "es"]) {
   assert(
     catalog.includes(
       locale === "en"
-        ? "These are localized summaries, not full translations."
+        ? "These are localised summaries, not full translations."
         : "Estos son resúmenes localizados, no traducciones completas.",
     ),
     "summary disclosure missing",
   );
-  assert(!/<link[^>]+href[Ll]ang=/.test(catalog), "summary catalog claims full-text equivalence");
+  // Only the equivalent editorial entry pages may be alternates; never invent article editions.
+  const entryAlternates = (catalog.match(/<link\b[^>]*\bhref[Ll]ang="[^"]*"[^>]*>/g) ?? []).map(
+    (tag) => ({
+      locale: tag.match(/\bhref[Ll]ang="([^"]*)"/)?.[1],
+      href: tag.match(/\bhref="([^"]*)"/)?.[1],
+    }),
+  );
+  const expectedEntryAlternates = indexable
+    ? ["en", "es"].map((language) => ({ locale: language, href: `${origin}/${language}` }))
+    : [];
+  assert(
+    JSON.stringify(entryAlternates) === JSON.stringify(expectedEntryAlternates),
+    "entry alternates must be reciprocal clean EN/ES roots only, and absent outside production",
+  );
   assert(
     catalog.includes(`rel="canonical" href="${origin}/${locale}"`),
     "catalog canonical mismatch",

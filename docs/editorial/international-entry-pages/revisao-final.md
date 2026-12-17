@@ -54,6 +54,10 @@ Resultados e evidências do HTML compilado: [seo-producao-revisao-final.json](se
 - Evidências de apresentação, contraste e métricas: [capturas-revisao-final.json](capturas-revisao-final.json). Menor contraste dos novos elementos: 6,91:1 claro e 7,77:1 escuro, sem pretensão de certificação WCAG integral.
 - O CI Linux quality/visual deve ser conferido no novo SHA final do PR; checks do SHA anterior não substituem esse gate.
 
+## Ajuste da expectativa de smoke identificado no CI
+
+No SHA `e2007e0`, a suíte Linux passou, mas `smoke:i18n` rejeitou o aviso porque procurava literalmente `These are localized summaries, not full translations.`. A página utiliza `localised` para manter inglês britânico. Em `scripts/i18n-smoke.ts`, a expectativa textual foi alinhada à grafia aprovada; a asserção estrita de presença do aviso, os limites de publicação e os demais gates foram mantidos. O log oficial registrou `summary disclosure missing` na linha 105. Ao executar também o smoke no artefato de produção, apareceu uma segunda expectativa antiga: ausência de qualquer hreflang no catálogo. A proposta já prevê equivalência somente entre as duas entradas editoriais EN/ES. A asserção foi substituída por comparação estrita das duas URLs limpas recíprocas, apenas quando indexáveis; em preview segue exigindo zero alternates. Não se admitem artigo, PT-BR, x-default ou URL adicional. Os controles de traduções draft, RSS, canonical e sitemap continuam intactos. O CI deve ser reexecutado no commit corretivo final, sem presumir sucesso do SHA anterior.
+
 ## Indexação no Google
 
 A auditoria anterior não reproduziu ciclos ou bloqueio de indexação nas raízes. Esta mudança não prova a causa das exclusões. A confirmação depende de inspeção e processamento pelo Google após eventual publicação autorizada. Não se declara o problema do Search Console resolvido.
