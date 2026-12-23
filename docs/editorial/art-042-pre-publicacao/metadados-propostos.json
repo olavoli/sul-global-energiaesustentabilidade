@@ -189,6 +189,30 @@
       "verifiedAt": "2026-12-23",
       "type": "other",
       "note": "Referência 24. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "International Energy Agency (IEA). Global EV Outlook 2026. Chapter 9: EV and battery outlook. p. 224, nota 44 [Internet]. Paris: IEA; 2026 [acesso em 23 dez. 2026].",
+      "url": "https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf#page=224",
+      "organizationOrAuthor": "International Energy Agency",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 14. IEA2026 integral consultado, p.224/nota44; indicador de capacidade de recuperação de materiais."
+    },
+    {
+      "title": "United Nations Conference on Trade and Development (UNCTAD). Global Trade Update, June 2026: The shifting dynamics of critical minerals trade [Internet]. Geneva: UNCTAD; 2026 [acesso em 16 dez. 2026].",
+      "url": "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4",
+      "organizationOrAuthor": "UN Trade and Development (UNCTAD)",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 16. Verificação pontual do trecho indexado oficial UNCTAD p.4 e confirmação editorial recebida. Download direto403; não representa leitura integral do PDF."
+    },
+    {
+      "title": "López Hernández V, Hilbert I, Gascón Castillero L, Manhart A, García D, Nkongdem B, et al. Reciclaje y reúso de baterías de litio en América Latina y el Caribe: revisión analítica de prácticas globales y regionales [Internet]. Washington, DC: Banco Interamericano de Desarrollo; 2024. Nota técnica IDB-TN-2893. doi: 10.18235/0005660. [acesso em 23 dez. 2026].",
+      "url": "https://doi.org/10.18235/0005660",
+      "organizationOrAuthor": "Banco Interamericano de Desarrollo",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 19. DOI e autoria conferidos na página oficial BID. Seções3.3 e4.1 consultadas via trechos indexados da publicação institucional; download403; diagnóstico histórico de2024, não inventário atual."
     }
   ],
   "referencesInBody": true,

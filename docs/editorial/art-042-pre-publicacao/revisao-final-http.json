@@ -1,0 +1,20 @@
+[
+  {
+    "id": "unctad",
+    "url": "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf",
+    "consultedAtUtc": "2026-12-23T16:09:19.263429+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "uneca",
+    "url": "https://uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+    "consultedAtUtc": "2026-12-23T16:09:19.268904+00:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "bid",
+    "url": "https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf",
+    "consultedAtUtc": "2026-12-23T16:09:19.268904+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

@@ -1,3 +1,5 @@
+> Atualização: esta é a fotografia da integração inicial. A situação atualizada encontra-se em [Revisão final](revisao-final-relatorio.md); resultados anteriores foram preservados como histórico.
+
 # ART-042 — Relatório de implementação e pré-publicação
 
 ## Escopo e estado

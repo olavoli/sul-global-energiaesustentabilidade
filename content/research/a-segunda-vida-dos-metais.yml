@@ -26,24 +26,9 @@
       "note": "Preservada do Word; verificação individual no dossiê."
     },
     {
-      "title": "International Energy Agency (IEA). Global EV Outlook 2026 — Electric vehicle batteries [Internet]. Paris: IEA; 2026 [acesso em 16 dez. 2026].",
-      "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
-      "note": "Preservada do Word; verificação individual no dossiê."
-    },
-    {
-      "title": "United Nations Conference on Trade and Development (UNCTAD). Global Trade Update, June 2026: The shifting dynamics of critical minerals trade [Internet]. Geneva: UNCTAD; 2026 [acesso em 16 dez. 2026].",
-      "url": "https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade",
-      "note": "Preservada do Word; verificação individual no dossiê."
-    },
-    {
       "title": "United Nations Economic Commission for Africa (UNECA). DRC/Zambia battery-electric vehicle value-chain initiative [Internet]. Addis Ababa: UNECA; 2025 [acesso em 16 dez. 2026].",
-      "url": "https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
-      "note": "Preservada do Word; verificação individual no dossiê."
-    },
-    {
-      "title": "Banco Interamericano de Desarrollo (BID). Reciclaje y reuso de baterías de litio en América Latina y el Caribe: revisión analítica de prácticas globales y regionales [Internet]. Washington, DC: BID; 2024 [acesso em 16 dez. 2026].",
-      "url": "https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf",
-      "note": "Preservada do Word; verificação individual no dossiê."
+      "url": "https://uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+      "note": "Endereço recuperado indicado pelo responsável; HTTP404 nesta verificação. Trecho institucional indexado confirma atividade de2025, não operação de fábrica."
     },
     {
       "title": "EUR-Lex. Sustainability rules for batteries and waste batteries — explanatory summary [Internet]. Brussels: European Union; [acesso em 16 dez. 2026].",
@@ -153,12 +138,31 @@
       "url": "https://www.youtube.com/watch?v=IXh8ncgX73M",
       "organization": "Sul Global – Energia e Sustentabilidade",
       "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "International Energy Agency (IEA). Global EV Outlook 2026. Chapter 9: EV and battery outlook. p. 224, nota 44 [Internet]. Paris: IEA; 2026 [acesso em 23 dez. 2026].",
+      "url": "https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf#page=224",
+      "organization": "IEA",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "United Nations Conference on Trade and Development (UNCTAD). Global Trade Update, June 2026: The shifting dynamics of critical minerals trade [Internet]. Geneva: UNCTAD; 2026 [acesso em 16 dez. 2026].",
+      "url": "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4",
+      "organization": "UNCTAD",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "López Hernández V, Hilbert I, Gascón Castillero L, Manhart A, García D, Nkongdem B, et al. Reciclaje y reúso de baterías de litio en América Latina y el Caribe: revisión analítica de prácticas globales y regionales [Internet]. Washington, DC: Banco Interamericano de Desarrollo; 2024. Nota técnica IDB-TN-2893. doi: 10.18235/0005660. [acesso em 23 dez. 2026].",
+      "url": "https://doi.org/10.18235/0005660",
+      "organization": "BID",
+      "verifiedAt": "2026-12-23"
     }
   ],
   "rejectedSources": [],
   "openQuestions": [
-    "Resolver divergências e limitações bibliográficas do dossiê antes de aprovação final.",
-    "Confirmar condições e direitos de publicação das imagens e a documentação musical do vídeo."
+    "Preservar as limitações de acesso integral ACS e EUR-Lex e a indisponibilidade atual do endereço UNECA [17].",
+    "Obter decisão sobre as três propostas editoriais apresentadas separadamente.",
+    "Confirmar autorização de uso das imagens, documentação musical e avaliação de conflitos de interesse."
   ],
   "factChecks": [
     {
@@ -171,11 +175,19 @@
     },
     {
       "statement": "Participações de níquel e cobalto em 2025 atribuídas à UNCTAD.",
-      "status": "pending",
+      "status": "confirmed",
       "sourceUrls": [
-        "https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade"
+        "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4"
       ],
-      "note": "Página e PDF retornaram 403; valores não declarados integralmente verificados."
+      "note": "Verificação pontual do trecho indexado oficial UNCTAD p.4 e confirmação editorial recebida. Download direto403; não representa leitura integral do PDF. Produção mineral em2025: Indonésia67% níquel; RDC74% cobalto. Não se refere a reservas, refino ou capacidade industrial."
+    },
+    {
+      "statement": "Diagnóstico regional do BID e natureza histórica da seção4.1.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://doi.org/10.18235/0005660"
+      ],
+      "note": "DOI e autoria conferidos na página oficial BID. Seções3.3 e4.1 consultadas via trechos indexados da publicação institucional; download403; diagnóstico histórico de2024, não inventário atual."
     }
   ],
   "imageRequirements": {
@@ -199,7 +211,8 @@
   ],
   "researchStatus": "fact-checking",
   "concreteImpediments": [
-    "Pendências bibliográficas e factuais individualizadas no dossiê.",
+    "Limitações de acesso integral e indisponibilidade do endereço UNECA [17] documentadas no dossiê.",
+    "Decisão sobre propostas editoriais, direitos das imagens, documentação musical e avaliação de conflitos ainda pendentes.",
     "Aprovação editorial e publicação ainda não autorizadas."
   ]
 }

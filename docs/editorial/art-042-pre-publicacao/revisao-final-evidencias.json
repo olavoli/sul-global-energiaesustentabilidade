@@ -1,0 +1,51 @@
+{
+  "consultedAtUtc": "2026-12-23T16:13:51.271689+00:00",
+  "sources": [
+    {
+      "reference": 7,
+      "finding": "DOI preservado; fonte realocada para regeneração direta. Hidrometalurgia vinculada a [3,11,19].",
+      "extent": "IEA2025 descreve combinação de rotas; BID seção3.3/figura3-3 descreve separação e resíduos em recorte indexado. ACS11: metadados e pertinência temática confirmados, texto integral limitado.",
+      "urls": [
+        "https://doi.org/10.1021/acs.energyfuels.4c04598",
+        "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+        "https://doi.org/10.18235/0005660"
+      ]
+    },
+    {
+      "reference": 14,
+      "finding": "Mais de85% da capacidade global na China; capacidade de recuperação de materiais.",
+      "extent": "Relatório integral IEA2026 consultado anteriormente; p.224 e nota44. Não mede volume processado ou desempenho ambiental.",
+      "urls": [
+        "https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf#page=224"
+      ]
+    },
+    {
+      "reference": 16,
+      "finding": "Produção mineral global em2025: Indonésia67% do níquel; RDC74% do cobalto.",
+      "extent": "Recorte indexado da fonte primária UNCTAD p.4 e confirmação editorial recebida. Notas remetem ao USGS2026. Download direto403; não declarada leitura integral.",
+      "urls": [
+        "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4",
+        "https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade"
+      ]
+    },
+    {
+      "reference": 17,
+      "finding": "Capacitação de pequenas empresas em RDC/Zâmbia e iniciativa de cadeia de baterias; não prova fábrica em operação.",
+      "extent": "Página institucional indexada confirma oficina de3–4/09/2025 e publicação11/09/2025. Endereço recuperado semwww retornou404 nesta consulta. Mantido conforme instrução, com limitação explícita.",
+      "urls": [
+        "https://uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+        "https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and"
+      ]
+    },
+    {
+      "reference": 19,
+      "finding": "DOI10.18235/0005660, BID, fevereiro2024, IDB-TN-2893; seção4.1 Panorama regional descreve o diagnóstico à época.",
+      "extent": "Página oficial do DOI com autores e data conferida; seção4.1 consultada em recorte indexado do PDF oficial (p.59PDF/56impressa). Não é inventário da situação em2026. Download BID403; cópia no MMAChile indisponível por rede; sem declaração de leitura integral.",
+      "urls": [
+        "https://doi.org/10.18235/0005660",
+        "https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf#page=59"
+      ]
+    }
+  ],
+  "scope": "Conferência pontual, sem alegação de leitura integral quando limitada."
+}

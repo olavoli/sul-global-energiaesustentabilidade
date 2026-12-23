@@ -19,6 +19,12 @@ const raw = readFileSync(resolve(root, "content/articles", `${slug}.mdx`), "utf8
 const { frontmatter: metadata, body } = parseEditorialFile(raw, `${slug}.mdx`);
 const original = JSON.parse(readFileSync(resolve(dossier, "manuscrito-extraido.json"), "utf8"));
 const refs = JSON.parse(readFileSync(resolve(dossier, "referencias-integradas.json"), "utf8"));
+const approvedChanges = JSON.parse(
+  readFileSync(resolve(dossier, "revisao-final-alteracoes-aplicadas.json"), "utf8"),
+).filter((change: { reference?: number }) => !change.reference);
+const editorialProposals = JSON.parse(
+  readFileSync(resolve(dossier, "revisao-final-propostas-editoriais.json"), "utf8"),
+);
 const images = JSON.parse(readFileSync(resolve(dossier, "imagens.json"), "utf8"));
 const normalize = (text: string) => text.replace(/\s+/g, " ").trim();
 
@@ -38,15 +44,55 @@ describe("ART-042: preparação editorial sem publicação", () => {
     expect(getPublishedArticles().some((article) => article.slug === slug)).toBe(false);
   });
 
-  test("preserva todos os parágrafos científicos e a primeira versão aprovada do bloco audiovisual", () => {
+  test("preserva parágrafos fora das correções documentadas e a primeira versão do bloco audiovisual", () => {
     for (const paragraph of original.paragraphs.filter(
       (p: { index: number; text: string }) => p.index >= 18 && p.index <= 98 && p.text,
     )) {
-      expect(normalize(body)).toContain(normalize(paragraph.text));
+      const documented = approvedChanges.find(
+        (change: { before: string }) => change.before === paragraph.text,
+      );
+      expect(normalize(body)).toContain(normalize(documented?.after ?? paragraph.text));
     }
     expect(body.split(`## ${original.paragraphs[97].text}`)).toHaveLength(2);
     expect(normalize(body)).not.toContain(normalize(original.paragraphs[103].text));
     expect(body).toContain("[24]");
+  });
+
+  test("limita alterações científicas às quatro passagens documentadas e corrige remissões", () => {
+    expect(approvedChanges).toHaveLength(4);
+    const paragraphs = body.replace(/\r\n/g, "\n").split("\n\n");
+    const hydro = paragraphs.find((p) => p.startsWith("A hidrometalurgia utiliza"))!;
+    const direct = paragraphs.find((p) => p.startsWith("A reciclagem direta procura"))!;
+    expect(hydro).toContain("[3,11,19]");
+    expect(hydro).not.toMatch(/\[(?:[^\]]*,)?7(?:,|\])/);
+    expect(direct).toContain("[7,8,9]");
+    expect(paragraphs.find((p) => p.startsWith("A China ocupa posição"))).toContain(
+      "recuperação de materiais",
+    );
+    expect(paragraphs.find((p) => p.startsWith("O lítio ganhou protagonismo"))).toContain(
+      "revisão regional de 2024",
+    );
+    expect(refs[13].url).toContain("#page=224");
+    expect(refs[15].url).toContain("ditcinfd2026d6_en.pdf#page=4");
+    expect(refs[16].url).toBe(
+      "https://uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+    );
+    expect(refs[18].url).toBe("https://doi.org/10.18235/0005660");
+  });
+
+  test("mantém as três propostas editoriais sem aprovação presumida", () => {
+    expect(editorialProposals).toHaveLength(3);
+    for (const proposal of editorialProposals) {
+      expect(proposal.status).toBe("proposta para aprovação; não aplicada");
+      if (proposal.id === "transparencia") {
+        expect(metadata.aiDisclosure).toBe(proposal.before);
+        expect(proposal.after).toContain("caráter analítico e prospectivo");
+        expect(proposal.after.length).toBeLessThanOrEqual(1200);
+      } else {
+        expect(body).toContain(proposal.before);
+        expect(body).not.toContain(proposal.after);
+      }
+    }
   });
 
   test("mantém cinco pontos-chave, um destaque e a tabela completa", () => {
@@ -74,7 +120,7 @@ describe("ART-042: preparação editorial sem publicação", () => {
         ),
       ),
     ];
-    expect(cited).toEqual(Array.from({ length: 24 }, (_, i) => i + 1));
+    expect(cited.sort((a, b) => a - b)).toEqual(Array.from({ length: 24 }, (_, i) => i + 1));
   });
 
   test("preserva os quatro originais copiados e dimensões responsivas", () => {
