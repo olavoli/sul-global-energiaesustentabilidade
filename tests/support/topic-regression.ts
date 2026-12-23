@@ -151,10 +151,11 @@ export function assertTagSitemap(xml: string) {
   expect(pt).toHaveLength(108);
   const materials = pt.find((t) => t.slug === "materiais")!;
   expect(materials.articles.map((a) => a.slug)).toEqual([
+    "a-segunda-vida-dos-metais",
     "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
   ]);
-  expect(materials.indexable).toBe(false);
-  expect(pt.filter((t) => t.indexable)).toHaveLength(41);
+  expect(materials.indexable).toBe(true);
+  expect(pt.filter((t) => t.indexable)).toHaveLength(43);
   const paths = pt.filter((t) => t.indexable).map((t) => `/tag/${t.slug}`);
   for (const locale of ["en", "es"] as const) {
     const topics = discoveryTopics(locale).filter(

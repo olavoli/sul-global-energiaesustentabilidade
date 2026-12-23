@@ -41,7 +41,7 @@ const withoutCopperChanges = (h: ReturnType<typeof metadata>) => ({
   openGraph: { ...h.openGraph, "og:title": undefined, "og:description": undefined },
 });
 
-test("ART-041 acrescenta materiais e o segundo artigo de saúde pública sem mudar a política histórica", async () => {
+test("ART-041/042 acrescentam artigos e preservam a regra de dois artigos e os metadados históricos", async () => {
   const proofs = await loadRegistryProofs(topicEntries);
   assertPreservedRegistry(topicEntries, proofs);
   const ptEntries = topicEntries.filter((e) => e.locale === "pt-BR");
@@ -59,6 +59,14 @@ test("ART-041 acrescenta materiais e o segundo artigo de saúde pública sem mud
     (a) =>
       a.slug === "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
   )!;
+  const art042 = getPublishedArticles().find((a) => a.slug === "a-segunda-vida-dos-metais")!;
+  expect(art042.tags).toEqual([
+    "baterias",
+    "reciclagem",
+    "economia circular",
+    "minerais críticos",
+    "materiais",
+  ]);
   expect(art041.tags).toEqual([
     "sustentabilidade",
     "materiais",
@@ -84,36 +92,40 @@ test("ART-041 acrescenta materiais e o segundo artigo de saúde pública sem mud
       );
     if (!old) {
       expect(t.slug).toBe("materiais");
-      expect(t.articles.map((a) => a.slug)).toEqual([art041.slug]);
-      expect(t.indexable).toBe(false);
-      expect(head.robots).toBe("noindex, follow");
+      expect(t.articles.map((a) => a.slug)).toEqual([art042.slug, art041.slug]);
+      expect(t.indexable).toBe(true);
+      expect(head.robots).toBe("index, follow");
       expect(head.canonical).toEndWith("/tag/materiais");
-      expect(xml.includes("/tag/materiais</loc>")).toBe(false);
+      expect(xml.includes("/tag/materiais</loc>")).toBe(true);
       for (const locale of ["pt-BR", "en", "es"] as const) {
         const topic = local[locale].find((r) => r.term.id === pt.term.id)!;
-        expect(topic.indexable).toBe(false);
+        expect(topic.indexable).toBe(locale === "pt-BR");
         expect(metadata(taxonomyHead(topic, true)).canonical).toEndWith(topic.path);
       }
       continue;
     }
-    expect(t.articles.length).toBe(old.articleCount + (art041.tags.includes(t.name) ? 1 : 0));
+    expect(t.articles.length).toBe(
+      old.articleCount +
+        (art041.tags.includes(t.name) ? 1 : 0) +
+        (art042.tags.includes(t.name) ? 1 : 0),
+    );
     const alternates = taxonomyAlternates(pt.term);
-    if (t.slug === "saude-publica") {
+    if (["saude-publica", "economia-circular"].includes(t.slug)) {
       expect(old.articleCount).toBe(1);
       expect(t.articles.length).toBe(2);
       expect(alternates).toEqual([
-        { locale: "pt-BR", path: "/tag/saude-publica" },
-        { locale: "x-default", path: "/tag/saude-publica" },
+        { locale: "pt-BR", path: `/tag/${t.slug}` },
+        { locale: "x-default", path: `/tag/${t.slug}` },
       ]);
       expect(hash([])).toBe(old.taxonomyAlternatesHash);
     } else expect(hash(production(alternates))).toBe(old.taxonomyAlternatesHash);
     if (hash(production(head)) !== old.headHash) changed.push(t.slug);
-    if (t.slug === "saude-publica") {
+    if (["saude-publica", "economia-circular"].includes(t.slug)) {
       expect(t.indexable).toBe(true);
       expect(head.robots).toBe("index, follow");
       expect(hash(production({ ...head, robots: "noindex, follow" }))).toBe(old.headHash);
       expect(old.sitemap).toBe(false);
-      expect(xml.includes("/tag/saude-publica</loc>")).toBe(true);
+      expect(xml.includes(`/tag/${t.slug}</loc>`)).toBe(true);
     } else if (t.slug !== "cobre") {
       expect(hash(production(head))).toBe(old.headHash);
       expect(xml.includes("/tag/" + t.slug + "</loc>")).toBe(old.sitemap);
@@ -141,7 +153,7 @@ test("ART-041 acrescenta materiais e o segundo artigo de saúde pública sem mud
         expect(production(withoutCopperChanges(result.head))).toEqual(
           withoutCopperChanges(baseline.copper.taxonomyHeads[locale].head),
         );
-      } else if (t.slug === "saude-publica" && locale === "pt-BR") {
+      } else if (["saude-publica", "economia-circular"].includes(t.slug) && locale === "pt-BR") {
         expect(result.indexable).toBe(true);
         expect(result.head.robots).toBe("index, follow");
         expect(result.head.alternates).toHaveLength(2);
@@ -156,6 +168,6 @@ test("ART-041 acrescenta materiais e o segundo artigo de saúde pública sem mud
       } else expect(hash(production(result))).toBe(old.taxonomyHeadHashes[locale]);
     }
   }
-  expect(changed).toEqual(["cobre", "saude-publica"]);
-  expect(topics.filter((t) => t.indexable)).toHaveLength(41);
+  expect(changed).toEqual(["cobre", "economia-circular", "saude-publica"]);
+  expect(topics.filter((t) => t.indexable)).toHaveLength(43);
 });

@@ -81,7 +81,7 @@ test("a tag e seus dois artigos permanecem os mesmos, com indexação pela regra
   });
   expect(tagPageHead(topic, true).links?.[0].href).toEndWith("/tag/agua-e-energia");
   expect(getPublishedTagTopics()).toHaveLength(108);
-  expect(getPublishedTagTopics().filter((t) => t.indexable)).toHaveLength(41);
+  expect(getPublishedTagTopics().filter((t) => t.indexable)).toHaveLength(43);
   expect(taxonomyCatalog.filter((t) => t.id === "tag:agua-e-energia")).toHaveLength(1);
   expect(getTopicEntry("fotocatalise")).toBeUndefined();
 });

@@ -1,0 +1,20 @@
+{
+  "proposal": {
+    "slug": "a-segunda-vida-dos-metais",
+    "sourceTitle": "A segunda vida dos metais",
+    "sourceExcerpt": "Do cátodo à massa negra, a promessa de circularidade enfrenta uma pergunta incômoda: quem domina as tecnologias de recuperação, quem absorve os resíduos e quem fica com o valor dos materiais que retornam à indústria?",
+    "en": {
+      "title": "The second life of metals",
+      "excerpt": "From the cathode to black mass, the promise of circularity raises an uncomfortable question: who controls recovery technologies, who receives the waste, and who retains the value of materials returned to industry?"
+    },
+    "es": {
+      "title": "La segunda vida de los metales",
+      "excerpt": "Del cátodo a la masa negra, la promesa de circularidad plantea una pregunta incómoda: ¿quién domina las tecnologías de recuperación, quién recibe los residuos y quién se queda con el valor de los materiales que vuelven a la industria?"
+    }
+  },
+  "editorialApproved": false,
+  "reason": "Títulos/resumos localizados exigidos pelo catálogo; textos ausentes na revisão9fb764c aprovada. Não registrados no catálogo de runtime até decisão expressa.",
+  "fullArticleTranslation": false,
+  "paidInference": false,
+  "proposalSha256": "66a6e860b24e6307a31f01d36d681615ad9d34aab38fbacf5e25b79efde8e426"
+}
