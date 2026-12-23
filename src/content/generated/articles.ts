@@ -1654,7 +1654,7 @@ export const articleRecords = [
         "Ilustração conceitual de operações de reciclagem de baterias; não documenta uma instalação industrial específica.",
       credit: "Fonte: SGES, (2026).",
       aiProvenance: {
-        status: "partially-verified",
+        status: "verified",
         contributions: [
           {
             role: "generation",
@@ -1663,7 +1663,8 @@ export const articleRecords = [
         ],
         year: 2026,
       },
-      license: "unknown",
+      license:
+        "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
       sources: [
         {
           src: "/images/articles/a-segunda-vida-dos-metais/art-042-hero-720.webp",
@@ -1887,7 +1888,7 @@ export const articleRecords = [
     referencesInBody: true,
     aiAssistance: "substantial",
     aiDisclosure:
-      "Criação visual: A imagem Hero foi produzida com Google Gemini e Nano Banana 3.0. Os infográficos 1 e 2 foram produzidos com ChatGPT. A capa de apresentação do vídeo foi montada no Microsoft PowerPoint (PPTX). As imagens são ilustrações conceituais editoriais, não registros fotográficos documentais de instalações ou operações reais.\n\nPesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. O Podcast Baruch — Reciclagem de baterias de lítio é uma produção audiovisual independente do Sul Global, apresentada como conteúdo complementar. O Google NotebookLM participou da produção da narração e do áudio recebido, e o Codex realizou a montagem audiovisual. A licença da música incorporada não foi comprovada documentalmente. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
+      "Criação visual: A Hero foi criada pelo Sul Global Energia e Sustentabilidade com Google Gemini e Nano Banana 3.0. Os infográficos 1 e 2 foram criados pelo Sul Global com ChatGPT. A capa do vídeo foi montada no Microsoft PowerPoint (PPTX). São ilustrações conceituais editoriais, não registros fotográficos documentais de instalações reais.\n\nPesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. Os cenários industriais e mercados potenciais têm caráter analítico e prospectivo, não confirmando empreendimentos em operação. O Podcast Baruch é uma produção audiovisual independente do Sul Global, complementar ao artigo. Sua narração e música de fundo foram produzidas pelo recurso Imersão do Google NotebookLM; a trilha foi incorporada automaticamente, sem aquisição ou inserção manual de música externa. O Codex realizou apenas a montagem audiovisual, preservando a mixagem recebida. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
     aiDisclosureMode: "detailed",
     aiImageTools: ["Google Gemini / Nano Banana 3.0", "ChatGPT", "Microsoft PowerPoint (PPTX)"],
     seoTitle:

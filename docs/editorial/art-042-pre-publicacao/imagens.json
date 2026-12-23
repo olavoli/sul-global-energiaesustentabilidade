@@ -8,7 +8,7 @@
     "height": 1512,
     "toolDeclaredByResponsible": "Google Gemini / Nano Banana 3.0",
     "contribution": "generation",
-    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
     "publicationAuthorized": false,
     "derivatives": [
@@ -30,7 +30,11 @@
         "height": 1125,
         "bytes": 478696
       }
-    ]
+    ],
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "termsReviewedOn": "2026-12-23",
+    "rightsBasisVerified": true,
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros."
   },
   {
     "kind": "infografico-1",
@@ -41,7 +45,7 @@
     "height": 1536,
     "toolDeclaredByResponsible": "ChatGPT",
     "contribution": "generation",
-    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
     "publicationAuthorized": false,
     "derivatives": [
@@ -57,7 +61,11 @@
         "height": 1536,
         "bytes": 1321800
       }
-    ]
+    ],
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "termsReviewedOn": "2026-12-23",
+    "rightsBasisVerified": true,
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros."
   },
   {
     "kind": "infografico-2",
@@ -68,7 +76,7 @@
     "height": 1672,
     "toolDeclaredByResponsible": "ChatGPT",
     "contribution": "generation",
-    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
     "publicationAuthorized": false,
     "derivatives": [
@@ -84,7 +92,11 @@
         "height": 1672,
         "bytes": 1146224
       }
-    ]
+    ],
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "termsReviewedOn": "2026-12-23",
+    "rightsBasisVerified": true,
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros."
   },
   {
     "kind": "video-capa",
@@ -95,7 +107,7 @@
     "height": 643,
     "toolDeclaredByResponsible": "Microsoft PowerPoint (PPTX)",
     "contribution": "editing",
-    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
     "publicationAuthorized": false,
     "derivatives": [
@@ -106,6 +118,10 @@
         "bytes": 748498,
         "transform": "contain with white padding; no crop or deformation"
       }
-    ]
+    ],
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "termsReviewedOn": "2026-12-23",
+    "rightsBasisVerified": true,
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Capa de apresentação fornecida como montagem no Microsoft PowerPoint (PPTX). Condições dos elementos e direitos de terceiros preservados."
   }
 ]

@@ -1,0 +1,10 @@
+$ bun run scripts/editorial-operations.ts publish-check a-segunda-vida-dos-metais
+Artigo: a-segunda-vida-dos-metais
+[ok] schema válido
+[ok] slug e taxonomia válidos
+[ok] autoria verified
+[ok] 20 fonte(s) estruturada(s)
+[erro] Publicação exige estado approved ou scheduled elegível.
+[erro] Ambiente oficial e URL pública configurada são obrigatórios.
+Resumo: 2 erro(s), 0 warning(s).
+error: script "content:publish-check" exited with code 1

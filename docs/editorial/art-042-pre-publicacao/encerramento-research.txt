@@ -1,0 +1,14 @@
+$ bun run scripts/research-operations.ts validate a-segunda-vida-dos-metais
+Artigo: a-segunda-vida-dos-metais
+Estado: fact-checking
+Fontes candidatas: 4
+Fontes confirmadas: 20
+Perguntas abertas: 3
+Review com decisão documentada: não aplicado
+[erro] Resolver perguntas abertas.
+[erro] Avaliar conflitos de interesse.
+[erro] researchStatus ainda não é ready-for-writing.
+[erro] Impedimento concreto: Avaliação de conflitos de interesse específica do ART-042 ainda não documentada.
+[erro] Impedimento concreto: Aprovação editorial e autorização definitiva de publicação ainda não registradas.
+Próxima ação: Resolver os bloqueadores listados antes da redação factual.
+error: script "research:validate" exited with code 1

@@ -80,18 +80,42 @@ describe("ART-042: preparação editorial sem publicação", () => {
     expect(refs[18].url).toBe("https://doi.org/10.18235/0005660");
   });
 
-  test("mantém as três propostas editoriais sem aprovação presumida", () => {
-    expect(editorialProposals).toHaveLength(3);
+  test("mantém duas propostas de estilo sem aprovação presumida", () => {
+    expect(editorialProposals).toHaveLength(2);
     for (const proposal of editorialProposals) {
       expect(proposal.status).toBe("proposta para aprovação; não aplicada");
-      if (proposal.id === "transparencia") {
-        expect(metadata.aiDisclosure).toBe(proposal.before);
-        expect(proposal.after).toContain("caráter analítico e prospectivo");
-        expect(proposal.after.length).toBeLessThanOrEqual(1200);
-      } else {
-        expect(body).toContain(proposal.before);
-        expect(body).not.toContain(proposal.after);
-      }
+      expect(body).toContain(proposal.before);
+      expect(body).not.toContain(proposal.after);
+    }
+  });
+
+  test("separa fundamento de uso das imagens, áudio NotebookLM e autorização final", () => {
+    const record = JSON.parse(
+      readFileSync(resolve(dossier, "encerramento-direitos-declaracoes.json"), "utf8"),
+    );
+    const terms = JSON.parse(
+      readFileSync(resolve(dossier, "encerramento-direitos-termos.json"), "utf8"),
+    );
+    const changes = JSON.parse(
+      readFileSync(resolve(dossier, "encerramento-direitos-alteracoes.json"), "utf8"),
+    );
+    expect(record.publicationExecuted).toBe(false);
+    expect(terms.terms).toHaveLength(5);
+    expect(metadata.aiDisclosure).toBe(changes.afterDisclosure);
+    if (!metadata.aiDisclosure) throw new Error("Nota de Transparência obrigatória no ART-042");
+    expect(metadata.aiDisclosure.length).toBeLessThanOrEqual(1200);
+    expect(metadata.aiDisclosure.split("\n\n")).toHaveLength(2);
+    expect(metadata.aiDisclosure).toContain("caráter analítico e prospectivo");
+    expect(metadata.aiDisclosure).toContain("recurso Imersão do Google NotebookLM");
+    expect(metadata.aiDisclosure).toContain("preservando a mixagem recebida");
+    expect(metadata.aiDisclosure).not.toContain("não foi comprovada documentalmente");
+    expect(metadata.cover.license).toBe(changes.afterCoverLicense);
+    expect(metadata.cover.license).toContain("condicionada à autorização final");
+    expect(body.match(/aiProvenanceStatus="verified"/g)).toHaveLength(2);
+    for (const image of images) {
+      expect(image.editorialProducer).toBe("Sul Global Energia e Sustentabilidade");
+      expect(image.rightsBasisVerified).toBe(true);
+      expect(image.publicationAuthorized).toBe(false);
     }
   });
 
@@ -159,11 +183,11 @@ describe("ART-042: preparação editorial sem publicação", () => {
       readFileSync(resolve(root, "content/research", `${slug}.yml`), "utf8"),
     );
     expect(brief.conflictsOfInterestEvaluated).toBe(false);
-    expect(brief.imageRequirements.license).toBeNull();
+    expect(brief.imageRequirements.license).toContain("Produção editorial própria");
     expect(metadata.aiDisclosure).toContain("Google NotebookLM");
     expect(metadata.aiDisclosure).toContain("Codex");
     expect(metadata.aiDisclosure).toContain("produção audiovisual independente");
-    expect(metadata.aiDisclosure).toContain("não foi comprovada documentalmente");
+    expect(metadata.aiDisclosure).toContain("sem aquisição ou inserção manual de música externa");
     expect(metadata.aiDisclosure).not.toMatch(/Reve|Pippit|Seedream/);
     const html = renderToStaticMarkup(
       createElement(AiEditorialCredit, {

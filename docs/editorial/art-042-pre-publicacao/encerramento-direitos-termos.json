@@ -1,0 +1,46 @@
+{
+  "consultedAtUtc": "2026-12-23T19:21:20.059537+00:00",
+  "terms": [
+    {
+      "service": "Google Gemini/Nano Banana",
+      "url": "https://policies.google.com/terms?hl=pt-BR&gl=BR",
+      "effective": "2026-07-30",
+      "regionObserved": "Brasil",
+      "finding": "Google não reivindica propriedade do conteúdo original gerado; uso por organizações previsto; obrigações de direitos de terceiros mantidas. Não identificada proibição específica ao uso editorial/comercial descrito. Não é cessão de direitos de terceiros."
+    },
+    {
+      "service": "Gemini geração de imagens",
+      "url": "https://support.google.com/gemini/answer/14286560?hl=pt-BR",
+      "finding": "Remete aos termos Google e políticas; publicar ou usar é responsabilidade do usuário. Contas de trabalho/escola podem ter termos próprios; não foi inventado plano ou tipo de conta do ART-042."
+    },
+    {
+      "service": "ChatGPT",
+      "url": "https://openai.com/policies/row-terms-of-use/",
+      "effective": "2026-01-01",
+      "finding": "Entre usuário e OpenAI, direitos sobre a saída atribuídos ao usuário nos limites legais; sem exclusividade ou extensão automática a conteúdo de terceiros. Não identificada restrição específica ao uso editorial/comercial informado."
+    },
+    {
+      "service": "NotebookLM/Gemini Notebook áudio",
+      "url": "https://support.google.com/notebooklm/answer/16212820",
+      "resolvedUrl": "https://support.google.com/gemininotebook/answer/16212820",
+      "finding": "Ajuda oficial em inglês descreve Immersive como diálogo com música e efeitos e permite baixar/compartilhar áudio. A página PT-BR não apresenta todos os mesmos formatos; diferença de documentação registrada. A participação específica do recurso neste episódio vem da declaração do responsável."
+    },
+    {
+      "service": "NotebookLM termos",
+      "url": "https://support.google.com/gemininotebook/answer/17004255?hl=en",
+      "finding": "Para contas pessoais, aplica termos Google e política de uso; não reivindica propriedade do conteúdo original gerado. Contas Workspace/Cloud têm termos próprios. Não foi encontrada exigência de certificado musical individual para inclusão de link externo do vídeo; não se declara licença musical autônoma ou autorização irrestrita de redistribuição."
+    }
+  ],
+  "precedents": [
+    "docs/editorial/art-040-pre-publicacao/transicoes-editoriais-autorizadas.json",
+    "docs/editorial/art-041-pre-publicacao/liberacao-final/servico-confirmado-e-direitos.json"
+  ],
+  "rightsBasis": "Produção editorial própria declarada + termos oficiais + autorização eletrônica no alcance demonstrado. Publicação definitiva depende de autorização final.",
+  "notAssumed": [
+    "Creative Commons",
+    "exclusividade",
+    "licença musical separada",
+    "aprovação de publicação",
+    "avaliação de conflitos"
+  ]
+}

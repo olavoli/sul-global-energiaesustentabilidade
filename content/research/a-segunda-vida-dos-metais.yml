@@ -160,9 +160,9 @@
   ],
   "rejectedSources": [],
   "openQuestions": [
-    "Preservar as limitações de acesso integral ACS e EUR-Lex e a indisponibilidade atual do endereço UNECA [17].",
-    "Obter decisão sobre as três propostas editoriais apresentadas separadamente.",
-    "Confirmar autorização de uso das imagens, documentação musical e avaliação de conflitos de interesse."
+    "Preservar as limitações de acesso integral e o endereço UNECA [17] indisponível nesta auditoria.",
+    "Obter aprovação editorial e autorização final da versão efetivamente conferida; propostas de estilo não aplicadas são opcionais e não constituem um gate novo.",
+    "Registrar a avaliação de conflitos de interesse específica do ART-042, ainda não documentada."
   ],
   "factChecks": [
     {
@@ -191,28 +191,27 @@
     }
   ],
   "imageRequirements": {
-    "origin": "Proveniência declarada pelo responsável: Hero Google Gemini e Nano Banana 3.0; infográficos ChatGPT; capa do vídeo Microsoft PowerPoint (PPTX). Inventário e hashes no dossiê.",
-    "license": null,
-    "authorization": "Autorizada a preparação, otimização, integração local e PR nesta conversa. Não há autorização de publicação nesta etapa.",
+    "origin": "Produção editorial própria declarada pelo Sul Global: Hero Google Gemini/Nano Banana 3.0; infográficos ChatGPT; capa montada no PowerPoint (PPTX). Origem e condições verificadas no escopo do dossiê.",
+    "license": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros. Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
+    "authorization": "Uso dos quatro materiais e derivados no escopo de preparação e integração editorial autorizado nesta conversa; merge/deploy/publicação permanecem sujeitos à autorização definitiva solicitada pelo responsável.",
     "credit": "Fonte: SGES, (2026).",
     "alt": "Ilustração conceitual de uma instalação de reciclagem de baterias, com módulos, equipamentos de processamento, profissionais e materiais separados.",
     "width": 2688,
     "height": 1512,
     "aspectRatio": "16:9",
     "socialVersion": "Capa de apresentação do YouTube fornecida, com derivado técnico em 16:9 sem cortes.",
-    "usageRisk": "Ilustrações conceituais; não comprovam operação industrial, fluxos comerciais ou resultados. Direitos e termos das ferramentas ainda não encerrados.",
+    "usageRisk": "Imagens conceituais, sem comprovação de instalação industrial. Fundamento de uso documentado em produção própria, termos oficiais e declaração eletrônica; sem presumir exclusividade, licença aberta ou direitos de terceiros. Documentação musical do podcast é separada do uso das quatro imagens.",
     "isDemoConfirmed": true
   },
   "conflictsOfInterestEvaluated": false,
   "editorialRisks": [
     "Avaliação de conflitos de interesse específica deste artigo não fornecida; não herdar avaliação de outro artigo.",
-    "Proveniência declarada não substitui licença contratual ou autorização de publicação.",
-    "Licença da música incorporada ao vídeo não comprovada."
+    "Condições das ferramentas e produção própria não garantem exclusividade ou direitos de terceiros.",
+    "Podcast independente: narração e trilha automática NotebookLM Imersão, declaradas pelo responsável; o artigo oferece somente link externo e imagem local, sem hospedar ou redistribuir o áudio. Não é exigida licença musical individualizada como bloqueio automático a esse link."
   ],
   "researchStatus": "fact-checking",
   "concreteImpediments": [
-    "Limitações de acesso integral e indisponibilidade do endereço UNECA [17] documentadas no dossiê.",
-    "Decisão sobre propostas editoriais, direitos das imagens, documentação musical e avaliação de conflitos ainda pendentes.",
-    "Aprovação editorial e publicação ainda não autorizadas."
+    "Avaliação de conflitos de interesse específica do ART-042 ainda não documentada.",
+    "Aprovação editorial e autorização definitiva de publicação ainda não registradas."
   ]
 }

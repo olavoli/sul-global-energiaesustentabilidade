@@ -1,0 +1,18 @@
+{
+  "recordedAtUtc": "2026-12-23T19:27:24.014430+00:00",
+  "targeted": {
+    "passed": 28,
+    "failed": 0
+  },
+  "contentValidation": "passed",
+  "typescript": "passed",
+  "eslint": "passed",
+  "build": "passed",
+  "smokePreview": "passed:24 endpoints e fluxo administrativo",
+  "smokeI18n": "passed:20 respostas SSR, sem requisições externas",
+  "publicDraft": "404; ausente sitemap/RSS",
+  "researchGate": "blocked: conflitos, questões e estado de pesquisa; licença de imagem não consta mais como bloqueio",
+  "publishGate": "blocked: estado draft e contexto local sem release; licença de imagem não consta mais como bloqueio",
+  "publicationExecuted": false,
+  "ci": "Conferir quality e visual no novo SHA do PR58; não reutilizar checks anteriores."
+}

@@ -1,3 +1,5 @@
+> Direitos e transparência foram reavaliados posteriormente: consulte [encerramento documental atual](encerramento-direitos-relatorio.md). Os resultados abaixo são históricos.
+
 # ART-042 — Revisão científica e editorial final do PR #58
 
 Conferência de 23/12/2026. Branch `codex/art-042-integracao`. Esta atualização substitui o estado das pendências da integração inicial, preservada no commit `f2c7512a8951f667801bb2d2735c1c4bbcdad4b5`.
