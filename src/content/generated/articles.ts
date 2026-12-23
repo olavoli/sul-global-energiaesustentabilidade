@@ -1636,12 +1636,14 @@ export const articleRecords = [
     excerpt:
       "Do cátodo à massa negra, a promessa de circularidade enfrenta uma pergunta incômoda: quem domina as tecnologias de recuperação, quem absorve os resíduos e quem fica com o valor dos materiais que retornam à indústria?",
     contentType: "analysis",
-    status: "draft",
-    draftStage: "writing",
+    status: "published",
+    draftStage: "review-ready",
     author: "olavo-oliveira",
     category: "sustentabilidade",
     tags: ["baterias", "reciclagem", "economia circular", "minerais críticos", "materiais"],
     createdAt: "2026-12-23",
+    publishedAt: "2026-12-23",
+    approvedAt: "2026-12-23",
     corrections: [],
     readingTime: 15,
     cover: {
@@ -1664,7 +1666,7 @@ export const articleRecords = [
         year: 2026,
       },
       license:
-        "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
+        "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
       sources: [
         {
           src: "/images/articles/a-segunda-vida-dos-metais/art-042-hero-720.webp",

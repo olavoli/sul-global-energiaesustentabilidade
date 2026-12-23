@@ -159,11 +159,7 @@
     }
   ],
   "rejectedSources": [],
-  "openQuestions": [
-    "Preservar as limitações de acesso integral e o endereço UNECA [17] indisponível nesta auditoria.",
-    "Obter aprovação editorial e autorização final da versão efetivamente conferida; propostas de estilo não aplicadas são opcionais e não constituem um gate novo.",
-    "Registrar a avaliação de conflitos de interesse específica do ART-042, ainda não documentada."
-  ],
+  "openQuestions": [],
   "factChecks": [
     {
       "statement": "China: mais de 85% da capacidade global de reciclagem, definida como recuperação de materiais.",
@@ -192,8 +188,8 @@
   ],
   "imageRequirements": {
     "origin": "Produção editorial própria declarada pelo Sul Global: Hero Google Gemini/Nano Banana 3.0; infográficos ChatGPT; capa montada no PowerPoint (PPTX). Origem e condições verificadas no escopo do dossiê.",
-    "license": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros. Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
-    "authorization": "Uso dos quatro materiais e derivados no escopo de preparação e integração editorial autorizado nesta conversa; merge/deploy/publicação permanecem sujeitos à autorização definitiva solicitada pelo responsável.",
+    "license": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros. Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
+    "authorization": "Olavo Oliveira autorizou expressamente nesta conversa a publicação do texto, quatro imagens e derivados responsivos, link audiovisual e Nota de Transparência, além de merge/deploy após gates. Registro: docs/editorial/art-042-pre-publicacao/autorizacao-definitiva.json.",
     "credit": "Fonte: SGES, (2026).",
     "alt": "Ilustração conceitual de uma instalação de reciclagem de baterias, com módulos, equipamentos de processamento, profissionais e materiais separados.",
     "width": 2688,
@@ -203,15 +199,14 @@
     "usageRisk": "Imagens conceituais, sem comprovação de instalação industrial. Fundamento de uso documentado em produção própria, termos oficiais e declaração eletrônica; sem presumir exclusividade, licença aberta ou direitos de terceiros. Documentação musical do podcast é separada do uso das quatro imagens.",
     "isDemoConfirmed": true
   },
-  "conflictsOfInterestEvaluated": false,
+  "conflictsOfInterestEvaluated": true,
   "editorialRisks": [
-    "Avaliação de conflitos de interesse específica deste artigo não fornecida; não herdar avaliação de outro artigo.",
     "Condições das ferramentas e produção própria não garantem exclusividade ou direitos de terceiros.",
-    "Podcast independente: narração e trilha automática NotebookLM Imersão, declaradas pelo responsável; o artigo oferece somente link externo e imagem local, sem hospedar ou redistribuir o áudio. Não é exigida licença musical individualizada como bloqueio automático a esse link."
+    "Podcast independente: narração e trilha automática NotebookLM Imersão, declaradas pelo responsável; o artigo oferece somente link externo e imagem local, sem hospedar ou redistribuir o áudio. Não é exigida licença musical individualizada como bloqueio automático a esse link.",
+    "Avaliação humana documentada nesta conversa: Olavo Oliveira, autor e responsável editorial, declara não possuir conflitos de interesse relevantes relacionados ao conteúdo do ART-042. Não é avaliação independente nem afirmação de inexistência absoluta de vínculos.",
+    "Limitações de acesso integral ACS/EUR-Lex e HTTP404 da fonte17 permanecem na auditoria; recortes primários e complementos disponíveis sustentam o escopo verificado. Nenhuma fonte inacessível foi relabelada como integralmente lida.",
+    "O responsável aprovou definitivamente a versão9fb764c; duas propostas de estilo opcionais não foram aplicadas ao texto aprovado."
   ],
-  "researchStatus": "fact-checking",
-  "concreteImpediments": [
-    "Avaliação de conflitos de interesse específica do ART-042 ainda não documentada.",
-    "Aprovação editorial e autorização definitiva de publicação ainda não registradas."
-  ]
+  "researchStatus": "ready-for-writing",
+  "concreteImpediments": []
 }

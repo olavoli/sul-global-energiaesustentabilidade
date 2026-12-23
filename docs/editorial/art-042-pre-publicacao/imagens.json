@@ -10,7 +10,7 @@
     "contribution": "generation",
     "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
-    "publicationAuthorized": false,
+    "publicationAuthorized": true,
     "derivatives": [
       {
         "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero-720.webp",
@@ -34,7 +34,8 @@
     "editorialProducer": "Sul Global Energia e Sustentabilidade",
     "termsReviewedOn": "2026-12-23",
     "rightsBasisVerified": true,
-    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros."
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
+    "publicationAuthorizationEvidence": "autorizacao-definitiva.json — declaração eletrônica de Olavo Oliveira, 2026-12-23"
   },
   {
     "kind": "infografico-1",
@@ -47,7 +48,7 @@
     "contribution": "generation",
     "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
-    "publicationAuthorized": false,
+    "publicationAuthorized": true,
     "derivatives": [
       {
         "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-1-720.webp",
@@ -65,7 +66,8 @@
     "editorialProducer": "Sul Global Energia e Sustentabilidade",
     "termsReviewedOn": "2026-12-23",
     "rightsBasisVerified": true,
-    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros."
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
+    "publicationAuthorizationEvidence": "autorizacao-definitiva.json — declaração eletrônica de Olavo Oliveira, 2026-12-23"
   },
   {
     "kind": "infografico-2",
@@ -78,7 +80,7 @@
     "contribution": "generation",
     "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
-    "publicationAuthorized": false,
+    "publicationAuthorized": true,
     "derivatives": [
       {
         "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-2-720.webp",
@@ -96,7 +98,8 @@
     "editorialProducer": "Sul Global Energia e Sustentabilidade",
     "termsReviewedOn": "2026-12-23",
     "rightsBasisVerified": true,
-    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros."
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
+    "publicationAuthorizationEvidence": "autorizacao-definitiva.json — declaração eletrônica de Olavo Oliveira, 2026-12-23"
   },
   {
     "kind": "video-capa",
@@ -109,7 +112,7 @@
     "contribution": "editing",
     "provenanceEvidence": "Declaração expressa do responsável nesta conversa: produção própria do Sul Global; ferramentas e créditos preservados. licenseVerified=false não significa infração: não foi apresentada licença contratual individualizada; o fundamento de uso e os termos estão documentados.",
     "licenseVerified": false,
-    "publicationAuthorized": false,
+    "publicationAuthorized": true,
     "derivatives": [
       {
         "src": "/images/articles/a-segunda-vida-dos-metais/art-042-video-capa-1200.webp",
@@ -122,6 +125,7 @@
     "editorialProducer": "Sul Global Energia e Sustentabilidade",
     "termsReviewedOn": "2026-12-23",
     "rightsBasisVerified": true,
-    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação em produção condicionada à autorização final. Capa de apresentação fornecida como montagem no Microsoft PowerPoint (PPTX). Condições dos elementos e direitos de terceiros preservados."
+    "rightsBasis": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Capa de apresentação fornecida como montagem no Microsoft PowerPoint (PPTX). Condições dos elementos e direitos de terceiros preservados.",
+    "publicationAuthorizationEvidence": "autorizacao-definitiva.json — declaração eletrônica de Olavo Oliveira, 2026-12-23"
   }
 ]

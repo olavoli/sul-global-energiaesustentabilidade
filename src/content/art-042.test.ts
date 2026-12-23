@@ -26,22 +26,28 @@ const editorialProposals = JSON.parse(
   readFileSync(resolve(dossier, "revisao-final-propostas-editoriais.json"), "utf8"),
 );
 const images = JSON.parse(readFileSync(resolve(dossier, "imagens.json"), "utf8"));
+const authorization = JSON.parse(
+  readFileSync(resolve(dossier, "autorizacao-definitiva.json"), "utf8"),
+);
 const normalize = (text: string) => text.replace(/\s+/g, " ").trim();
 
-describe("ART-042: preparação editorial sem publicação", () => {
-  test("preserva título, subtítulo, autoria e estado de rascunho", () => {
+describe("ART-042: publicação autorizada e preservação", () => {
+  test("preserva título, subtítulo e autoria e exige aprovação rastreável na publicação", () => {
     expect(articleFrontmatterSchema.safeParse(metadata).success).toBe(true);
     expect(metadata.title).toBe(original.paragraphs[2].text);
     expect(metadata.subtitle).toBe(original.paragraphs[3].text);
     expect(metadata.excerpt).toBe(original.paragraphs[6].text);
     expect(metadata.author).toBe("olavo-oliveira");
-    expect(metadata.status).toBe("draft");
-    expect(metadata.draftStage).toBe("writing");
-    expect(metadata.approvedAt).toBeUndefined();
-    expect(metadata.publishedAt).toBeUndefined();
+    expect(metadata.status).toBe("published");
+    expect(metadata.draftStage).toBe("review-ready");
+    expect(metadata.approvedAt).toBe(authorization.registeredOn);
+    expect(metadata.publishedAt).toBe(authorization.registeredOn);
     expect(metadata.canonicalUrl).toBe(`/artigo/${slug}`);
-    expect(getArticleBySlug(slug)).toBeUndefined();
-    expect(getPublishedArticles().some((article) => article.slug === slug)).toBe(false);
+    expect(getArticleBySlug(slug)?.slug).toBe(slug);
+    expect(getPublishedArticles().some((article) => article.slug === slug)).toBe(true);
+    expect(authorization.approvedSha).toBe("9fb764c1f5c2939fde3d21631003070e46a0507f");
+    expect(authorization.responsible).toBe("Olavo Oliveira");
+    expect(metadata.aiDisclosure).toBe(authorization.approvedDisclosure);
   });
 
   test("preserva parágrafos fora das correções documentadas e a primeira versão do bloco audiovisual", () => {
@@ -109,13 +115,13 @@ describe("ART-042: preparação editorial sem publicação", () => {
     expect(metadata.aiDisclosure).toContain("recurso Imersão do Google NotebookLM");
     expect(metadata.aiDisclosure).toContain("preservando a mixagem recebida");
     expect(metadata.aiDisclosure).not.toContain("não foi comprovada documentalmente");
-    expect(metadata.cover.license).toBe(changes.afterCoverLicense);
-    expect(metadata.cover.license).toContain("condicionada à autorização final");
+    expect(metadata.cover.license).toContain("autorizada expressamente por Olavo Oliveira");
+    expect(metadata.cover.license).toContain("condicionada aos gates e ao CI oficiais");
     expect(body.match(/aiProvenanceStatus="verified"/g)).toHaveLength(2);
     for (const image of images) {
       expect(image.editorialProducer).toBe("Sul Global Energia e Sustentabilidade");
       expect(image.rightsBasisVerified).toBe(true);
-      expect(image.publicationAuthorized).toBe(false);
+      expect(image.publicationAuthorized).toBe(true);
     }
   });
 
@@ -169,9 +175,9 @@ describe("ART-042: preparação editorial sem publicação", () => {
     const baseline = JSON.parse(
       readFileSync(resolve(dossier, "preservacao-baseline.json"), "utf8"),
     );
-    expect(articleRecords.filter((r) => r.status === "published" && !r.isDemo)).toEqual(
-      baseline.publishedRecords,
-    );
+    expect(
+      articleRecords.filter((r) => r.status === "published" && !r.isDemo && r.slug !== slug),
+    ).toEqual(baseline.publishedRecords);
     for (const [path, expectedHash] of Object.entries(
       baseline.normalizedTextHashes as Record<string, string>,
     )) {
@@ -182,7 +188,11 @@ describe("ART-042: preparação editorial sem publicação", () => {
     const brief = JSON.parse(
       readFileSync(resolve(root, "content/research", `${slug}.yml`), "utf8"),
     );
-    expect(brief.conflictsOfInterestEvaluated).toBe(false);
+    expect(brief.conflictsOfInterestEvaluated).toBe(true);
+    expect(authorization.conflictsOfInterest.evaluated).toBe(true);
+    expect(authorization.conflictsOfInterest.declaration).toBe(
+      "Declaro não possuir conflitos de interesse relevantes relacionados ao conteúdo deste artigo.",
+    );
     expect(brief.imageRequirements.license).toContain("Produção editorial própria");
     expect(metadata.aiDisclosure).toContain("Google NotebookLM");
     expect(metadata.aiDisclosure).toContain("Codex");

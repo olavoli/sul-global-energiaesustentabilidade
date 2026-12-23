@@ -1,0 +1,16 @@
+{
+  "approvedSha": "9fb764c1f5c2939fde3d21631003070e46a0507f",
+  "approvedDisclosureUnchanged": true,
+  "scientificBodyUnchanged": true,
+  "onlyBodyChange": "Texto de autorização de uso nos atributos license das duas figuras; nenhum conteúdo científico, legenda ou imagem alterado.",
+  "metadataChanges": [
+    "approvedAt",
+    "cover",
+    "draftStage",
+    "publishedAt",
+    "status"
+  ],
+  "authorizationEvidence": "autorizacao-definitiva.json",
+  "paidInference": false,
+  "previousArticlesPreservedByTests": true
+}
