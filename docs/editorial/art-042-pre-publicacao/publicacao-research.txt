@@ -1,0 +1,8 @@
+$ bun run scripts/research-operations.ts validate a-segunda-vida-dos-metais
+Artigo: a-segunda-vida-dos-metais
+Estado: ready-for-writing
+Fontes candidatas: 4
+Fontes confirmadas: 20
+Perguntas abertas: 0
+Review com decisão documentada: não aplicado
+Próxima ação: Iniciar draft factual; publicação e review continuam bloqueados.

@@ -1,0 +1,13 @@
+{
+  "number": 5,
+  "paragraphIndex": 113,
+  "originalText": "International Energy Agency (IEA). Global Critical Minerals Outlook 2025 — Executive Summary [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+  "originalUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+  "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:37.359785+00:00"
+}

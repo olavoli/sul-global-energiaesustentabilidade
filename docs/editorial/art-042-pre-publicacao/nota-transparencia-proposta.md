@@ -1,0 +1,5 @@
+# ART-042 — Nota de Transparência atualizada para autorização final
+
+Criação visual: A Hero foi criada pelo Sul Global Energia e Sustentabilidade com Google Gemini e Nano Banana 3.0. Os infográficos 1 e 2 foram criados pelo Sul Global com ChatGPT. A capa do vídeo foi montada no Microsoft PowerPoint (PPTX). São ilustrações conceituais editoriais, não registros fotográficos documentais de instalações reais.
+
+Pesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. Os cenários industriais e mercados potenciais têm caráter analítico e prospectivo, não confirmando empreendimentos em operação. O Podcast Baruch é uma produção audiovisual independente do Sul Global, complementar ao artigo. Sua narração e música de fundo foram produzidas pelo recurso Imersão do Google NotebookLM; a trilha foi incorporada automaticamente, sem aquisição ou inserção manual de música externa. O Codex realizou apenas a montagem audiovisual, preservando a mixagem recebida. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.

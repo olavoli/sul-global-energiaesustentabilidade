@@ -1,0 +1,41 @@
+[
+  {
+    "name": "unctad-2026",
+    "url": "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf",
+    "consultedAtUtc": "2026-12-23T15:29:45.782670+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "iea-2026",
+    "url": "https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf",
+    "consultedAtUtc": "2026-12-23T15:29:45.793671+00:00",
+    "status": 200,
+    "finalUrl": "https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf",
+    "contentType": "application/pdf",
+    "bytes": 19729651,
+    "sha256": "bb4ee999e61a9fa6272a7fe2f63486d2d462e432f321c5cd61262295486b27ca",
+    "error": "No module named 'fitz'"
+  },
+  {
+    "name": "epe-2026",
+    "url": "https://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/publicacoes/PublicacoesArquivos/publicacao-1017/Nota_tecnica_Baterias_SMA%201.pdf",
+    "consultedAtUtc": "2026-12-23T15:29:45.796682+00:00",
+    "status": 200,
+    "finalUrl": "https://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/publicacoes/PublicacoesArquivos/publicacao-1017/Nota_tecnica_Baterias_SMA%201.pdf",
+    "contentType": "application/pdf",
+    "bytes": 2795515,
+    "sha256": "c04fa7de3884cfc110e8461e31f248ec1787f2b805cf0d5bbeba86045b1f3dad",
+    "error": "No module named 'fitz'"
+  },
+  {
+    "name": "eu-regulamento",
+    "url": "https://data.consilium.europa.eu/doc/document/PE-2-2023-INIT/en/pdf",
+    "consultedAtUtc": "2026-12-23T15:29:46.984188+00:00",
+    "status": 200,
+    "finalUrl": "https://data.consilium.europa.eu/doc/document/PE-2-2023-INIT/en/pdf",
+    "contentType": "application/pdf",
+    "bytes": 1111059,
+    "sha256": "5bfb10cbc4c30d67b096432f6d47f23d0e84af0a2a620da4fc99457368e95b7f",
+    "error": "No module named 'fitz'"
+  }
+]

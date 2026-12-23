@@ -1,0 +1,13 @@
+{
+  "number": 3,
+  "paragraphIndex": 111,
+  "originalText": "International Energy Agency (IEA). Global EV Outlook 2025 — Electric Vehicle Batteries [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+  "originalUrl": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+  "url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:37.239732+00:00"
+}

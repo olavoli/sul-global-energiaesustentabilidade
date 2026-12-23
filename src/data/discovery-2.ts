@@ -400,4 +400,20 @@ export default [
         "Sustancias creadas para resistir el paso del tiempo, el agua y el calor se han convertido en un pasivo ambiental persistente.",
     },
   },
+  {
+    slug: "a-segunda-vida-dos-metais",
+    sourceTitle: "A segunda vida dos metais",
+    sourceExcerpt:
+      "Do cátodo à massa negra, a promessa de circularidade enfrenta uma pergunta incômoda: quem domina as tecnologias de recuperação, quem absorve os resíduos e quem fica com o valor dos materiais que retornam à indústria?",
+    en: {
+      title: "The second life of metals",
+      excerpt:
+        "From the cathode to black mass, the promise of circularity raises an uncomfortable question: who controls recovery technologies, who receives the waste, and who retains the value of materials returned to industry?",
+    },
+    es: {
+      title: "La segunda vida de los metales",
+      excerpt:
+        "Del cátodo a la masa negra, la promesa de circularidad plantea una pregunta incómoda: ¿quién domina las tecnologías de recuperación, quién recibe los residuos y quién se queda con el valor de los materiales que vuelven a la industria?",
+    },
+  },
 ];

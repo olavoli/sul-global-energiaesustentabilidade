@@ -37,6 +37,7 @@ test("bibliografia manual do ART-031 conserva os 22 números e não desativa out
   ).toEqual([
     "a-inteligencia-artificial-tem-sede-a-disputa-por-agua-e-energia-na-nova-geografia-dos-data-centers",
     "a-pandemia-salvou-o-sus",
+    "a-segunda-vida-dos-metais",
     "a-termodinamica-do-dinheiro-o-que-falta-para-o-hidrogenio-verde-decolar-em-santa-catarina-ate-2030",
     "agrivoltaica-e-possivel-colher-alimentos-e-eletricidade-na-mesma-terra",
     "hidrogenio-verde-em-santa-catarina-da-pesquisa-a-industria",

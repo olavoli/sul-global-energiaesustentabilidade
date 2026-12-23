@@ -201,7 +201,7 @@ test("review e gerador exigem aprovação; protótipo compacto não entra no ín
 test("política SEO, canonical, artigos e registro público não promovem protótipo", () => {
   const topics = getPublishedTagTopics();
   expect(topics).toHaveLength(108);
-  expect(topics.filter((t) => t.indexable)).toHaveLength(41);
+  expect(topics.filter((t) => t.indexable)).toHaveLength(43);
   const t = getTagTopic("redes-eletricas")!;
   expect(t.articles.length).toBeGreaterThanOrEqual(2);
   expect(tagPageHead(t, true).meta).toContainEqual({ name: "robots", content: "index, follow" });

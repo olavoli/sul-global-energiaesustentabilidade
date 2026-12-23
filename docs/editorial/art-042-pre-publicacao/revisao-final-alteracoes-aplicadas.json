@@ -1,0 +1,54 @@
+[
+  {
+    "before": "A hidrometalurgia utiliza dissolução, precipitação, extração e outras separações químicas. A seletividade é sua vantagem possível, sobretudo para lítio, níquel, manganês e cobalto. Entretanto, eficiência medida em laboratório não dispensa contabilizar reagentes, água, energia, efluentes e qualidade dos produtos. Há processos que combinam operações mecânicas, térmicas e químicas; não se deve tratar essas rotas como caixas independentes competindo em condições idênticas [3,7].",
+    "after": "A hidrometalurgia utiliza dissolução, precipitação, extração e outras separações químicas. A seletividade é sua vantagem possível, sobretudo para lítio, níquel, manganês e cobalto. Entretanto, eficiência medida em laboratório não dispensa contabilizar reagentes, água, energia, efluentes e qualidade dos produtos. Há processos que combinam operações mecânicas, térmicas e químicas; não se deve tratar essas rotas como caixas independentes competindo em condições idênticas [3,11,19].",
+    "reason": "Retira [7], dedicado à regeneração direta. [3] sustenta rotas combinadas; [11] aborda avaliação industrial hidrometalúrgica (acesso integral limitado); [19] seção3.3/figura3-3 contextualiza separações e resíduos. Não declara leitura integral ACS/BID.",
+    "applied": true
+  },
+  {
+    "before": "A reciclagem direta procura preservar ou restaurar a estrutura dos materiais ativos, sobretudo do cátodo, evitando decomposição e ressíntese. A proposta é atraente: uma bateria não contém apenas elementos valiosos, contém materiais nos quais já se investiu energia para controlar composição e arquitetura. Operar isso em escala, porém, requer separação por química, avaliação do envelhecimento, qualidade consistente e validação de desempenho. Revisões de 2025 e 2026 apresentam perspectivas promissoras, mas indicam barreiras relevantes entre demonstrações e operação industrial ampla [8,9].",
+    "after": "A reciclagem direta procura preservar ou restaurar a estrutura dos materiais ativos, sobretudo do cátodo, evitando decomposição e ressíntese. A proposta é atraente: uma bateria não contém apenas elementos valiosos, contém materiais nos quais já se investiu energia para controlar composição e arquitetura. Operar isso em escala, porém, requer separação por química, avaliação do envelhecimento, qualidade consistente e validação de desempenho. Revisões de 2025 e 2026 apresentam perspectivas promissoras, mas indicam barreiras relevantes entre demonstrações e operação industrial ampla [7,8,9].",
+    "reason": "Transfere [7] ao tema efetivamente tratado pelo trabalho, mantendo DOI corrigido e as demais fontes.",
+    "applied": true
+  },
+  {
+    "before": "A China ocupa posição excepcional: além de concentrar etapas essenciais da fabricação de células e materiais ativos, reúne a maior parte da capacidade mundial de reciclagem. Segundo o Global EV Outlook 2026, mais de 85% dessa capacidade estava no país numa estimativa cuja definição de \"capacidade\" deve ser respeitada: não é taxa de baterias efetivamente recuperadas nem medida de desempenho ambiental [14]. A integração entre fabricantes, sucata industrial e processamento explica a vantagem de escala.",
+    "after": "A China ocupa posição excepcional: além de concentrar etapas essenciais da fabricação de células e materiais ativos, reúne a maior parte da capacidade mundial de reciclagem. Segundo o Global EV Outlook 2026, mais de 85% dessa capacidade estava no país numa estimativa cuja definição de \"capacidade\" corresponde à recuperação de materiais: não é taxa de baterias efetivamente recuperadas nem medida de desempenho ambiental [14]. A integração entre fabricantes, sucata industrial e processamento explica a vantagem de escala.",
+    "reason": "IEA2026, p.224, nota44: capacidade de recuperação de materiais, não taxa de reciclagem efetiva.",
+    "applied": true
+  },
+  {
+    "before": "O lítio ganhou protagonismo sul-americano nas discussões sobre Chile, Argentina e Bolívia. Possuir salares (deserto de sal), porém, não equivale a fabricar baterias, recuperar materiais ou controlar tecnologia de reciclagem. A cadeia envolve plantas químicas, equipamentos, laboratórios, profissionais, transporte e acesso a compradores; a distância entre extração e produto acabado é preenchida por decisões industriais e investimentos de longo prazo. O Banco Interamericano de Desenvolvimento publicou revisão regional sobre reuso e reciclagem, destacando iniciativas e capacidades desiguais [19], e aponta a dependência de parte dos agentes regionais em relação a instalações externas para recuperar materiais de maior valor [20]. Esses documentos não autorizam declarar que toda a região carece de reciclagem; revelam, isto sim, o problema de reter no território as etapas mais sofisticadas.",
+    "after": "O lítio ganhou protagonismo sul-americano nas discussões sobre Chile, Argentina e Bolívia. Possuir salares (deserto de sal), porém, não equivale a fabricar baterias, recuperar materiais ou controlar tecnologia de reciclagem. A cadeia envolve plantas químicas, equipamentos, laboratórios, profissionais, transporte e acesso a compradores; a distância entre extração e produto acabado é preenchida por decisões industriais e investimentos de longo prazo. Na revisão regional de 2024, o Banco Interamericano de Desenvolvimento descreveu iniciativas e capacidades desiguais de reuso e reciclagem [19], e aponta a dependência de parte dos agentes regionais em relação a instalações externas para recuperar materiais de maior valor [20]. Esses documentos não autorizam declarar que toda a região carece de reciclagem; revelam, isto sim, o problema de reter no território as etapas mais sofisticadas.",
+    "reason": "Ancora temporalmente o diagnóstico da seção4.1 do BID; não o apresenta como inventário atualizado em2026.",
+    "applied": true
+  },
+  {
+    "reference": 14,
+    "before": "14. International Energy Agency (IEA). Global EV Outlook 2026 — Electric vehicle batteries [Internet]. Paris: IEA; 2026 [acesso em 16 dez. 2026]. Disponível em: [https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries)",
+    "after": "14. International Energy Agency (IEA). Global EV Outlook 2026. Chapter 9: EV and battery outlook. p. 224, nota 44 [Internet]. Paris: IEA; 2026 [acesso em 23 dez. 2026]. Disponível em: [https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf#page=224](https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf#page=224)",
+    "reason": "Endereço/metadados oficiais indicados e auditados nesta revisão; trabalho original preservado.",
+    "applied": true
+  },
+  {
+    "reference": 16,
+    "before": "16. United Nations Conference on Trade and Development (UNCTAD). Global Trade Update, June 2026: The shifting dynamics of critical minerals trade [Internet]. Geneva: UNCTAD; 2026 [acesso em 16 dez. 2026]. Disponível em: [https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade](https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade)",
+    "after": "16. United Nations Conference on Trade and Development (UNCTAD). Global Trade Update, June 2026: The shifting dynamics of critical minerals trade [Internet]. Geneva: UNCTAD; 2026 [acesso em 16 dez. 2026]. Disponível em: [https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4](https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4)",
+    "reason": "Endereço/metadados oficiais indicados e auditados nesta revisão; trabalho original preservado.",
+    "applied": true
+  },
+  {
+    "reference": 17,
+    "before": "17. United Nations Economic Commission for Africa (UNECA). DRC/Zambia battery-electric vehicle value-chain initiative [Internet]. Addis Ababa: UNECA; 2025 [acesso em 16 dez. 2026]. Disponível em: [https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and](https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and)",
+    "after": "17. United Nations Economic Commission for Africa (UNECA). DRC/Zambia battery-electric vehicle value-chain initiative [Internet]. Addis Ababa: UNECA; 2025 [acesso em 16 dez. 2026]. Disponível em: [https://uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and](https://uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and)",
+    "reason": "Endereço/metadados oficiais indicados e auditados nesta revisão; trabalho original preservado.",
+    "applied": true
+  },
+  {
+    "reference": 19,
+    "before": "19. Banco Interamericano de Desarrollo (BID). Reciclaje y reuso de baterías de litio en América Latina y el Caribe: revisión analítica de prácticas globales y regionales [Internet]. Washington, DC: BID; 2024 [acesso em 16 dez. 2026]. Disponível em: [https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf](https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf)",
+    "after": "19. López Hernández V, Hilbert I, Gascón Castillero L, Manhart A, García D, Nkongdem B, et al. Reciclaje y reúso de baterías de litio en América Latina y el Caribe: revisión analítica de prácticas globales y regionales [Internet]. Washington, DC: Banco Interamericano de Desarrollo; 2024. Nota técnica IDB-TN-2893. doi: 10.18235/0005660. [acesso em 23 dez. 2026]. Disponível em: [https://doi.org/10.18235/0005660](https://doi.org/10.18235/0005660)",
+    "reason": "Endereço/metadados oficiais indicados e auditados nesta revisão; trabalho original preservado.",
+    "applied": true
+  }
+]

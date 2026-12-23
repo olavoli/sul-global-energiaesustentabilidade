@@ -1,0 +1,24 @@
+[
+  {
+    "file": "epe-2026.pdf",
+    "pages": 66,
+    "matches": []
+  },
+  {
+    "file": "eu-regulamento.pdf",
+    "error": "Stream has ended unexpectedly",
+    "matches": []
+  },
+  {
+    "file": "iea-2026.pdf",
+    "pages": 295,
+    "matches": [
+      {
+        "page": 224,
+        "excerpts": [
+          "China hosts over 85% of global recycling capacity; footnote 44: recycling capacity refers to material recovery."
+        ]
+      }
+    ]
+  }
+]

@@ -10,7 +10,7 @@ import {
 } from "@tanstack/react-router";
 import { tagDescriptions, tagEditorialDescription } from "./tag-descriptions";
 import { taxonomyCatalog, taxonomyLocales } from "./taxonomy-catalog";
-import { getPublishedTagTopics } from "./tags";
+import { buildTagTopics, getPublishedTagTopics } from "./tags";
 import { discoveryTopics } from "./discovery";
 import { getTopicEntry } from "./topic-entries";
 import { TaxonomyPage } from "../components/article/TaxonomyPage";
@@ -35,8 +35,13 @@ test("107 IDs e 321 descrições correspondem literalmente ao pacote revisado", 
     (t) => !tagDescriptions.some((entry) => entry.termId === `tag:${t.slug}`),
   );
   expect(withoutDescription.map((t) => t.slug)).toEqual(["materiais"]);
-  expect(withoutDescription[0].indexable).toBe(false);
+  expect(withoutDescription[0].indexable).toBe(true);
+  const oneArticle = buildTagTopics(
+    withoutDescription[0].articles.filter((a) => a.slug !== "a-segunda-vida-dos-metais"),
+  );
+  expect(oneArticle.find((t) => t.slug === "materiais")?.indexable).toBe(false);
   expect(withoutDescription[0].articles.map((a) => a.slug)).toEqual([
+    "a-segunda-vida-dos-metais",
     "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
   ]);
   for (const block of blocks) {

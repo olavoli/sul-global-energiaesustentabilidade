@@ -1,0 +1,212 @@
+{
+  "articleSlug": "a-segunda-vida-dos-metais",
+  "researchQuestion": "Em que condições a recuperação de materiais de baterias pode contribuir para circularidade com segurança, qualidade e viabilidade?",
+  "scope": "Integração fiel do Word ART-042 e auditoria bibliográfica para revisão, sem publicação.",
+  "audience": "Leitores do Sul Global – Energia e Sustentabilidade",
+  "keyQuestions": [
+    "Como diferenciar recuperação de material, eficiência de reciclagem, coleta e segunda vida?",
+    "Quais limites técnicos, ambientais, econômicos e territoriais precisam ser documentados?"
+  ],
+  "requiredData": [
+    "Correspondência entre 23 referências científicas/institucionais e citações, mais vídeo [24]",
+    "Escopo e ano dos indicadores geográficos e metas regulatórias"
+  ],
+  "requiredSourceTypes": [
+    "Fontes primárias científicas, institucionais e regulatórias"
+  ],
+  "candidateSources": [
+    {
+      "title": "International Energy Agency (IEA). Recycling of Critical Minerals — Executive Summary [Internet]. Paris: IEA; 2024 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+      "note": "Preservada do Word; verificação individual no dossiê."
+    },
+    {
+      "title": "European Union. Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries [Internet]. Brussels: Official Journal of the European Union; 2023 [acesso em 16 dez. 2026].",
+      "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+      "note": "Preservada do Word; verificação individual no dossiê."
+    },
+    {
+      "title": "United Nations Economic Commission for Africa (UNECA). DRC/Zambia battery-electric vehicle value-chain initiative [Internet]. Addis Ababa: UNECA; 2025 [acesso em 16 dez. 2026].",
+      "url": "https://uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+      "note": "Endereço recuperado indicado pelo responsável; HTTP404 nesta verificação. Trecho institucional indexado confirma atividade de2025, não operação de fábrica."
+    },
+    {
+      "title": "EUR-Lex. Sustainability rules for batteries and waste batteries — explanatory summary [Internet]. Brussels: European Union; [acesso em 16 dez. 2026].",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4704179",
+      "note": "Preservada do Word; verificação individual no dossiê."
+    }
+  ],
+  "confirmedSources": [
+    {
+      "title": "International Energy Agency (IEA). Recycling of Critical Minerals [Internet]. Paris: IEA; 2024 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/recycling-of-critical-minerals",
+      "organization": "International Energy Agency",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "International Energy Agency (IEA). Global EV Outlook 2025 — Electric Vehicle Batteries [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+      "organization": "International Energy Agency",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "International Energy Agency (IEA). Beyond NMC batteries: supply-chain issues for emerging battery technologies. In: Global Critical Minerals Outlook 2025 [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies",
+      "organization": "International Energy Agency",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "International Energy Agency (IEA). Global Critical Minerals Outlook 2025 — Executive Summary [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+      "organization": "International Energy Agency",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling. ACS Energy Fuels [Internet]. 2026 [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.energyfuels.5c04050",
+      "organization": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Review and Perspectives on Direct Regeneration of Spent Ternary Cathode Materials. ACS Energy Fuels [Internet]. 2025;39(1):104 [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.energyfuels.4c04598",
+      "organization": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization. ACS Energy Lett [Internet]. 2025 [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acsenergylett.4c03176",
+      "organization": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes. ACS Energy Lett [Internet]. 2026 [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acsenergylett.5c03663",
+      "organization": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating Methods and Location. Environ Sci Technol [Internet]. 2025 [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.est.4c13838",
+      "organization": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling. Environ Sci Technol [Internet]. 2026 [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.est.5c10922",
+      "organization": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Empresa de Pesquisa Energética (EPE). Sistemas de Armazenamento de Energia em Baterias: questões socioambientais e tendências no licenciamento ambiental [Internet]. Rio de Janeiro: EPE; 2026 [acesso em 16 dez. 2026].",
+      "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/sistemas-de-armazenamento-de-energia-em-baterias-questoes-socioambientais-e-tendencias-no-licenciamento-ambiental",
+      "organization": "Empresa de Pesquisa Energética",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Government of India, Ministry of Environment, Forest and Climate Change. Battery Waste Management Rules 2022 [Internet]. New Delhi: Press Information Bureau; 2022 [acesso em 16 dez. 2026].",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+      "organization": "Governo da Índia / PIB",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "United Nations Economic Commission for Africa (UNECA). Zambia and DRC transboundary battery/EV special economic zone [Internet]. Addis Ababa: UNECA; 2024 [acesso em 16 dez. 2026].",
+      "url": "https://archive.uneca.org/archive2/stories/zambia-and-drc-to-implement-an-innovative-transboundary-battery-and-electric-vehicle-special.html",
+      "organization": "UNECA",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Banco Interamericano de Desarrollo (BID). De la Batería al Potencial — circularidad en América Latina y Caribe [Internet]. Washington, DC: BID; [acesso em 16 dez. 2026].",
+      "url": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+      "organization": "Banco Interamericano de Desenvolvimento",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Brasil. Lei nº 12.305, de 2 de agosto de 2010. Institui a Política Nacional de Resíduos Sólidos [Internet]. Brasília: Diário Oficial da União; 2010 [acesso em 16 dez. 2026].",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm",
+      "organization": "Brasil / Ibama",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama). Pilhas e baterias — orientação sobre logística reversa e Resolução Conama 401/2008 [Internet]. Brasília: Ibama; [acesso em 16 dez. 2026].",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/emissoes-e-residuos/residuos/pilhas-e-baterias",
+      "organization": "Brasil / Ibama",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "A Ética de Espinosa na reciclagem de baterias e materiais. Quando entra a razão. Vídeo no Youtube.  https://www.youtube.com/watch?v=IXh8ncgX73M",
+      "url": "https://www.youtube.com/watch?v=IXh8ncgX73M",
+      "organization": "Sul Global – Energia e Sustentabilidade",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "International Energy Agency (IEA). Global EV Outlook 2026. Chapter 9: EV and battery outlook. p. 224, nota 44 [Internet]. Paris: IEA; 2026 [acesso em 23 dez. 2026].",
+      "url": "https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf#page=224",
+      "organization": "IEA",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "United Nations Conference on Trade and Development (UNCTAD). Global Trade Update, June 2026: The shifting dynamics of critical minerals trade [Internet]. Geneva: UNCTAD; 2026 [acesso em 16 dez. 2026].",
+      "url": "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4",
+      "organization": "UNCTAD",
+      "verifiedAt": "2026-12-23"
+    },
+    {
+      "title": "López Hernández V, Hilbert I, Gascón Castillero L, Manhart A, García D, Nkongdem B, et al. Reciclaje y reúso de baterías de litio en América Latina y el Caribe: revisión analítica de prácticas globales y regionales [Internet]. Washington, DC: Banco Interamericano de Desarrollo; 2024. Nota técnica IDB-TN-2893. doi: 10.18235/0005660. [acesso em 23 dez. 2026].",
+      "url": "https://doi.org/10.18235/0005660",
+      "organization": "BID",
+      "verifiedAt": "2026-12-23"
+    }
+  ],
+  "rejectedSources": [],
+  "openQuestions": [],
+  "factChecks": [
+    {
+      "statement": "China: mais de 85% da capacidade global de reciclagem, definida como recuperação de materiais.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.cleanenergyministerial.org/content/uploads/2026/05/globalevoutlook2026.pdf"
+      ],
+      "note": "IEA Global EV Outlook 2026, p.224 e nota 44; capacidade não é volume efetivamente processado."
+    },
+    {
+      "statement": "Participações de níquel e cobalto em 2025 atribuídas à UNCTAD.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://unctad.org/system/files/official-document/ditcinfd2026d6_en.pdf#page=4"
+      ],
+      "note": "Verificação pontual do trecho indexado oficial UNCTAD p.4 e confirmação editorial recebida. Download direto403; não representa leitura integral do PDF. Produção mineral em2025: Indonésia67% níquel; RDC74% cobalto. Não se refere a reservas, refino ou capacidade industrial."
+    },
+    {
+      "statement": "Diagnóstico regional do BID e natureza histórica da seção4.1.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://doi.org/10.18235/0005660"
+      ],
+      "note": "DOI e autoria conferidos na página oficial BID. Seções3.3 e4.1 consultadas via trechos indexados da publicação institucional; download403; diagnóstico histórico de2024, não inventário atual."
+    }
+  ],
+  "imageRequirements": {
+    "origin": "Produção editorial própria declarada pelo Sul Global: Hero Google Gemini/Nano Banana 3.0; infográficos ChatGPT; capa montada no PowerPoint (PPTX). Origem e condições verificadas no escopo do dossiê.",
+    "license": "Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Hero gerada com Google Gemini/Nano Banana 3.0, conforme Termos Google e condições Gemini: https://policies.google.com/terms?hl=pt-BR e https://support.google.com/gemini/answer/14286560?hl=pt-BR . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros. Produção editorial própria do Sul Global Energia e Sustentabilidade; uso no ART-042 e derivados responsivos no escopo de preparação e integração autorizado pelo responsável nesta conversa. Publicação do ART-042, quatro imagens e derivados responsivos autorizada expressamente por Olavo Oliveira em 2026-12-23, conforme dossiê de aprovação, condicionada aos gates e ao CI oficiais. Infográficos criados com ChatGPT, conforme Termos de Uso OpenAI: https://openai.com/policies/row-terms-of-use/ . Sem atribuição de licença Creative Commons, exclusividade ou direitos de terceiros.",
+    "authorization": "Olavo Oliveira autorizou expressamente nesta conversa a publicação do texto, quatro imagens e derivados responsivos, link audiovisual e Nota de Transparência, além de merge/deploy após gates. Registro: docs/editorial/art-042-pre-publicacao/autorizacao-definitiva.json.",
+    "credit": "Fonte: SGES, (2026).",
+    "alt": "Ilustração conceitual de uma instalação de reciclagem de baterias, com módulos, equipamentos de processamento, profissionais e materiais separados.",
+    "width": 2688,
+    "height": 1512,
+    "aspectRatio": "16:9",
+    "socialVersion": "Capa de apresentação do YouTube fornecida, com derivado técnico em 16:9 sem cortes.",
+    "usageRisk": "Imagens conceituais, sem comprovação de instalação industrial. Fundamento de uso documentado em produção própria, termos oficiais e declaração eletrônica; sem presumir exclusividade, licença aberta ou direitos de terceiros. Documentação musical do podcast é separada do uso das quatro imagens.",
+    "isDemoConfirmed": true
+  },
+  "conflictsOfInterestEvaluated": true,
+  "editorialRisks": [
+    "Condições das ferramentas e produção própria não garantem exclusividade ou direitos de terceiros.",
+    "Podcast independente: narração e trilha automática NotebookLM Imersão, declaradas pelo responsável; o artigo oferece somente link externo e imagem local, sem hospedar ou redistribuir o áudio. Não é exigida licença musical individualizada como bloqueio automático a esse link.",
+    "Avaliação humana documentada nesta conversa: Olavo Oliveira, autor e responsável editorial, declara não possuir conflitos de interesse relevantes relacionados ao conteúdo do ART-042. Não é avaliação independente nem afirmação de inexistência absoluta de vínculos.",
+    "Limitações de acesso integral ACS/EUR-Lex e HTTP404 da fonte17 permanecem na auditoria; recortes primários e complementos disponíveis sustentam o escopo verificado. Nenhuma fonte inacessível foi relabelada como integralmente lida.",
+    "O responsável aprovou definitivamente a versão9fb764c; duas propostas de estilo opcionais não foram aplicadas ao texto aprovado."
+  ],
+  "researchStatus": "ready-for-writing",
+  "concreteImpediments": []
+}

@@ -1,0 +1,143 @@
+{
+  "number": 10,
+  "paragraphIndex": 118,
+  "originalText": "Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating Methods and Location. Environ Sci Technol [Internet]. 2025 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acs.est.4c13838",
+  "originalUrl": "https://doi.org/10.1021/acs.est.4c13838",
+  "url": "https://doi.org/10.1021/acs.est.4c13838",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.est.4c13838",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "registrationHttp": {
+    "status": 200,
+    "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.est.4c13838",
+    "contentType": "application/json",
+    "title": null,
+    "bodyBytesRead": 18879
+  },
+  "doiMetadata": {
+    "DOI": "10.1021/acs.est.4c13838",
+    "title": [
+      "Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating the Impact of Recycling Methods and Location"
+    ],
+    "container-title": [
+      "Environmental Science &amp; Technology"
+    ],
+    "publisher": "American Chemical Society (ACS)",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-8063-2512",
+        "authenticated-orcid": true,
+        "given": "Francis",
+        "family": "Hanna",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Civil & Environmental Engineering",
+            "place": [
+              "East Lansing, United States"
+            ]
+          },
+          {
+            "name": "Michigan State University",
+            "place": [
+              "East Lansing, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Calvin",
+        "family": "Somers",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Applied Engineering",
+            "place": [
+              "East Lansing, United States"
+            ]
+          },
+          {
+            "name": "Michigan State University",
+            "place": [
+              "East Lansing, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5123-0146",
+        "authenticated-orcid": true,
+        "given": "Annick",
+        "family": "Anctil",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Civil & Environmental Engineering",
+            "place": [
+              "East Lansing, United States"
+            ]
+          },
+          {
+            "name": "Michigan State University",
+            "place": [
+              "East Lansing, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          22
+        ]
+      ]
+    },
+    "volume": "59",
+    "issue": "28",
+    "page": "14432-14443",
+    "article-number": null,
+    "URL": "https://doi.org/10.1021/acs.est.4c13838"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:39.394304+00:00"
+}

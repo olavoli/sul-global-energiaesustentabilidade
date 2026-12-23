@@ -1,0 +1,15 @@
+{
+  "number": 15,
+  "paragraphIndex": 123,
+  "originalText": "Government of India, Ministry of Environment, Forest and Climate Change. Battery Waste Management Rules 2022 [Internet]. New Delhi: Press Information Bureau; 2022 [acesso em 16 dez. 2026]. Disponível em: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+  "originalUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+  "http": {
+    "status": 200,
+    "finalUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433&reg=48&lang=2",
+    "contentType": "text/html; charset=utf-8",
+    "title": "Press Release Page | Press Information Bureau",
+    "bodyBytesRead": 92988
+  },
+  "consultedAtUtc": "2026-12-23T15:07:41.672495+00:00"
+}

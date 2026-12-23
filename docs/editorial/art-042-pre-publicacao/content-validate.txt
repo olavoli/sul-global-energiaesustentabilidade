@@ -1,0 +1,32 @@
+$ bun run scripts/verbetes/generate.ts --check && bun run scripts/generate-content.ts --check
+Verbetes gerenciados: 4 com aprovação humana; 0 traduções validadas automaticamente; protótipos fora do cadastro público.
+Traduções validadas: 4; atestação editorial/técnica e publicação são gates independentes.
+[warning] content\articles\a-pandemia-salvou-o-sus.mdx: imagem e licença pendentes. Ação: selecione mídia local licenciada antes da revisão.
+Validação editorial: 55 artigos (12 demos), 6 templates excluídos do índice, 28 warnings, 0 erros.
+[warning] content\articles\a-segunda-vida-dos-metais.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\amazonia-mercado-de-carbono-e-o-risco-de-integridade.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\amazonia-mercado-de-carbono-e-o-risco-de-integridade.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\baterias-de-sodio-a-nova-fronteira-do-armazenamento.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\baterias-de-sodio-a-nova-fronteira-do-armazenamento.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\captura-de-carbono-realidade-tecnica-ou-narrativa.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\captura-de-carbono-realidade-tecnica-ou-narrativa.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\eolica-offshore-brasileira-marco-regulatorio-em-construcao.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\eolica-offshore-brasileira-marco-regulatorio-em-construcao.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\financiamento-verde-e-o-custo-do-capital-no-sul-global.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\financiamento-verde-e-o-custo-do-capital-no-sul-global.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\fusao-nuclear-o-que-mudou-em-2026.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\fusao-nuclear-o-que-mudou-em-2026.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\hidrogenio-verde-no-brasil-promessa-e-realidade.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\hidrogenio-verde-no-brasil-promessa-e-realidade.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\leilao-a-6-analise-resultado-preliminar.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\leilao-a-6-analise-resultado-preliminar.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\materiais-criticos-e-a-nova-geopolitica-mineral.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\materiais-criticos-e-a-nova-geopolitica-mineral.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\rascunho-como-funciona-matriz-eletrica-brasileira.mdx: nenhuma fonte estruturada registrada. Ação: apure e registre fontes reais antes da revisão.
+[warning] content\articles\rascunho-como-funciona-matriz-eletrica-brasileira.mdx: imagem e licença pendentes. Ação: selecione mídia local licenciada antes da revisão.
+[warning] content\articles\redes-inteligentes-e-o-desafio-do-consumidor-ativo.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\redes-inteligentes-e-o-desafio-do-consumidor-ativo.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\supercondutores-a-temperatura-ambiente-uma-decada-depois.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\supercondutores-a-temperatura-ambiente-uma-decada-depois.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.
+[warning] content\articles\transicao-energetica-justa-alem-do-slogan.mdx: conteúdo demonstrativo, nunca oficial. Ação: preserve isDemo e não publique como conteúdo real.
+[warning] content\articles\transicao-energetica-justa-alem-do-slogan.mdx: licença de capa desconhecida; bloqueio para conteúdo real. Ação: substitua a imagem ou registre uma licença verificável.

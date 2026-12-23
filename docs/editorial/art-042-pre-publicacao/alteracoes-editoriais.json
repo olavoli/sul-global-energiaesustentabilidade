@@ -1,0 +1,70 @@
+[
+  {
+    "id": "REF-07-URL",
+    "classification": "correção bibliográfica de endereço",
+    "before": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050*",
+    "after": "https://doi.org/10.1021/acs.energyfuels.4c04598",
+    "reason": "O artigo identificado pelo título e por Energy & Fuels 39(1):104–131 possui DOI 4c04598 na ACS e no Crossref. Não foi substituído o trabalho científico; título e texto originais foram preservados.",
+    "primaryEvidence": "https://pubs.acs.org/enfuem/article/39/1/104/3695009/Review-and-Perspectives-on-Direct-Regeneration-of"
+  },
+  {
+    "id": "DUP-01",
+    "classification": "remoção de duplicação autorizada",
+    "beforeParagraphs": [
+      102,
+      103
+    ],
+    "keptParagraphs": [
+      97,
+      98
+    ],
+    "reason": "Decisão expressa: usar a primeira versão e manter [24] do vídeo."
+  },
+  {
+    "id": "LAYOUT-01",
+    "classification": "adaptação de apresentação",
+    "reason": "Parágrafos vazios e marcações/layout de inserção substituídos por figuras responsivas. Nota provisória de conferência do parágrafo 135 mantida no dossiê, fora do texto de leitura."
+  },
+  {
+    "id": "REF-06-METADADOS",
+    "classification": "complementação bibliográfica do mesmo trabalho",
+    "before": "Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling. ACS Energy Fuels [Internet]. 2026 [acesso em 16 dez. 2026].",
+    "after": "Zhan Z, Li X, Roy R, Cremer M, Chiodo A, Hui C, et al. Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling. Energy &amp; Fuels [Internet]. 2026;40(3):1474-1496. doi: 10.1021/acs.energyfuels.5c04050. [acesso em 16 dez. 2026].",
+    "reason": "Autores, título completo, periódico, ano/volume/páginas conferidos no registro primário DOI/Crossref. Sem alteração das afirmações científicas ou da numeração."
+  },
+  {
+    "id": "REF-07-METADADOS",
+    "classification": "complementação bibliográfica do mesmo trabalho",
+    "before": "Review and Perspectives on Direct Regeneration of Spent Ternary Cathode Materials. ACS Energy Fuels [Internet]. 2025;39(1):104 [acesso em 16 dez. 2026].",
+    "after": "Liu Q, Li Y, Fei Z, Fan C, Meng Q, Peng X, et al. Review and Perspectives on Direct Regeneration of Spent Ternary Cathode Materials Based on Failure Mechanisms. Energy &amp; Fuels [Internet]. 2025;39(1):104-131. doi: 10.1021/acs.energyfuels.4c04598. [acesso em 16 dez. 2026].",
+    "reason": "Autores, título completo, periódico, ano/volume/páginas conferidos no registro primário DOI/Crossref. Sem alteração das afirmações científicas ou da numeração."
+  },
+  {
+    "id": "REF-08-METADADOS",
+    "classification": "complementação bibliográfica do mesmo trabalho",
+    "before": "Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization. ACS Energy Lett [Internet]. 2025 [acesso em 16 dez. 2026].",
+    "after": "Lin J, Li W, Chen Z. Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization: Challenges and Opportunities. ACS Energy Letters [Internet]. 2025;10(2):947-957. doi: 10.1021/acsenergylett.4c03176. [acesso em 16 dez. 2026].",
+    "reason": "Autores, título completo, periódico, ano/volume/páginas conferidos no registro primário DOI/Crossref. Sem alteração das afirmações científicas ou da numeração."
+  },
+  {
+    "id": "REF-09-METADADOS",
+    "classification": "complementação bibliográfica do mesmo trabalho",
+    "before": "Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes. ACS Energy Lett [Internet]. 2026 [acesso em 16 dez. 2026].",
+    "after": "Zhang Q, Deng HL, Huang R, Zhang CY, Zhang CZ, Wang CY, et al. Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes: Technologies, Challenges, and Perspectives to Sustainable Closed-Loop Systems. ACS Energy Letters [Internet]. 2026;11(2):1423-1445. doi: 10.1021/acsenergylett.5c03663. [acesso em 16 dez. 2026].",
+    "reason": "Autores, título completo, periódico, ano/volume/páginas conferidos no registro primário DOI/Crossref. Sem alteração das afirmações científicas ou da numeração."
+  },
+  {
+    "id": "REF-10-METADADOS",
+    "classification": "complementação bibliográfica do mesmo trabalho",
+    "before": "Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating Methods and Location. Environ Sci Technol [Internet]. 2025 [acesso em 16 dez. 2026].",
+    "after": "Hanna F, Somers C, Anctil A. Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating the Impact of Recycling Methods and Location. Environmental Science &amp; Technology [Internet]. 2025;59(28):14432-14443. doi: 10.1021/acs.est.4c13838. [acesso em 16 dez. 2026].",
+    "reason": "Autores, título completo, periódico, ano/volume/páginas conferidos no registro primário DOI/Crossref. Sem alteração das afirmações científicas ou da numeração."
+  },
+  {
+    "id": "REF-11-METADADOS",
+    "classification": "complementação bibliográfica do mesmo trabalho",
+    "before": "Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling. Environ Sci Technol [Internet]. 2026 [acesso em 16 dez. 2026].",
+    "after": "Liu M, Sun X, Shen R, Zhou X, Zhang Y, Pan X, et al. Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling. Environmental Science &amp; Technology [Internet]. 2026;60(8):6203-6214. doi: 10.1021/acs.est.5c10922. [acesso em 16 dez. 2026].",
+    "reason": "Autores, título completo, periódico, ano/volume/páginas conferidos no registro primário DOI/Crossref. Sem alteração das afirmações científicas ou da numeração."
+  }
+]

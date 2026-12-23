@@ -1,0 +1,69 @@
+{
+  "count": 108,
+  "indexable": 43,
+  "affected": [
+    {
+      "slug": "baterias",
+      "indexable": true,
+      "articles": [
+        "a-segunda-vida-dos-metais",
+        "uma-bateria-precisa-mesmo-ser-pequena",
+        "baterias-de-sodio-estao-chegando",
+        "por-que-armazenar-energia-e-tao-dificil"
+      ]
+    },
+    {
+      "slug": "economia-circular",
+      "indexable": true,
+      "articles": [
+        "a-segunda-vida-dos-metais",
+        "o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+      ]
+    },
+    {
+      "slug": "materiais",
+      "indexable": true,
+      "articles": [
+        "a-segunda-vida-dos-metais",
+        "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua"
+      ]
+    },
+    {
+      "slug": "minerais-criticos",
+      "indexable": true,
+      "articles": [
+        "a-segunda-vida-dos-metais",
+        "terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3",
+        "terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2",
+        "terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
+        "a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos",
+        "a-transicao-energetica-vai-ficar-sem-cobre"
+      ]
+    },
+    {
+      "slug": "reciclagem",
+      "indexable": true,
+      "articles": [
+        "a-segunda-vida-dos-metais",
+        "terras-raras-o-brasil-pode-construir-sua-independencia-tecnologica-ate-2040-parte-3",
+        "terras-raras-o-brasil-tem-os-minerais-mas-quem-domina-a-tecnologia-parte-2",
+        "terras-raras-os-17-elementos-que-movem-a-tecnologia-parte-1",
+        "a-transicao-energetica-vai-trocar-petroleo-por-minerais-criticos",
+        "a-transicao-energetica-vai-ficar-sem-cobre",
+        "o-que-acontece-com-um-painel-solar-no-fim-da-vida"
+      ]
+    }
+  ],
+  "international": [
+    {
+      "locale": "en",
+      "count": 108,
+      "indexable": 40
+    },
+    {
+      "locale": "es",
+      "count": 108,
+      "indexable": 40
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+$ bun run scripts/editorial-operations.ts publish-check a-segunda-vida-dos-metais
+Artigo: a-segunda-vida-dos-metais
+[ok] schema válido
+[ok] slug e taxonomia válidos
+[ok] autoria verified
+[ok] 20 fonte(s) estruturada(s)
+Resumo: 0 erro(s), 0 warning(s).

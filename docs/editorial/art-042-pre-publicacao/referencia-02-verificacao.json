@@ -1,0 +1,13 @@
+{
+  "number": 2,
+  "paragraphIndex": 110,
+  "originalText": "International Energy Agency (IEA). Recycling of Critical Minerals — Executive Summary [Internet]. Paris: IEA; 2024 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+  "originalUrl": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+  "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:37.240742+00:00"
+}

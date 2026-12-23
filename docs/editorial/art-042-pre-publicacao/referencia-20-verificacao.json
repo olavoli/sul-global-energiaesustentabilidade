@@ -1,0 +1,15 @@
+{
+  "number": 20,
+  "paragraphIndex": 128,
+  "originalText": "Banco Interamericano de Desarrollo (BID). De la Batería al Potencial — circularidad en América Latina y Caribe [Internet]. Washington, DC: BID; [acesso em 16 dez. 2026]. Disponível em: https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+  "originalUrl": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+  "url": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+  "http": {
+    "status": 200,
+    "finalUrl": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+    "contentType": "text/html; charset=UTF-8",
+    "title": "BID | De la Batería al Potencial",
+    "bodyBytesRead": 103344
+  },
+  "consultedAtUtc": "2026-12-23T15:07:43.691544+00:00"
+}

@@ -1,0 +1,37 @@
+{
+  "registeredAtUtc": "2026-12-23T19:51:46.869229+00:00",
+  "registeredOn": "2026-12-23",
+  "article": "ART-042",
+  "articleSlug": "a-segunda-vida-dos-metais",
+  "pullRequest": 58,
+  "approvedSha": "9fb764c1f5c2939fde3d21631003070e46a0507f",
+  "responsible": "Olavo Oliveira",
+  "declaredRole": "Responsável editorial pelo Sul Global – Energia e Sustentabilidade",
+  "statementVerbatim": "Eu, Olavo Oliveira, responsável editorial pelo Sul Global – Energia e Sustentabilidade, aprovo definitivamente o ART-042, referente ao PR #58, SHA `9fb764c1f5c2939fde3d21631003070e46a0507f`.\n\nDeclaro não possuir conflitos de interesse relevantes relacionados ao conteúdo deste artigo.\n\nAutorizo a publicação do texto, das quatro imagens, dos derivados responsivos e do link audiovisual do Podcast Baruch, incluindo a Nota de Transparência atualizada.\n\nAutorizo o merge e o deploy, condicionados à aprovação dos controles oficiais de publicação, CI, build, smoke de produção e preservação dos conteúdos existentes.\n\nManter as políticas vigentes de tradução, SEO, indexação e autorização financeira, sem inferências pagas.\n\nApós a publicação, apresentar o relatório final com URL pública, commit implantado, versão ativa do Cloudflare e resultados das validações.",
+  "approvedArticleSha256NormalizedLf": "8b333e33a96fd069ad664bf7f93473b86a9ce37cb254d825020f22442c974723",
+  "approvedDisclosure": "Criação visual: A Hero foi criada pelo Sul Global Energia e Sustentabilidade com Google Gemini e Nano Banana 3.0. Os infográficos 1 e 2 foram criados pelo Sul Global com ChatGPT. A capa do vídeo foi montada no Microsoft PowerPoint (PPTX). São ilustrações conceituais editoriais, não registros fotográficos documentais de instalações reais.\n\nPesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. Os cenários industriais e mercados potenciais têm caráter analítico e prospectivo, não confirmando empreendimentos em operação. O Podcast Baruch é uma produção audiovisual independente do Sul Global, complementar ao artigo. Sua narração e música de fundo foram produzidas pelo recurso Imersão do Google NotebookLM; a trilha foi incorporada automaticamente, sem aquisição ou inserção manual de música externa. O Codex realizou apenas a montagem audiovisual, preservando a mixagem recebida. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
+  "conflictsOfInterest": {
+    "evaluated": true,
+    "result": "Não possui conflitos de interesse relevantes relacionados ao conteúdo deste artigo, conforme declaração humana.",
+    "declaration": "Declaro não possuir conflitos de interesse relevantes relacionados ao conteúdo deste artigo."
+  },
+  "scope": [
+    "texto aprovado",
+    "quatro imagens e derivados responsivos",
+    "link audiovisual Podcast Baruch",
+    "Nota de Transparência atualizada",
+    "transições editoriais oficiais",
+    "commit e atualização PR58",
+    "merge protegido e deploy após gates"
+  ],
+  "conditions": [
+    "controles oficiais de publicação",
+    "CI no SHA final e pós-merge",
+    "build de produção",
+    "smoke de produção",
+    "preservação dos conteúdos e políticas existentes"
+  ],
+  "paidInferenceAuthorized": false,
+  "publicationExecuted": false,
+  "timeLimit": "Não foi fornecido prazo específico nesta autorização; nenhum vencimento arbitrário foi inventado."
+}

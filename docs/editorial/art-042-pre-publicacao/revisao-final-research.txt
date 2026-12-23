@@ -1,0 +1,16 @@
+$ bun run scripts/research-operations.ts validate a-segunda-vida-dos-metais
+Artigo: a-segunda-vida-dos-metais
+Estado: fact-checking
+Fontes candidatas: 4
+Fontes confirmadas: 20
+Perguntas abertas: 3
+Review com decisão documentada: não aplicado
+[erro] Resolver perguntas abertas.
+[erro] Definir licença da imagem.
+[erro] Avaliar conflitos de interesse.
+[erro] researchStatus ainda não é ready-for-writing.
+[erro] Impedimento concreto: Limitações de acesso integral e indisponibilidade do endereço UNECA [17] documentadas no dossiê.
+[erro] Impedimento concreto: Decisão sobre propostas editoriais, direitos das imagens, documentação musical e avaliação de conflitos ainda pendentes.
+[erro] Impedimento concreto: Aprovação editorial e publicação ainda não autorizadas.
+Próxima ação: Resolver os bloqueadores listados antes da redação factual.
+error: script "research:validate" exited with code 1

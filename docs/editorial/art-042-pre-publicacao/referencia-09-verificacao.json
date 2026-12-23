@@ -1,0 +1,316 @@
+{
+  "number": 9,
+  "paragraphIndex": 117,
+  "originalText": "Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes. ACS Energy Lett [Internet]. 2026 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acsenergylett.5c03663",
+  "originalUrl": "https://doi.org/10.1021/acsenergylett.5c03663",
+  "url": "https://doi.org/10.1021/acsenergylett.5c03663",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://pubs.acs.org/doi/10.1021/acsenergylett.5c03663",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "registrationHttp": {
+    "status": 200,
+    "finalUrl": "https://api.crossref.org/works/10.1021%2Facsenergylett.5c03663",
+    "contentType": "application/json",
+    "title": null,
+    "bodyBytesRead": 23664
+  },
+  "doiMetadata": {
+    "DOI": "10.1021/acsenergylett.5c03663",
+    "title": [
+      "Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes: Technologies, Challenges, and Perspectives to Sustainable Closed-Loop Systems"
+    ],
+    "container-title": [
+      "ACS Energy Letters"
+    ],
+    "publisher": "American Chemical Society (ACS)",
+    "author": [
+      {
+        "given": "Qi",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hui-Ling",
+        "family": "Deng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rui",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Cai-Yun",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chen-Zhe",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chen-Yang",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yang",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiang",
+        "family": "Gao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2890-0233",
+        "authenticated-orcid": true,
+        "given": "Min",
+        "family": "Yan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhitian",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          },
+          {
+            "name": "Wuhan Institute of Technology",
+            "place": [
+              "Wuhan, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          2
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          2
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          13
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "2",
+    "page": "1423-1445",
+    "article-number": null,
+    "URL": "https://doi.org/10.1021/acsenergylett.5c03663"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:38.347141+00:00"
+}
