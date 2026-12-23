@@ -12,3 +12,6 @@ Dados por tag em `impacto-taxonomia-publicacao.json`. A execução anterior do C
 
 
 Bloqueio independente preservado: `discovery.test.ts` exige metadados EN/ES para todos os artigos públicos. ART-042 tem42 originais previstos e41 cartões internacionais. A política de falha fechada e o teste não foram alterados. Os dois pares propostos estão em `metadados-discovery-propostos.json`, sem registro de aprovação ou publicação.
+
+
+Atualização após decisão humana: os dois pares EN/ES foram aprovados expressamente e incluídos literalmente no catálogo existente. O gate de completude não foi alterado. Os cartões passam a42 por idioma, sem tradução integral ou nova URL de artigo. Materiais e Economia circular também alcançam dois artigos emEN/ES, pela regra vigente:42 tags indexáveis por idioma, sem mudança da política. O histórico da falha e da pendência permanece neste documento e no CI anterior.

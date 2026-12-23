@@ -12,9 +12,14 @@
       "excerpt": "Del cátodo a la masa negra, la promesa de circularidad plantea una pregunta incómoda: ¿quién domina las tecnologías de recuperación, quién recibe los residuos y quién se queda con el valor de los materiales que vuelven a la industria?"
     }
   },
-  "editorialApproved": false,
-  "reason": "Títulos/resumos localizados exigidos pelo catálogo; textos ausentes na revisão9fb764c aprovada. Não registrados no catálogo de runtime até decisão expressa.",
+  "editorialApproved": true,
+  "reason": "Metadados localizados aprovados individualmente nesta conversa, vinculados ao sourceTitle/sourceExcerpt do ART-042 já aprovado.",
   "fullArticleTranslation": false,
   "paidInference": false,
-  "proposalSha256": "66a6e860b24e6307a31f01d36d681615ad9d34aab38fbacf5e25b79efde8e426"
+  "proposalSha256": "66a6e860b24e6307a31f01d36d681615ad9d34aab38fbacf5e25b79efde8e426",
+  "approvedAtUtc": "2026-12-23T20:13:17.259806+00:00",
+  "responsible": "Olavo Oliveira, responsável editorial pelo Sul Global",
+  "decisionVerbatim": "Autorizar estes metadados EN/ES",
+  "decisionContext": "Resposta expressa à pergunta contendo os quatro textos integrais; inclusão exata nos cartões, com artigo completo emPT-BR e sem tradução integral.",
+  "sourceApprovedSha": "9fb764c1f5c2939fde3d21631003070e46a0507f"
 }

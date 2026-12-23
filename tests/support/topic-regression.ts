@@ -162,7 +162,7 @@ export function assertTagSitemap(xml: string) {
       (t) => t.term.kind === "tag" && t.articles.length,
     );
     expect(topics).toHaveLength(108);
-    expect(topics.filter((t) => t.indexable)).toHaveLength(40);
+    expect(topics.filter((t) => t.indexable)).toHaveLength(42);
     paths.push(...topics.filter((t) => t.indexable).map((t) => t.path));
   }
   const actual = [

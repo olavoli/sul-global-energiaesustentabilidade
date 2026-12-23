@@ -8,6 +8,8 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { articleFrontmatterSchema } from "./schema";
 import { parseEditorialFile, validateSafeMdx } from "./editorial-parser";
 import { getArticleBySlug, getPublishedArticles } from "./repository";
+import { discoveryArticles } from "./discovery";
+import { discoveryCopyFor } from "./discovery-catalog";
 import { taxonomyCatalog } from "./taxonomy-catalog";
 import { VideoCard } from "@/components/editorial/VideoCard";
 import { AiEditorialCredit } from "@/components/editorial/AiEditorialCredit";
@@ -208,6 +210,25 @@ describe("ART-042: publicação autorizada e preservação", () => {
     );
     expect(html).toContain("Criação visual:");
     expect(html).toContain("Pesquisa e revisão:");
+  });
+
+  test("cartões EN/ES exigem os textos aprovados e não anunciam tradução integral", () => {
+    const decision = JSON.parse(
+      readFileSync(resolve(dossier, "metadados-discovery-propostos.json"), "utf8"),
+    );
+    expect(decision.editorialApproved).toBe(true);
+    expect(decision.decisionVerbatim).toBe("Autorizar estes metadados EN/ES");
+    expect(decision.sourceApprovedSha).toBe(authorization.approvedSha);
+    expect(decision.proposal.sourceTitle).toBe(metadata.title);
+    expect(decision.proposal.sourceExcerpt).toBe(metadata.excerpt);
+    for (const locale of ["en", "es"] as const) {
+      expect(discoveryCopyFor(metadata, locale)).toEqual(decision.proposal[locale]);
+      const cards = discoveryArticles(locale).filter((a) => a.slug === slug);
+      expect(cards).toHaveLength(1);
+      expect(cards[0].fullTextLocale).toBe("pt-BR");
+      expect(cards[0].canonicalUrl).toBe(`/artigo/${slug}`);
+      expect(cards[0].sourceHref).toBe(`/artigo/${slug}`);
+    }
   });
 
   test("o link audiovisual usa imagem local sem player, autoplay ou scripts externos", () => {
