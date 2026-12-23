@@ -1,0 +1,165 @@
+{
+  "number": 8,
+  "paragraphIndex": 116,
+  "originalText": "Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization. ACS Energy Lett [Internet]. 2025 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acsenergylett.4c03176",
+  "originalUrl": "https://doi.org/10.1021/acsenergylett.4c03176",
+  "url": "https://doi.org/10.1021/acsenergylett.4c03176",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://pubs.acs.org/doi/10.1021/acsenergylett.4c03176",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "registrationHttp": {
+    "status": 200,
+    "finalUrl": "https://api.crossref.org/works/10.1021%2Facsenergylett.4c03176",
+    "contentType": "application/json",
+    "title": null,
+    "bodyBytesRead": 8826
+  },
+  "doiMetadata": {
+    "DOI": "10.1021/acsenergylett.4c03176",
+    "title": [
+      "Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization: Challenges and Opportunities"
+    ],
+    "container-title": [
+      "ACS Energy Letters"
+    ],
+    "publisher": "American Chemical Society (ACS)",
+    "author": [
+      {
+        "given": "Jiao",
+        "family": "Lin",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Aiiso Yufeng Li Family Department of Chemical and Nano Engineering",
+            "place": [
+              "La Jolla, United States"
+            ]
+          },
+          {
+            "name": "University of California, San Diego",
+            "place": [
+              "La Jolla, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wei",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Aiiso Yufeng Li Family Department of Chemical and Nano Engineering",
+            "place": [
+              "La Jolla, United States"
+            ]
+          },
+          {
+            "name": "University of California, San Diego",
+            "place": [
+              "La Jolla, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9186-4298",
+        "authenticated-orcid": true,
+        "given": "Zheng",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Aiiso Yufeng Li Family Department of Chemical and Nano Engineering",
+            "place": [
+              "La Jolla, United States"
+            ]
+          },
+          {
+            "name": "University of California, San Diego",
+            "place": [
+              "La Jolla, United States"
+            ]
+          },
+          {
+            "name": "Sustainable Power and Energy Center",
+            "place": [
+              "La Jolla, United States"
+            ]
+          },
+          {
+            "name": "University of California, San Diego",
+            "place": [
+              "La Jolla, United States"
+            ]
+          },
+          {
+            "name": "Program of Materials Science and Engineering",
+            "place": [
+              "La Jolla, United States"
+            ]
+          },
+          {
+            "name": "University of California, San Diego",
+            "place": [
+              "La Jolla, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          25
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          25
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          2,
+          14
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "947-957",
+    "article-number": null,
+    "URL": "https://doi.org/10.1021/acsenergylett.4c03176"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:38.083962+00:00"
+}

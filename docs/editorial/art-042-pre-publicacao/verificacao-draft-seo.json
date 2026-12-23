@@ -1,0 +1,17 @@
+[
+  {
+    "path": "/artigo/a-segunda-vida-dos-metais",
+    "status": 404,
+    "containsDraftSlug": true
+  },
+  {
+    "path": "/sitemap.xml",
+    "status": 200,
+    "containsDraftSlug": false
+  },
+  {
+    "path": "/rss.xml",
+    "status": 200,
+    "containsDraftSlug": false
+  }
+]

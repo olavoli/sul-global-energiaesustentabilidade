@@ -1,0 +1,1757 @@
+[
+  {
+    "number": 1,
+    "paragraphIndex": 109,
+    "originalText": "International Energy Agency (IEA). Recycling of Critical Minerals [Internet]. Paris: IEA; 2024 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/recycling-of-critical-minerals",
+    "originalUrl": "https://www.iea.org/reports/recycling-of-critical-minerals",
+    "url": "https://www.iea.org/reports/recycling-of-critical-minerals",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://www.iea.org/reports/recycling-of-critical-minerals",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:37.245735+00:00"
+  },
+  {
+    "number": 2,
+    "paragraphIndex": 110,
+    "originalText": "International Energy Agency (IEA). Recycling of Critical Minerals — Executive Summary [Internet]. Paris: IEA; 2024 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+    "originalUrl": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+    "url": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://www.iea.org/reports/recycling-of-critical-minerals/executive-summary",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:37.240742+00:00"
+  },
+  {
+    "number": 3,
+    "paragraphIndex": 111,
+    "originalText": "International Energy Agency (IEA). Global EV Outlook 2025 — Electric Vehicle Batteries [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+    "originalUrl": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+    "url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:37.239732+00:00"
+  },
+  {
+    "number": 4,
+    "paragraphIndex": 112,
+    "originalText": "International Energy Agency (IEA). Beyond NMC batteries: supply-chain issues for emerging battery technologies. In: Global Critical Minerals Outlook 2025 [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies",
+    "originalUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies",
+    "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:37.240742+00:00"
+  },
+  {
+    "number": 5,
+    "paragraphIndex": 113,
+    "originalText": "International Energy Agency (IEA). Global Critical Minerals Outlook 2025 — Executive Summary [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+    "originalUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+    "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:37.359785+00:00"
+  },
+  {
+    "number": 6,
+    "paragraphIndex": 114,
+    "originalText": "Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling. ACS Energy Fuels [Internet]. 2026 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acs.energyfuels.5c04050",
+    "originalUrl": "https://doi.org/10.1021/acs.energyfuels.5c04050",
+    "url": "https://doi.org/10.1021/acs.energyfuels.5c04050",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.5c04050",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "registrationHttp": {
+      "status": 200,
+      "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.energyfuels.5c04050",
+      "contentType": "application/json",
+      "title": null,
+      "bodyBytesRead": 26744
+    },
+    "doiMetadata": {
+      "DOI": "10.1021/acs.energyfuels.5c04050",
+      "title": [
+        "Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling"
+      ],
+      "container-title": [
+        "Energy &amp; Fuels"
+      ],
+      "publisher": "American Chemical Society (ACS)",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-9094-9046",
+          "authenticated-orcid": true,
+          "given": "Zhonghua",
+          "family": "Zhan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Reaction Engineering International",
+              "place": [
+                "Midvale, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1708-2298",
+          "authenticated-orcid": true,
+          "given": "Xiaolong",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Reaction Engineering International",
+              "place": [
+                "Midvale, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rajarshi",
+          "family": "Roy",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Reaction Engineering International",
+              "place": [
+                "Midvale, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Marc",
+          "family": "Cremer",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Reaction Engineering International",
+              "place": [
+                "Midvale, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2151-0483",
+          "authenticated-orcid": true,
+          "given": "Andrew",
+          "family": "Chiodo",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Reaction Engineering International",
+              "place": [
+                "Midvale, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chao",
+          "family": "Hui",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "American Battery Factory",
+              "place": [
+                "American Fork, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3421-7414",
+          "authenticated-orcid": true,
+          "given": "Sili",
+          "family": "Deng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mechanical Engineering",
+              "place": [
+                "Cambridge, United States"
+              ]
+            },
+            {
+              "name": "Massachusetts Institute of Technology",
+              "place": [
+                "Cambridge, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-2333-7397",
+          "authenticated-orcid": true,
+          "given": "David",
+          "family": "Keisar",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Mechanical Engineering",
+              "place": [
+                "Cambridge, United States"
+              ]
+            },
+            {
+              "name": "Massachusetts Institute of Technology",
+              "place": [
+                "Cambridge, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4172-9266",
+          "authenticated-orcid": true,
+          "given": "Andrew",
+          "family": "Fry",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering",
+              "place": [
+                "Provo, United States"
+              ]
+            },
+            {
+              "name": "Brigham Young University",
+              "place": [
+                "Provo, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Brooke",
+          "family": "Lillie",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering",
+              "place": [
+                "Provo, United States"
+              ]
+            },
+            {
+              "name": "Brigham Young University",
+              "place": [
+                "Provo, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "McKenna",
+          "family": "Nichols",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering",
+              "place": [
+                "Provo, United States"
+              ]
+            },
+            {
+              "name": "Brigham Young University",
+              "place": [
+                "Provo, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Austine",
+          "family": "Fernando",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering",
+              "place": [
+                "Provo, United States"
+              ]
+            },
+            {
+              "name": "Brigham Young University",
+              "place": [
+                "Provo, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Parker",
+          "family": "LaTour",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Chemical Engineering",
+              "place": [
+                "Provo, United States"
+              ]
+            },
+            {
+              "name": "Brigham Young University",
+              "place": [
+                "Provo, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kayden",
+          "family": "Alderson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Utah San Rafael Energy Laboratory",
+              "place": [
+                "Orangeville, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeremy",
+          "family": "Pearson",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Utah San Rafael Energy Laboratory",
+              "place": [
+                "Orangeville, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tyler",
+          "family": "Hortin",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Lion Energy",
+              "place": [
+                "American Fork, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jost",
+          "family": "Wendt",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Reaction Engineering International",
+              "place": [
+                "Midvale, United States"
+              ]
+            },
+            {
+              "name": "Department of Chemical Engineering",
+              "place": [
+                "Salt Lake City, United States"
+              ]
+            },
+            {
+              "name": "University of Utah",
+              "place": [
+                "Salt Lake City, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            3
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            3
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            1,
+            22
+          ]
+        ]
+      },
+      "volume": "40",
+      "issue": "3",
+      "page": "1474-1496",
+      "article-number": null,
+      "URL": "https://doi.org/10.1021/acs.energyfuels.5c04050"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:38.200042+00:00"
+  },
+  {
+    "number": 7,
+    "paragraphIndex": 115,
+    "originalText": "Review and Perspectives on Direct Regeneration of Spent Ternary Cathode Materials. ACS Energy Fuels [Internet]. 2025;39(1):104 [acesso em 16 dez. 2026]. Disponível em: https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050*",
+    "originalUrl": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050*",
+    "url": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "registrationHttp": {
+      "status": 404,
+      "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.energyfuels.4c04050",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:38.013444+00:00"
+  },
+  {
+    "number": 8,
+    "paragraphIndex": 116,
+    "originalText": "Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization. ACS Energy Lett [Internet]. 2025 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acsenergylett.4c03176",
+    "originalUrl": "https://doi.org/10.1021/acsenergylett.4c03176",
+    "url": "https://doi.org/10.1021/acsenergylett.4c03176",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://pubs.acs.org/doi/10.1021/acsenergylett.4c03176",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "registrationHttp": {
+      "status": 200,
+      "finalUrl": "https://api.crossref.org/works/10.1021%2Facsenergylett.4c03176",
+      "contentType": "application/json",
+      "title": null,
+      "bodyBytesRead": 8826
+    },
+    "doiMetadata": {
+      "DOI": "10.1021/acsenergylett.4c03176",
+      "title": [
+        "Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization: Challenges and Opportunities"
+      ],
+      "container-title": [
+        "ACS Energy Letters"
+      ],
+      "publisher": "American Chemical Society (ACS)",
+      "author": [
+        {
+          "given": "Jiao",
+          "family": "Lin",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Aiiso Yufeng Li Family Department of Chemical and Nano Engineering",
+              "place": [
+                "La Jolla, United States"
+              ]
+            },
+            {
+              "name": "University of California, San Diego",
+              "place": [
+                "La Jolla, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wei",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Aiiso Yufeng Li Family Department of Chemical and Nano Engineering",
+              "place": [
+                "La Jolla, United States"
+              ]
+            },
+            {
+              "name": "University of California, San Diego",
+              "place": [
+                "La Jolla, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9186-4298",
+          "authenticated-orcid": true,
+          "given": "Zheng",
+          "family": "Chen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Aiiso Yufeng Li Family Department of Chemical and Nano Engineering",
+              "place": [
+                "La Jolla, United States"
+              ]
+            },
+            {
+              "name": "University of California, San Diego",
+              "place": [
+                "La Jolla, United States"
+              ]
+            },
+            {
+              "name": "Sustainable Power and Energy Center",
+              "place": [
+                "La Jolla, United States"
+              ]
+            },
+            {
+              "name": "University of California, San Diego",
+              "place": [
+                "La Jolla, United States"
+              ]
+            },
+            {
+              "name": "Program of Materials Science and Engineering",
+              "place": [
+                "La Jolla, United States"
+              ]
+            },
+            {
+              "name": "University of California, San Diego",
+              "place": [
+                "La Jolla, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            25
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            25
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            14
+          ]
+        ]
+      },
+      "volume": "10",
+      "issue": "2",
+      "page": "947-957",
+      "article-number": null,
+      "URL": "https://doi.org/10.1021/acsenergylett.4c03176"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:38.083962+00:00"
+  },
+  {
+    "number": 9,
+    "paragraphIndex": 117,
+    "originalText": "Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes. ACS Energy Lett [Internet]. 2026 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acsenergylett.5c03663",
+    "originalUrl": "https://doi.org/10.1021/acsenergylett.5c03663",
+    "url": "https://doi.org/10.1021/acsenergylett.5c03663",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://pubs.acs.org/doi/10.1021/acsenergylett.5c03663",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "registrationHttp": {
+      "status": 200,
+      "finalUrl": "https://api.crossref.org/works/10.1021%2Facsenergylett.5c03663",
+      "contentType": "application/json",
+      "title": null,
+      "bodyBytesRead": 23664
+    },
+    "doiMetadata": {
+      "DOI": "10.1021/acsenergylett.5c03663",
+      "title": [
+        "Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes: Technologies, Challenges, and Perspectives to Sustainable Closed-Loop Systems"
+      ],
+      "container-title": [
+        "ACS Energy Letters"
+      ],
+      "publisher": "American Chemical Society (ACS)",
+      "author": [
+        {
+          "given": "Qi",
+          "family": "Zhang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Hui-Ling",
+          "family": "Deng",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rui",
+          "family": "Huang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cai-Yun",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chen-Zhe",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chen-Yang",
+          "family": "Wang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yang",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xiang",
+          "family": "Gao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2890-0233",
+          "authenticated-orcid": true,
+          "given": "Min",
+          "family": "Yan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zhitian",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "State Key Laboratory of Green and Efficient Development of Phosphorus Resources, Hubei Key Laboratory of Plasma Chemistry and Advanced Materials, Hubei Engineering Technology Research Center of Optoelectronic and New Energy Materials, School of Materials Science and Engineering",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            },
+            {
+              "name": "Wuhan Institute of Technology",
+              "place": [
+                "Wuhan, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            2
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            2
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            13
+          ]
+        ]
+      },
+      "volume": "11",
+      "issue": "2",
+      "page": "1423-1445",
+      "article-number": null,
+      "URL": "https://doi.org/10.1021/acsenergylett.5c03663"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:38.347141+00:00"
+  },
+  {
+    "number": 10,
+    "paragraphIndex": 118,
+    "originalText": "Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating Methods and Location. Environ Sci Technol [Internet]. 2025 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acs.est.4c13838",
+    "originalUrl": "https://doi.org/10.1021/acs.est.4c13838",
+    "url": "https://doi.org/10.1021/acs.est.4c13838",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.est.4c13838",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "registrationHttp": {
+      "status": 200,
+      "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.est.4c13838",
+      "contentType": "application/json",
+      "title": null,
+      "bodyBytesRead": 18879
+    },
+    "doiMetadata": {
+      "DOI": "10.1021/acs.est.4c13838",
+      "title": [
+        "Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating the Impact of Recycling Methods and Location"
+      ],
+      "container-title": [
+        "Environmental Science &amp; Technology"
+      ],
+      "publisher": "American Chemical Society (ACS)",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-8063-2512",
+          "authenticated-orcid": true,
+          "given": "Francis",
+          "family": "Hanna",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Civil & Environmental Engineering",
+              "place": [
+                "East Lansing, United States"
+              ]
+            },
+            {
+              "name": "Michigan State University",
+              "place": [
+                "East Lansing, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Calvin",
+          "family": "Somers",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Applied Engineering",
+              "place": [
+                "East Lansing, United States"
+              ]
+            },
+            {
+              "name": "Michigan State University",
+              "place": [
+                "East Lansing, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-5123-0146",
+          "authenticated-orcid": true,
+          "given": "Annick",
+          "family": "Anctil",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Civil & Environmental Engineering",
+              "place": [
+                "East Lansing, United States"
+              ]
+            },
+            {
+              "name": "Michigan State University",
+              "place": [
+                "East Lansing, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2025,
+            7,
+            22
+          ]
+        ]
+      },
+      "volume": "59",
+      "issue": "28",
+      "page": "14432-14443",
+      "article-number": null,
+      "URL": "https://doi.org/10.1021/acs.est.4c13838"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:39.394304+00:00"
+  },
+  {
+    "number": 11,
+    "paragraphIndex": 119,
+    "originalText": "Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling. Environ Sci Technol [Internet]. 2026 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acs.est.5c10922",
+    "originalUrl": "https://doi.org/10.1021/acs.est.5c10922",
+    "url": "https://doi.org/10.1021/acs.est.5c10922",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.est.5c10922",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "registrationHttp": {
+      "status": 200,
+      "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.est.5c10922",
+      "contentType": "application/json",
+      "title": null,
+      "bodyBytesRead": 13721
+    },
+    "doiMetadata": {
+      "DOI": "10.1021/acs.est.5c10922",
+      "title": [
+        "Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling"
+      ],
+      "container-title": [
+        "Environmental Science &amp; Technology"
+      ],
+      "publisher": "American Chemical Society (ACS)",
+      "author": [
+        {
+          "given": "Min",
+          "family": "Liu",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Environment",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "Sun",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "China Automotive Technology and Research Center Company, Ltd., No. 68 East Xianfeng Road, Dongli District, Tianjin 300300, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Ruixi",
+          "family": "Shen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Environment",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Tanwei College",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xinying",
+          "family": "Zhou",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Environment",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Yijuan",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "China Automotive Technology and Research Center Company, Ltd., No. 68 East Xianfeng Road, Dongli District, Tianjin 300300, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xuexing",
+          "family": "Pan",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Contemporary Amperex Technology Company, Ltd., No. 2 Xingang Road, Ningde, Fujian 352100, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-0992-4547",
+          "authenticated-orcid": true,
+          "given": "Hyung Chul",
+          "family": "Kim",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research and Innovation Center",
+              "place": [
+                "Dearborn, United States"
+              ]
+            },
+            {
+              "name": "Ford Motor Company",
+              "place": [
+                "Dearborn, United States"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1705-6444",
+          "authenticated-orcid": true,
+          "given": "Wei",
+          "family": "Shen",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Research and Advanced Engineering",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "Ford Motor Company",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Daniel",
+          "family": "De Castro Gomez",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Technology Strategy and Planning",
+              "place": [
+                "Dhahran, Saudi Arabia"
+              ]
+            },
+            {
+              "name": "Saudi Aramco",
+              "place": [
+                "Dhahran, Saudi Arabia"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Xin",
+          "family": "He",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Aramco Research Center─Detroit, Aramco Americas Company, 46535 Peary Court, Novi, Michigan 48377, United States"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-9928-1177",
+          "authenticated-orcid": true,
+          "given": "Ye",
+          "family": "Wu",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Environment",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Key Laboratory of Sources and Control of Air Pollution Complex",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Ministry of Ecology and Environment",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Regional Environment and Sustainability",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Beijing Laboratory of Environmental Frontier Technologies, School of Environment",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-2176-6174",
+          "authenticated-orcid": true,
+          "given": "Shaojun",
+          "family": "Zhang",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Environment",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Key Laboratory of Sources and Control of Air Pollution Complex",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Ministry of Ecology and Environment",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "State Key Laboratory of Regional Environment and Sustainability",
+              "place": [
+                "Beijing, P. R. China"
+              ]
+            },
+            {
+              "name": "Beijing Laboratory of Environmental Frontier Technologies, School of Environment",
+              "place": [
+                "Beijing, China"
+              ]
+            },
+            {
+              "name": "Tsinghua University",
+              "place": [
+                "Beijing, China"
+              ]
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            10
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            10
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            3
+          ]
+        ]
+      },
+      "volume": "60",
+      "issue": "8",
+      "page": "6203-6214",
+      "article-number": null,
+      "URL": "https://doi.org/10.1021/acs.est.5c10922"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:39.387307+00:00"
+  },
+  {
+    "number": 12,
+    "paragraphIndex": 120,
+    "originalText": "European Union. Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries [Internet]. Brussels: Official Journal of the European Union; 2023 [acesso em 16 dez. 2026]. Disponível em: https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+    "originalUrl": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+    "url": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+    "http": {
+      "status": 202,
+      "finalUrl": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+      "contentType": "text/html; charset=UTF-8",
+      "title": "",
+      "bodyBytesRead": 2035
+    },
+    "consultedAtUtc": "2026-12-23T15:07:38.681323+00:00"
+  },
+  {
+    "number": 13,
+    "paragraphIndex": 121,
+    "originalText": "Empresa de Pesquisa Energética (EPE). Sistemas de Armazenamento de Energia em Baterias: questões socioambientais e tendências no licenciamento ambiental [Internet]. Rio de Janeiro: EPE; 2026 [acesso em 16 dez. 2026]. Disponível em: https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/sistemas-de-armazenamento-de-energia-em-baterias-questoes-socioambientais-e-tendencias-no-licenciamento-ambiental",
+    "originalUrl": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/sistemas-de-armazenamento-de-energia-em-baterias-questoes-socioambientais-e-tendencias-no-licenciamento-ambiental",
+    "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/sistemas-de-armazenamento-de-energia-em-baterias-questoes-socioambientais-e-tendencias-no-licenciamento-ambiental",
+    "http": {
+      "status": 200,
+      "finalUrl": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/sistemas-de-armazenamento-de-energia-em-baterias-questoes-socioambientais-e-tendencias-no-licenciamento-ambiental",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Publicações",
+      "bodyBytesRead": 94411
+    },
+    "consultedAtUtc": "2026-12-23T15:07:39.911701+00:00"
+  },
+  {
+    "number": 14,
+    "paragraphIndex": 122,
+    "originalText": "International Energy Agency (IEA). Global EV Outlook 2026 — Electric vehicle batteries [Internet]. Paris: IEA; 2026 [acesso em 16 dez. 2026]. Disponível em: https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+    "originalUrl": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+    "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:39.112621+00:00"
+  },
+  {
+    "number": 15,
+    "paragraphIndex": 123,
+    "originalText": "Government of India, Ministry of Environment, Forest and Climate Change. Battery Waste Management Rules 2022 [Internet]. New Delhi: Press Information Bureau; 2022 [acesso em 16 dez. 2026]. Disponível em: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+    "originalUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+    "http": {
+      "status": 200,
+      "finalUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433&reg=48&lang=2",
+      "contentType": "text/html; charset=utf-8",
+      "title": "Press Release Page | Press Information Bureau",
+      "bodyBytesRead": 92988
+    },
+    "consultedAtUtc": "2026-12-23T15:07:41.672495+00:00"
+  },
+  {
+    "number": 16,
+    "paragraphIndex": 124,
+    "originalText": "United Nations Conference on Trade and Development (UNCTAD). Global Trade Update, June 2026: The shifting dynamics of critical minerals trade [Internet]. Geneva: UNCTAD; 2026 [acesso em 16 dez. 2026]. Disponível em: https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade",
+    "originalUrl": "https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade",
+    "url": "https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://unctad.org/publication/global-trade-update-june-2026-shifting-dynamics-critical-minerals-trade",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:39.741060+00:00"
+  },
+  {
+    "number": 17,
+    "paragraphIndex": 125,
+    "originalText": "United Nations Economic Commission for Africa (UNECA). DRC/Zambia battery-electric vehicle value-chain initiative [Internet]. Addis Ababa: UNECA; 2025 [acesso em 16 dez. 2026]. Disponível em: https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+    "originalUrl": "https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+    "url": "https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+    "http": {
+      "status": 404,
+      "finalUrl": "https://www.uneca.org/stories/eca-capacitates-micro-small-and-medium-enterprises-in-drc-and-zambia-to-tap-battery-and",
+      "error": "HTTP Error 404: Not Found"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:41.251648+00:00"
+  },
+  {
+    "number": 18,
+    "paragraphIndex": 126,
+    "originalText": "United Nations Economic Commission for Africa (UNECA). Zambia and DRC transboundary battery/EV special economic zone [Internet]. Addis Ababa: UNECA; 2024 [acesso em 16 dez. 2026]. Disponível em: https://archive.uneca.org/archive2/stories/zambia-and-drc-to-implement-an-innovative-transboundary-battery-and-electric-vehicle-special.html",
+    "originalUrl": "https://archive.uneca.org/archive2/stories/zambia-and-drc-to-implement-an-innovative-transboundary-battery-and-electric-vehicle-special.html",
+    "url": "https://archive.uneca.org/archive2/stories/zambia-and-drc-to-implement-an-innovative-transboundary-battery-and-electric-vehicle-special.html",
+    "http": {
+      "status": 200,
+      "finalUrl": "https://archive.uneca.org/archive2/stories/zambia-and-drc-to-implement-an-innovative-transboundary-battery-and-electric-vehicle-special.html",
+      "contentType": "text/html; charset=UTF-8",
+      "title": "Zambia and DRC to implement an Innovative transboundary battery and Electric vehicle Special Economic Zone | United Nations Economic Commission for Africa",
+      "bodyBytesRead": 49139
+    },
+    "consultedAtUtc": "2026-12-23T15:07:41.095015+00:00"
+  },
+  {
+    "number": 19,
+    "paragraphIndex": 127,
+    "originalText": "Banco Interamericano de Desarrollo (BID). Reciclaje y reuso de baterías de litio en América Latina y el Caribe: revisión analítica de prácticas globales y regionales [Internet]. Washington, DC: BID; 2024 [acesso em 16 dez. 2026]. Disponível em: https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf",
+    "originalUrl": "https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf",
+    "url": "https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf",
+    "http": {
+      "status": 403,
+      "finalUrl": "https://publications.iadb.org/publications/spanish/document/Reciclaje-y-reuso-de-baterias-de-litio-en-America-Latina-y-el-Caribe-revision-analitica-de-practicas-globales-y-regionales.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "consultedAtUtc": "2026-12-23T15:07:40.076031+00:00"
+  },
+  {
+    "number": 20,
+    "paragraphIndex": 128,
+    "originalText": "Banco Interamericano de Desarrollo (BID). De la Batería al Potencial — circularidad en América Latina y Caribe [Internet]. Washington, DC: BID; [acesso em 16 dez. 2026]. Disponível em: https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+    "originalUrl": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+    "url": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+    "http": {
+      "status": 200,
+      "finalUrl": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+      "contentType": "text/html; charset=UTF-8",
+      "title": "BID | De la Batería al Potencial",
+      "bodyBytesRead": 103344
+    },
+    "consultedAtUtc": "2026-12-23T15:07:43.691544+00:00"
+  },
+  {
+    "number": 21,
+    "paragraphIndex": 129,
+    "originalText": "Brasil. Lei nº 12.305, de 2 de agosto de 2010. Institui a Política Nacional de Resíduos Sólidos [Internet]. Brasília: Diário Oficial da União; 2010 [acesso em 16 dez. 2026]. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm",
+    "originalUrl": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm",
+    "http": {
+      "status": 200,
+      "finalUrl": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm",
+      "contentType": "text/html",
+      "title": "L12305",
+      "bodyBytesRead": 148676
+    },
+    "consultedAtUtc": "2026-12-23T15:07:41.756036+00:00"
+  },
+  {
+    "number": 22,
+    "paragraphIndex": 130,
+    "originalText": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama). Pilhas e baterias — orientação sobre logística reversa e Resolução Conama 401/2008 [Internet]. Brasília: Ibama; [acesso em 16 dez. 2026]. Disponível em: https://www.gov.br/ibama/pt-br/assuntos/emissoes-e-residuos/residuos/pilhas-e-baterias",
+    "originalUrl": "https://www.gov.br/ibama/pt-br/assuntos/emissoes-e-residuos/residuos/pilhas-e-baterias",
+    "url": "https://www.gov.br/ibama/pt-br/assuntos/emissoes-e-residuos/residuos/pilhas-e-baterias",
+    "http": {
+      "status": 200,
+      "finalUrl": "https://www.gov.br/ibama/pt-br/assuntos/emissoes-e-residuos/residuos/pilhas-e-baterias",
+      "contentType": "text/html;charset=utf-8",
+      "title": "Pilhas e baterias — Ibama",
+      "bodyBytesRead": 300930
+    },
+    "consultedAtUtc": "2026-12-23T15:07:41.891644+00:00"
+  },
+  {
+    "number": 23,
+    "paragraphIndex": 131,
+    "originalText": "EUR-Lex. Sustainability rules for batteries and waste batteries — explanatory summary [Internet]. Brussels: European Union; [acesso em 16 dez. 2026]. Disponível em: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4704179",
+    "originalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4704179",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4704179",
+    "http": {
+      "status": 202,
+      "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=LEGISSUM%3A4704179",
+      "contentType": "text/html; charset=UTF-8",
+      "title": "",
+      "bodyBytesRead": 2035
+    },
+    "consultedAtUtc": "2026-12-23T15:07:42.274471+00:00"
+  },
+  {
+    "number": 24,
+    "paragraphIndex": 132,
+    "originalText": "A Ética de Espinosa na reciclagem de baterias e materiais. Quando entra a razão. Vídeo no Youtube.  https://www.youtube.com/watch?v=IXh8ncgX73M",
+    "originalUrl": "https://www.youtube.com/watch?v=IXh8ncgX73M",
+    "url": "https://www.youtube.com/watch?v=IXh8ncgX73M",
+    "http": {
+      "status": 200,
+      "finalUrl": "https://www.youtube.com/watch?v=IXh8ncgX73M",
+      "contentType": "text/html; charset=utf-8",
+      "title": "A Ética de Espinosa na reciclagem de baterias e materiais. Quando entra a razão. - YouTube",
+      "bodyBytesRead": 1500000
+    },
+    "consultedAtUtc": "2026-12-23T15:07:42.831405+00:00"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "decision": "Usar a primeira versão, mantendo a citação [24] do vídeo",
+  "keptParagraphs": [
+    97,
+    98
+  ],
+  "removedDuplicateParagraphs": [
+    102,
+    103
+  ],
+  "scientificInstitutionalReferences": 23,
+  "audiovisualReference": 24,
+  "humanRole": "responsável editorial",
+  "scope": "Escolha expressa recebida nesta conversa; não é aprovação de publicação."
+}

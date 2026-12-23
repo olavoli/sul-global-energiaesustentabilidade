@@ -1,0 +1,163 @@
+{
+  "DOI": "10.1021/acs.energyfuels.4c04598",
+  "title": [
+    "Review and Perspectives on Direct Regeneration of Spent Ternary Cathode Materials Based on Failure Mechanisms"
+  ],
+  "author": [
+    {
+      "given": "Qingfeng",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Faculty of Metallurgy and Energy Engineering, National and Local Joint Engineering Laboratory for Lithium-ion Batteries and Materials Preparation Technology, Key Laboratory of Advanced Battery Materials or Yunnan Province, Kunming University of Science and Technology, Kunming 650093, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yuyun",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Metallurgy and Energy Engineering, National and Local Joint Engineering Laboratory for Lithium-ion Batteries and Materials Preparation Technology, Key Laboratory of Advanced Battery Materials or Yunnan Province, Kunming University of Science and Technology, Kunming 650093, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zitong",
+      "family": "Fei",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Metallurgy and Energy Engineering, National and Local Joint Engineering Laboratory for Lithium-ion Batteries and Materials Preparation Technology, Key Laboratory of Advanced Battery Materials or Yunnan Province, Kunming University of Science and Technology, Kunming 650093, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Changyi",
+      "family": "Fan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Lithium Resources and Lithium Materials Key Laboratory of Sichuan Province, Chengdu, Sichuan 610065. China"
+        },
+        {
+          "name": "Tianqi Lithium New Energy Technology Research (Meishan) Co., Ltd., Meishan, Sichuan, 620564, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1567-3198",
+      "authenticated-orcid": true,
+      "given": "Qi",
+      "family": "Meng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Metallurgy and Energy Engineering, National and Local Joint Engineering Laboratory for Lithium-ion Batteries and Materials Preparation Technology, Key Laboratory of Advanced Battery Materials or Yunnan Province, Kunming University of Science and Technology, Kunming 650093, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xingyi",
+      "family": "Peng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Lithium Resources and Lithium Materials Key Laboratory of Sichuan Province, Chengdu, Sichuan 610065. China"
+        },
+        {
+          "name": "Tianqi Lithium New Energy Technology Research (Meishan) Co., Ltd., Meishan, Sichuan, 620564, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Peng",
+      "family": "Dong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculty of Metallurgy and Energy Engineering, National and Local Joint Engineering Laboratory for Lithium-ion Batteries and Materials Preparation Technology, Key Laboratory of Advanced Battery Materials or Yunnan Province, Kunming University of Science and Technology, Kunming 650093, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Energy &amp; Fuels"
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        16
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        16
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        1,
+        9
+      ]
+    ]
+  },
+  "volume": "39",
+  "issue": "1",
+  "page": "104-131",
+  "URL": "https://doi.org/10.1021/acs.energyfuels.4c04598",
+  "publisher": "American Chemical Society (ACS)"
+}

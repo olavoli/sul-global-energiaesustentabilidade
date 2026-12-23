@@ -1,0 +1,453 @@
+{
+  "number": 6,
+  "paragraphIndex": 114,
+  "originalText": "Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling. ACS Energy Fuels [Internet]. 2026 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acs.energyfuels.5c04050",
+  "originalUrl": "https://doi.org/10.1021/acs.energyfuels.5c04050",
+  "url": "https://doi.org/10.1021/acs.energyfuels.5c04050",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.5c04050",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "registrationHttp": {
+    "status": 200,
+    "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.energyfuels.5c04050",
+    "contentType": "application/json",
+    "title": null,
+    "bodyBytesRead": 26744
+  },
+  "doiMetadata": {
+    "DOI": "10.1021/acs.energyfuels.5c04050",
+    "title": [
+      "Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling"
+    ],
+    "container-title": [
+      "Energy &amp; Fuels"
+    ],
+    "publisher": "American Chemical Society (ACS)",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-9094-9046",
+        "authenticated-orcid": true,
+        "given": "Zhonghua",
+        "family": "Zhan",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Reaction Engineering International",
+            "place": [
+              "Midvale, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1708-2298",
+        "authenticated-orcid": true,
+        "given": "Xiaolong",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Reaction Engineering International",
+            "place": [
+              "Midvale, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rajarshi",
+        "family": "Roy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Reaction Engineering International",
+            "place": [
+              "Midvale, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc",
+        "family": "Cremer",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Reaction Engineering International",
+            "place": [
+              "Midvale, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2151-0483",
+        "authenticated-orcid": true,
+        "given": "Andrew",
+        "family": "Chiodo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Reaction Engineering International",
+            "place": [
+              "Midvale, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chao",
+        "family": "Hui",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "American Battery Factory",
+            "place": [
+              "American Fork, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3421-7414",
+        "authenticated-orcid": true,
+        "given": "Sili",
+        "family": "Deng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical Engineering",
+            "place": [
+              "Cambridge, United States"
+            ]
+          },
+          {
+            "name": "Massachusetts Institute of Technology",
+            "place": [
+              "Cambridge, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2333-7397",
+        "authenticated-orcid": true,
+        "given": "David",
+        "family": "Keisar",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Mechanical Engineering",
+            "place": [
+              "Cambridge, United States"
+            ]
+          },
+          {
+            "name": "Massachusetts Institute of Technology",
+            "place": [
+              "Cambridge, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4172-9266",
+        "authenticated-orcid": true,
+        "given": "Andrew",
+        "family": "Fry",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical Engineering",
+            "place": [
+              "Provo, United States"
+            ]
+          },
+          {
+            "name": "Brigham Young University",
+            "place": [
+              "Provo, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brooke",
+        "family": "Lillie",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical Engineering",
+            "place": [
+              "Provo, United States"
+            ]
+          },
+          {
+            "name": "Brigham Young University",
+            "place": [
+              "Provo, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "McKenna",
+        "family": "Nichols",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical Engineering",
+            "place": [
+              "Provo, United States"
+            ]
+          },
+          {
+            "name": "Brigham Young University",
+            "place": [
+              "Provo, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Austine",
+        "family": "Fernando",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical Engineering",
+            "place": [
+              "Provo, United States"
+            ]
+          },
+          {
+            "name": "Brigham Young University",
+            "place": [
+              "Provo, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Parker",
+        "family": "LaTour",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Chemical Engineering",
+            "place": [
+              "Provo, United States"
+            ]
+          },
+          {
+            "name": "Brigham Young University",
+            "place": [
+              "Provo, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kayden",
+        "family": "Alderson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Utah San Rafael Energy Laboratory",
+            "place": [
+              "Orangeville, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeremy",
+        "family": "Pearson",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Utah San Rafael Energy Laboratory",
+            "place": [
+              "Orangeville, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tyler",
+        "family": "Hortin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Lion Energy",
+            "place": [
+              "American Fork, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jost",
+        "family": "Wendt",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Reaction Engineering International",
+            "place": [
+              "Midvale, United States"
+            ]
+          },
+          {
+            "name": "Department of Chemical Engineering",
+            "place": [
+              "Salt Lake City, United States"
+            ]
+          },
+          {
+            "name": "University of Utah",
+            "place": [
+              "Salt Lake City, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          3
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          3
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          22
+        ]
+      ]
+    },
+    "volume": "40",
+    "issue": "3",
+    "page": "1474-1496",
+    "article-number": null,
+    "URL": "https://doi.org/10.1021/acs.energyfuels.5c04050"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:38.200042+00:00"
+}

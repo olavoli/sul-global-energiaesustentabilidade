@@ -1,0 +1,206 @@
+{
+  "slug": "a-segunda-vida-dos-metais",
+  "title": "A segunda vida dos metais",
+  "subtitle": "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+  "excerpt": "Do cátodo à massa negra, a promessa de circularidade enfrenta uma pergunta incômoda: quem domina as tecnologias de recuperação, quem absorve os resíduos e quem fica com o valor dos materiais que retornam à indústria?",
+  "contentType": "analysis",
+  "status": "draft",
+  "draftStage": "writing",
+  "author": "olavo-oliveira",
+  "category": "sustentabilidade",
+  "tags": [
+    "baterias",
+    "reciclagem",
+    "economia circular",
+    "minerais críticos",
+    "materiais"
+  ],
+  "createdAt": "2026-12-23",
+  "readingTime": 15,
+  "cover": {
+    "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero.jpeg",
+    "width": 2688,
+    "height": 1512,
+    "sources": [
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero-720.webp",
+        "width": 720
+      },
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero-1200.webp",
+        "width": 1200
+      },
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero-2000.webp",
+        "width": 2000
+      }
+    ],
+    "alt": "Ilustração conceitual de uma instalação de reciclagem de baterias, com módulos, equipamentos de processamento, profissionais e materiais separados.",
+    "caption": "Ilustração conceitual de operações de reciclagem de baterias; não documenta uma instalação industrial específica.",
+    "credit": "Fonte: SGES, (2026).",
+    "license": "unknown",
+    "aiProvenance": {
+      "status": "partially-verified",
+      "year": 2026,
+      "contributions": [
+        {
+          "role": "generation",
+          "tool": "Google Gemini / Nano Banana 3.0"
+        }
+      ]
+    }
+  },
+  "featured": false,
+  "isDemo": false,
+  "sponsored": false,
+  "sources": [
+    {
+      "title": "International Energy Agency (IEA). Recycling of Critical Minerals [Internet]. Paris: IEA; 2024 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/recycling-of-critical-minerals",
+      "organizationOrAuthor": "International Energy Agency",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 1. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "International Energy Agency (IEA). Global EV Outlook 2025 — Electric Vehicle Batteries [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-batteries",
+      "organizationOrAuthor": "International Energy Agency",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 3. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "International Energy Agency (IEA). Beyond NMC batteries: supply-chain issues for emerging battery technologies. In: Global Critical Minerals Outlook 2025 [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/beyond-nmc-batteries-supply-chain-issues-for-emerging-battery-technologies",
+      "organizationOrAuthor": "International Energy Agency",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 4. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "International Energy Agency (IEA). Global Critical Minerals Outlook 2025 — Executive Summary [Internet]. Paris: IEA; 2025 [acesso em 16 dez. 2026].",
+      "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+      "organizationOrAuthor": "International Energy Agency",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 5. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "Zhan Z, Li X, Roy R, Cremer M, Chiodo A, Hui C, et al. Review on Preprocessing Strategies, Deactivation, Thermal Safety, and Future Perspectives in Lithium-Ion Battery Recycling. Energy & Fuels [Internet]. 2026;40(3):1474-1496. doi: 10.1021/acs.energyfuels.5c04050. [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.energyfuels.5c04050",
+      "organizationOrAuthor": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23",
+      "type": "academic",
+      "note": "Referência 6. Verificação bibliográfica pelo registro DOI; acesso integral ACS bloqueado. Não equivale a confirmação integral das alegações."
+    },
+    {
+      "title": "Liu Q, Li Y, Fei Z, Fan C, Meng Q, Peng X, et al. Review and Perspectives on Direct Regeneration of Spent Ternary Cathode Materials Based on Failure Mechanisms. Energy & Fuels [Internet]. 2025;39(1):104-131. doi: 10.1021/acs.energyfuels.4c04598. [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.energyfuels.4c04598",
+      "organizationOrAuthor": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23",
+      "type": "academic",
+      "note": "Referência 7. Verificação bibliográfica pelo registro DOI; acesso integral ACS bloqueado. Não equivale a confirmação integral das alegações."
+    },
+    {
+      "title": "Lin J, Li W, Chen Z. Scaling Direct Recycling of Lithium-Ion Batteries toward Industrialization: Challenges and Opportunities. ACS Energy Letters [Internet]. 2025;10(2):947-957. doi: 10.1021/acsenergylett.4c03176. [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acsenergylett.4c03176",
+      "organizationOrAuthor": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23",
+      "type": "academic",
+      "note": "Referência 8. Verificação bibliográfica pelo registro DOI; acesso integral ACS bloqueado. Não equivale a confirmação integral das alegações."
+    },
+    {
+      "title": "Zhang Q, Deng HL, Huang R, Zhang CY, Zhang CZ, Wang CY, et al. Recycling Critical Metals from Spent Lithium-Ion Battery Cathodes: Technologies, Challenges, and Perspectives to Sustainable Closed-Loop Systems. ACS Energy Letters [Internet]. 2026;11(2):1423-1445. doi: 10.1021/acsenergylett.5c03663. [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acsenergylett.5c03663",
+      "organizationOrAuthor": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23",
+      "type": "academic",
+      "note": "Referência 9. Verificação bibliográfica pelo registro DOI; acesso integral ACS bloqueado. Não equivale a confirmação integral das alegações."
+    },
+    {
+      "title": "Hanna F, Somers C, Anctil A. Life Cycle Assessment of Lithium-Ion Battery Recycling: Evaluating the Impact of Recycling Methods and Location. Environmental Science &amp; Technology [Internet]. 2025;59(28):14432-14443. doi: 10.1021/acs.est.4c13838. [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.est.4c13838",
+      "organizationOrAuthor": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23",
+      "type": "academic",
+      "note": "Referência 10. Verificação bibliográfica pelo registro DOI; acesso integral ACS bloqueado. Não equivale a confirmação integral das alegações."
+    },
+    {
+      "title": "Liu M, Sun X, Shen R, Zhou X, Zhang Y, Pan X, et al. Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling. Environmental Science &amp; Technology [Internet]. 2026;60(8):6203-6214. doi: 10.1021/acs.est.5c10922. [acesso em 16 dez. 2026].",
+      "url": "https://doi.org/10.1021/acs.est.5c10922",
+      "organizationOrAuthor": "ACS Publications / Crossref",
+      "verifiedAt": "2026-12-23",
+      "type": "academic",
+      "note": "Referência 11. Verificação bibliográfica pelo registro DOI; acesso integral ACS bloqueado. Não equivale a confirmação integral das alegações."
+    },
+    {
+      "title": "Empresa de Pesquisa Energética (EPE). Sistemas de Armazenamento de Energia em Baterias: questões socioambientais e tendências no licenciamento ambiental [Internet]. Rio de Janeiro: EPE; 2026 [acesso em 16 dez. 2026].",
+      "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/sistemas-de-armazenamento-de-energia-em-baterias-questoes-socioambientais-e-tendencias-no-licenciamento-ambiental",
+      "organizationOrAuthor": "Empresa de Pesquisa Energética",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 13. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "Government of India, Ministry of Environment, Forest and Climate Change. Battery Waste Management Rules 2022 [Internet]. New Delhi: Press Information Bureau; 2022 [acesso em 16 dez. 2026].",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1854433",
+      "organizationOrAuthor": "Governo da Índia / PIB",
+      "verifiedAt": "2026-12-23",
+      "type": "regulatory",
+      "note": "Referência 15. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "United Nations Economic Commission for Africa (UNECA). Zambia and DRC transboundary battery/EV special economic zone [Internet]. Addis Ababa: UNECA; 2024 [acesso em 16 dez. 2026].",
+      "url": "https://archive.uneca.org/archive2/stories/zambia-and-drc-to-implement-an-innovative-transboundary-battery-and-electric-vehicle-special.html",
+      "organizationOrAuthor": "UNECA",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 18. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "Banco Interamericano de Desarrollo (BID). De la Batería al Potencial — circularidad en América Latina y Caribe [Internet]. Washington, DC: BID; [acesso em 16 dez. 2026].",
+      "url": "https://www.iadb.org/es/inicio/convocatorias/de-la-bateria-al-potencial",
+      "organizationOrAuthor": "Banco Interamericano de Desenvolvimento",
+      "verifiedAt": "2026-12-23",
+      "type": "official",
+      "note": "Referência 20. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "Brasil. Lei nº 12.305, de 2 de agosto de 2010. Institui a Política Nacional de Resíduos Sólidos [Internet]. Brasília: Diário Oficial da União; 2010 [acesso em 16 dez. 2026].",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12305.htm",
+      "organizationOrAuthor": "Brasil / Ibama",
+      "verifiedAt": "2026-12-23",
+      "type": "regulatory",
+      "note": "Referência 21. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama). Pilhas e baterias — orientação sobre logística reversa e Resolução Conama 401/2008 [Internet]. Brasília: Ibama; [acesso em 16 dez. 2026].",
+      "url": "https://www.gov.br/ibama/pt-br/assuntos/emissoes-e-residuos/residuos/pilhas-e-baterias",
+      "organizationOrAuthor": "Brasil / Ibama",
+      "verifiedAt": "2026-12-23",
+      "type": "regulatory",
+      "note": "Referência 22. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    },
+    {
+      "title": "A Ética de Espinosa na reciclagem de baterias e materiais. Quando entra a razão. Vídeo no Youtube.  https://www.youtube.com/watch?v=IXh8ncgX73M",
+      "url": "https://www.youtube.com/watch?v=IXh8ncgX73M",
+      "organizationOrAuthor": "Sul Global – Energia e Sustentabilidade",
+      "verifiedAt": "2026-12-23",
+      "type": "other",
+      "note": "Referência 24. Consulta da página oficial ou dos metadados públicos; escopo e limitações individuais no dossiê. Não representa autorização de publicação."
+    }
+  ],
+  "referencesInBody": true,
+  "aiAssistance": "substantial",
+  "aiDisclosureMode": "detailed",
+  "aiImageTools": [
+    "Google Gemini / Nano Banana 3.0",
+    "ChatGPT",
+    "Microsoft PowerPoint (PPTX)"
+  ],
+  "aiDisclosure": "Criação visual: A imagem Hero foi produzida com Google Gemini e Nano Banana 3.0. Os infográficos 1 e 2 foram produzidos com ChatGPT. A capa de apresentação do vídeo foi montada no Microsoft PowerPoint (PPTX). As imagens são ilustrações conceituais editoriais, não registros fotográficos documentais de instalações ou operações reais.\n\nPesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. O Podcast Baruch — Reciclagem de baterias de lítio é uma produção audiovisual independente do Sul Global, apresentada como conteúdo complementar. O Google NotebookLM participou da produção da narração e do áudio recebido, e o Codex realizou a montagem audiovisual. A licença da música incorporada não foi comprovada documentalmente. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
+  "seoTitle": "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+  "seoDescription": "Reciclagem de baterias de lítio: rotas de recuperação, segunda vida, riscos, geopolítica e desafios da economia circular no Sul Global.",
+  "canonicalUrl": "/artigo/a-segunda-vida-dos-metais"
+}

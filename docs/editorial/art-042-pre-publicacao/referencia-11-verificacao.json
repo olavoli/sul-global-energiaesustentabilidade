@@ -1,0 +1,408 @@
+{
+  "number": 11,
+  "paragraphIndex": 119,
+  "originalText": "Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling. Environ Sci Technol [Internet]. 2026 [acesso em 16 dez. 2026]. Disponível em: https://doi.org/10.1021/acs.est.5c10922",
+  "originalUrl": "https://doi.org/10.1021/acs.est.5c10922",
+  "url": "https://doi.org/10.1021/acs.est.5c10922",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.est.5c10922",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "registrationHttp": {
+    "status": 200,
+    "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.est.5c10922",
+    "contentType": "application/json",
+    "title": null,
+    "bodyBytesRead": 13721
+  },
+  "doiMetadata": {
+    "DOI": "10.1021/acs.est.5c10922",
+    "title": [
+      "Real-World Life-Cycle Assessment of Industrial-Scale Lithium-Ion-Battery Hydrometallurgical Recycling"
+    ],
+    "container-title": [
+      "Environmental Science &amp; Technology"
+    ],
+    "publisher": "American Chemical Society (ACS)",
+    "author": [
+      {
+        "given": "Min",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Environment",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xin",
+        "family": "Sun",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Automotive Technology and Research Center Company, Ltd., No. 68 East Xianfeng Road, Dongli District, Tianjin 300300, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ruixi",
+        "family": "Shen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Environment",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Tanwei College",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xinying",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Environment",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yijuan",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "China Automotive Technology and Research Center Company, Ltd., No. 68 East Xianfeng Road, Dongli District, Tianjin 300300, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xuexing",
+        "family": "Pan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Contemporary Amperex Technology Company, Ltd., No. 2 Xingang Road, Ningde, Fujian 352100, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0992-4547",
+        "authenticated-orcid": true,
+        "given": "Hyung Chul",
+        "family": "Kim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Research and Innovation Center",
+            "place": [
+              "Dearborn, United States"
+            ]
+          },
+          {
+            "name": "Ford Motor Company",
+            "place": [
+              "Dearborn, United States"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1705-6444",
+        "authenticated-orcid": true,
+        "given": "Wei",
+        "family": "Shen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Research and Advanced Engineering",
+            "place": [
+              "Beijing, China"
+            ]
+          },
+          {
+            "name": "Ford Motor Company",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Daniel",
+        "family": "De Castro Gomez",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Technology Strategy and Planning",
+            "place": [
+              "Dhahran, Saudi Arabia"
+            ]
+          },
+          {
+            "name": "Saudi Aramco",
+            "place": [
+              "Dhahran, Saudi Arabia"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xin",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Aramco Research Center─Detroit, Aramco Americas Company, 46535 Peary Court, Novi, Michigan 48377, United States"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9928-1177",
+        "authenticated-orcid": true,
+        "given": "Ye",
+        "family": "Wu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Environment",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Key Laboratory of Sources and Control of Air Pollution Complex",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Ministry of Ecology and Environment",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "State Key Laboratory of Regional Environment and Sustainability",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Beijing Laboratory of Environmental Frontier Technologies, School of Environment",
+            "place": [
+              "Beijing, China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2176-6174",
+        "authenticated-orcid": true,
+        "given": "Shaojun",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Environment",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Key Laboratory of Sources and Control of Air Pollution Complex",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Ministry of Ecology and Environment",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "State Key Laboratory of Regional Environment and Sustainability",
+            "place": [
+              "Beijing, P. R. China"
+            ]
+          },
+          {
+            "name": "Beijing Laboratory of Environmental Frontier Technologies, School of Environment",
+            "place": [
+              "Beijing, China"
+            ]
+          },
+          {
+            "name": "Tsinghua University",
+            "place": [
+              "Beijing, China"
+            ]
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          10
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          10
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          3
+        ]
+      ]
+    },
+    "volume": "60",
+    "issue": "8",
+    "page": "6203-6214",
+    "article-number": null,
+    "URL": "https://doi.org/10.1021/acs.est.5c10922"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:39.387307+00:00"
+}

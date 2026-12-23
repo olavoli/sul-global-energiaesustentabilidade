@@ -1,0 +1,5 @@
+# Nota de Transparência proposta
+
+Criação visual: A imagem Hero foi produzida com Google Gemini e Nano Banana 3.0. Os infográficos 1 e 2 foram produzidos com ChatGPT. A capa de apresentação do vídeo foi montada no Microsoft PowerPoint (PPTX). As imagens são ilustrações conceituais editoriais, não registros fotográficos documentais de instalações ou operações reais.
+
+Pesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. O Podcast Baruch — Reciclagem de baterias de lítio é uma produção audiovisual independente do Sul Global, apresentada como conteúdo complementar. O Google NotebookLM participou da produção da narração e do áudio recebido, e o Codex realizou a montagem audiovisual. A licença da música incorporada não foi comprovada documentalmente. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.

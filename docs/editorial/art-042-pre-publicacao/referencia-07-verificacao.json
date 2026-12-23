@@ -1,0 +1,18 @@
+{
+  "number": 7,
+  "paragraphIndex": 115,
+  "originalText": "Review and Perspectives on Direct Regeneration of Spent Ternary Cathode Materials. ACS Energy Fuels [Internet]. 2025;39(1):104 [acesso em 16 dez. 2026]. Disponível em: https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050*",
+  "originalUrl": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050*",
+  "url": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050",
+  "http": {
+    "status": 403,
+    "finalUrl": "https://pubs.acs.org/doi/10.1021/acs.energyfuels.4c04050",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "registrationHttp": {
+    "status": 404,
+    "finalUrl": "https://api.crossref.org/works/10.1021%2Facs.energyfuels.4c04050",
+    "error": "HTTP Error 404: Not Found"
+  },
+  "consultedAtUtc": "2026-12-23T15:07:38.013444+00:00"
+}

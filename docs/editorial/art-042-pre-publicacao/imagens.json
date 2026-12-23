@@ -1,0 +1,111 @@
+[
+  {
+    "kind": "hero",
+    "originalPath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 042\\Gemini_Generated_Image_d6f90cc58ac9cdc8.jpeg",
+    "originalSha256": "ef983be5f9aa7dfaf7104b0edfe5ff54a8100e051389edd7e2e6d38cc603eab7",
+    "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero.jpeg",
+    "width": 2688,
+    "height": 1512,
+    "toolDeclaredByResponsible": "Google Gemini / Nano Banana 3.0",
+    "contribution": "generation",
+    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "licenseVerified": false,
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero-720.webp",
+        "width": 720,
+        "height": 405,
+        "bytes": 85204
+      },
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 200788
+      },
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-hero-2000.webp",
+        "width": 2000,
+        "height": 1125,
+        "bytes": 478696
+      }
+    ]
+  },
+  {
+    "kind": "infografico-1",
+    "originalPath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 042\\Dentro da bateria de íons de lítio.png",
+    "originalSha256": "00811db460aa59d86d08b3d1c5c00f8badcfe7920eee733e8efadb57a9ad658c",
+    "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-1.png",
+    "width": 1024,
+    "height": 1536,
+    "toolDeclaredByResponsible": "ChatGPT",
+    "contribution": "generation",
+    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "licenseVerified": false,
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-1-720.webp",
+        "width": 720,
+        "height": 1080,
+        "bytes": 744878
+      },
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-1-1024.webp",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 1321800
+      }
+    ]
+  },
+  {
+    "kind": "infografico-2",
+    "originalPath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 042\\Geografia das baterias_ da mina à reciclagem.png",
+    "originalSha256": "3ea227d66d04e1c769d8d63c64dc68985721aa6d22a624f230ed9d26c05d90bf",
+    "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-2.png",
+    "width": 941,
+    "height": 1672,
+    "toolDeclaredByResponsible": "ChatGPT",
+    "contribution": "generation",
+    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "licenseVerified": false,
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-2-720.webp",
+        "width": 720,
+        "height": 1279,
+        "bytes": 757412
+      },
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-infografico-2-941.webp",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1146224
+      }
+    ]
+  },
+  {
+    "kind": "video-capa",
+    "originalPath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 042\\Youtube  Reciclagem Bateria Espinosa.png",
+    "originalSha256": "2d292c9de3a5f76171f1d77f44bf348f37bc44b00d08aa820612264dc360cbd9",
+    "src": "/images/articles/a-segunda-vida-dos-metais/art-042-video-capa.png",
+    "width": 1157,
+    "height": 643,
+    "toolDeclaredByResponsible": "Microsoft PowerPoint (PPTX)",
+    "contribution": "editing",
+    "provenanceEvidence": "Declaração expressa do responsável editorial nesta conversa.",
+    "licenseVerified": false,
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/a-segunda-vida-dos-metais/art-042-video-capa-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 748498,
+        "transform": "contain with white padding; no crop or deformation"
+      }
+    ]
+  }
+]
