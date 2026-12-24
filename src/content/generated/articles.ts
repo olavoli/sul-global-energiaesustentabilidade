@@ -1630,9 +1630,8 @@ export const articleRecords = [
   },
   {
     slug: "a-segunda-vida-dos-metais",
-    title: "A segunda vida dos metais",
-    subtitle:
-      "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+    title: "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+    subtitle: "A segunda vida dos metais",
     excerpt:
       "Do cátodo à massa negra, a promessa de circularidade enfrenta uma pergunta incômoda: quem domina as tecnologias de recuperação, quem absorve os resíduos e quem fica com o valor dos materiais que retornam à indústria?",
     contentType: "analysis",

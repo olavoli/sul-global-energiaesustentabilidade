@@ -9,10 +9,12 @@ import { articleFrontmatterSchema } from "./schema";
 import { parseEditorialFile, validateSafeMdx } from "./editorial-parser";
 import { getArticleBySlug, getPublishedArticles } from "./repository";
 import { discoveryArticles } from "./discovery";
-import { discoveryCopyFor } from "./discovery-catalog";
+import { discoveryCatalog, discoveryCopyFor } from "./discovery-catalog";
 import { taxonomyCatalog } from "./taxonomy-catalog";
 import { VideoCard } from "@/components/editorial/VideoCard";
 import { AiEditorialCredit } from "@/components/editorial/AiEditorialCredit";
+import { articleJsonLd, breadcrumbJsonLd, resolveCanonical, socialMeta } from "@/lib/seo";
+import { generateRss } from "@/lib/distribution";
 
 const root = resolve(import.meta.dir, "../..");
 const slug = "a-segunda-vida-dos-metais";
@@ -36,8 +38,8 @@ const normalize = (text: string) => text.replace(/\s+/g, " ").trim();
 describe("ART-042: publicação autorizada e preservação", () => {
   test("preserva título, subtítulo e autoria e exige aprovação rastreável na publicação", () => {
     expect(articleFrontmatterSchema.safeParse(metadata).success).toBe(true);
-    expect(metadata.title).toBe(original.paragraphs[2].text);
-    expect(metadata.subtitle).toBe(original.paragraphs[3].text);
+    expect(metadata.title).toBe(original.paragraphs[3].text);
+    expect(metadata.subtitle).toBe(original.paragraphs[2].text);
     expect(metadata.excerpt).toBe(original.paragraphs[6].text);
     expect(metadata.author).toBe("olavo-oliveira");
     expect(metadata.status).toBe("published");
@@ -219,7 +221,8 @@ describe("ART-042: publicação autorizada e preservação", () => {
     expect(decision.editorialApproved).toBe(true);
     expect(decision.decisionVerbatim).toBe("Autorizar estes metadados EN/ES");
     expect(decision.sourceApprovedSha).toBe(authorization.approvedSha);
-    expect(decision.proposal.sourceTitle).toBe(metadata.title);
+    expect(decision.proposal.sourceTitle).toBe(metadata.subtitle);
+    expect(discoveryCatalog.find((entry) => entry.slug === slug)?.sourceTitle).toBe(metadata.title);
     expect(decision.proposal.sourceExcerpt).toBe(metadata.excerpt);
     for (const locale of ["en", "es"] as const) {
       expect(discoveryCopyFor(metadata, locale)).toEqual(decision.proposal[locale]);
@@ -244,5 +247,48 @@ describe("ART-042: publicação autorizada e preservação", () => {
     expect(html).toContain('rel="noopener noreferrer"');
     expect(html).not.toMatch(/<iframe|<video|<audio|<script|autoplay|\.mp[34]/i);
     expect(body).not.toContain("<YouTubeEmbed");
+  });
+  test("a correção de título preserva integralmente o artigo e os registros históricos", () => {
+    const correction = JSON.parse(
+      readFileSync(resolve(dossier, "correcao-titulo-2026-12-24.json"), "utf8"),
+    );
+    const digest = (text: string) =>
+      createHash("sha256").update(text.replace(/\r\n/g, "\n")).digest("hex");
+    expect(metadata.title).toBe(correction.after.title);
+    expect(metadata.subtitle).toBe(correction.after.subtitle);
+    expect(correction.before.title).toBe(correction.after.subtitle);
+    expect(correction.before.subtitle).toBe(correction.after.title);
+    expect(digest(raw)).toBe(correction.afterMdxNormalizedSha256);
+    expect(digest(body)).toBe(correction.bodyNormalizedSha256);
+    for (const file of correction.historicalFiles) {
+      expect(digest(readFileSync(resolve(root, file.path), "utf8"))).toBe(file.sha256);
+    }
+  });
+
+  test("propaga o novo título para RSS e dados estruturados sem alterar URL ou SEO aprovado", () => {
+    const article = getArticleBySlug(slug)!;
+    expect(article.title).toBe(metadata.title);
+    expect(article.subtitle).toBe(metadata.subtitle);
+    expect(article.seoTitle).toBe(metadata.title);
+    const url = resolveCanonical("/artigo/" + slug);
+    const rss = generateRss([article], true);
+    expect(rss).toContain("<title>" + metadata.title + "</title>");
+    expect(rss).toContain('<guid isPermaLink="true">' + url + "</guid>");
+    expect(articleJsonLd(article)).toMatchObject({
+      headline: metadata.title,
+      mainEntityOfPage: url,
+      datePublished: "2026-12-23",
+      dateModified: "2026-12-23",
+      author: { name: "Olavo Oliveira" },
+    });
+    expect(breadcrumbJsonLd([{ name: article.title, path: url }]).itemListElement[0]).toMatchObject(
+      {
+        name: metadata.title,
+        item: url,
+      },
+    );
+    expect(
+      socialMeta({ title: article.seoTitle!, description: article.seoDescription!, path: url }),
+    ).toContainEqual({ property: "og:title", content: metadata.title });
   });
 });
