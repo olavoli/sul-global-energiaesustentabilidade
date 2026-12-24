@@ -1,0 +1,145 @@
+{
+  "registeredAtUtc": "2026-12-24T21:51:03.956Z",
+  "editorialDate": "2026-12-24",
+  "baseCommit": "7a3f406f902a2469097b3458d4fa4cbebdc14bfe",
+  "article": "a-segunda-vida-dos-metais",
+  "scope": "Inversão exclusiva de title/subtitle no artigo; atualização do vínculo sourceTitle dos cartões EN/ES, preservando os textos localizados existentes. Sem merge ou deploy.",
+  "before": {
+    "title": "A segunda vida dos metais",
+    "subtitle": "Baterias de lítio: a transição energética está preparada para reciclar o que produz?"
+  },
+  "after": {
+    "title": "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+    "subtitle": "A segunda vida dos metais"
+  },
+  "beforeMdxNormalizedSha256": "11666c133e4bbc8eeb9e7abfe4309dfc9aa0988a1d0db71f22b8cf9a6e4c7977",
+  "afterMdxNormalizedSha256": "472795063b2a345910740d7422b8e8eeb2749be08a2079df9f3663ced43b03cb",
+  "bodyNormalizedSha256": "1aa34a39545e85ee17265c41fddfb0bec335ab50425e9fd19ef047b87f6b9630",
+  "historicalFiles": [
+    {
+      "path": "docs/editorial/art-042-pre-publicacao/autorizacao-definitiva.json",
+      "sha256": "ef66008d2926ceb68a681ab139bdb1ea74e871a571bf29ce588de3bae4f1de56"
+    },
+    {
+      "path": "docs/editorial/art-042-pre-publicacao/autorizacao-definitiva.md",
+      "sha256": "19c3f51553803e57f4d5ed62a6559e2bb1cdd3a54ce0ec2b73abfd2e9b600343"
+    },
+    {
+      "path": "docs/editorial/art-042-pre-publicacao/metadados-discovery-propostos.json",
+      "sha256": "d7e585289c27754acf703c5bbe2a1bb1efbec36c7f5a13d7845899ed391a12aa"
+    },
+    {
+      "path": "docs/editorial/art-042-pre-publicacao/integridade-publicacao-autorizada.json",
+      "sha256": "98226bb084823dc8eacb19407c7bdd2ca7432c6a5faa24be1f4906e163fea7af"
+    },
+    {
+      "path": "docs/editorial/art-042-pre-publicacao/imagens.json",
+      "sha256": "3bfe86e7e2971cdd855e01a89a6864893fe094479bc3c5e6c93b25151211b6be"
+    },
+    {
+      "path": "docs/editorial/art-042-pre-publicacao/encerramento-direitos-declaracoes.json",
+      "sha256": "21460523d9adb669b801ff148799d8b25f3849fec2ac6254025cc0b042712225"
+    },
+    {
+      "path": "docs/editorial/art-042-pre-publicacao/encerramento-direitos-termos.json",
+      "sha256": "36dc580da7be89ca3597ea73254a9a2b5a98d6068e7c1ff3ce4a7df7e839d9c1"
+    }
+  ],
+  "localizedCopyChanged": false,
+  "publishedAtChanged": false,
+  "approvedAtChanged": false,
+  "approvalHistoryChanged": false,
+  "validation": {
+    "recordedAtUtc": "2026-12-24T21:58:51.354Z",
+    "targetedTests": {
+      "passed": 33,
+      "failed": 0,
+      "files": 4
+    },
+    "typeScript": "passed",
+    "eslint": "passed",
+    "contentValidate": "passed; avisos preexistentes de demos/rascunhos preservados",
+    "researchValidate": "passed",
+    "publishCheck": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "productionBuild": "passed",
+    "productionCheck": "passed; read-only",
+    "productionDryRun": "passed; no deploy",
+    "render": {
+      "http": 200,
+      "title": "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+      "subtitle": "A segunda vida dos metais",
+      "canonical": "https://sulglobalenergia.com.br/artigo/a-segunda-vida-dos-metais",
+      "seoTitle": "Baterias de lítio: a transição energética está preparada para reciclar o que produz? — Sul Global",
+      "ogTitle": "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+      "rss": true,
+      "sitemapUrls": 203,
+      "views": [
+        {
+          "width": 1440,
+          "theme": "light",
+          "scrollWidth": 1440,
+          "broken": 0,
+          "h1Width": 768
+        },
+        {
+          "width": 1440,
+          "theme": "dark",
+          "scrollWidth": 1440,
+          "broken": 0,
+          "h1Width": 768
+        },
+        {
+          "width": 768,
+          "theme": "light",
+          "scrollWidth": 768,
+          "broken": 0,
+          "h1Width": 720
+        },
+        {
+          "width": 768,
+          "theme": "dark",
+          "scrollWidth": 768,
+          "broken": 0,
+          "h1Width": 720
+        },
+        {
+          "width": 390,
+          "theme": "light",
+          "scrollWidth": 390,
+          "broken": 0,
+          "h1Width": 358
+        },
+        {
+          "width": 390,
+          "theme": "dark",
+          "scrollWidth": 390,
+          "broken": 0,
+          "h1Width": 358
+        }
+      ],
+      "cards": [
+        {
+          "locale": "pt-BR",
+          "title": "Baterias de lítio: a transição energética está preparada para reciclar o que produz?",
+          "href": "/artigo/a-segunda-vida-dos-metais"
+        },
+        {
+          "locale": "en",
+          "title": "The second life of metals",
+          "href": "/artigo/a-segunda-vida-dos-metais"
+        },
+        {
+          "locale": "es",
+          "title": "La segunda vida de los metales",
+          "href": "/artigo/a-segunda-vida-dos-metais"
+        }
+      ],
+      "keyboardVideo": true,
+      "consoleErrors": 0
+    },
+    "linuxCI": "Exigido no SHA final do PR; consultar os checks do GitHub."
+  }
+}
