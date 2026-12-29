@@ -1,0 +1,25 @@
+{
+  "canonicalProposto": "https://sulglobalenergia.com.br/artigo/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+  "results": [
+    {
+      "path": "/artigo/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "containsDraft": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "containsDraft": false
+    },
+    {
+      "path": "/rss.xml",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "containsDraft": false
+    }
+  ],
+  "publicArticleJsonLd": false,
+  "reason": "Draft não entra na rota pública. Prévia isolada não substitui metadata SSR de publicação."
+}

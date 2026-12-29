@@ -1,0 +1,14 @@
+{
+  "checkedAtUtc": "2026-12-29T15:27:56.861411+00:00",
+  "approvedCommit": "93c219ebff22dae860601dafc2bb44efc7405ead",
+  "bodyPreservedExceptRightsAuthorization": true,
+  "metadataPreservedExceptOfficialTransitionsAndRights": true,
+  "transparencyLiteral": true,
+  "historicalFilesVerified": 92,
+  "historicalFilesPreserved": true,
+  "approvedAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "baselineProductionCommit": "08aac4cfb4bca24c06e0ec0f2089f6dc82e91bd1",
+  "baselineVersion": "a9d73a37-ca89-4263-ac21-26a781ee4ac6",
+  "baselineDeployment": "91d9ed98-529f-4296-86fc-ed6b7a556f40"
+}

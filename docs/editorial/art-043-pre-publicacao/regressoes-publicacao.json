@@ -1,0 +1,17 @@
+{
+  "src/content/tag-seo-main-regression.test.ts": {
+    "beforeSha256": "13ec530b59e93fe42fd40cdbcb4a56e8ed644df682b1ccdd2c65928d2316bfea",
+    "afterSha256": "8ca40eb6104fd1ea7b6e8668165760676f0ca203a66d801fa48caf627c937fdc",
+    "reason": "Expectativas de regressão atualizadas exclusivamente para a publicação autorizada do ART-043; sem mudança de política ou conteúdo."
+  },
+  "src/content/topic-entry-compact.test.tsx": {
+    "beforeSha256": "15fd16de97ca38237981547e7dc4688b92ad3d018147d7640c0dc0b8ef9fe107",
+    "afterSha256": "9d418eacfec0e0253b72da1c9f68eb17903f214a5167f17b3e728333889211d3",
+    "reason": "Expectativas de regressão atualizadas exclusivamente para a publicação autorizada do ART-043; sem mudança de política ou conteúdo."
+  },
+  "src/content/topic-entry-water-energy.test.tsx": {
+    "beforeSha256": "ae7790f217aaf270110c6f2556988e0a2af53c97d368d2a967335d3730a34bb8",
+    "afterSha256": "96e6952db65e8f62c3b96d99e8a8832252ae1db3b6cb820e0d0b4d3ebd283cc5",
+    "reason": "Expectativas de regressão atualizadas exclusivamente para a publicação autorizada do ART-043; sem mudança de política ou conteúdo."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "registeredAtUtc": "2026-12-29T04:09:49.040232+00:00",
+  "responsibleRole": "Responsável editorial do Sul Global – Energia e Sustentabilidade",
+  "source": "Declaração expressa recebida nesta conversa",
+  "statement": "Aprovo as dez propostas de refinamento P1–P10, considerando Dona Sebastiana uma personagem ilustrativa. Aprovo os títulos e resumos em inglês e espanhol. Preservar o título principal e a abordagem humanista, progressista e investigativa do artigo. Incorporar a frase de síntese proposta à conclusão, evitando redundâncias. Manter as 30 referências em padrão Vancouver, os cinco pontos-chave, os dois blocos de destaque, as quatro imagens e o podcast. Preservar integralmente a Nota de Transparência e o padrão editorial dos artigos anteriores. Reexecutar os testes, verificações responsivas, controles de SEO e gates editoriais. Apresentar o SHA final e o relatório consolidado para autorização definitiva. Sem merge, deploy, publicação ou inferências pagas nesta etapa.",
+  "baseCommit": "e3e5a00f22f117a7cb8fcb4dba8325004406df4d",
+  "approvedArtifactsSha256": {
+    "propostas-refinamento-editorial.json": "bb078085004b7187aba847ae0ef3529d67b59697bd4fae784e64dca58a9dba3e",
+    "propostas-en-es.json": "6d07ec11b93386bd6ef0a18081a4c25f2ded8a19a471e28cbc5a06953f1842f2",
+    "referencias-revisadas.json": "ad58c09984516a836f8473d77643ddbfee5c191a2793171d0bdab6b9264fe718"
+  },
+  "approvedProposalIds": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9",
+    "P10"
+  ],
+  "changesApplied": [
+    {
+      "id": "P1",
+      "before": "Dona Sebastiana, 68 anos, hipertensa e diabética, aproxima-se do balcão de uma farmácia credenciada. Entrega a receita, apresenta o documento, aguarda poucos minutos e sai com a sacola de medicamentos. Nenhuma maquininha bipa. Nenhum recibo é impresso com valor. Para qualquer testemunha casual, o que aconteceu ali tem nome óbvio: remédio de graça.",
+      "after": "Em uma cena ilustrativa, Dona Sebastiana, 68 anos, hipertensa e diabética, aproxima-se do balcão de uma farmácia credenciada. Entrega a receita, apresenta o documento, aguarda poucos minutos e sai com a sacola de medicamentos. Não há desembolso pelo medicamento contemplado, conforme os critérios do programa. Para uma testemunha casual, a cena parece resumir a ideia de remédio de graça.",
+      "applied": true
+    },
+    {
+      "id": "P2",
+      "before": "Chegamos ao coração da pergunta que não quer calar: como sustentar que o remédio é \"de graça\" se até a família beneficiária do Bolsa Família paga tributos ao comprar arroz, feijão, gás e sabonete? A resposta está na estrutura tributária brasileira, que pesa sobre o consumo. Grande parte da carga de impostos não aparece em carnês nem em guias: vem embutida no preço das mercadorias. Como as famílias de renda baixa destinam quase toda a sua renda ao consumo básico, elas entregam proporcionalmente mais do que ganham aos cofres públicos do que as famílias ricas, que poupam, investem e deslocam parte do patrimônio para fora do consumo tributado.",
+      "after": "Chegamos ao coração da pergunta: como ignorar o financiamento coletivo se até a família beneficiária do Bolsa Família contribui ao consumir bens e serviços? Os tributos sobre o consumo podem estar incorporados aos preços. Seu peso relativo depende da renda, da cesta de consumo, das regras tributárias e das desonerações vigentes; por isso, discutir quem paga exige examinar a distribuição da carga, e não apenas quem recebe um boleto.",
+      "applied": true
+    },
+    {
+      "id": "P3",
+      "before": "Portanto, dizer que o medicamento é \"gratuito\" para os mais pobres é uma falsidade dupla. Primeiro, porque o medicamento tem custo econômico real. Segundo, porque essa família já o financia, e o financia em proporção maior do que a de quem ganha dez vezes mais. Longe de ser receptora líquida de caridade, ela é contribuinte silenciosa: paga no preço, sem recibo, sem dedução, sem visibilidade.",
+      "after": "Portanto, “gratuito” descreve a ausência de cobrança direta pelo medicamento no atendimento, não a inexistência de custo econômico. Famílias de baixa renda também participam do financiamento coletivo, inclusive por tributos presentes no consumo. Isso não permite concluir, sem um balanço que considere tributos, transferências e serviços recebidos, se cada família é contribuinte líquida do Estado. O ponto político permanece: acesso à saúde é direito, não caridade.",
+      "applied": true
+    },
+    {
+      "id": "P4",
+      "before": "Terapias gênicas, biológicos e imunoterapias podem superar em muito a capacidade de qualquer família e, não raro, a de municípios inteiros.",
+      "after": "Terapias gênicas, medicamentos biológicos e imunoterapias podem impor custos inacessíveis a muitas famílias e pressionar os orçamentos públicos.",
+      "applied": true
+    },
+    {
+      "id": "P5",
+      "before": "O Supremo Tribunal Federal fixou parâmetros relevantes nos Temas 6 e 1234 da repercussão geral, tratando das condições excepcionais para fornecimento de medicamentos não incorporados e das responsabilidades dos entes federativos [20,21].",
+      "after": "O Supremo Tribunal Federal estabeleceu, no Tema 6, requisitos para a concessão judicial excepcional de medicamentos registrados na Anvisa e não incorporados ao SUS [20]. O Tema 1234 organiza aspectos de competência, responsabilidades e fluxos entre os entes federativos [21]. A aplicação depende das condições e dos marcos temporais definidos nas decisões.",
+      "applied": true
+    },
+    {
+      "id": "P6",
+      "before": "A judicialização protege indivíduos em situações limites, mas sua multiplicação desorganiza o planejamento coletivo e revela uma assimetria incômoda: quem dispõe de informação, advogado e capacidade de reunir documentos navega melhor pelos labirintos institucionais [22].",
+      "after": "A judicialização pode proteger indivíduos diante de falhas de acesso, mas também pressionar o planejamento coletivo. Em estudo descritivo de demandas à Secretaria da Saúde de São Paulo em 2006, Chieffi e Barata identificaram desigualdades no perfil de acesso à via judicial [22]. Esse recorte não descreve, por si só, toda a realidade brasileira atual, mas ajuda a discutir como informação e acesso à representação jurídica podem influenciar o exercício do direito.",
+      "applied": true
+    },
+    {
+      "id": "P7",
+      "before": "instrumentos como a regulação de preços da CMED e o coeficiente de desconto aplicável às compras governamentais completam esse tabuleiro [25]. Sem monitoramento do repasse, a renúncia fiscal vira subsídio a margens, não alívio a pacientes.",
+      "after": "instrumentos como a regulação de preços da CMED e o CAP, nas hipóteses em que é obrigatório nas compras públicas, completam esse tabuleiro [25]. Sem monitoramento, há risco de que a redução tributária não se traduza integralmente em alívio para os pacientes.",
+      "applied": true
+    },
+    {
+      "id": "P8",
+      "before": "Em linguagem simples: o tratamento contínuo custa uma fração do atendimento de urgência que sua ausência provoca.",
+      "after": "Em determinadas condições, ampliar o acesso e a continuidade do tratamento pode reduzir internações evitáveis. O efeito sobre os custos depende da doença, da terapia e da organização da assistência; não se pode atribuir a todos os tratamentos uma mesma proporção de economia.",
+      "applied": true
+    },
+    {
+      "id": "P9",
+      "before": "Operações da Polícia Federal e da Controladoria-Geral da União divulgadas em dezembro de 2026, sobre suspeitas de irregularidades no Farmácia Popular, lembram que casos investigados não autorizam generalizações e que auditar o programa é a melhor forma de protegê-lo [29,30].",
+      "after": "A Operação Red Friday, divulgada pela Polícia Federal e pela Controladoria-Geral da União em 4 de dezembro de 2026, investigou suspeitas de irregularidades em uma farmácia credenciada de Viçosa, em Minas Gerais [29,30]. As duas notícias oficiais se referem à mesma ação. O caso não autoriza generalizações sobre toda a rede nem equivale a condenação definitiva; mostra a importância da fiscalização para proteger o programa.",
+      "applied": true
+    },
+    {
+      "id": "P10",
+      "before": "Defender o SUS inclui, portanto, defender uma tributação que não transforme o beneficiário do Bolsa Família em financiador anônimo da própria assistência.",
+      "after": "Defender o SUS inclui, portanto, discutir uma tributação mais justa e reconhecer que quem recebe benefícios sociais também pode contribuir por meio do consumo, sem reduzir seu direito à saúde ao saldo individual entre o que paga e o que recebe.",
+      "applied": true
+    }
+  ],
+  "illustrativeCharacterConfirmed": true,
+  "discoveryMetadataApproved": true,
+  "conclusionSynthesis": {
+    "basis": "P10 é a frase de conclusão registrada no pacote de propostas aprovado; substitui a frase anterior, sem inserir uma segunda síntese redundante.",
+    "text": "Defender o SUS inclui, portanto, discutir uma tributação mais justa e reconhecer que quem recebe benefícios sociais também pode contribuir por meio do consumo, sem reduzir seu direito à saúde ao saldo individual entre o que paga e o que recebe.",
+    "occurrences": 1
+  },
+  "articleApprovalState": "draft/writing",
+  "conflictsOfInterestEvaluated": false,
+  "publicationAuthorized": false,
+  "resultingArticleSha256": "f64a112f2c69476195fb875d88f1f618bf6477a062ad9cfde69ee2c7b27f0372"
+}

@@ -1,0 +1,70 @@
+{
+  "recordedAtUtc": "2026-12-29T03:09:40.912341+00:00",
+  "contentValidate": "passed",
+  "typecheck": "passed",
+  "eslint": "passed",
+  "build": "passed",
+  "directedTests": {
+    "passed": 10,
+    "failed": 0,
+    "assertions": 239
+  },
+  "windowsFullSuite": {
+    "passed": 1376,
+    "failed": 25,
+    "durationSeconds": 381.2,
+    "failures": [
+      "originais intactos e cinco conjuntos responsivos com proporção preservada",
+      "ART-035 preserves image originals and responsive variants byte for byte",
+      "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+      "selected production policy rejects downgrade to the legacy technical attestation",
+      "source-based lookup and installation preserve existing translated slugs and canonicals",
+      "cover attribution cannot be changed even when translated text and meaning evidence are identical",
+      "explicit free mode is distinct; paid authorization remains exact",
+      "simulated free EN ES uses existing financial reservations and creates only pending drafts",
+      "free preflight blocks missing shared coverage without dispatch or financial writes",
+      "free preflight blocks unknown in-flight usage without dispatch or financial writes",
+      "free preflight blocks adaptive samples without dispatch or financial writes",
+      "free preflight blocks paid account without dispatch or financial writes",
+      "free preflight blocks insufficient daily budget without dispatch or financial writes",
+      "free preflight blocks stale usage without dispatch or financial writes",
+      "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+      "complete simulated calls persist usage and only create nonpublic pending drafts",
+      "cycle publishes existing validated drafts in simulation, isolates missing sources and skips CURRENT editions",
+      "hosted cycle refuses external execution without explicit enablement and verified history",
+      "offline hosted selector never executes without --apply, even when an activation flag is set",
+      "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+      "fresh mocked translations are staged once and resumed from private checkpoints under the daily quota",
+      "standalone offline simulation and cost planner initialize without import cycles or credentials",
+      "existing ledger/head and nested artifacts must be overwritten byte-for-byte",
+      "symlink state is rejected and no unrelated target history is deleted",
+      "bibliografia manual do ART-031 conserva os 22 números e não desativa outros artigos"
+    ],
+    "correction": "Uma expectativa fixa de bibliografia manual recebeu o novo slug e passou no reteste direcionado. Não se declara aprovação integral Windows. CI Linux é gate independente."
+  },
+  "smokePreview": {
+    "status": "passed",
+    "endpoints": 24
+  },
+  "smokeI18n": {
+    "status": "passed",
+    "responses": 20
+  },
+  "responsive": {
+    "status": "passed",
+    "widths": [
+      1440,
+      768,
+      390
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "cases": 6
+  },
+  "researchValidate": "blocked-expected",
+  "publishCheck": "blocked-expected",
+  "publicationPerformed": false,
+  "translationsOrInference": false
+}

@@ -155,14 +155,14 @@ export function assertTagSitemap(xml: string) {
     "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
   ]);
   expect(materials.indexable).toBe(true);
-  expect(pt.filter((t) => t.indexable)).toHaveLength(43);
+  expect(pt.filter((t) => t.indexable)).toHaveLength(45);
   const paths = pt.filter((t) => t.indexable).map((t) => `/tag/${t.slug}`);
   for (const locale of ["en", "es"] as const) {
     const topics = discoveryTopics(locale).filter(
       (t) => t.term.kind === "tag" && t.articles.length,
     );
     expect(topics).toHaveLength(108);
-    expect(topics.filter((t) => t.indexable)).toHaveLength(42);
+    expect(topics.filter((t) => t.indexable)).toHaveLength(44);
     paths.push(...topics.filter((t) => t.indexable).map((t) => t.path));
   }
   const actual = [

@@ -1,0 +1,58 @@
+{
+  "baseCommit": "9f4847f0ac34348e8fdf0c57df2b3c035fe4415f",
+  "authorization": "Declaração do responsável nesta conversa: revisão científica e editorial final do PR60, sem publicação.",
+  "substantiveRewritesApplied": false,
+  "applied": [
+    "do Farmácia Popular → do Programa Farmácia Popular",
+    "Endereços oficiais corrigidos das referências originais7 e18",
+    "Acréscimo de10 fontes e saneamento das remissões",
+    "Renumeradas30 referências por primeira citação"
+  ],
+  "citationChanges": [
+    {
+      "before": "parceria {#orig-5#}",
+      "after": "parceria {#orig-5,fp-leg#}",
+      "reason": "Referência específica da regulamentação de2026."
+    },
+    {
+      "before": "ano fechado) {#orig-5#}",
+      "after": "ano fechado) {#fp-stats#}",
+      "reason": "Fonte primária dos indicadores, em lugar da página geral."
+    },
+    {
+      "before": "contra o câncer {#orig-11#}",
+      "after": "contra o câncer {#orig-11,af2025#}",
+      "reason": "Ato de criação da AF-Onco."
+    },
+    {
+      "before": "resultados acompanhados, movimento",
+      "after": "resultados acompanhados {#gene#}, movimento",
+      "reason": "Anúncio primário do acordo de risco para terapia gênica."
+    },
+    {
+      "before": "disponibilidade irrestrita {#orig-11#}",
+      "after": "disponibilidade irrestrita {#orig-11,af2025,af2026#}",
+      "reason": "Criação e regulamentação identificadas, sem supor disponibilidade irrestrita."
+    },
+    {
+      "before": "entes federativos {#orig-15#}",
+      "after": "entes federativos {#orig-15,stf1234#}",
+      "reason": "Temas6 e1234 registrados separadamente."
+    },
+    {
+      "before": "labirintos institucionais {#orig-19#}",
+      "after": "labirintos institucionais {#chieffi#}",
+      "reason": "Remove remissão inadequada ao estudo de acesso e associa estudo específico de judicialização; limitação regional permanece em proposta."
+    },
+    {
+      "before": "completam esse tabuleiro.",
+      "after": "completam esse tabuleiro {#cap#}.",
+      "reason": "Fonte CMED/CAP atualizada, sem novo dado numérico no texto."
+    },
+    {
+      "before": "melhor forma de protegê-lo.",
+      "after": "melhor forma de protegê-lo {#pf,cgu#}.",
+      "reason": "Fontes primárias de PF eCGU; plural permanece em proposta de refinamento."
+    }
+  ]
+}

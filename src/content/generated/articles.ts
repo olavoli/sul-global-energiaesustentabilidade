@@ -5628,6 +5628,231 @@ export const articleRecords = [
     aiAssistance: "none",
   },
   {
+    slug: "remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+    title: '"Remédio de graça"? A conta existe e você já começou a pagá-la no pão de cada dia',
+    subtitle:
+      'Do balcão do Programa Farmácia Popular ao imposto escondido no arroz: por que a palavra "grátis" empobrece o debate, apaga quem mais contribui e converte um direito constitucional em favor',
+    excerpt:
+      'Do balcão do Programa Farmácia Popular ao imposto escondido no arroz: por que a palavra "grátis" empobrece o debate, apaga quem mais contribui e converte um direito constitucional em favor',
+    contentType: "analysis",
+    status: "published",
+    draftStage: "review-ready",
+    author: "olavo-oliveira",
+    category: "politicas-publicas",
+    tags: ["saúde pública", "financiamento da saúde", "atenção primária à saúde", "brasil"],
+    createdAt: "2026-12-29",
+    publishedAt: "2026-12-29",
+    approvedAt: "2026-12-29",
+    corrections: [],
+    readingTime: 18,
+    cover: {
+      src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero.png",
+      alt: "Ilustração conceitual de uma mulher idosa recebendo medicamentos em uma farmácia, com textos sobre o financiamento do SUS e da Farmácia Popular.",
+      decorative: false,
+      width: 2020,
+      height: 1125,
+      caption:
+        "Ilustração conceitual editorial; não documenta atendimento ou estabelecimento real.",
+      credit: "Sul Global Energia e Sustentabilidade.",
+      aiProvenance: {
+        status: "verified",
+        contributions: [
+          {
+            role: "generation",
+            tool: "Google Gemini / Nano Banana 3",
+          },
+          {
+            role: "editing",
+            tool: "Microsoft PowerPoint (PPTX)",
+          },
+        ],
+        year: 2026,
+      },
+      license:
+        "Produção editorial própria do Sul Global Energia e Sustentabilidade. Publicação no ART-043 das quatro imagens e respectivos derivados responsivos autorizada expressamente por Olavo Oliveira, conforme declaração eletrônica rastreável em docs/editorial/art-043-pre-publicacao/autorizacao-definitiva.json. Sem atribuição de licença aberta, exclusividade ou direitos de terceiros.",
+      sources: [
+        {
+          src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-720.webp",
+          width: 720,
+        },
+        {
+          src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-1200.webp",
+          width: 1200,
+        },
+        {
+          src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-2020.webp",
+          width: 2020,
+        },
+      ],
+    },
+    featured: false,
+    isDemo: false,
+    sponsored: false,
+    sources: [
+      {
+        title:
+          "Brasil. Constituição da República Federativa do Brasil de 1988 [Internet]. Brasília, DF: Presidência da República; 1988 [citado 27 dez 2026].",
+        url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        organizationOrAuthor: "Brasil / Presidência da República",
+        verifiedAt: "2026-12-29",
+        type: "regulatory",
+        note: "Referência 1. Verificação pontual; limitações individuais na revisão final do dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Oliveira MA, Luiza VL, Tavares NUL, Mengue SS, Arrais PSD, Farias MR, et al. Access to medicines for chronic diseases in Brazil: a multidimensional approach. Rev Saude Publica [Internet]. 2016 [citado 27 dez 2026];50(Suppl 2):6s.",
+        url: "https://doi.org/10.1590/S1518-8787.2016050006161",
+        organizationOrAuthor: "Oliveira MA e colaboradores / Revista de Saúde Pública",
+        verifiedAt: "2026-12-29",
+        type: "academic",
+        note: "Referência 28. Verificação pontual; limitações individuais na revisão final do dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Américo P, Rocha R. Subsidizing access to prescription drugs and health outcomes: the case of diabetes. J Health Econ [Internet]. 2020 [citado 27 dez 2026];72:102347.",
+        url: "https://doi.org/10.1016/j.jhealeco.2020.102347",
+        organizationOrAuthor: "Américo P, Rocha R / Journal of Health Economics",
+        verifiedAt: "2026-12-29",
+        type: "academic",
+        note: "Referência 27. Verificação pontual; limitações individuais na revisão final do dossiê.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Ministério da Saúde. Relação Nacional de Medicamentos Essenciais (Rename) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+        url: "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+        organizationOrAuthor: "Ministério da Saúde",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 9. Endereço e escopo conferidos no documento oficial; verificação pontual, não leitura integral.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Instituto Brasileiro de Geografia e Estatística. Conta-Satélite de Saúde: Brasil, 2010 a 2021 [Internet]. Rio de Janeiro: IBGE; 2024 [citado 27 dez 2026].",
+        url: "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf",
+        organizationOrAuthor: "Instituto Brasileiro de Geografia e Estatística",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 26. Endereço e escopo conferidos no documento oficial; verificação pontual, não leitura integral.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Ministério da Saúde. Portaria GM/MS nº 12.091, de 11 de agosto de 2026: dispõe sobre o Programa Farmácia Popular do Brasil. Republicação de setembro de 2026 [Internet]. [citado 29 dez 2026].",
+        url: "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+        organizationOrAuthor: "Ministério da Saúde",
+        verifiedAt: "2026-12-29",
+        type: "regulatory",
+        note: "Referência 6. Artigos iniciais e identidade normativa conferidos na BVS; republicação identificada. Não se declara revisão jurídica integral.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Ministério da Saúde. Farmácia Popular está presente em 5 mil municípios brasileiros. 2026 out [Internet]. [citado 29 dez 2026].",
+        url: "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/",
+        organizationOrAuthor: "Ministério da Saúde",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 7. Indicadores de municípios, cobertura territorial e pessoas atendidas em 2025 e janeiro–setembro de 2026 conferidos. Cobertura territorial não equivale a utilização efetiva.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Ministério da Saúde. Portaria GM/MS nº 8.477, de 20 de outubro de 2025: institui o Componente da Assistência Farmacêutica em Oncologia [Internet]. [citado 29 dez 2026].",
+        url: "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+        organizationOrAuthor: "Ministério da Saúde",
+        verifiedAt: "2026-12-29",
+        type: "regulatory",
+        note: "Referência 14. Art.1º e escopo de organização do acesso consultados; criação em outubro de 2025 confirmada.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Ministério da Saúde. Assistência Farmacêutica em Oncologia: legislação. 2026 [Internet]. [citado 29 dez 2026].",
+        url: "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao",
+        organizationOrAuthor: "Ministério da Saúde",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 19. Catálogo institucional identifica a Portaria GM/MS nº 12.053, de 16/11/2026 e atos anteriores. Não se declara leitura integral dessa portaria.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Ministério da Saúde. Ministério da Saúde viabiliza tratamento inovador no SUS para crianças com AME: pela primeira vez, será ofertada uma terapia gênica na rede pública. 2025 mar 22 [Internet]. [citado 29 dez 2026].",
+        url: "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/",
+        organizationOrAuthor: "Ministério da Saúde",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 18. Anúncio do acordo e pagamento condicionado a resultados para AME tipo 1. Não prova disponibilidade universal nem resultados individuais de pacientes.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Supremo Tribunal Federal. Recurso Extraordinário 1.366.243: Tema 1234 da repercussão geral, competência e responsabilidades no fornecimento de medicamentos no SUS [Internet]. [citado 29 dez 2026].",
+        url: "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6335939&numeroProcesso=1366243&numeroTema=1234",
+        organizationOrAuthor: "Supremo Tribunal Federal",
+        verifiedAt: "2026-12-29",
+        type: "regulatory",
+        note: "Referência 21. Registro e tese oficiais indexados conferidos. Acesso direto403; sem declaração de leitura integral dos autos. Distinguir requisitos de concessão(Tema 6) e organização das responsabilidades/competência(Tema 1234).",
+        isDemo: false,
+      },
+      {
+        title:
+          "Chieffi AL, Barata RB. Judicialização da política pública de assistência farmacêutica e eqüidade. Cad Saúde Pública. 2009;25(8):1839-1849. doi:10.1590/S0102-311X2009000800020 [Internet]. [citado 29 dez 2026].",
+        url: "https://doi.org/10.1590/S0102-311X2009000800020",
+        organizationOrAuthor: "Chieffi AL, Barata RB / Cadernos de Saúde Pública",
+        verifiedAt: "2026-12-29",
+        type: "academic",
+        note: "Referência 22. Autores, volume, número e páginas conferidos no Crossref; resumo/método no SciELO. Estudo descritivo de demandas à SES-SP em 2006; não caracteriza todo o Brasil atual. Não foi declarada leitura integral do artigo.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Agência Nacional de Vigilância Sanitária. Nova lista de produtos sujeitos ao CAP. 2026 set 28 [Internet]. [citado 29 dez 2026].",
+        url: "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+        organizationOrAuthor: "Anvisa / CMED",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 25. Regras e hipóteses de incidência do CAP conferidas na atualização de 2026. Página genérica anterior com 21,53% está desatualizada; artigo não recebe novo percentual.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Polícia Federal. PF e CGU combatem desvios de recursos públicos e fraudes ao Programa Farmácia Popular do Brasil. 2026 dez 4 [Internet]. [citado 29 dez 2026].",
+        url: "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+        organizationOrAuthor: "Polícia Federal",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 29. Notícia da Operação Red Friday em Viçosa/MG, 4/12/2026. Investigação não equivale a condenação; não é um segundo evento independente da notícia da CGU.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Brasil. Controladoria-Geral da União. CGU e PF investigam suspeita de fraudes no programa Farmácia Popular em município de MG. 2026 dez 4 [Internet]. [citado 29 dez 2026].",
+        url: "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/",
+        organizationOrAuthor: "Controladoria-Geral da União",
+        verifiedAt: "2026-12-29",
+        type: "official",
+        note: "Referência 30. Confirmação institucional do mesmo evento noticiado pela PF, não uma segunda operação. Suspeitas permanecem tratadas como investigação.",
+        isDemo: false,
+      },
+    ],
+    referencesInBody: true,
+    aiAssistance: "substantial",
+    aiDisclosure:
+      "Criação visual: A Hero foi produzida pelo Sul Global com Google Gemini / Nano Banana 3, com textos e logotipo inseridos no Microsoft PowerPoint (PPTX). Os infográficos 1 e 2 foram produzidos com ChatGPT. A capa audiovisual foi produzida com Google Gemini / Nano Banana 3, com acabamento gráfico no PowerPoint. São ilustrações conceituais editoriais, não registros fotográficos documentais.\n\nPesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. O podcast é uma produção audiovisual independente e complementar: a narração e a trilha automática foram produzidas no Google NotebookLM Imersão; a montagem e a sincronização audiovisual foram realizadas com assistência do Codex, preservando a mixagem recebida. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
+    aiDisclosureMode: "detailed",
+    aiImageTools: ["Google Gemini / Nano Banana 3", "ChatGPT", "Microsoft PowerPoint (PPTX)"],
+    seoTitle: '"Remédio de graça"? A conta existe e você já começou a pagá-la no pão de cada dia',
+    seoDescription:
+      "Quem financia os medicamentos do SUS e da Farmácia Popular? Entenda o financiamento coletivo, o acesso aos tratamentos e os desafios da saúde pública.",
+    canonicalUrl:
+      "/artigo/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+  },
+  {
     slug: "supercondutores-a-temperatura-ambiente-uma-decada-depois",
     title: "Supercondutores à temperatura ambiente, uma década depois",
     subtitle:

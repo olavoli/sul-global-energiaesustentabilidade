@@ -1,0 +1,23 @@
+{
+  "registeredAtUtc": "2026-12-29T15:25:38.670325+00:00",
+  "responsible": "Olavo Oliveira",
+  "role": "Responsável editorial do Sul Global – Energia e Sustentabilidade",
+  "source": "Declaração eletrônica expressa nesta conversa",
+  "statement": "Eu, Olavo Oliveira, responsável editorial pelo Sul Global – Energia e Sustentabilidade:\n- Aprovo definitivamente o conteúdo editorial do ART-043.\n- Declaro a inexistência de conflitos de interesse relacionados à publicação deste artigo.\n- Autorizo a publicação do texto, das quatro imagens de produção editorial própria, dos respectivos derivados responsivos e do link do YouTube.\n- Aprovo a Nota de Transparência e os metadados PT-BR, EN e ES.\n- Autorizo a integração do PR #60 e o deploy em produção, após aprovação dos gates oficiais.\nSHA aprovado: 93c219ebff22dae860601dafc2bb44efc7405ead.\nPreservar os artigos anteriores, as configurações, a taxonomia, as políticas de SEO e os controles financeiros.\nExecutar as validações pré-publicação e pós-deploy, preservar o rollback e apresentar o relatório definitivo de publicação.\nSem inferências pagas ou traduções integrais adicionais.",
+  "approvedCommit": "93c219ebff22dae860601dafc2bb44efc7405ead",
+  "approvedArticleSha256": "f64a112f2c69476195fb875d88f1f618bf6477a062ad9cfde69ee2c7b27f0372",
+  "approvedBodySha256": "22cc6e9f16e297a82a4659001744accd95df5737d61754d6aaf3f731b25a8bd9",
+  "conflictsOfInterestEvaluated": true,
+  "publicationAuthorized": true,
+  "scope": [
+    "ART-043",
+    "quatro imagens e derivados responsivos",
+    "link YouTube",
+    "Nota de Transparência",
+    "metadados PT-BR EN ES",
+    "PR #60 merge e deploy após gates"
+  ],
+  "noPaidInference": true,
+  "approvedImageRightsText": "Produção editorial própria do Sul Global Energia e Sustentabilidade declarada pelo responsável. Preparação e derivados responsivos autorizados nesta conversa. Publicação depende de autorização editorial definitiva e dos gates oficiais. Sem atribuição de licença aberta, exclusividade ou direitos de terceiros.",
+  "approvedParsedBodySha256": "5fa153b084e337eaaec1a30ba6923050195e433ee9e5063f97e4f9775c3d468f"
+}

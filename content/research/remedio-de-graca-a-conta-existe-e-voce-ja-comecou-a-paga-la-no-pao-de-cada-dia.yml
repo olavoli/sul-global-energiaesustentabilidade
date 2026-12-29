@@ -1,0 +1,275 @@
+{
+  "articleSlug": "remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+  "researchQuestion": "Quem financia o acesso a medicamentos no SUS e na Farmácia Popular e quais são os limites institucionais e econômicos?",
+  "scope": "Integração fiel do ART-043 em draft/writing; auditoria para revisão, sem publicação.",
+  "audience": "Leitores do Sul Global",
+  "keyQuestions": [
+    "Como distinguir gratuidade na dispensação de ausência de custo?"
+  ],
+  "requiredData": [
+    "Vinte referências e correspondência entre afirmações e fontes"
+  ],
+  "requiredSourceTypes": [
+    "Fontes oficiais, regulatórias e estudos científicos"
+  ],
+  "candidateSources": [
+    {
+      "title": "Brasil. Lei nº 8.080, de 19 de setembro de 1990: dispõe sobre as condições para a promoção, proteção e recuperação da saúde e a organização e o funcionamento dos serviços correspondentes [Internet]. Brasília, DF: Presidência da República; 1990 [citado 27 dez 2026].",
+      "url": "https://planalto.gov.br/ccivil_03/leis/l8080.htm",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Lei Complementar nº 141, de 13 de janeiro de 2012: regulamenta os valores mínimos a serem aplicados anualmente em ações e serviços públicos de saúde [Internet]. Brasília, DF: Presidência da República; 2012 [citado 27 dez 2026].",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Sistema de Informações sobre Orçamentos Públicos em Saúde (SIOPS) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/siops",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Programa Farmácia Popular do Brasil [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/farmacia-popular",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Conselho Nacional de Saúde. Resolução nº 338, de 6 de maio de 2004: aprova a Política Nacional de Assistência Farmacêutica [Internet]. Brasília, DF: Conselho Nacional de Saúde; 2004 [citado 27 dez 2026].",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/cns/2004/res0338_06_05_2004.html",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Componente Básico da Assistência Farmacêutica (CBAF) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/faq/aspectos-gerais-da-assistencia-farmaceutica-no-sus/o-que-e-o-componente",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Componente Estratégico da Assistência Farmacêutica (CESAF) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/cesaf",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Componente Especializado da Assistência Farmacêutica (CEAF) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/ceaf/ceaf",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Assistência Farmacêutica em Oncologia (AF-Onco) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/assistencia-farmaceutica-em-oncologia",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Agência Nacional de Vigilância Sanitária (Brasil). Marco regulatório para avaliação de segurança e eficácia de medicamentos [Internet]. Brasília, DF: Anvisa; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/seguranca-e-eficacia-de-medicamentos-sinteticos/legislacao/marco-regulatorio-para-avaliacao-de-seguranca-e-eficacia",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Lei nº 12.401, de 28 de abril de 2011: dispõe sobre a assistência terapêutica e a incorporação de tecnologia em saúde no âmbito do SUS [Internet]. Brasília, DF: Presidência da República; 2011 [citado 27 dez 2026].",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12401.htm",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Comissão Nacional de Incorporação de Tecnologias no Sistema Único de Saúde (Conitec): Protocolos Clínicos e Diretrizes Terapêuticas (PCDT) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/protocolos-clinicos-e-diretrizes-terapeuticas/pcdt",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Supremo Tribunal Federal. Recurso Extraordinário 566471: Tema 6 da repercussão geral, fornecimento de medicamentos não incorporados ao SUS [Internet]. Brasília, DF: STF; 2026 [citado 27 dez 2026].",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2565078&numeroProcesso=566471&numeroTema=6",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Lei Complementar nº 214, de 16 de janeiro de 2025: regulamenta o IBS, a CBS e o Imposto Seletivo [Internet]. Brasília, DF: Presidência da República; 2025 [citado 27 dez 2026].",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    },
+    {
+      "title": "Brasil. Receita Federal. Cartilha da Reforma Tributária do Consumo: medicamentos [Internet]. Brasília, DF: Receita Federal; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/view",
+      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
+    }
+  ],
+  "confirmedSources": [
+    {
+      "title": "Brasil. Constituição da República Federativa do Brasil de 1988 [Internet]. Brasília, DF: Presidência da República; 1988 [citado 27 dez 2026].",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "organization": "Brasil / Presidência da República",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Oliveira MA, Luiza VL, Tavares NUL, Mengue SS, Arrais PSD, Farias MR, et al. Access to medicines for chronic diseases in Brazil: a multidimensional approach. Rev Saude Publica [Internet]. 2016 [citado 27 dez 2026];50(Suppl 2):6s.",
+      "url": "https://doi.org/10.1590/S1518-8787.2016050006161",
+      "organization": "Oliveira MA e colaboradores / Revista de Saúde Pública",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Américo P, Rocha R. Subsidizing access to prescription drugs and health outcomes: the case of diabetes. J Health Econ [Internet]. 2020 [citado 27 dez 2026];72:102347.",
+      "url": "https://doi.org/10.1016/j.jhealeco.2020.102347",
+      "organization": "Américo P, Rocha R / Journal of Health Economics",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Relação Nacional de Medicamentos Essenciais (Rename) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Instituto Brasileiro de Geografia e Estatística. Conta-Satélite de Saúde: Brasil, 2010 a 2021 [Internet]. Rio de Janeiro: IBGE; 2024 [citado 27 dez 2026].",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf",
+      "organization": "Instituto Brasileiro de Geografia e Estatística",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 12.091, de 11 de agosto de 2026: dispõe sobre o Programa Farmácia Popular do Brasil. Republicação de setembro de 2026 [Internet]. [citado 29 dez 2026].",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Farmácia Popular está presente em 5 mil municípios brasileiros. 2026 out [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 8.477, de 20 de outubro de 2025: institui o Componente da Assistência Farmacêutica em Oncologia [Internet]. [citado 29 dez 2026].",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Assistência Farmacêutica em Oncologia: legislação. 2026 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Ministério da Saúde viabiliza tratamento inovador no SUS para crianças com AME: pela primeira vez, será ofertada uma terapia gênica na rede pública. 2025 mar 22 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Supremo Tribunal Federal. Recurso Extraordinário 1.366.243: Tema 1234 da repercussão geral, competência e responsabilidades no fornecimento de medicamentos no SUS [Internet]. [citado 29 dez 2026].",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6335939&numeroProcesso=1366243&numeroTema=1234",
+      "organization": "Supremo Tribunal Federal",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Chieffi AL, Barata RB. Judicialização da política pública de assistência farmacêutica e eqüidade. Cad Saúde Pública. 2009;25(8):1839-1849. doi:10.1590/S0102-311X2009000800020 [Internet]. [citado 29 dez 2026].",
+      "url": "https://doi.org/10.1590/S0102-311X2009000800020",
+      "organization": "Chieffi AL, Barata RB / Cadernos de Saúde Pública",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Agência Nacional de Vigilância Sanitária. Nova lista de produtos sujeitos ao CAP. 2026 set 28 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+      "organization": "Anvisa / CMED",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Polícia Federal. PF e CGU combatem desvios de recursos públicos e fraudes ao Programa Farmácia Popular do Brasil. 2026 dez 4 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+      "organization": "Polícia Federal",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Controladoria-Geral da União. CGU e PF investigam suspeita de fraudes no programa Farmácia Popular em município de MG. 2026 dez 4 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/",
+      "organization": "Controladoria-Geral da União",
+      "verifiedAt": "2026-12-29"
+    }
+  ],
+  "rejectedSources": [],
+  "openQuestions": [],
+  "factChecks": [
+    {
+      "statement": "Endereços oficiais deRename eIBGE corrigidos; números de2021 conferidos em páginas específicas.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+        "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf"
+      ]
+    },
+    {
+      "statement": "Farmácia Popular: regulamentação2026 e indicadores2025/2026 conferidos em fontes específicas.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+        "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/"
+      ]
+    },
+    {
+      "statement": "CriaçãoAF-Onco em2025 e existência de atos complementares2026. Leitura pontual, sem certificar integralmente aPortaria12.053.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+        "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao"
+      ]
+    },
+    {
+      "statement": "Anúncio de acordo paraAMEtipo1 com pagamento condicionado a resultados; sem generalização a todos os pacientes.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/"
+      ]
+    },
+    {
+      "statement": "Temas 6 e1234: identificação e teses centrais consultadas no índice oficial; acesso direto aos autos limitado.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2565078&numeroProcesso=566471&numeroTema=6",
+        "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6335939&numeroProcesso=1366243&numeroTema=1234"
+      ]
+    },
+    {
+      "statement": "CMED/CAP e distinção entre redução de alíquota e redução do preço final; fontes oficiais consultadas.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+        "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/view"
+      ]
+    },
+    {
+      "statement": "PF/CGU: notícia de uma operação conjunta de4/12/2026. Duas fontes sobre um mesmo evento, sem condenação presumida.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+        "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/"
+      ]
+    },
+    {
+      "statement": "P1–P10 aprovadas expressamente e incorporadas: personagem ilustrativa declarada, incidência tributária separada de saldo fiscal, estudo de judicialização delimitado a São Paulo/2006, ausência de economia universal presumida e referência a uma única operação PF/CGU.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://doi.org/10.1590/S0102-311X2009000800020",
+        "https://doi.org/10.1590/S1518-8787.2016050006161",
+        "https://doi.org/10.1016/j.jhealeco.2020.102347",
+        "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+        "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/"
+      ]
+    }
+  ],
+  "imageRequirements": {
+    "origin": "Produção editorial própria informada pelo responsável; ferramentas e hashes em imagens.json.",
+    "license": "Produção editorial própria do Sul Global Energia e Sustentabilidade. Publicação no ART-043 das quatro imagens e respectivos derivados responsivos autorizada expressamente por Olavo Oliveira, conforme declaração eletrônica rastreável em docs/editorial/art-043-pre-publicacao/autorizacao-definitiva.json. Sem atribuição de licença aberta, exclusividade ou direitos de terceiros.",
+    "authorization": "Olavo Oliveira autorizou expressamente texto, quatro imagens, derivados responsivos, link YouTube, Nota de Transparência, metadados e merge/deploy após gates; declaração em docs/editorial/art-043-pre-publicacao/autorizacao-definitiva.json.",
+    "credit": "Sul Global Energia e Sustentabilidade.",
+    "alt": "Ilustração conceitual de uma mulher idosa recebendo medicamentos em uma farmácia, com textos sobre o financiamento do SUS e da Farmácia Popular.",
+    "width": 2020,
+    "height": 1125,
+    "aspectRatio": "16:9",
+    "socialVersion": "Derivado técnico da Hero, sem mudança artística.",
+    "usageRisk": "Imagens conceituais; produção própria não equivale a exclusividade nem licença de terceiros.",
+    "isDemoConfirmed": true
+  },
+  "conflictsOfInterestEvaluated": true,
+  "editorialRisks": [
+    "Olavo Oliveira declarou inexistência de conflitos de interesse relacionados à publicação e autorizou definitivamente o escopo; não é avaliação independente nem garantia de direitos de terceiros.",
+    "Limitações de acesso integral e recortes metodológicos permanecem no dossiê, sem certificação integral de documentos.",
+    "O podcast é link externo complementar, sem hospedagem de áudio/vídeo ou scripts YouTube."
+  ],
+  "researchStatus": "ready-for-writing",
+  "concreteImpediments": []
+}
