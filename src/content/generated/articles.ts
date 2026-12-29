@@ -5628,6 +5628,109 @@ export const articleRecords = [
     aiAssistance: "none",
   },
   {
+    slug: "remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+    title: '"Remédio de graça"? A conta existe e você já começou a pagá-la no pão de cada dia',
+    subtitle:
+      'Do balcão do Farmácia Popular ao imposto escondido no arroz: por que a palavra "grátis" empobrece o debate, apaga quem mais contribui e converte um direito constitucional em favor',
+    excerpt:
+      'Do balcão do Farmácia Popular ao imposto escondido no arroz: por que a palavra "grátis" empobrece o debate, apaga quem mais contribui e converte um direito constitucional em favor',
+    contentType: "analysis",
+    status: "draft",
+    draftStage: "writing",
+    author: "olavo-oliveira",
+    category: "politicas-publicas",
+    tags: ["saúde pública", "financiamento da saúde", "atenção primária à saúde", "brasil"],
+    createdAt: "2026-12-29",
+    corrections: [],
+    readingTime: 18,
+    cover: {
+      src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero.png",
+      alt: "Ilustração conceitual de uma mulher idosa recebendo medicamentos em uma farmácia, com textos sobre o financiamento do SUS e da Farmácia Popular.",
+      decorative: false,
+      width: 2020,
+      height: 1125,
+      caption:
+        "Ilustração conceitual editorial; não documenta atendimento ou estabelecimento real.",
+      credit: "Sul Global Energia e Sustentabilidade.",
+      aiProvenance: {
+        status: "verified",
+        contributions: [
+          {
+            role: "generation",
+            tool: "Google Gemini / Nano Banana 3",
+          },
+          {
+            role: "editing",
+            tool: "Microsoft PowerPoint (PPTX)",
+          },
+        ],
+        year: 2026,
+      },
+      license:
+        "Produção editorial própria do Sul Global Energia e Sustentabilidade declarada pelo responsável. Preparação e derivados responsivos autorizados nesta conversa. Publicação depende de autorização editorial definitiva e dos gates oficiais. Sem atribuição de licença aberta, exclusividade ou direitos de terceiros.",
+      sources: [
+        {
+          src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-720.webp",
+          width: 720,
+        },
+        {
+          src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-1200.webp",
+          width: 1200,
+        },
+        {
+          src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-2020.webp",
+          width: 2020,
+        },
+      ],
+    },
+    featured: false,
+    isDemo: false,
+    sponsored: false,
+    sources: [
+      {
+        title:
+          "Brasil. Constituição da República Federativa do Brasil de 1988 [Internet]. Brasília, DF: Presidência da República; 1988 [citado 27 dez 2026].",
+        url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+        organizationOrAuthor: "Brasil / Presidência da República",
+        verifiedAt: "2026-12-29",
+        type: "regulatory",
+        note: "Verificação pontual de escopo; limitações e correspondência no dossiê. Não representa aprovação editorial.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Oliveira MA, Luiza VL, Tavares NUL, Mengue SS, Arrais PSD, Farias MR, et al. Access to medicines for chronic diseases in Brazil: a multidimensional approach. Rev Saude Publica [Internet]. 2016 [citado 27 dez 2026];50(Suppl 2):6s.",
+        url: "https://doi.org/10.1590/S1518-8787.2016050006161",
+        organizationOrAuthor: "Oliveira MA e colaboradores / Revista de Saúde Pública",
+        verifiedAt: "2026-12-29",
+        type: "academic",
+        note: "Verificação pontual de escopo; limitações e correspondência no dossiê. Não representa aprovação editorial.",
+        isDemo: false,
+      },
+      {
+        title:
+          "Américo P, Rocha R. Subsidizing access to prescription drugs and health outcomes: the case of diabetes. J Health Econ [Internet]. 2020 [citado 27 dez 2026];72:102347.",
+        url: "https://doi.org/10.1016/j.jhealeco.2020.102347",
+        organizationOrAuthor: "Américo P, Rocha R / Journal of Health Economics",
+        verifiedAt: "2026-12-29",
+        type: "academic",
+        note: "Verificação pontual de escopo; limitações e correspondência no dossiê. Não representa aprovação editorial.",
+        isDemo: false,
+      },
+    ],
+    referencesInBody: true,
+    aiAssistance: "substantial",
+    aiDisclosure:
+      "Criação visual: A Hero foi produzida pelo Sul Global com Google Gemini / Nano Banana 3, com textos e logotipo inseridos no Microsoft PowerPoint (PPTX). Os infográficos 1 e 2 foram produzidos com ChatGPT. A capa audiovisual foi produzida com Google Gemini / Nano Banana 3, com acabamento gráfico no PowerPoint. São ilustrações conceituais editoriais, não registros fotográficos documentais.\n\nPesquisa e revisão: A integração e a conferência das fontes foram assistidas por inteligência artificial, sob responsabilidade editorial de Olavo Oliveira. O podcast é uma produção audiovisual independente e complementar: a narração e a trilha automática foram produzidas no Google NotebookLM Imersão; a montagem e a sincronização audiovisual foram realizadas com assistência do Codex, preservando a mixagem recebida. A publicação está condicionada às verificações técnicas, científicas e editoriais do Sul Global Energia e Sustentabilidade.",
+    aiDisclosureMode: "detailed",
+    aiImageTools: ["Google Gemini / Nano Banana 3", "ChatGPT", "Microsoft PowerPoint (PPTX)"],
+    seoTitle: '"Remédio de graça"? A conta existe e você já começou a pagá-la no pão de cada dia',
+    seoDescription:
+      "Quem financia os medicamentos do SUS e da Farmácia Popular? Entenda o financiamento coletivo, o acesso aos tratamentos e os desafios da saúde pública.",
+    canonicalUrl:
+      "/artigo/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+  },
+  {
     slug: "supercondutores-a-temperatura-ambiente-uma-decada-depois",
     title: "Supercondutores à temperatura ambiente, uma década depois",
     subtitle:

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "hero",
+    "sourcePath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 043\\Hero - remedio de graça.png",
+    "sha256": "eb76186ed01c8b7e95e26216f9994632b3fbc80c13a847c729a2ec2b0a6ba5aa",
+    "width": 2020,
+    "height": 1125,
+    "originalCopy": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero.png",
+    "generationTool": "Google Gemini / Nano Banana 3",
+    "editingTool": "Microsoft PowerPoint (PPTX)",
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "provenanceBasis": "Declaração do responsável nesta conversa; não é garantia de exclusividade ou licença de terceiros.",
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-720.webp",
+        "width": 720,
+        "height": 401,
+        "bytes": 98220
+      },
+      {
+        "src": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-1200.webp",
+        "width": 1200,
+        "height": 668,
+        "bytes": 200804
+      },
+      {
+        "src": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-2020.webp",
+        "width": 2020,
+        "height": 1125,
+        "bytes": 416952
+      }
+    ]
+  },
+  {
+    "id": "infografico-1",
+    "sourcePath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 043\\Quem financia o medicamento gratuito_.png",
+    "sha256": "70e50de8c2176a1b9099f6c0ea9d17aec623a79c984ef1e299f537ba5221f9c7",
+    "width": 940,
+    "height": 1672,
+    "originalCopy": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-infografico-1.png",
+    "generationTool": "ChatGPT",
+    "editingTool": null,
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "provenanceBasis": "Declaração do responsável nesta conversa; não é garantia de exclusividade ou licença de terceiros.",
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-infografico-1-720.webp",
+        "width": 720,
+        "height": 1281,
+        "bytes": 186208
+      }
+    ]
+  },
+  {
+    "id": "infografico-2",
+    "sourcePath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 043\\Do básico ao alto custo no SUS.png",
+    "sha256": "fd38ef415a93ca7fd5a8cb43d2d9db7ecffacb64da45d6e2499a9b78119a33d2",
+    "width": 941,
+    "height": 1672,
+    "originalCopy": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-infografico-2.png",
+    "generationTool": "ChatGPT",
+    "editingTool": null,
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "provenanceBasis": "Declaração do responsável nesta conversa; não é garantia de exclusividade ou licença de terceiros.",
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-infografico-2-720.webp",
+        "width": 720,
+        "height": 1279,
+        "bytes": 224890
+      }
+    ]
+  },
+  {
+    "id": "video-capa",
+    "sourcePath": "C:\\Users\\IMAGINE SOL SUS\\Downloads\\000000000001 Imagens Sul Global\\ART 043\\youtube - remedio de graça.png",
+    "sha256": "06c6bd6c088c4af752b7724bd0311623e46abe3af6e9abda1cb42d712c445b7e",
+    "width": 1128,
+    "height": 645,
+    "originalCopy": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-video-capa.png",
+    "generationTool": "Google Gemini / Nano Banana 3",
+    "editingTool": "Microsoft PowerPoint (PPTX)",
+    "editorialProducer": "Sul Global Energia e Sustentabilidade",
+    "provenanceBasis": "Declaração do responsável nesta conversa; não é garantia de exclusividade ou licença de terceiros.",
+    "publicationAuthorized": false,
+    "derivatives": [
+      {
+        "src": "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-video-capa-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 175066
+      }
+    ]
+  }
+]

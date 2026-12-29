@@ -91,6 +91,8 @@ export const articleLoaders: Record<string, MdxModuleLoader> = {
     import("../../../content/articles/rascunho-como-funciona-matriz-eletrica-brasileira.mdx"),
   "redes-inteligentes-e-o-desafio-do-consumidor-ativo": () =>
     import("../../../content/articles/redes-inteligentes-e-o-desafio-do-consumidor-ativo.mdx"),
+  "remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia": () =>
+    import("../../../content/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia.mdx"),
   "supercondutores-a-temperatura-ambiente-uma-decada-depois": () =>
     import("../../../content/articles/supercondutores-a-temperatura-ambiente-uma-decada-depois.mdx"),
   "temos-energia-por-que-nao-conseguimos-conecta-la-a-rede": () =>

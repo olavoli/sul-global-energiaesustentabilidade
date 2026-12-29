@@ -1,0 +1,128 @@
+import { describe, expect, test } from "bun:test";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { articleFrontmatterSchema } from "./schema";
+import { parseEditorialFile, validateSafeMdx } from "./editorial-parser";
+import { getArticleBySlug, getPublishedArticles } from "./repository";
+import { taxonomyCatalog } from "./taxonomy-catalog";
+import { VideoCard } from "@/components/editorial/VideoCard";
+import { generateRss, generateSitemap } from "@/lib/distribution";
+import { resolveCanonical } from "@/lib/seo";
+
+const root = resolve(import.meta.dir, "../..");
+const slug = "remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia";
+const dossier = resolve(root, "docs/editorial/art-043-pre-publicacao");
+const { frontmatter, body } = parseEditorialFile(
+  readFileSync(resolve(root, "content/articles", `${slug}.mdx`), "utf8"),
+  `${slug}.mdx`,
+);
+const original: { index: number; text: string }[] = JSON.parse(
+  readFileSync(resolve(dossier, "word-extraido.json"), "utf8"),
+);
+const refs: { number: number; url: string }[] = JSON.parse(
+  readFileSync(resolve(dossier, "referencias-originais.json"), "utf8"),
+);
+
+describe("ART-043 — preparação editorial sem publicação", () => {
+  test("preserva título, subtítulo, autoria e draft/writing sem inventar aprovação ou data", () => {
+    expect(articleFrontmatterSchema.safeParse(frontmatter).success).toBe(true);
+    expect(frontmatter.title).toBe(original[0].text);
+    expect(frontmatter.subtitle).toBe(original[1].text);
+    expect(frontmatter.author).toBe("olavo-oliveira");
+    expect(frontmatter.status).toBe("draft");
+    expect(frontmatter.draftStage).toBe("writing");
+    expect(frontmatter.approvedAt).toBeUndefined();
+    expect(frontmatter.publishedAt).toBeUndefined();
+  });
+  test("preserva literalmente os cinco pontos, dois destaques e parágrafos autorais", () => {
+    expect(body.match(/<Callout>/g)).toHaveLength(2);
+    expect(body.match(/<KeyPoints>([\s\S]*?)<\/KeyPoints>/)![1].match(/^- /gm)).toHaveLength(5);
+    for (const row of original.slice(3, 57).filter((r) => ![8, 17].includes(r.index))) {
+      expect(body).toContain(row.text.trimEnd());
+    }
+    expect(() => validateSafeMdx(body, "ART-043")).not.toThrow();
+  });
+  test("mantém vinte referências na ordem e todas as citações numéricas rastreáveis", () => {
+    expect(refs).toHaveLength(20);
+    const bibliography = body.split("## Referências")[1];
+    expect(bibliography.match(/^\d+\. /gm)).toHaveLength(20);
+    for (const ref of refs) expect(bibliography).toContain(`](${ref.url})`);
+    const citations = [...body.split("## Referências")[0].matchAll(/\[(\d+(?:,\d+)*)\]/g)].flatMap(
+      (m) => m[1].split(",").map(Number),
+    );
+    expect([...new Set(citations)].sort((a, b) => a - b)).toEqual(refs.map((r) => r.number));
+  });
+  test("usa somente tags existentes sem promover o draft a consultas públicas, RSS ou sitemap", () => {
+    for (const tag of frontmatter.tags) {
+      expect(taxonomyCatalog.some((t) => t.kind === "tag" && t.sourceKey === tag)).toBe(true);
+    }
+    expect(getArticleBySlug(slug)).toBeUndefined();
+    expect(getPublishedArticles().some((a) => a.slug === slug)).toBe(false);
+    expect(generateRss(getPublishedArticles())).not.toContain(slug);
+    expect(generateSitemap(getPublishedArticles())).not.toContain(slug);
+    expect(new URL(resolveCanonical(frontmatter.canonicalUrl!)).pathname).toBe(`/artigo/${slug}`);
+  });
+  test("oferece link explícito ao vídeo após a conclusão, sem scripts ou player externo", () => {
+    expect(body.indexOf("<VideoCard ")).toBeGreaterThan(body.indexOf("## Conclusão:"));
+    expect(body.match(/<VideoCard /g)).toHaveLength(1);
+    const html = renderToStaticMarkup(
+      createElement(VideoCard, {
+        url: "https://www.youtube.com/watch?v=aU_8Qua7Aw4",
+        title: "Quem paga o remédio gratuito no Brasil?",
+        thumbnail: "/images/articles/fixture.webp",
+      }),
+    );
+    expect(html).toContain("https://www.youtube.com/watch?v=aU_8Qua7Aw4");
+    expect(html).toContain('rel="noopener noreferrer"');
+    expect(html).not.toMatch(/<iframe|<script|autoplay/);
+    expect(body.match(/<Figure /g)).toHaveLength(2);
+    expect(body.match(/accessibleDescription=/g)).toHaveLength(2);
+  });
+  test("registra as ferramentas declaradas sem presumir conflitos ou autorização de publicação", () => {
+    expect(frontmatter.aiDisclosure).toContain("Google NotebookLM Imersão");
+    expect(frontmatter.aiDisclosure).toContain("Codex");
+    expect(frontmatter.aiDisclosure).toContain("não registros fotográficos documentais");
+    expect(frontmatter.aiDisclosure).not.toMatch(/Reve|Pippit|Seedream/);
+    const brief = JSON.parse(
+      readFileSync(resolve(root, "content/research", `${slug}.yml`), "utf8"),
+    );
+    expect(brief.conflictsOfInterestEvaluated).toBe(false);
+    expect(brief.imageRequirements.license).toBeNull();
+    expect(brief.concreteImpediments.length).toBeGreaterThan(0);
+  });
+  test("preserva os quatro originais e exporta somente derivados WebP existentes", () => {
+    const images: {
+      originalCopy: string;
+      sha256: string;
+      width: number;
+      height: number;
+      derivatives: { src: string }[];
+    }[] = JSON.parse(readFileSync(resolve(dossier, "imagens.json"), "utf8"));
+    expect(images).toHaveLength(4);
+    for (const image of images) {
+      const data = readFileSync(resolve(root, "public", image.originalCopy.slice(1)));
+      expect(createHash("sha256").update(data).digest("hex")).toBe(image.sha256);
+      expect(data.readUInt32BE(16)).toBe(image.width);
+      expect(data.readUInt32BE(20)).toBe(image.height);
+      for (const derivative of image.derivatives) {
+        const webp = readFileSync(resolve(root, "public", derivative.src.slice(1)));
+        expect(webp.subarray(0, 4).toString()).toBe("RIFF");
+        expect(webp.subarray(8, 12).toString()).toBe("WEBP");
+      }
+    }
+  });
+  test("preserva os artigos, traduções, verbetes, taxonomia e configurações anteriores", () => {
+    const baseline = JSON.parse(
+      readFileSync(resolve(dossier, "preservacao-baseline.json"), "utf8"),
+    );
+    for (const [path, expected] of Object.entries(
+      baseline.normalizedTextHashes as Record<string, string>,
+    )) {
+      const bytes = readFileSync(resolve(root, path), "utf8").replace(/\r\n/g, "\n");
+      expect(createHash("sha256").update(bytes).digest("hex")).toBe(expected);
+    }
+  });
+});
