@@ -39,11 +39,6 @@
       "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
     },
     {
-      "title": "Brasil. Ministério da Saúde. Relação Nacional de Medicamentos Essenciais (Rename) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
-      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/rename",
-      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
-    },
-    {
       "title": "Brasil. Ministério da Saúde. Componente Básico da Assistência Farmacêutica (CBAF) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
       "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/faq/aspectos-gerais-da-assistencia-farmaceutica-no-sus/o-que-e-o-componente",
       "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
@@ -92,11 +87,6 @@
       "title": "Brasil. Receita Federal. Cartilha da Reforma Tributária do Consumo: medicamentos [Internet]. Brasília, DF: Receita Federal; 2026 [citado 27 dez 2026].",
       "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/view",
       "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
-    },
-    {
-      "title": "Instituto Brasileiro de Geografia e Estatística. Conta-Satélite de Saúde: Brasil, 2010 a 2021 [Internet]. Rio de Janeiro: IBGE; 2024 [citado 27 dez 2026].",
-      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/33482-conta-satelite-de-saude-9-6-do-pib-foram-gastos-no-consumo-de-bens-e-servicos-de-saude-em-2019",
-      "note": "Preservada do Word. Acessibilidade e adequação individual no dossiê."
     }
   ],
   "confirmedSources": [
@@ -117,40 +107,151 @@
       "url": "https://doi.org/10.1016/j.jhealeco.2020.102347",
       "organization": "Américo P, Rocha R / Journal of Health Economics",
       "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Relação Nacional de Medicamentos Essenciais (Rename) [Internet]. Brasília, DF: Ministério da Saúde; 2026 [citado 27 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Instituto Brasileiro de Geografia e Estatística. Conta-Satélite de Saúde: Brasil, 2010 a 2021 [Internet]. Rio de Janeiro: IBGE; 2024 [citado 27 dez 2026].",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf",
+      "organization": "Instituto Brasileiro de Geografia e Estatística",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 12.091, de 11 de agosto de 2026: dispõe sobre o Programa Farmácia Popular do Brasil. Republicação de setembro de 2026 [Internet]. [citado 29 dez 2026].",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Farmácia Popular está presente em 5 mil municípios brasileiros. 2026 out [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Portaria GM/MS nº 8.477, de 20 de outubro de 2025: institui o Componente da Assistência Farmacêutica em Oncologia [Internet]. [citado 29 dez 2026].",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Assistência Farmacêutica em Oncologia: legislação. 2026 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Ministério da Saúde. Ministério da Saúde viabiliza tratamento inovador no SUS para crianças com AME: pela primeira vez, será ofertada uma terapia gênica na rede pública. 2025 mar 22 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/",
+      "organization": "Ministério da Saúde",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Supremo Tribunal Federal. Recurso Extraordinário 1.366.243: Tema 1234 da repercussão geral, competência e responsabilidades no fornecimento de medicamentos no SUS [Internet]. [citado 29 dez 2026].",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6335939&numeroProcesso=1366243&numeroTema=1234",
+      "organization": "Supremo Tribunal Federal",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Chieffi AL, Barata RB. Judicialização da política pública de assistência farmacêutica e eqüidade. Cad Saúde Pública. 2009;25(8):1839-1849. doi:10.1590/S0102-311X2009000800020 [Internet]. [citado 29 dez 2026].",
+      "url": "https://doi.org/10.1590/S0102-311X2009000800020",
+      "organization": "Chieffi AL, Barata RB / Cadernos de Saúde Pública",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Agência Nacional de Vigilância Sanitária. Nova lista de produtos sujeitos ao CAP. 2026 set 28 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+      "organization": "Anvisa / CMED",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Polícia Federal. PF e CGU combatem desvios de recursos públicos e fraudes ao Programa Farmácia Popular do Brasil. 2026 dez 4 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+      "organization": "Polícia Federal",
+      "verifiedAt": "2026-12-29"
+    },
+    {
+      "title": "Brasil. Controladoria-Geral da União. CGU e PF investigam suspeita de fraudes no programa Farmácia Popular em município de MG. 2026 dez 4 [Internet]. [citado 29 dez 2026].",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/",
+      "organization": "Controladoria-Geral da União",
+      "verifiedAt": "2026-12-29"
     }
   ],
   "rejectedSources": [],
   "openQuestions": [
-    "Corrigir após aprovação a URL da referência18, que aponta para2019, e tratar HTTP404 da referência7.",
-    "Avaliar a remissão19 na judicialização: a fonte trata de acesso a medicamentos, não especificamente de litígios.",
-    "Documentar fontes primárias para CMED/CAP, terapia gênica e operações PF/CGU de dezembro2026.",
-    "Confirmar natureza ilustrativa de Dona Sebastiana e rever generalizações sobre contribuição líquida e custos evitados."
+    "Decidir as propostas de refinamento científico/econômico, sem reescrita automática do autor.",
+    "Confirmar a natureza de Dona Sebastiana e delimitar as generalizações sobre incidência tributária e custos evitados.",
+    "Aprovar ou rejeitar os títulos/resumosEN/ES propostos antes de qualquer ativação em catálogo."
   ],
   "factChecks": [
     {
-      "statement": "Correspondência bibliográfica e sustentação de todas as alegações do Word",
+      "statement": "Endereços oficiais deRename eIBGE corrigidos; números de2021 conferidos em páginas específicas.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+        "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf"
+      ]
+    },
+    {
+      "statement": "Farmácia Popular: regulamentação2026 e indicadores2025/2026 conferidos em fontes específicas.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+        "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/"
+      ]
+    },
+    {
+      "statement": "CriaçãoAF-Onco em2025 e existência de atos complementares2026. Leitura pontual, sem certificar integralmente aPortaria12.053.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+        "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao"
+      ]
+    },
+    {
+      "statement": "Anúncio de acordo paraAMEtipo1 com pagamento condicionado a resultados; sem generalização a todos os pacientes.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/"
+      ]
+    },
+    {
+      "statement": "Temas 6 e1234: identificação e teses centrais consultadas no índice oficial; acesso direto aos autos limitado.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2565078&numeroProcesso=566471&numeroTema=6",
+        "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6335939&numeroProcesso=1366243&numeroTema=1234"
+      ]
+    },
+    {
+      "statement": "CMED/CAP e distinção entre redução de alíquota e redução do preço final; fontes oficiais consultadas.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+        "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/view"
+      ]
+    },
+    {
+      "statement": "PF/CGU: notícia de uma operação conjunta de4/12/2026. Duas fontes sobre um mesmo evento, sem condenação presumida.",
+      "status": "confirmed",
+      "sourceUrls": [
+        "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+        "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/"
+      ]
+    },
+    {
+      "statement": "Alcance das generalizações sobre tributação, equidade, custo-efetividade e plural operações ainda depende de decisão editorial sobre propostas delimitadas.",
       "status": "pending",
       "sourceUrls": [
-        "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
-        "https://planalto.gov.br/ccivil_03/leis/l8080.htm",
-        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
-        "https://www.gov.br/saude/pt-br/acesso-a-informacao/siops",
-        "https://www.gov.br/saude/pt-br/composicao/sectics/farmacia-popular",
-        "https://bvsms.saude.gov.br/bvs/saudelegis/cns/2004/res0338_06_05_2004.html",
-        "https://www.gov.br/saude/pt-br/composicao/sectics/daf/rename",
-        "https://www.gov.br/saude/pt-br/composicao/sectics/daf/cbaf/faq/aspectos-gerais-da-assistencia-farmaceutica-no-sus/o-que-e-o-componente",
-        "https://www.gov.br/saude/pt-br/composicao/sectics/daf/cesaf",
-        "https://www.gov.br/saude/pt-br/composicao/sectics/daf/ceaf/ceaf",
-        "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/assistencia-farmaceutica-em-oncologia",
-        "https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos/seguranca-e-eficacia-de-medicamentos-sinteticos/legislacao/marco-regulatorio-para-avaliacao-de-seguranca-e-eficacia",
-        "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12401.htm",
-        "https://www.gov.br/conitec/pt-br/assuntos/avaliacao-de-tecnologias-em-saude/protocolos-clinicos-e-diretrizes-terapeuticas/pcdt",
-        "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2565078&numeroProcesso=566471&numeroTema=6",
-        "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm",
-        "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/view",
-        "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/33482-conta-satelite-de-saude-9-6-do-pib-foram-gastos-no-consumo-de-bens-e-servicos-de-saude-em-2019",
+        "https://doi.org/10.1590/S0102-311X2009000800020",
         "https://doi.org/10.1590/S1518-8787.2016050006161",
-        "https://doi.org/10.1016/j.jhealeco.2020.102347"
+        "https://doi.org/10.1016/j.jhealeco.2020.102347",
+        "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+        "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/"
       ]
     }
   ],
@@ -174,7 +275,7 @@
   ],
   "researchStatus": "fact-checking",
   "concreteImpediments": [
-    "Aprovação editorial final do ART-043 e declaração de conflitos ainda não recebidas.",
-    "Pendências de adequação bibliográfica e de fontes detalhadas no dossiê."
+    "Aprovação editorial final e avaliação humana de conflitos doART-043 ainda não registradas.",
+    "Decisões sobre as propostas científicas/econômicas e autorização definitiva de publicação ainda pendentes."
   ]
 }

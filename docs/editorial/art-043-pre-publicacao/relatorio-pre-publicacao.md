@@ -1,3 +1,5 @@
+> Documento histórico da primeira rodada. Consulte a [revisão final atualizada](revisao-final-relatorio.md) e o [mapa Vancouver](vancouver-mapa.json).
+
 # ART-043 — relatório de pré-publicação
 
 ## Estado e escopo

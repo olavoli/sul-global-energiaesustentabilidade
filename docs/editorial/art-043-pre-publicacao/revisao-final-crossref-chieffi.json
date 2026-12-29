@@ -1,0 +1,51 @@
+{
+  "title": [
+    "Judicialização da política pública de assistência farmacêutica e eqüidade"
+  ],
+  "author": [
+    {
+      "given": "Ana Luiza",
+      "family": "Chieffi",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Secretaria de Estado da Saúde de São Paulo,  Brasil"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rita Barradas",
+      "family": "Barata",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Faculdade de Ciências Médicas da Santa Casa de São Paulo,,  Brasil"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "published": {
+    "date-parts": [
+      [
+        2009,
+        8
+      ]
+    ]
+  },
+  "volume": "25",
+  "issue": "8",
+  "page": "1839-1849",
+  "DOI": "10.1590/s0102-311x2009000800020"
+}

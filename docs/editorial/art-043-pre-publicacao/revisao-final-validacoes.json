@@ -1,0 +1,33 @@
+{
+  "recordedAtUtc": "2026-12-29T03:49:54.322352+00:00",
+  "directed": {
+    "passed": 11,
+    "failed": 0,
+    "assertions": 268
+  },
+  "typecheck": "passed",
+  "eslint": "passed",
+  "build": "passed",
+  "smokePreview": "passed:24 endpoints",
+  "smokeI18n": "passed:20 responses",
+  "windowsFullSuite": {
+    "passed": 1396,
+    "failed": 7,
+    "durationSeconds": 203.32,
+    "failures": [
+      "an unresolved article does not starve the next article",
+      "end-to-end: candidates, build validation, local installation, idempotence and exact rollback",
+      "complete mocked EN+ES meaning assessment resumes across quota days and feeds the same publication policy",
+      "complete simulated calls persist usage and only create nonpublic pending drafts",
+      "actual EN/ES policy publications pass the existing article and SEO regressions in an isolated checkout",
+      "standalone offline simulation and cost planner initialize without import cycles or credentials",
+      "symlink state is rejected and no unrelated target history is deleted"
+    ],
+    "scope": "Falhas incluem caminhos Windows/Unix, symlink/EPERM e timeout. Não se declara aprovação integral da suíte Windows."
+  },
+  "researchValidate": "blocked: propostas e decisões humanas pendentes",
+  "publishCheck": "blocked: draft e ambiente local",
+  "state": "draft/writing",
+  "humanConflictAssessment": false,
+  "mergeOrDeploy": false
+}

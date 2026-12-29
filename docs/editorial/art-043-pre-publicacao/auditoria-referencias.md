@@ -1,3 +1,5 @@
+> Documento histórico da primeira rodada. Consulte a [revisão final atualizada](revisao-final-relatorio.md) e o [mapa Vancouver](vancouver-mapa.json).
+
 # Auditoria bibliográfica — ART-043
 
 Vinte referências preservadas, na ordem Vancouver do Word. Acessibilidade HTTP e sustentação científica são verificações distintas. Nenhuma fonte foi substituída no artigo.

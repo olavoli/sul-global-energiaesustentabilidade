@@ -23,14 +23,16 @@ const original: { index: number; text: string }[] = JSON.parse(
   readFileSync(resolve(dossier, "word-extraido.json"), "utf8"),
 );
 const refs: { number: number; url: string }[] = JSON.parse(
-  readFileSync(resolve(dossier, "referencias-originais.json"), "utf8"),
+  readFileSync(resolve(dossier, "referencias-revisadas.json"), "utf8"),
 );
 
 describe("ART-043 — preparação editorial sem publicação", () => {
   test("preserva título, subtítulo, autoria e draft/writing sem inventar aprovação ou data", () => {
     expect(articleFrontmatterSchema.safeParse(frontmatter).success).toBe(true);
     expect(frontmatter.title).toBe(original[0].text);
-    expect(frontmatter.subtitle).toBe(original[1].text);
+    expect(frontmatter.subtitle).toBe(
+      original[1].text.replace("do Farmácia Popular", "do Programa Farmácia Popular"),
+    );
     expect(frontmatter.author).toBe("olavo-oliveira");
     expect(frontmatter.status).toBe("draft");
     expect(frontmatter.draftStage).toBe("writing");
@@ -41,19 +43,47 @@ describe("ART-043 — preparação editorial sem publicação", () => {
     expect(body.match(/<Callout>/g)).toHaveLength(2);
     expect(body.match(/<KeyPoints>([\s\S]*?)<\/KeyPoints>/)![1].match(/^- /gm)).toHaveLength(5);
     for (const row of original.slice(3, 57).filter((r) => ![8, 17].includes(r.index))) {
-      expect(body).toContain(row.text.trimEnd());
+      const normalized = (text: string) =>
+        text
+          .replace(/\[\d+(?:,\d+)*\]/g, "")
+          .replaceAll("do Farmácia Popular", "do Programa Farmácia Popular")
+          .replace(/\s+/g, " ")
+          .replace(/\s+([,.;:!?])/g, "$1")
+          .trim();
+      expect(normalized(body)).toContain(normalized(row.text));
     }
     expect(() => validateSafeMdx(body, "ART-043")).not.toThrow();
   });
-  test("mantém vinte referências na ordem e todas as citações numéricas rastreáveis", () => {
-    expect(refs).toHaveLength(20);
+  test("preserva vinte fontes originais e ordena trinta referências por primeira citação", () => {
+    expect(refs).toHaveLength(30);
     const bibliography = body.split("## Referências")[1];
-    expect(bibliography.match(/^\d+\. /gm)).toHaveLength(20);
+    expect(bibliography.match(/^\d+\. /gm)).toHaveLength(30);
     for (const ref of refs) expect(bibliography).toContain(`](${ref.url})`);
     const citations = [...body.split("## Referências")[0].matchAll(/\[(\d+(?:,\d+)*)\]/g)].flatMap(
       (m) => m[1].split(",").map(Number),
     );
-    expect([...new Set(citations)].sort((a, b) => a - b)).toEqual(refs.map((r) => r.number));
+    expect([...new Set(citations)]).toEqual(refs.map((r) => r.number));
+    const revised: { id: string; originalNumber: number | null; number: number; url: string }[] =
+      JSON.parse(readFileSync(resolve(dossier, "referencias-revisadas.json"), "utf8"));
+    expect(
+      revised
+        .filter((r) => r.originalNumber !== null)
+        .map((r) => r.originalNumber)
+        .sort((a, b) => a! - b!),
+    ).toEqual(Array.from({ length: 20 }, (_, i) => i + 1));
+    expect(revised.find((r) => r.originalNumber === 7)!.url).toBe(
+      "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+    );
+    expect(revised.find((r) => r.originalNumber === 18)!.url).toBe(
+      "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf",
+    );
+    const n = (id: string) => revised.find((r) => r.id === id)!.number;
+    const judicial = body.split("## Judicialização:")[1].split("## Reformar tributos")[0];
+    expect(judicial).toContain(`[${n("orig-15")},${n("stf1234")}]`);
+    expect(judicial).toContain(`[${n("chieffi")}]`);
+    expect(judicial).not.toContain(`[${n("orig-19")}]`);
+    expect(body).toContain(`como o diabetes [${n("orig-20")}]`);
+    expect(body).toContain(`essas mesmas condições [${n("orig-19")}]`);
   });
   test("usa somente tags existentes sem promover o draft a consultas públicas, RSS ou sitemap", () => {
     for (const tag of frontmatter.tags) {
@@ -92,6 +122,22 @@ describe("ART-043 — preparação editorial sem publicação", () => {
     expect(brief.conflictsOfInterestEvaluated).toBe(false);
     expect(brief.imageRequirements.license).toBeNull();
     expect(brief.concreteImpediments.length).toBeGreaterThan(0);
+  });
+  test("mantém refinamentos e metadados EN/ES como propostas sem aprovação presumida", () => {
+    const proposals = JSON.parse(readFileSync(resolve(dossier, "propostas-en-es.json"), "utf8"));
+    expect(proposals.approved).toBe(false);
+    expect(proposals.status).toBe("proposal");
+    for (const locale of ["en", "es"]) {
+      expect(proposals.editions[locale].title.length).toBeLessThanOrEqual(120);
+      expect(proposals.editions[locale].summary.length).toBeLessThanOrEqual(240);
+    }
+    expect(readFileSync(resolve(root, "src/content/discovery-catalog.ts"), "utf8")).not.toContain(
+      slug,
+    );
+    expect(body).not.toContain("do Farmácia Popular");
+    expect(body).toContain("o tratamento contínuo custa uma fração");
+    expect(body).toContain("Operações da Polícia Federal");
+    expect(body).toContain("Longe de ser receptora líquida de caridade");
   });
   test("preserva os quatro originais e exporta somente derivados WebP existentes", () => {
     const images: {

@@ -1,0 +1,24 @@
+{
+  "checkedAtUtc": "2026-12-29T03:51:37.649848+00:00",
+  "baselineCommit": "9f4847f0ac34348e8fdf0c57df2b3c035fe4415f",
+  "articleFieldsUnchanged": {
+    "slug": true,
+    "title": true,
+    "status": true,
+    "draftStage": true,
+    "author": true,
+    "category": true,
+    "tags": true,
+    "createdAt": true,
+    "cover": true,
+    "aiDisclosure": true,
+    "aiImageTools": true,
+    "canonicalUrl": true
+  },
+  "historicalFilesVerified": 92,
+  "allHistoricalHashesMatch": true,
+  "fourOriginalImagesPreserved": true,
+  "wordOriginalPreserved": true,
+  "proposalSourceHashMatches": true,
+  "publicationPerformed": false
+}

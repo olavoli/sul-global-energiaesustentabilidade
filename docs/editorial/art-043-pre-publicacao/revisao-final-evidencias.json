@@ -1,0 +1,239 @@
+[
+  {
+    "referenceNumber": 9,
+    "id": "orig-7",
+    "url": "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+    "httpEvidence": {
+      "id": "rename",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+      "checkedAtUtc": "2026-12-29T03:36:18.375298+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/saude/pt-br/composicao/sectics/rename/rename",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "e03232b94b461cfee6c23b4f57e346a86aa8058b1d3049d6b3a6b4f3c2357e3a",
+      "bytes": 167028,
+      "pageTitle": "Relação Nacional de Medicamentos Essenciais (Rename) — Ministério da Saúde"
+    },
+    "scope": "PDF IBGE: páginas1,3,5 consultadas e inspecionadas visualmente; Rename: página institucional consultada.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 26,
+    "id": "orig-18",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf",
+    "httpEvidence": {
+      "id": "ibge",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf",
+      "checkedAtUtc": "2026-12-29T03:36:18.379292+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102075_informativo.pdf",
+      "contentType": "application/pdf",
+      "sha256": "303d477c760f319f42741e44670a64b563625ac0e401ae5d7a1dc2ae500059fa",
+      "bytes": 1927515,
+      "pageTitle": null
+    },
+    "scope": "PDF IBGE: páginas1,3,5 consultadas e inspecionadas visualmente; Rename: página institucional consultada.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 6,
+    "id": "fp-leg",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+    "httpEvidence": {
+      "id": "fp-leg",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+      "checkedAtUtc": "2026-12-29T03:36:18.380303+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2026/prt12091_24_09_2026_rep.html",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "d580e68d3194155dc452a1f4315c253b2a13773fcd3b39561fe688f95a2224d3",
+      "bytes": 137179,
+      "pageTitle": "Minist�rio da Sa�de"
+    },
+    "scope": "Artigos iniciais e identidade normativa conferidos na BVS; republicação identificada. Não se declara revisão jurídica integral.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 7,
+    "id": "fp-stats",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/",
+    "httpEvidence": {
+      "id": "fp-stats",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/",
+      "checkedAtUtc": "2026-12-29T03:36:18.381299+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/outubro/farmacia-popular-esta-presente-em-5-mil-municipios-brasileiros/",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "f1404677c8ba95ee6bb1938dbd1fe1421ea4ccd6b634145f34ca3a5076d0c7f5",
+      "bytes": 141900,
+      "pageTitle": "Farmácia Popular está presente em 5 mil municípios brasileiros — Ministério da Saúde"
+    },
+    "scope": "Indicadores de municípios, cobertura territorial e pessoas atendidas em 2025 e janeiro–setembro de 2026 conferidos. Cobertura territorial não equivale a utilização efetiva.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 14,
+    "id": "af2025",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+    "httpEvidence": {
+      "id": "af2025",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+      "checkedAtUtc": "2026-12-29T03:36:18.386300+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2025/prt8477_22_10_2025.html",
+      "contentType": "text/html; charset=UTF-8",
+      "sha256": "7bbbcdfbfa77c781a768d83ae968c75c263a249bed0c3ba247dbd030cb1a4080",
+      "bytes": 75222,
+      "pageTitle": "Minist�rio da Sa�de"
+    },
+    "scope": "Art.1º e escopo de organização do acesso consultados; criação em outubro de 2025 confirmada.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 19,
+    "id": "af2026",
+    "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao",
+    "httpEvidence": {
+      "id": "af2026",
+      "url": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao",
+      "checkedAtUtc": "2026-12-29T03:36:19.331032+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/saude/pt-br/composicao/sectics/daf/af-onco/legislacao",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "85cb82e350f48dd52433104c5a55261914e3419c6bbcf7bc3655a169697e3a3b",
+      "bytes": 170183,
+      "pageTitle": "Legislação — Ministério da Saúde"
+    },
+    "scope": "Catálogo institucional identifica a Portaria GM/MS nº 12.053, de 16/11/2026 e atos anteriores. Não se declara leitura integral dessa portaria.",
+    "limitation": "Somente catálogo institucional, sem leitura integral daPortaria12.053."
+  },
+  {
+    "referenceNumber": 18,
+    "id": "gene",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/",
+    "httpEvidence": {
+      "id": "gene",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/",
+      "checkedAtUtc": "2026-12-29T03:36:19.735773+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/saude/pt-br/assuntos/noticias/2025/marco/ministerio-da-saude-viabiliza-tratamento-inovador-no-sus-para-criancas-com-ame-pela-primeira-vez-sera-ofertada-uma-terapia-genica-na-rede-publica/",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "0919df88e8c1901ec3c58927b1c48fb49609b909e1cfcce99689848a3cd2a211",
+      "bytes": 150445,
+      "pageTitle": "Ministério da Saúde viabiliza tratamento inovador no SUS para crianças com AME. Pela primeira vez, será ofertada uma terapia gênica na rede pública — Ministério da Saúde"
+    },
+    "scope": "Anúncio do acordo e pagamento condicionado a resultados para AME tipo 1. Não prova disponibilidade universal nem resultados individuais de pacientes.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 20,
+    "id": "orig-15",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2565078&numeroProcesso=566471&numeroTema=6",
+    "httpEvidence": {
+      "id": "stf6",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=2565078&numeroProcesso=566471&numeroTema=6",
+      "checkedAtUtc": "2026-12-29T03:36:19.976438+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "scope": "Verificação pontual, sem declaração de leitura integral.",
+    "limitation": "Acesso direto403; tese e identidade consultadas em resultados do domínio oficial."
+  },
+  {
+    "referenceNumber": 21,
+    "id": "stf1234",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6335939&numeroProcesso=1366243&numeroTema=1234",
+    "httpEvidence": {
+      "id": "stf1234",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6335939&numeroProcesso=1366243&numeroTema=1234",
+      "checkedAtUtc": "2026-12-29T03:36:20.081351+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "scope": "Registro e tese oficiais indexados conferidos. Acesso direto403; sem declaração de leitura integral dos autos. Distinguir requisitos de concessão(Tema 6) e organização das responsabilidades/competência(Tema 1234).",
+    "limitation": "Acesso direto403; tese e identidade consultadas em resultados do domínio oficial."
+  },
+  {
+    "referenceNumber": 22,
+    "id": "chieffi",
+    "url": "https://doi.org/10.1590/S0102-311X2009000800020",
+    "httpEvidence": {
+      "id": "chieffi",
+      "url": "https://cadernos.ensp.fiocruz.br/ojs/index.php/csp/article/view/4028",
+      "checkedAtUtc": "2026-12-29T03:36:20.084375+00:00",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+    },
+    "scope": "Autores, volume, número e páginas conferidos no Crossref; resumo/método no SciELO. Estudo descritivo de demandas à SES-SP em 2006; não caracteriza todo o Brasil atual. Não foi declarada leitura integral do artigo.",
+    "limitation": "Acesso direto ao periódico com limitaçãoTLS; DOI/Crossref e texto noSciELO consultados, sem desligar verificaçãoTLS."
+  },
+  {
+    "referenceNumber": 25,
+    "id": "cap",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+    "httpEvidence": {
+      "id": "cap",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+      "checkedAtUtc": "2026-12-29T03:36:20.205461+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/informes/nova-lista-de-produtos-sujeitos-ao-cap",
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "3596c012bf0b88caed7d0fbbd4249b32bb08d79049614d1fd7663d1b28746c90",
+      "bytes": 450859,
+      "pageTitle": "Nova lista de produtos sujeitos ao CAP"
+    },
+    "scope": "Regras e hipóteses de incidência do CAP conferidas na atualização de 2026. Página genérica anterior com 21,53% está desatualizada; artigo não recebe novo percentual.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 24,
+    "id": "orig-17",
+    "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/view",
+    "httpEvidence": {
+      "id": "cartilha",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/@@download/file",
+      "checkedAtUtc": "2026-12-29T03:36:20.241077+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_medicamentos.pdf/@@download/file",
+      "contentType": "application/pdf",
+      "sha256": "a09863ef067275cd9d49c7355b4fe12e57700e2b89d6b7720a8c1befc697f80a",
+      "bytes": 455216,
+      "pageTitle": null
+    },
+    "scope": "Verificação pontual, sem declaração de leitura integral.",
+    "limitation": "CartilhaRFB: páginas2,3,6 consultadas e páginas3,6 inspecionadas visualmente; sem presumir eliminação imediata de todos os tributos."
+  },
+  {
+    "referenceNumber": 29,
+    "id": "pf",
+    "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+    "httpEvidence": {
+      "id": "pf",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+      "checkedAtUtc": "2026-12-29T03:36:20.267317+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-cgu-combatem-desvios-de-recursos-publicos-e-fraudes-ao-programa-farmacia-popular-do-brasil",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "cfeeb230b4e108363d5a8a2c89025ca6562f7355778f83342f0ee1f88ecced56",
+      "bytes": 120752,
+      "pageTitle": "PF e CGU combatem desvios de recursos públicos e fraudes ao Programa Farmácia Popular do Brasil — Polícia Federal"
+    },
+    "scope": "Notícia da Operação Red Friday em Viçosa/MG, 4/12/2026. Investigação não equivale a condenação; não é um segundo evento independente da notícia da CGU.",
+    "limitation": null
+  },
+  {
+    "referenceNumber": 30,
+    "id": "cgu",
+    "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/",
+    "httpEvidence": {
+      "id": "cgu",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/",
+      "checkedAtUtc": "2026-12-29T03:36:20.322817+00:00",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-e-pf-investigam-suspeita-de-fraudes-no-programa-farmacia-popular-em-municipio-de-mg/",
+      "contentType": "text/html;charset=utf-8",
+      "sha256": "cd37eb66d3c3ae0a3270fff31ac3d6a307290ab09ef48f2172722627a302a81d",
+      "bytes": 85678,
+      "pageTitle": "CGU e PF investigam suspeita de fraudes no programa Farmácia Popular em município de MG — Controladoria-Geral da União"
+    },
+    "scope": "Confirmação institucional do mesmo evento noticiado pela PF, não uma segunda operação. Suspeitas permanecem tratadas como investigação.",
+    "limitation": null
+  }
+]
