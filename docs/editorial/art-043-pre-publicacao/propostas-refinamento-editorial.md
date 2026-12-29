@@ -1,3 +1,5 @@
+> Registro histórico anterior à aprovação de P1–P10 e dos metadados EN/ES. Estado atual: [encerramento editorial](encerramento-editorial-relatorio.md). Os artefatos originais de proposta foram preservados para auditoria.
+
 # ART-043 — propostas para decisão editorial
 
 **Nenhum dos refinamentos abaixo foi aplicado ao artigo.** As correções autorizadas de expressão, URLs, remissões e ordem Vancouver já foram aplicadas. A numeração atual possui 30 referências; “referência original” identifica o registro do Word. As propostas não representam aprovação humana.

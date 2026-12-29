@@ -8,6 +8,8 @@ import { articleFrontmatterSchema } from "./schema";
 import { parseEditorialFile, validateSafeMdx } from "./editorial-parser";
 import { getArticleBySlug, getPublishedArticles } from "./repository";
 import { taxonomyCatalog } from "./taxonomy-catalog";
+import { discoveryCopyFor } from "./discovery-catalog";
+import { discoveryArticles } from "./discovery";
 import { VideoCard } from "@/components/editorial/VideoCard";
 import { generateRss, generateSitemap } from "@/lib/distribution";
 import { resolveCanonical } from "@/lib/seo";
@@ -24,6 +26,13 @@ const original: { index: number; text: string }[] = JSON.parse(
 );
 const refs: { number: number; url: string }[] = JSON.parse(
   readFileSync(resolve(dossier, "referencias-revisadas.json"), "utf8"),
+);
+
+const approvedRefinements: { id: string; before: string; proposed: string }[] = JSON.parse(
+  readFileSync(resolve(dossier, "propostas-refinamento-editorial.json"), "utf8"),
+);
+const decision = JSON.parse(
+  readFileSync(resolve(dossier, "encerramento-editorial-decisao.json"), "utf8"),
 );
 
 describe("ART-043 — preparação editorial sem publicação", () => {
@@ -50,7 +59,10 @@ describe("ART-043 — preparação editorial sem publicação", () => {
           .replace(/\s+/g, " ")
           .replace(/\s+([,.;:!?])/g, "$1")
           .trim();
-      expect(normalized(body)).toContain(normalized(row.text));
+      let expected = normalized(row.text);
+      for (const change of approvedRefinements)
+        expected = expected.replace(normalized(change.before), normalized(change.proposed));
+      expect(normalized(body)).toContain(expected);
     }
     expect(() => validateSafeMdx(body, "ART-043")).not.toThrow();
   });
@@ -79,7 +91,8 @@ describe("ART-043 — preparação editorial sem publicação", () => {
     );
     const n = (id: string) => revised.find((r) => r.id === id)!.number;
     const judicial = body.split("## Judicialização:")[1].split("## Reformar tributos")[0];
-    expect(judicial).toContain(`[${n("orig-15")},${n("stf1234")}]`);
+    expect(judicial).toContain(`não incorporados ao SUS [${n("orig-15")}]`);
+    expect(judicial).toContain(`entes federativos [${n("stf1234")}]`);
     expect(judicial).toContain(`[${n("chieffi")}]`);
     expect(judicial).not.toContain(`[${n("orig-19")}]`);
     expect(body).toContain(`como o diabetes [${n("orig-20")}]`);
@@ -123,21 +136,39 @@ describe("ART-043 — preparação editorial sem publicação", () => {
     expect(brief.imageRequirements.license).toBeNull();
     expect(brief.concreteImpediments.length).toBeGreaterThan(0);
   });
-  test("mantém refinamentos e metadados EN/ES como propostas sem aprovação presumida", () => {
+  test("aplica somente P1–P10 e os metadados expressamente aprovados, sem publicar o draft", () => {
     const proposals = JSON.parse(readFileSync(resolve(dossier, "propostas-en-es.json"), "utf8"));
-    expect(proposals.approved).toBe(false);
-    expect(proposals.status).toBe("proposal");
-    for (const locale of ["en", "es"]) {
-      expect(proposals.editions[locale].title.length).toBeLessThanOrEqual(120);
-      expect(proposals.editions[locale].summary.length).toBeLessThanOrEqual(240);
+    expect(decision.approvedProposalIds).toEqual(approvedRefinements.map((p) => p.id));
+    expect(decision.illustrativeCharacterConfirmed).toBe(true);
+    expect(decision.discoveryMetadataApproved).toBe(true);
+    expect(decision.publicationAuthorized).toBe(false);
+    expect(decision.conflictsOfInterestEvaluated).toBe(false);
+    for (const name of [
+      "propostas-refinamento-editorial.json",
+      "propostas-en-es.json",
+      "referencias-revisadas.json",
+    ]) {
+      const hash = createHash("sha256")
+        .update(readFileSync(resolve(dossier, name)))
+        .digest("hex");
+      expect(hash).toBe(decision.approvedArtifactsSha256[name]);
     }
-    expect(readFileSync(resolve(root, "src/content/discovery-catalog.ts"), "utf8")).not.toContain(
-      slug,
-    );
-    expect(body).not.toContain("do Farmácia Popular");
-    expect(body).toContain("o tratamento contínuo custa uma fração");
-    expect(body).toContain("Operações da Polícia Federal");
-    expect(body).toContain("Longe de ser receptora líquida de caridade");
+    for (const locale of ["en", "es"] as const) {
+      expect(discoveryCopyFor(frontmatter, locale)).toEqual({
+        title: proposals.editions[locale].title,
+        excerpt: proposals.editions[locale].summary,
+      });
+      expect(discoveryArticles(locale).some((a) => a.slug === slug)).toBe(false);
+      expect(discoveryArticles(locale)).toHaveLength(42);
+    }
+    expect(body).not.toContain("o tratamento contínuo custa uma fração");
+    expect(body).not.toContain("Operações da Polícia Federal");
+    expect(body).not.toContain("Longe de ser receptora líquida de caridade");
+    expect(body).toContain("Em uma cena ilustrativa, Dona Sebastiana");
+    expect(body.split(approvedRefinements[9].proposed)).toHaveLength(2);
+    expect(body).toContain("Sob uma perspectiva humanista");
+    expect(body).toContain("Sob uma perspectiva progressista");
+    expect(body).toContain("se a sociedade financia o extraordinário");
   });
   test("preserva os quatro originais e exporta somente derivados WebP existentes", () => {
     const images: {

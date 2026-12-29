@@ -417,4 +417,21 @@ export default [
         "Del cátodo a la masa negra, la promesa de circularidad plantea una pregunta incómoda: ¿quién domina las tecnologías de recuperación, quién recibe los residuos y quién se queda con el valor de los materiales que vuelven a la industria?",
     },
   },
+  {
+    slug: "remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+    sourceTitle:
+      '"Remédio de graça"? A conta existe e você já começou a pagá-la no pão de cada dia',
+    sourceExcerpt:
+      'Do balcão do Programa Farmácia Popular ao imposto escondido no arroz: por que a palavra "grátis" empobrece o debate, apaga quem mais contribui e converte um direito constitucional em favor',
+    en: {
+      title: "“Free medicines”? The bill is real—and you already help pay it",
+      excerpt:
+        "Medicines from Brazil’s SUS and Farmácia Popular are free at the point of dispensing, but collectively funded. Explore taxation, access to treatment and accountability in public health.",
+    },
+    es: {
+      title: "¿“Medicamentos gratis”? La cuenta existe y usted ya contribuye a pagarla",
+      excerpt:
+        "Los medicamentos del SUS y del Programa Farmácia Popular no se cobran al dispensarlos, pero se financian colectivamente. Un análisis de tributación, acceso a tratamientos y rendición de cuentas.",
+    },
+  },
 ];

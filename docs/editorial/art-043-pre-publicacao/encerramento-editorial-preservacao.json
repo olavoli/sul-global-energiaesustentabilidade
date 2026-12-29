@@ -1,0 +1,26 @@
+{
+  "checkedAtUtc": "2026-12-29T04:14:59.648607+00:00",
+  "baseCommit": "e3e5a00f22f117a7cb8fcb4dba8325004406df4d",
+  "articleFieldsPreserved": {
+    "slug": true,
+    "title": true,
+    "subtitle": true,
+    "excerpt": true,
+    "author": true,
+    "category": true,
+    "tags": true,
+    "cover": true,
+    "aiDisclosure": true,
+    "aiImageTools": true,
+    "canonicalUrl": true,
+    "status": true,
+    "draftStage": true
+  },
+  "historicalFilesVerified": 92,
+  "allHistoricalFilesPreserved": true,
+  "fourOriginalImagesPreserved": true,
+  "approvedArtifactsPreserved": true,
+  "currentArticleSha256": "f64a112f2c69476195fb875d88f1f618bf6477a062ad9cfde69ee2c7b27f0372",
+  "synthesisOccurrences": 1,
+  "publicationAuthorized": false
+}
