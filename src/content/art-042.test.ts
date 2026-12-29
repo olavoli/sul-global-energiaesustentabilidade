@@ -180,8 +180,21 @@ describe("ART-042: publicação autorizada e preservação", () => {
       readFileSync(resolve(dossier, "preservacao-baseline.json"), "utf8"),
     );
     expect(
-      articleRecords.filter((r) => r.status === "published" && !r.isDemo && r.slug !== slug),
+      articleRecords.filter((r) =>
+        baseline.publishedRecords.some((old: { slug: string }) => old.slug === r.slug),
+      ),
     ).toEqual(baseline.publishedRecords);
+    expect(
+      articleRecords
+        .filter(
+          (r) =>
+            r.status === "published" &&
+            !r.isDemo &&
+            r.slug !== slug &&
+            !baseline.publishedRecords.some((old: { slug: string }) => old.slug === r.slug),
+        )
+        .map((r) => r.slug),
+    ).toEqual(["remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia"]);
     for (const [path, expectedHash] of Object.entries(
       baseline.normalizedTextHashes as Record<string, string>,
     )) {

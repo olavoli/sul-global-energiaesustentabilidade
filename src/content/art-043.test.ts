@@ -10,6 +10,7 @@ import { getArticleBySlug, getPublishedArticles } from "./repository";
 import { taxonomyCatalog } from "./taxonomy-catalog";
 import { discoveryCopyFor } from "./discovery-catalog";
 import { discoveryArticles } from "./discovery";
+import { buildTagTopics, getPublishedTagTopics } from "./tags";
 import { VideoCard } from "@/components/editorial/VideoCard";
 import { generateRss, generateSitemap } from "@/lib/distribution";
 import { resolveCanonical } from "@/lib/seo";
@@ -111,6 +112,28 @@ describe("ART-043 — publicação editorial autorizada", () => {
     expect(generateRss(getPublishedArticles())).toContain(slug);
     expect(generateSitemap(getPublishedArticles())).toContain(slug);
     expect(new URL(resolveCanonical(frontmatter.canonicalUrl!)).pathname).toBe(`/artigo/${slug}`);
+  });
+  test("acréscimo autorizado preserva a política e promove somente as duas tags que atingem dois artigos", () => {
+    const historical = buildTagTopics(getPublishedArticles().filter((a) => a.slug !== slug));
+    const current = getPublishedTagTopics();
+    expect(historical).toHaveLength(108);
+    expect(current).toHaveLength(108);
+    expect(historical.filter((t) => t.indexable)).toHaveLength(43);
+    expect(current.filter((t) => t.indexable)).toHaveLength(45);
+    expect(
+      current
+        .filter((t) => t.indexable !== historical.find((old) => old.slug === t.slug)!.indexable)
+        .map((t) => t.slug),
+    ).toEqual(["atencao-primaria-a-saude", "financiamento-da-saude"]);
+    for (const topic of current) {
+      const old = historical.find((t) => t.slug === topic.slug)!;
+      expect(topic.articles.filter((a) => a.slug !== slug).map((a) => a.slug)).toEqual(
+        old.articles.map((a) => a.slug),
+      );
+      expect(topic.articles.some((a) => a.slug === slug)).toBe(
+        frontmatter.tags.includes(topic.name),
+      );
+    }
   });
   test("oferece link explícito ao vídeo após a conclusão, sem scripts ou player externo", () => {
     expect(body.indexOf("<VideoCard ")).toBeGreaterThan(body.indexOf("## Conclusão:"));
@@ -215,7 +238,14 @@ describe("ART-043 — publicação editorial autorizada", () => {
       baseline.normalizedTextHashes as Record<string, string>,
     )) {
       const bytes = readFileSync(resolve(root, path), "utf8").replace(/\r\n/g, "\n");
-      expect(createHash("sha256").update(bytes).digest("hex")).toBe(expected);
+      const adjustments = JSON.parse(
+        readFileSync(resolve(dossier, "regressoes-publicacao.json"), "utf8"),
+      );
+      const adjustment = adjustments[path];
+      if (adjustment) expect(adjustment.beforeSha256).toBe(expected);
+      expect(createHash("sha256").update(bytes).digest("hex")).toBe(
+        adjustment?.afterSha256 ?? expected,
+      );
     }
   });
 });

@@ -41,7 +41,7 @@ const withoutCopperChanges = (h: ReturnType<typeof metadata>) => ({
   openGraph: { ...h.openGraph, "og:title": undefined, "og:description": undefined },
 });
 
-test("ART-041/042 acrescentam artigos e preservam a regra de dois artigos e os metadados históricos", async () => {
+test("ART-041/042/043 acrescentam artigos e preservam a regra de dois artigos e os metadados históricos", async () => {
   const proofs = await loadRegistryProofs(topicEntries);
   assertPreservedRegistry(topicEntries, proofs);
   const ptEntries = topicEntries.filter((e) => e.locale === "pt-BR");
@@ -60,6 +60,16 @@ test("ART-041/042 acrescentam artigos e preservam a regra de dois artigos e os m
       a.slug === "pfas-quimicos-eternos-a-contaminacao-invisivel-que-desafia-a-ciencia-da-agua",
   )!;
   const art042 = getPublishedArticles().find((a) => a.slug === "a-segunda-vida-dos-metais")!;
+  const art043 = getPublishedArticles().find(
+    (a) =>
+      a.slug === "remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia",
+  )!;
+  expect(art043.tags).toEqual([
+    "saúde pública",
+    "financiamento da saúde",
+    "atenção primária à saúde",
+    "brasil",
+  ]);
   expect(art042.tags).toEqual([
     "baterias",
     "reciclagem",
@@ -107,12 +117,20 @@ test("ART-041/042 acrescentam artigos e preservam a regra de dois artigos e os m
     expect(t.articles.length).toBe(
       old.articleCount +
         (art041.tags.includes(t.name) ? 1 : 0) +
-        (art042.tags.includes(t.name) ? 1 : 0),
+        (art042.tags.includes(t.name) ? 1 : 0) +
+        (art043.tags.includes(t.name) ? 1 : 0),
     );
     const alternates = taxonomyAlternates(pt.term);
-    if (["saude-publica", "economia-circular"].includes(t.slug)) {
+    if (
+      [
+        "saude-publica",
+        "economia-circular",
+        "atencao-primaria-a-saude",
+        "financiamento-da-saude",
+      ].includes(t.slug)
+    ) {
       expect(old.articleCount).toBe(1);
-      expect(t.articles.length).toBe(2);
+      expect(t.articles.length).toBe(t.slug === "saude-publica" ? 3 : 2);
       expect(alternates).toEqual([
         { locale: "pt-BR", path: `/tag/${t.slug}` },
         { locale: "x-default", path: `/tag/${t.slug}` },
@@ -120,7 +138,14 @@ test("ART-041/042 acrescentam artigos e preservam a regra de dois artigos e os m
       expect(hash([])).toBe(old.taxonomyAlternatesHash);
     } else expect(hash(production(alternates))).toBe(old.taxonomyAlternatesHash);
     if (hash(production(head)) !== old.headHash) changed.push(t.slug);
-    if (["saude-publica", "economia-circular"].includes(t.slug)) {
+    if (
+      [
+        "saude-publica",
+        "economia-circular",
+        "atencao-primaria-a-saude",
+        "financiamento-da-saude",
+      ].includes(t.slug)
+    ) {
       expect(t.indexable).toBe(true);
       expect(head.robots).toBe("index, follow");
       expect(hash(production({ ...head, robots: "noindex, follow" }))).toBe(old.headHash);
@@ -153,7 +178,15 @@ test("ART-041/042 acrescentam artigos e preservam a regra de dois artigos e os m
         expect(production(withoutCopperChanges(result.head))).toEqual(
           withoutCopperChanges(baseline.copper.taxonomyHeads[locale].head),
         );
-      } else if (["saude-publica", "economia-circular"].includes(t.slug) && locale === "pt-BR") {
+      } else if (
+        [
+          "saude-publica",
+          "economia-circular",
+          "atencao-primaria-a-saude",
+          "financiamento-da-saude",
+        ].includes(t.slug) &&
+        locale === "pt-BR"
+      ) {
         expect(result.indexable).toBe(true);
         expect(result.head.robots).toBe("index, follow");
         expect(result.head.alternates).toHaveLength(2);
@@ -168,6 +201,12 @@ test("ART-041/042 acrescentam artigos e preservam a regra de dois artigos e os m
       } else expect(hash(production(result))).toBe(old.taxonomyHeadHashes[locale]);
     }
   }
-  expect(changed).toEqual(["cobre", "economia-circular", "saude-publica"]);
-  expect(topics.filter((t) => t.indexable)).toHaveLength(43);
+  expect(changed).toEqual([
+    "atencao-primaria-a-saude",
+    "cobre",
+    "economia-circular",
+    "financiamento-da-saude",
+    "saude-publica",
+  ]);
+  expect(topics.filter((t) => t.indexable)).toHaveLength(45);
 });
