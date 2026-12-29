@@ -253,8 +253,8 @@
   ],
   "imageRequirements": {
     "origin": "Produção editorial própria informada pelo responsável; ferramentas e hashes em imagens.json.",
-    "license": null,
-    "authorization": "Preparação e implementação autorizadas nesta conversa; publicação definitiva ainda não autorizada.",
+    "license": "Produção editorial própria do Sul Global Energia e Sustentabilidade. Publicação no ART-043 das quatro imagens e respectivos derivados responsivos autorizada expressamente por Olavo Oliveira, conforme declaração eletrônica rastreável em docs/editorial/art-043-pre-publicacao/autorizacao-definitiva.json. Sem atribuição de licença aberta, exclusividade ou direitos de terceiros.",
+    "authorization": "Olavo Oliveira autorizou expressamente texto, quatro imagens, derivados responsivos, link YouTube, Nota de Transparência, metadados e merge/deploy após gates; declaração em docs/editorial/art-043-pre-publicacao/autorizacao-definitiva.json.",
     "credit": "Sul Global Energia e Sustentabilidade.",
     "alt": "Ilustração conceitual de uma mulher idosa recebendo medicamentos em uma farmácia, com textos sobre o financiamento do SUS e da Farmácia Popular.",
     "width": 2020,
@@ -264,15 +264,12 @@
     "usageRisk": "Imagens conceituais; produção própria não equivale a exclusividade nem licença de terceiros.",
     "isDemoConfirmed": true
   },
-  "conflictsOfInterestEvaluated": false,
+  "conflictsOfInterestEvaluated": true,
   "editorialRisks": [
-    "Aprovação dos refinamentos e metadados não substitui a avaliação humana de conflitos ou a autorização definitiva de publicação.",
+    "Olavo Oliveira declarou inexistência de conflitos de interesse relacionados à publicação e autorizou definitivamente o escopo; não é avaliação independente nem garantia de direitos de terceiros.",
     "Limitações de acesso integral e recortes metodológicos permanecem no dossiê, sem certificação integral de documentos.",
     "O podcast é link externo complementar, sem hospedagem de áudio/vídeo ou scripts YouTube."
   ],
-  "researchStatus": "fact-checking",
-  "concreteImpediments": [
-    "Avaliação humana de conflitos de interesse do ART-043 ainda não documentada.",
-    "Autorização definitiva de publicação do artigo, quatro imagens e derivados ainda pendente; aprovação dos refinamentos não a substitui."
-  ]
+  "researchStatus": "ready-for-writing",
+  "concreteImpediments": []
 }

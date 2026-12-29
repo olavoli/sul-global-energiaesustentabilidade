@@ -35,18 +35,22 @@ const decision = JSON.parse(
   readFileSync(resolve(dossier, "encerramento-editorial-decisao.json"), "utf8"),
 );
 
-describe("ART-043 — preparação editorial sem publicação", () => {
-  test("preserva título, subtítulo, autoria e draft/writing sem inventar aprovação ou data", () => {
+const authorization = JSON.parse(
+  readFileSync(resolve(dossier, "autorizacao-definitiva.json"), "utf8"),
+);
+
+describe("ART-043 — publicação editorial autorizada", () => {
+  test("preserva título, subtítulo e autoria com transições oficiais autorizadas", () => {
     expect(articleFrontmatterSchema.safeParse(frontmatter).success).toBe(true);
     expect(frontmatter.title).toBe(original[0].text);
     expect(frontmatter.subtitle).toBe(
       original[1].text.replace("do Farmácia Popular", "do Programa Farmácia Popular"),
     );
     expect(frontmatter.author).toBe("olavo-oliveira");
-    expect(frontmatter.status).toBe("draft");
-    expect(frontmatter.draftStage).toBe("writing");
-    expect(frontmatter.approvedAt).toBeUndefined();
-    expect(frontmatter.publishedAt).toBeUndefined();
+    expect(frontmatter.status).toBe("published");
+    expect(frontmatter.draftStage).toBe("review-ready");
+    expect(frontmatter.approvedAt).toBe(authorization.registeredAtUtc.slice(0, 10));
+    expect(frontmatter.publishedAt).toBe(authorization.registeredAtUtc.slice(0, 10));
   });
   test("preserva literalmente os cinco pontos, dois destaques e parágrafos autorais", () => {
     expect(body.match(/<Callout>/g)).toHaveLength(2);
@@ -98,14 +102,14 @@ describe("ART-043 — preparação editorial sem publicação", () => {
     expect(body).toContain(`como o diabetes [${n("orig-20")}]`);
     expect(body).toContain(`essas mesmas condições [${n("orig-19")}]`);
   });
-  test("usa somente tags existentes sem promover o draft a consultas públicas, RSS ou sitemap", () => {
+  test("usa somente tags existentes e distribui apenas a publicação autorizada", () => {
     for (const tag of frontmatter.tags) {
       expect(taxonomyCatalog.some((t) => t.kind === "tag" && t.sourceKey === tag)).toBe(true);
     }
-    expect(getArticleBySlug(slug)).toBeUndefined();
-    expect(getPublishedArticles().some((a) => a.slug === slug)).toBe(false);
-    expect(generateRss(getPublishedArticles())).not.toContain(slug);
-    expect(generateSitemap(getPublishedArticles())).not.toContain(slug);
+    expect(getArticleBySlug(slug)?.slug).toBe(slug);
+    expect(getPublishedArticles().some((a) => a.slug === slug)).toBe(true);
+    expect(generateRss(getPublishedArticles())).toContain(slug);
+    expect(generateSitemap(getPublishedArticles())).toContain(slug);
     expect(new URL(resolveCanonical(frontmatter.canonicalUrl!)).pathname).toBe(`/artigo/${slug}`);
   });
   test("oferece link explícito ao vídeo após a conclusão, sem scripts ou player externo", () => {
@@ -124,7 +128,7 @@ describe("ART-043 — preparação editorial sem publicação", () => {
     expect(body.match(/<Figure /g)).toHaveLength(2);
     expect(body.match(/accessibleDescription=/g)).toHaveLength(2);
   });
-  test("registra as ferramentas declaradas sem presumir conflitos ou autorização de publicação", () => {
+  test("registra ferramentas e decisão humana efetivamente recebida", () => {
     expect(frontmatter.aiDisclosure).toContain("Google NotebookLM Imersão");
     expect(frontmatter.aiDisclosure).toContain("Codex");
     expect(frontmatter.aiDisclosure).toContain("não registros fotográficos documentais");
@@ -132,11 +136,23 @@ describe("ART-043 — preparação editorial sem publicação", () => {
     const brief = JSON.parse(
       readFileSync(resolve(root, "content/research", `${slug}.yml`), "utf8"),
     );
-    expect(brief.conflictsOfInterestEvaluated).toBe(false);
-    expect(brief.imageRequirements.license).toBeNull();
-    expect(brief.concreteImpediments.length).toBeGreaterThan(0);
+    expect(brief.conflictsOfInterestEvaluated).toBe(true);
+    expect(brief.imageRequirements.license).toContain(
+      "autorizada expressamente por Olavo Oliveira",
+    );
+    expect(brief.concreteImpediments).toEqual([]);
+    expect(authorization.conflictsOfInterestEvaluated).toBe(true);
+    expect(authorization.publicationAuthorized).toBe(true);
+    const approvedBody = body.replaceAll(
+      frontmatter.cover!.license!,
+      authorization.approvedImageRightsText,
+    );
+    expect(createHash("sha256").update(approvedBody).digest("hex")).toBe(
+      authorization.approvedParsedBodySha256,
+    );
+    expect(authorization.approvedCommit).toBe("93c219ebff22dae860601dafc2bb44efc7405ead");
   });
-  test("aplica somente P1–P10 e os metadados expressamente aprovados, sem publicar o draft", () => {
+  test("preserva P1–P10 e decisão histórica, publicando somente após autorização posterior", () => {
     const proposals = JSON.parse(readFileSync(resolve(dossier, "propostas-en-es.json"), "utf8"));
     expect(decision.approvedProposalIds).toEqual(approvedRefinements.map((p) => p.id));
     expect(decision.illustrativeCharacterConfirmed).toBe(true);
@@ -158,8 +174,8 @@ describe("ART-043 — preparação editorial sem publicação", () => {
         title: proposals.editions[locale].title,
         excerpt: proposals.editions[locale].summary,
       });
-      expect(discoveryArticles(locale).some((a) => a.slug === slug)).toBe(false);
-      expect(discoveryArticles(locale)).toHaveLength(42);
+      expect(discoveryArticles(locale).some((a) => a.slug === slug)).toBe(true);
+      expect(discoveryArticles(locale)).toHaveLength(43);
     }
     expect(body).not.toContain("o tratamento contínuo custa uma fração");
     expect(body).not.toContain("Operações da Polícia Federal");

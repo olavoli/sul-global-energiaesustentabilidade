@@ -1,3 +1,5 @@
+> Atualização: Olavo Oliveira autorizou definitivamente texto, quatro imagens próprias, derivados e link audiovisual; declarou inexistência de conflitos. Registro: [autorização definitiva](autorizacao-definitiva.json). Os termos e limitações abaixo permanecem; as pendências históricas foram encerradas no alcance da declaração, sem presumir exclusividade ou direitos de terceiros.
+
 # Proveniência e direitos — ART-043
 
 A declaração do responsável nesta conversa identifica produção editorial própria do Sul Global e responsabilidade de Olavo Oliveira:

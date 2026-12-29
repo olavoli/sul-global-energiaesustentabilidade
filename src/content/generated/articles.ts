@@ -5635,12 +5635,14 @@ export const articleRecords = [
     excerpt:
       'Do balcão do Programa Farmácia Popular ao imposto escondido no arroz: por que a palavra "grátis" empobrece o debate, apaga quem mais contribui e converte um direito constitucional em favor',
     contentType: "analysis",
-    status: "draft",
-    draftStage: "writing",
+    status: "published",
+    draftStage: "review-ready",
     author: "olavo-oliveira",
     category: "politicas-publicas",
     tags: ["saúde pública", "financiamento da saúde", "atenção primária à saúde", "brasil"],
     createdAt: "2026-12-29",
+    publishedAt: "2026-12-29",
+    approvedAt: "2026-12-29",
     corrections: [],
     readingTime: 18,
     cover: {
@@ -5667,7 +5669,7 @@ export const articleRecords = [
         year: 2026,
       },
       license:
-        "Produção editorial própria do Sul Global Energia e Sustentabilidade declarada pelo responsável. Preparação e derivados responsivos autorizados nesta conversa. Publicação depende de autorização editorial definitiva e dos gates oficiais. Sem atribuição de licença aberta, exclusividade ou direitos de terceiros.",
+        "Produção editorial própria do Sul Global Energia e Sustentabilidade. Publicação no ART-043 das quatro imagens e respectivos derivados responsivos autorizada expressamente por Olavo Oliveira, conforme declaração eletrônica rastreável em docs/editorial/art-043-pre-publicacao/autorizacao-definitiva.json. Sem atribuição de licença aberta, exclusividade ou direitos de terceiros.",
       sources: [
         {
           src: "/images/articles/remedio-de-graca-a-conta-existe-e-voce-ja-comecou-a-paga-la-no-pao-de-cada-dia/art-043-hero-720.webp",
