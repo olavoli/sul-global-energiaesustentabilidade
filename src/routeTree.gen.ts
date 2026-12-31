@@ -13,6 +13,7 @@ import { Route as TermosRouteImport } from './routes/termos'
 import { Route as SobreRouteImport } from './routes/sobre'
 import { Route as PrivacidadeRouteImport } from './routes/privacidade'
 import { Route as PoliticaEditorialRouteImport } from './routes/politica-editorial'
+import { Route as PodcastsRouteImport } from './routes/podcasts'
 import { Route as NewsletterRouteImport } from './routes/newsletter'
 import { Route as MetodologiaRouteImport } from './routes/metodologia'
 import { Route as ContatoRouteImport } from './routes/contato'
@@ -53,6 +54,11 @@ const PrivacidadeRoute = PrivacidadeRouteImport.update({
 const PoliticaEditorialRoute = PoliticaEditorialRouteImport.update({
   id: '/politica-editorial',
   path: '/politica-editorial',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PodcastsRoute = PodcastsRouteImport.update({
+  id: '/podcasts',
+  path: '/podcasts',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NewsletterRoute = NewsletterRouteImport.update({
@@ -169,6 +175,7 @@ export interface FileRoutesByFullPath {
   '/contato': typeof ContatoRoute
   '/metodologia': typeof MetodologiaRoute
   '/newsletter': typeof NewsletterRoute
+  '/podcasts': typeof PodcastsRoute
   '/politica-editorial': typeof PoliticaEditorialRoute
   '/privacidade': typeof PrivacidadeRoute
   '/sobre': typeof SobreRoute
@@ -196,6 +203,7 @@ export interface FileRoutesByTo {
   '/contato': typeof ContatoRoute
   '/metodologia': typeof MetodologiaRoute
   '/newsletter': typeof NewsletterRoute
+  '/podcasts': typeof PodcastsRoute
   '/politica-editorial': typeof PoliticaEditorialRoute
   '/privacidade': typeof PrivacidadeRoute
   '/sobre': typeof SobreRoute
@@ -224,6 +232,7 @@ export interface FileRoutesById {
   '/contato': typeof ContatoRoute
   '/metodologia': typeof MetodologiaRoute
   '/newsletter': typeof NewsletterRoute
+  '/podcasts': typeof PodcastsRoute
   '/politica-editorial': typeof PoliticaEditorialRoute
   '/privacidade': typeof PrivacidadeRoute
   '/sobre': typeof SobreRoute
@@ -253,6 +262,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/metodologia'
     | '/newsletter'
+    | '/podcasts'
     | '/politica-editorial'
     | '/privacidade'
     | '/sobre'
@@ -280,6 +290,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/metodologia'
     | '/newsletter'
+    | '/podcasts'
     | '/politica-editorial'
     | '/privacidade'
     | '/sobre'
@@ -307,6 +318,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/metodologia'
     | '/newsletter'
+    | '/podcasts'
     | '/politica-editorial'
     | '/privacidade'
     | '/sobre'
@@ -335,6 +347,7 @@ export interface RootRouteChildren {
   ContatoRoute: typeof ContatoRoute
   MetodologiaRoute: typeof MetodologiaRoute
   NewsletterRoute: typeof NewsletterRoute
+  PodcastsRoute: typeof PodcastsRoute
   PoliticaEditorialRoute: typeof PoliticaEditorialRoute
   PrivacidadeRoute: typeof PrivacidadeRoute
   SobreRoute: typeof SobreRoute
@@ -383,6 +396,13 @@ declare module '@tanstack/react-router' {
       path: '/politica-editorial'
       fullPath: '/politica-editorial'
       preLoaderRoute: typeof PoliticaEditorialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/podcasts': {
+      id: '/podcasts'
+      path: '/podcasts'
+      fullPath: '/podcasts'
+      preLoaderRoute: typeof PodcastsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/newsletter': {
@@ -553,6 +573,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContatoRoute: ContatoRoute,
   MetodologiaRoute: MetodologiaRoute,
   NewsletterRoute: NewsletterRoute,
+  PodcastsRoute: PodcastsRoute,
   PoliticaEditorialRoute: PoliticaEditorialRoute,
   PrivacidadeRoute: PrivacidadeRoute,
   SobreRoute: SobreRoute,

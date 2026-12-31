@@ -1,3 +1,4 @@
+import { airConditioningSeoProposal as seoChange } from "./seo-proposals/air-conditioning";
 import { describe, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -180,9 +181,16 @@ describe("ART-042: publicação autorizada e preservação", () => {
       readFileSync(resolve(dossier, "preservacao-baseline.json"), "utf8"),
     );
     expect(
-      articleRecords.filter((r) =>
-        baseline.publishedRecords.some((old: { slug: string }) => old.slug === r.slug),
-      ),
+      articleRecords
+        .filter((r) =>
+          baseline.publishedRecords.some((old: { slug: string }) => old.slug === r.slug),
+        )
+        .map((record) => {
+          if (record.slug !== seoChange.slug) return record;
+          // Later authorised SEO-only change; keep the original approval snapshot untouched.
+          expect(record.seoDescription).toBe(seoChange.proposedDescription);
+          return { ...record, seoDescription: seoChange.currentDescription };
+        }),
     ).toEqual(baseline.publishedRecords);
     expect(
       articleRecords
@@ -198,7 +206,18 @@ describe("ART-042: publicação autorizada e preservação", () => {
     for (const [path, expectedHash] of Object.entries(
       baseline.normalizedTextHashes as Record<string, string>,
     )) {
-      const bytes = readFileSync(resolve(root, path), "utf8").replace(/\r\n/g, "\n");
+      let bytes = readFileSync(resolve(root, path), "utf8").replace(/\r\n/g, "\n");
+      if (
+        path === `content/articles/${seoChange.slug}.mdx` ||
+        path === "src/content/generated/articles.ts"
+      ) {
+        expect(bytes.split(seoChange.proposedDescription)).toHaveLength(2);
+        bytes = bytes.replace(seoChange.proposedDescription, seoChange.currentDescription);
+      }
+      if (path === "src/lib/distribution.ts") {
+        expect(bytes.split('    "/podcasts",\n')).toHaveLength(2);
+        bytes = bytes.replace('    "/podcasts",\n', "");
+      }
       expect(createHash("sha256").update(bytes).digest("hex")).toBe(expectedHash);
     }
     for (const tag of metadata.tags) expect(names).toContain(tag);

@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useRef, type RefObject } from "react";
 import { createPortal } from "react-dom";
 import { X } from "lucide-react";
-import { primaryNav } from "./nav-items";
+import { podcastNavItem, primaryNav } from "./nav-items";
 import { ScienceMenu } from "./ScienceMenu";
 
 export function MobileMenu({
@@ -56,7 +56,7 @@ export function MobileMenu({
   if (!open || typeof document === "undefined") return null;
 
   return createPortal(
-    <div className="fixed inset-0 z-[100] lg:hidden">
+    <div className="fixed inset-0 z-[100] xl:hidden">
       <button
         type="button"
         aria-label="Fechar menu ao clicar fora"
@@ -103,6 +103,14 @@ export function MobileMenu({
               </li>
             ))}
           </ul>
+          <Link
+            to={podcastNavItem.to}
+            lang="pt-BR"
+            onClick={onClose}
+            className="mt-5 block min-h-11 py-3 font-serif text-xl font-semibold text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          >
+            {podcastNavItem.label}
+          </Link>
           <h2 className="overline mt-7 text-muted-foreground">Institucional</h2>
           <ul className="mt-2 flex flex-col divide-y divide-border">
             {(

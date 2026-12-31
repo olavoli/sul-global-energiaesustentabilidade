@@ -1,3 +1,4 @@
+import { airConditioningSeoProposal as seoChange } from "./seo-proposals/air-conditioning";
 import { expect, test } from "bun:test";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -6,7 +7,14 @@ import report from "../../docs/editorial/padronizacao-tags-2026-10-12.json";
 import { articleRecords } from "./generated/articles";
 
 function protectedHash(slug: string, source: string) {
-  // Only the approved ART-031 frontmatter insertion is exempt from the historical hash.
+  // Reverse only the exact later-authorised ART-023 SEO field; preserve historical records.
+  if (slug === seoChange.slug) {
+    source = source.replace(
+      `seoDescription: "${seoChange.proposedDescription}"`,
+      `seoDescription: "${seoChange.currentDescription}"`,
+    );
+  }
+  // The approved ART-031 frontmatter insertion remains the only other exception.
   const approvedInsertion = /^---\r?\n[\s\S]*?\r?\n---/.exec(source)?.[0];
   if (slug === "a-pandemia-salvou-o-sus" && approvedInsertion) {
     source = source.replace(
@@ -81,4 +89,20 @@ test("siglas de busca permanecem nas etiquetas consolidadas", () => {
       (r) => r.slug === "por-que-usinas-solares-e-eolicas-precisam-reduzir-a-geracao",
     )?.afterTags,
   ).toContain("restrição de geração (curtailment)");
+});
+
+test("exceção SEO ART-023 rejeita outras descrições, títulos, duplicações e mudanças de corpo", () => {
+  const source = readFileSync(`content/articles/${seoChange.slug}.mdx`, "utf8");
+  const historical = report.records.find((r) => r.slug === seoChange.slug)!.protectedContentSha256;
+  expect(protectedHash(seoChange.slug, source)).toBe(historical);
+  for (const changed of [
+    source.replace(seoChange.proposedDescription, "Descrição não autorizada."),
+    source.replace(
+      `seoDescription: "${seoChange.proposedDescription}"`,
+      `seoDescription: "${seoChange.proposedDescription}"\nseoDescription: "Duplicada"`,
+    ),
+    source.replace(seoChange.title, "Título alterado"),
+    source + "\nTexto não autorizado.\n",
+  ])
+    expect(protectedHash(seoChange.slug, changed)).not.toBe(historical);
 });

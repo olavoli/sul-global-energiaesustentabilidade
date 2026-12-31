@@ -1,0 +1,7 @@
+{
+  "src/content/tag-standardization.test.ts": {
+    "beforeSha256": "852a8fc2a4d62f9cab77c7336106b6685e9c792f6ff7bf217bbe6fc74adcff99",
+    "afterSha256": "fed344d3781204a81eed0520bbe5ba5e95e4f4e5fb81fd62462e8409f4f04d1c",
+    "reason": "Reversão estrita da descrição SEO ART-023 autorizada na fase 3 e regressão de rejeição; snapshot histórico não alterado."
+  }
+}

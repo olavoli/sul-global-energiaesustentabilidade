@@ -1,13 +1,14 @@
 import { useEditorialLocale } from "@/content/locale-context";
 import { TaxonomyNavLink } from "@/components/navigation/TaxonomyNavLink";
 import { useCallback, useReducer, useRef } from "react";
+import { Link } from "@tanstack/react-router";
 import { Menu, Search } from "lucide-react";
 import { Container } from "./Container";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 import { MobileMenu } from "@/components/navigation/MobileMenu";
 import { mobileMenuReducer } from "@/components/navigation/mobile-menu-state";
-import { primaryNav } from "@/components/navigation/nav-items";
+import { podcastNavItem, primaryNav } from "@/components/navigation/nav-items";
 import { ScienceMenu } from "@/components/navigation/ScienceMenu";
 
 export function SiteHeader() {
@@ -39,7 +40,7 @@ export function SiteHeader() {
           <button
             ref={menuTriggerRef}
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-md border border-border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring xl:hidden"
             aria-label="Abrir menu"
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation-dialog"
@@ -52,10 +53,7 @@ export function SiteHeader() {
           </div>
         </div>
 
-        <nav
-          aria-label="Navegação principal"
-          className="hidden lg:flex lg:items-center lg:gap-3 xl:gap-6"
-        >
+        <nav aria-label="Navegação principal" className="hidden xl:flex xl:items-center xl:gap-5">
           {primaryNav
             .slice(0, 6)
             .map((item) =>
@@ -69,6 +67,14 @@ export function SiteHeader() {
                 />
               ),
             )}
+          <Link
+            to={podcastNavItem.to}
+            lang="pt-BR"
+            className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+            activeProps={{ className: "text-foreground" }}
+          >
+            {podcastNavItem.label}
+          </Link>
         </nav>
 
         <div className="flex items-center gap-2">

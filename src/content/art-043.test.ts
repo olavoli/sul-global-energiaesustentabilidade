@@ -1,3 +1,5 @@
+import phase3TestChange from "../../tests/fixtures/seo-phase3-test-change.json";
+import { airConditioningSeoProposal as seoChange } from "./seo-proposals/air-conditioning";
 import { describe, expect, test } from "bun:test";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -237,11 +239,26 @@ describe("ART-043 — publicação editorial autorizada", () => {
     for (const [path, expected] of Object.entries(
       baseline.normalizedTextHashes as Record<string, string>,
     )) {
-      const bytes = readFileSync(resolve(root, path), "utf8").replace(/\r\n/g, "\n");
+      let bytes = readFileSync(resolve(root, path), "utf8").replace(/\r\n/g, "\n");
+      // Reverse only the later authorised delta before checking the original snapshot.
+      if (
+        path === `content/articles/${seoChange.slug}.mdx` ||
+        path === "src/content/generated/articles.ts"
+      ) {
+        expect(bytes.split(seoChange.proposedDescription)).toHaveLength(2);
+        bytes = bytes.replace(seoChange.proposedDescription, seoChange.currentDescription);
+      }
+      if (path === "src/lib/distribution.ts") {
+        expect(bytes.split('    "/podcasts",\n')).toHaveLength(2);
+        bytes = bytes.replace('    "/podcasts",\n', "");
+      }
       const adjustments = JSON.parse(
         readFileSync(resolve(dossier, "regressoes-publicacao.json"), "utf8"),
       );
-      const adjustment = adjustments[path];
+      const authorisedTestChange = (
+        phase3TestChange as Record<string, { beforeSha256: string; afterSha256: string }>
+      )[path];
+      const adjustment = authorisedTestChange ?? adjustments[path];
       if (adjustment) expect(adjustment.beforeSha256).toBe(expected);
       expect(createHash("sha256").update(bytes).digest("hex")).toBe(
         adjustment?.afterSha256 ?? expected,
