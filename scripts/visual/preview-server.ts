@@ -66,7 +66,7 @@ const server = await createServer({
             res.end(
               await server.transformIndexHtml(
                 req.url ?? "/",
-                `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Local editorial preview — NOT PUBLISHED</title></head><body><div id="root"></div><script type="module" src="/${req.url?.startsWith("/__topic-review?") ? "scripts/visual/topic-preview-entry.tsx" : previewEntry}"></script></body></html>`,
+                `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Local editorial preview — NOT PUBLISHED</title></head><body><div id="root"></div><script type="module" src="/${req.url?.startsWith("/__topic-review?") ? "scripts/visual/topic-preview-entry.tsx" : req.url?.split("?")[0] === "/podcasts" ? "scripts/visual/seo-phase2-entry.tsx" : previewEntry}"></script></body></html>`,
               ),
             );
           } catch (error) {

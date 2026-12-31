@@ -4,6 +4,11 @@ import { VideoCard } from "@/components/editorial/VideoCard";
 
 import { PODCAST_CHANNEL_URL, podcastEpisodes } from "./episodes";
 
+const publicationDate = new Intl.DateTimeFormat("pt-BR", {
+  dateStyle: "long",
+  timeZone: "America/Sao_Paulo",
+});
+
 export function PodcastsPage() {
   return (
     <>
@@ -59,6 +64,15 @@ export function PodcastsPage() {
               <article key={episode.videoUrl} className="min-w-0">
                 <p className="overline text-primary">{episode.subject}</p>
                 <h3 className="mt-2 font-serif text-2xl leading-snug">{episode.title}</h3>
+                <p className="mt-2 text-xs text-muted-foreground">
+                  Publicado em{" "}
+                  <time
+                    dateTime={episode.publishedAt}
+                    title="Data de publicação no YouTube (horário de Brasília)"
+                  >
+                    {publicationDate.format(new Date(episode.publishedAt))}
+                  </time>
+                </p>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
                   {episode.summary}
                 </p>
@@ -66,20 +80,24 @@ export function PodcastsPage() {
                   url={episode.videoUrl}
                   title={episode.title}
                   thumbnail={episode.thumbnail}
+                  thumbnailImage={episode.thumbnailImage}
+                  thumbnailSizes="(min-width: 1280px) 592px, (min-width: 1024px) calc((100vw - 96px) / 2), (min-width: 640px) calc(100vw - 48px), calc(100vw - 32px)"
                   source="Sul Global – Energia e Sustentabilidade · @sulges2050"
                 />
-                <div className="border-t border-border pt-4">
-                  <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-                    Para aprofundar
-                  </p>
-                  <a
-                    href={episode.articlePath}
-                    className="mt-2 inline-flex min-h-11 items-center gap-2 font-medium text-primary underline-offset-4 hover:underline"
-                  >
-                    <span>{episode.articleTitle}</span>
-                    <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
-                  </a>
-                </div>
+                {episode.articlePath ? (
+                  <div className="border-t border-border pt-4">
+                    <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
+                      Para aprofundar
+                    </p>
+                    <a
+                      href={episode.articlePath}
+                      className="mt-2 inline-flex min-h-11 items-center gap-2 font-medium text-primary underline-offset-4 hover:underline"
+                    >
+                      <span>{episode.articleTitle}</span>
+                      <ArrowRight className="size-4 shrink-0" aria-hidden="true" />
+                    </a>
+                  </div>
+                ) : null}
               </article>
             ))}
           </div>

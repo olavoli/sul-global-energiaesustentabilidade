@@ -88,6 +88,12 @@ assert(podcasts.body.includes("Sul Global — Podcasts"), "podcasts tem conteúd
 assert(podcasts.body.includes("https://www.youtube.com/@sulges2050"), "canal institucional");
 assert(podcasts.body.includes('"@type":"CollectionPage"'), "CollectionPage podcasts");
 assert(podcasts.body.includes('"@type":"ItemList"'), "ItemList podcasts");
+assert(podcasts.body.includes('"numberOfItems":4'), "quatro episódios no ItemList");
+for (const videoId of ["aU_8Qua7Aw4", "IXh8ncgX73M", "kO-TpbqkJVM", "sZTdz-64ihU"])
+  assert(
+    podcasts.body.includes("https://www.youtube.com/watch?v=" + videoId),
+    "episódio institucional " + videoId,
+  );
 assert(!/<iframe|<audio|<video\b/i.test(podcasts.body), "podcasts sem player incorporado");
 assert(
   podcasts.response.headers.get("x-robots-tag") === "noindex, nofollow",

@@ -1,10 +1,14 @@
 import { Play } from "lucide-react";
+import { EditorialImage } from "@/components/media/EditorialImage";
+import type { EditorialImage as EditorialImageContract } from "@/types/content";
 
 export interface VideoCardProps {
   url: string;
   title: string;
   source?: string;
   thumbnail?: string;
+  thumbnailImage?: EditorialImageContract;
+  thumbnailSizes?: string;
 }
 
 const YOUTUBE_HOSTS = new Set(["youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"]);
@@ -24,7 +28,14 @@ function validateVideoUrl(value: string) {
 }
 
 /** Link editorial para vídeo complementar, sem iframe ou carregamento implícito do YouTube. */
-export function VideoCard({ url, title, source, thumbnail }: VideoCardProps) {
+export function VideoCard({
+  url,
+  title,
+  source,
+  thumbnail,
+  thumbnailImage,
+  thumbnailSizes,
+}: VideoCardProps) {
   validateVideoUrl(url);
 
   if (!title.trim()) {
@@ -44,7 +55,14 @@ export function VideoCard({ url, title, source, thumbnail }: VideoCardProps) {
         rel="noopener noreferrer"
         aria-label={`Abrir vídeo no YouTube: ${title}`}
       >
-        {thumbnail ? (
+        {thumbnailImage ? (
+          <EditorialImage
+            image={thumbnailImage}
+            sizes={thumbnailSizes}
+            containerClassName="h-full"
+            className="object-contain"
+          />
+        ) : thumbnail ? (
           <img
             className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-[1.01]"
             src={thumbnail}
