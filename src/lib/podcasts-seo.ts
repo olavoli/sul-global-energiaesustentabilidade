@@ -20,7 +20,8 @@ export function podcastsPageHead() {
         url: episode.videoUrl,
         image: resolveCanonical(episode.thumbnail),
         inLanguage: "pt-BR",
-        isBasedOn: resolveCanonical(episode.articlePath),
+        datePublished: episode.publishedAt,
+        ...(episode.articlePath ? { isBasedOn: resolveCanonical(episode.articlePath) } : {}),
       },
     })),
   };

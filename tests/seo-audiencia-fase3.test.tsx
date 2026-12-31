@@ -52,10 +52,10 @@ test("ART-023 altera exclusivamente a descrição autorizada e mantém SEO, corp
   });
 });
 
-test("podcasts reutiliza dois VideoCards e somente o canal institucional, sem players/scripts", () => {
+test("podcasts reutiliza quatro VideoCards e somente o canal institucional, sem players/scripts", () => {
   const html = renderToStaticMarkup(createElement(PodcastsPage));
   expect(html.match(/<h1\b/g)).toHaveLength(1);
-  expect(html.match(/data-editorial-auxiliary="true"/g)).toHaveLength(2);
+  expect(html.match(/data-editorial-auxiliary="true"/g)).toHaveLength(4);
   expect(html).not.toMatch(/<iframe|<script|autoplay|<audio|<video/);
   expect(PODCAST_CHANNEL_URL).toBe("https://www.youtube.com/@sulges2050");
   const youtubeLinks = [...html.matchAll(/href="(https:\/\/www.youtube.com[^"]+)"/g)].map(
@@ -66,8 +66,10 @@ test("podcasts reutiliza dois VideoCards e somente o canal institucional, sem pl
   );
   for (const episode of podcastEpisodes) {
     expect(existsSync(resolve(root, "public", episode.thumbnail.slice(1)))).toBe(true);
-    expect(getArticleBySlug(episode.articlePath.slice(8))).toBeDefined();
-    expect(html).toContain(`href="${episode.articlePath}"`);
+    if (episode.articlePath) {
+      expect(getArticleBySlug(episode.articlePath.slice(8))).toBeDefined();
+      expect(html).toContain(`href="${episode.articlePath}"`);
+    }
     expect(html).toContain(`aria-label="Abrir vídeo no YouTube: ${episode.title}"`);
   }
   expect(html).toContain('loading="lazy"');
@@ -189,14 +191,17 @@ test("podcasts tem canonical próprio, CollectionPage e ItemList, sem inventar t
   expect(json["@type"]).toBe("CollectionPage");
   expect(json.inLanguage).toBe("pt-BR");
   expect(json.mainEntity["@type"]).toBe("ItemList");
-  expect(json.mainEntity.numberOfItems).toBe(2);
+  expect(json.mainEntity.numberOfItems).toBe(4);
   expect(json.mainEntity.itemListElement.map((i: { position: number }) => i.position)).toEqual([
-    1, 2,
+    1, 2, 3, 4,
   ]);
   for (const [index, element] of json.mainEntity.itemListElement.entries()) {
     expect(element.item.url).toBe(podcastEpisodes[index].videoUrl);
-    expect(element.item.isBasedOn).toBe(resolveCanonical(podcastEpisodes[index].articlePath));
-    expect(element.item).not.toHaveProperty("datePublished");
+    const episode = podcastEpisodes[index];
+    if (episode.articlePath)
+      expect(element.item.isBasedOn).toBe(resolveCanonical(episode.articlePath));
+    else expect(element.item).not.toHaveProperty("isBasedOn");
+    expect(element.item.datePublished).toBe(episode.publishedAt);
     expect(element.item).not.toHaveProperty("duration");
   }
   expect(head.links.some((l) => l.rel === "alternate")).toBe(false);

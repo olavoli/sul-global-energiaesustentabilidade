@@ -1,0 +1,106 @@
+{
+  "verifiedAtUtc": "2026-12-31T20:39:57.612Z",
+  "sources": ["YouTube oEmbed", "YouTube watch: publishDate and meta datePublished"],
+  "channelUrl": "https://www.youtube.com/@sulges2050",
+  "channelId": "UC7MFulJfmb8WkVnRTd_y0Yg",
+  "videos": [
+    {
+      "id": "sZTdz-64ihU",
+      "url": "https://www.youtube.com/watch?v=sZTdz-64ihU",
+      "officialTitle": "Agrivoltaica: É possível colher alimentos e eletricidade na mesma terra?",
+      "publishedAt": "2026-12-11T21:40:14-08:00",
+      "publishedAtUtc": "2026-12-12T05:40:14+00:00",
+      "channelUrl": "https://www.youtube.com/@sulges2050"
+    },
+    {
+      "id": "kO-TpbqkJVM",
+      "url": "https://www.youtube.com/watch?v=kO-TpbqkJVM",
+      "officialTitle": "Franz Kafka e os perigos do progresso: ciência, poder e algoritmos",
+      "publishedAt": "2026-12-17T17:24:12-08:00",
+      "publishedAtUtc": "2026-12-18T01:24:12+00:00",
+      "channelUrl": "https://www.youtube.com/@sulges2050"
+    },
+    {
+      "id": "aU_8Qua7Aw4",
+      "url": "https://www.youtube.com/watch?v=aU_8Qua7Aw4",
+      "officialTitle": "Remédio de graça??? Quem Paga o Remedio?",
+      "publishedAt": "2026-12-28T07:51:17-08:00",
+      "publishedAtUtc": "2026-12-28T15:51:17+00:00",
+      "channelUrl": "https://www.youtube.com/@sulges2050"
+    },
+    {
+      "id": "IXh8ncgX73M",
+      "url": "https://www.youtube.com/watch?v=IXh8ncgX73M",
+      "officialTitle": "A Ética de Espinosa na reciclagem de baterias e materiais. Quando entra a razão.",
+      "publishedAt": "2026-12-21T12:33:06-08:00",
+      "publishedAtUtc": "2026-12-21T20:33:06+00:00",
+      "channelUrl": "https://www.youtube.com/@sulges2050"
+    }
+  ],
+  "images": [
+    {
+      "id": "agrivoltaica",
+      "original": "/images/podcasts/agrivoltaica-original.png",
+      "sourceFilename": "Agrovolltaica  Youtube.png",
+      "originalWidth": 2041,
+      "originalHeight": 1100,
+      "originalSha256": "35fda92ad99a8c2123ff32478c535e77220fb2e1e9991edc4a6ca40f3ac3ff71",
+      "copySha256": "35fda92ad99a8c2123ff32478c535e77220fb2e1e9991edc4a6ca40f3ac3ff71",
+      "derivatives": [
+        {
+          "src": "/images/podcasts/agrivoltaica-480.webp",
+          "width": 480,
+          "height": 259,
+          "bytes": 47370,
+          "sha256": "7e349523c420edcfd4f8aa06e22e408a1a1c1352098b7a283222acfb48d018f0"
+        },
+        {
+          "src": "/images/podcasts/agrivoltaica-720.webp",
+          "width": 720,
+          "height": 388,
+          "bytes": 87852,
+          "sha256": "73c5099ebf9c78a647a5be07ee9011444cc81de9e568b3ff1bf9b4050b91fd7c"
+        },
+        {
+          "src": "/images/podcasts/agrivoltaica-1200.webp",
+          "width": 1200,
+          "height": 647,
+          "bytes": 171608,
+          "sha256": "8f487e58fce78a86181be34510a913f0a9df48c18c9872ba1b80f439bdb4cf9a"
+        }
+      ]
+    },
+    {
+      "id": "kafka",
+      "original": "/images/podcasts/kafka-original.png",
+      "sourceFilename": "thubnail - Kafka.png",
+      "originalWidth": 1940,
+      "originalHeight": 1091,
+      "originalSha256": "4c9f277c0d13b4f7b677a2e7b798b4724851ee0d3d86085abdb3d13daa1292f5",
+      "copySha256": "4c9f277c0d13b4f7b677a2e7b798b4724851ee0d3d86085abdb3d13daa1292f5",
+      "derivatives": [
+        {
+          "src": "/images/podcasts/kafka-480.webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 22676,
+          "sha256": "bf46bbc66d6a5027333c195b6f2525b5f1ec91cd8bfbebac3910fddf6593f442"
+        },
+        {
+          "src": "/images/podcasts/kafka-720.webp",
+          "width": 720,
+          "height": 405,
+          "bytes": 45110,
+          "sha256": "12f5495b22c12baec6f7b9e5b7936933438ff92d3f70c77047e7506631836164"
+        },
+        {
+          "src": "/images/podcasts/kafka-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 103512,
+          "sha256": "69fe6e7e5ea155a6e9354a57428974f478e52528b5290cc1c6517d4a98cc86c8"
+        }
+      ]
+    }
+  ]
+}
