@@ -38,6 +38,7 @@ const foundationalArticle = "/artigo/o-que-e-energia";
 const pilotArticle = "/artigo/rascunho-como-funciona-matriz-eletrica-brasileira";
 const cases = [
   ["/", 200],
+  ["/podcasts", 200],
   [demoArticle, expectDemo ? 200 : 404],
   [foundationalArticle, 200],
   [pilotArticle, 404],
@@ -81,6 +82,17 @@ function resultFor(path: string): { response: Response; body: string } {
 const home = resultFor("/");
 assert(home.body.includes("<title>"), "home deve conter metadata SSR");
 assert(home.response.headers.get("x-robots-tag") === "noindex, nofollow", "preview noindex");
+
+const podcasts = resultFor("/podcasts");
+assert(podcasts.body.includes("Sul Global — Podcasts"), "podcasts tem conteúdo SSR");
+assert(podcasts.body.includes("https://www.youtube.com/@sulges2050"), "canal institucional");
+assert(podcasts.body.includes('"@type":"CollectionPage"'), "CollectionPage podcasts");
+assert(podcasts.body.includes('"@type":"ItemList"'), "ItemList podcasts");
+assert(!/<iframe|<audio|<video\b/i.test(podcasts.body), "podcasts sem player incorporado");
+assert(
+  podcasts.response.headers.get("x-robots-tag") === "noindex, nofollow",
+  "podcasts preview noindex",
+);
 
 const solarTopic = resultFor("/tag/energia-solar");
 assert(solarTopic.body.includes("energia solar</h1>"), "tema deve renderizar título por SSR");

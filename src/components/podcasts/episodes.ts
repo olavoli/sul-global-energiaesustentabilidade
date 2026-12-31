@@ -1,4 +1,4 @@
-/** Local editorial proposal. No public file route or sitemap entry is registered. */
+/** Curated episodes from the institutional channel; direct links, no embedded player. */
 export const PODCAST_CHANNEL_URL = "https://www.youtube.com/@sulges2050";
 
 export const podcastEpisodes = [

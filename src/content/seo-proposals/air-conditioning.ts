@@ -1,4 +1,4 @@
-/** Editorial proposal only. Not imported by the public article repository or routes. */
+/** Before/after reference for the authorised SEO-only change; not a runtime override. */
 export const airConditioningSeoProposal = {
   slug: "o-ar-condicionado-que-funciona-sem-compressor",
   title: "O ar-condicionado que funciona sem compressor",

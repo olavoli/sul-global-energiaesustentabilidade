@@ -2,9 +2,9 @@ import { ArrowRight, Headphones, Radio } from "lucide-react";
 import { Container } from "@/components/layout/Container";
 import { VideoCard } from "@/components/editorial/VideoCard";
 
-import { PODCAST_CHANNEL_URL, podcastEpisodes } from "./proposal-episodes";
+import { PODCAST_CHANNEL_URL, podcastEpisodes } from "./episodes";
 
-export function PodcastsProposal() {
+export function PodcastsPage() {
   return (
     <>
       <Container as="section" className="py-8 sm:py-12">

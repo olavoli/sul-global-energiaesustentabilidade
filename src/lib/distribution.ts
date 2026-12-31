@@ -44,6 +44,7 @@ export function generateSitemap(
   const staticPaths = [
     "/",
     "/sobre",
+    "/podcasts",
     "/contato",
     "/newsletter",
     "/privacidade",

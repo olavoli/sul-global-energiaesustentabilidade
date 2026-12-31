@@ -13,7 +13,7 @@ import { SiteFooter } from "@/components/layout/SiteFooter";
 import { ArticleDetailView } from "@/routes/artigo.$slug";
 import { getArticleBySlug, getRelatedArticles } from "@/content/repository";
 import { EditorialLocaleContext, LanguageNavigationContext } from "@/content/locale-context";
-import { PodcastsProposal } from "@/components/podcasts/PodcastsProposal";
+import { PodcastsPage } from "@/components/podcasts/PodcastsPage";
 import { airConditioningSeoProposal } from "@/content/seo-proposals/air-conditioning";
 import "@/styles.css";
 
@@ -61,7 +61,7 @@ export function Preview() {
                 previewOnly
               />
             ) : (
-              <PodcastsProposal />
+              <PodcastsPage />
             )}
           </main>
           <SiteFooter />

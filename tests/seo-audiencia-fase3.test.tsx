@@ -1,3 +1,5 @@
+import { podcastsPageHead } from "../src/lib/podcasts-seo";
+import { podcastNavItem } from "../src/components/navigation/nav-items";
 import { expect, test } from "bun:test";
 import { readFileSync, existsSync } from "node:fs";
 import { createHash } from "node:crypto";
@@ -15,34 +17,28 @@ import { generateSitemap, generateRobots } from "../src/lib/distribution";
 import { articleJsonLd, resolveCanonical, socialMeta } from "../src/lib/seo";
 import { articleFrontmatterSchema } from "../src/content/schema";
 import { airConditioningSeoProposal as proposal } from "../src/content/seo-proposals/air-conditioning";
-import { PodcastsProposal } from "../src/components/podcasts/PodcastsProposal";
-import { podcastEpisodes, PODCAST_CHANNEL_URL } from "../src/components/podcasts/proposal-episodes";
+import { PodcastsPage } from "../src/components/podcasts/PodcastsPage";
+import { podcastEpisodes, PODCAST_CHANNEL_URL } from "../src/components/podcasts/episodes";
 import baseline from "./fixtures/seo-phase2-preservation.json";
 import redirectRule from "./fixtures/www-redirect-proposal.json";
 
 const root = resolve(import.meta.dir, "..");
 
-test("proposta altera somente a descrição SEO em memória, preservando publicação e metadados", () => {
+test("ART-023 altera exclusivamente a descrição autorizada e mantém SEO, corpo e histórico", () => {
   const record = articleRecords.find((a) => a.slug === proposal.slug)!;
   expect(record.title).toBe(proposal.title);
   expect(record.seoTitle).toBe(proposal.seoTitle);
   expect(record.canonicalUrl).toBe(proposal.canonicalPath);
-  expect(record.seoDescription).toBe(proposal.currentDescription);
-  expect(proposal.proposedDescription.length).toBeLessThanOrEqual(180);
-  const preview = { ...record, seoDescription: proposal.proposedDescription };
-  expect(articleFrontmatterSchema.safeParse(preview).success).toBe(true);
-  expect({ ...preview, seoDescription: proposal.currentDescription }).toEqual(record);
+  expect(record.seoDescription).toBe(proposal.proposedDescription);
+  expect(record.seoDescription).toHaveLength(154);
+  expect(articleFrontmatterSchema.safeParse(record).success).toBe(true);
   const article = getArticleBySlug(proposal.slug)!;
-  const next = { ...article, seoDescription: proposal.proposedDescription };
-  expect(articleJsonLd(next)).toEqual({
-    ...articleJsonLd(article),
-    description: proposal.proposedDescription,
-  });
-  expect(articleJsonLd(next).headline).toBe(proposal.title);
-  expect(articleJsonLd(next).mainEntityOfPage).toEndWith(proposal.canonicalPath);
+  expect(articleJsonLd(article).description).toBe(proposal.proposedDescription);
+  expect(articleJsonLd(article).headline).toBe(proposal.title);
+  expect(articleJsonLd(article).mainEntityOfPage).toEndWith(proposal.canonicalPath);
   const meta = socialMeta({
     title: proposal.seoTitle,
-    description: next.seoDescription,
+    description: article.seoDescription!,
     path: proposal.canonicalPath,
   });
   expect(meta).toContainEqual({
@@ -50,11 +46,14 @@ test("proposta altera somente a descrição SEO em memória, preservando publica
     content: proposal.proposedDescription,
   });
   expect(meta).toContainEqual({ property: "og:title", content: proposal.seoTitle });
-  expect(resolveCanonical(proposal.canonicalPath)).toEndWith(proposal.canonicalPath);
+  expect(meta).toContainEqual({
+    name: "twitter:description",
+    content: proposal.proposedDescription,
+  });
 });
 
 test("podcasts reutiliza dois VideoCards e somente o canal institucional, sem players/scripts", () => {
-  const html = renderToStaticMarkup(createElement(PodcastsProposal));
+  const html = renderToStaticMarkup(createElement(PodcastsPage));
   expect(html.match(/<h1\b/g)).toHaveLength(1);
   expect(html.match(/data-editorial-auxiliary="true"/g)).toHaveLength(2);
   expect(html).not.toMatch(/<iframe|<script|autoplay|<audio|<video/);
@@ -76,9 +75,11 @@ test("podcasts reutiliza dois VideoCards e somente o canal institucional, sem pl
   expect(html).toContain('href="#episodios"');
 });
 
-test("proposta podcasts não cria rota pública, sitemap, traduções ou mudança de noindex", () => {
-  expect(existsSync(resolve(root, "src/routes/podcasts.tsx"))).toBe(false);
-  expect(readFileSync(resolve(root, "src/routeTree.gen.ts"), "utf8")).not.toContain('"/podcasts"');
+test("podcasts acrescenta somente a rota proposta ao sitemap, sem mudar traduções ou noindex", () => {
+  expect(existsSync(resolve(root, "src/routes/podcasts.tsx"))).toBe(true);
+  expect(readFileSync(resolve(root, "src/routes/podcasts.tsx"), "utf8")).toContain(
+    'createFileRoute("/podcasts")',
+  );
   expect(getPublishedArticles()).toHaveLength(43);
   expect(publishedTranslations()).toHaveLength(2);
   expect(topicEntries).toHaveLength(9);
@@ -92,16 +93,30 @@ test("proposta podcasts não cria rota pública, sitemap, traduções ou mudanç
     expect(tags.filter((t) => t.indexable)).toHaveLength(44);
   }
   const xml = generateSitemap(getPublishedArticles());
-  expect(xml.match(/<loc>/g)).toHaveLength(210);
-  expect(xml).not.toContain("/podcasts");
+  expect(xml.match(/<loc>/g)).toHaveLength(211);
+  expect(xml.match(/<loc>[^<]*\/podcasts<\/loc>/g)).toHaveLength(1);
+  expect(generateSitemap(getPublishedArticles(), false)).not.toContain("/podcasts");
   expect(xml).not.toContain("/busca");
   expect(xml).not.toContain("/admin");
   expect(generateRobots(true)).toContain("Allow: /");
 });
 
-test("todos os conteúdos, taxonomia, SEO e controles financeiros do baseline permanecem intactos", () => {
+test("baseline histórico preservado byte a byte, salvo a descrição e a entrada sitemap autorizadas", () => {
   for (const [file, expected] of Object.entries(baseline.normalizedTextHashes)) {
-    const bytes = readFileSync(resolve(root, file), "utf8").replace(/\r\n/g, "\n");
+    let bytes = readFileSync(resolve(root, file), "utf8").replace(/\r\n/g, "\n");
+    // Reverse only the explicitly authorised delta, then compare the original hash.
+    // The historic fixture is immutable; changing any other byte still fails.
+    if (
+      file === `content/articles/${proposal.slug}.mdx` ||
+      file === "src/content/generated/articles.ts"
+    ) {
+      expect(bytes.split(proposal.proposedDescription)).toHaveLength(2);
+      bytes = bytes.replace(proposal.proposedDescription, proposal.currentDescription);
+    }
+    if (file === "src/lib/distribution.ts") {
+      expect(bytes.split('    "/podcasts",\n')).toHaveLength(2);
+      bytes = bytes.replace('    "/podcasts",\n', "");
+    }
     expect(createHash("sha256").update(bytes).digest("hex"), file).toBe(expected);
   }
 });
@@ -161,4 +176,40 @@ test("regra WWW é só proposta: hostname exato,301,caminho/query preservados,se
   expect(proposedDestination("https://sulglobalenergia.com.br/en")).toBeNull();
   expect(proposedDestination("https://social.sulglobalenergia.com.br/")).toBeNull();
   expect(proposedDestination("https://www.example.com/")).toBeNull();
+});
+
+test("podcasts tem canonical próprio, CollectionPage e ItemList, sem inventar traduções ou datas", () => {
+  const head = podcastsPageHead();
+  expect(head.links).toEqual([{ rel: "canonical", href: resolveCanonical("/podcasts") }]);
+  expect(head.meta).toContainEqual({ title: "Sul Global — Podcasts" });
+  expect(head.meta).toContainEqual({ property: "og:url", content: resolveCanonical("/podcasts") });
+  expect(head.meta.some((m) => "name" in m && m.name === "robots")).toBe(false);
+  expect(head.scripts).toHaveLength(1);
+  const json = JSON.parse(head.scripts[0].children);
+  expect(json["@type"]).toBe("CollectionPage");
+  expect(json.inLanguage).toBe("pt-BR");
+  expect(json.mainEntity["@type"]).toBe("ItemList");
+  expect(json.mainEntity.numberOfItems).toBe(2);
+  expect(json.mainEntity.itemListElement.map((i: { position: number }) => i.position)).toEqual([
+    1, 2,
+  ]);
+  for (const [index, element] of json.mainEntity.itemListElement.entries()) {
+    expect(element.item.url).toBe(podcastEpisodes[index].videoUrl);
+    expect(element.item.isBasedOn).toBe(resolveCanonical(podcastEpisodes[index].articlePath));
+    expect(element.item).not.toHaveProperty("datePublished");
+    expect(element.item).not.toHaveProperty("duration");
+  }
+  expect(head.links.some((l) => l.rel === "alternate")).toBe(false);
+});
+
+test("menu principal e móvel compartilham link podcasts em português", () => {
+  expect(podcastNavItem).toEqual({ label: "Podcasts", to: "/podcasts" });
+  for (const file of [
+    "src/components/layout/SiteHeader.tsx",
+    "src/components/navigation/MobileMenu.tsx",
+  ]) {
+    const source = readFileSync(resolve(root, file), "utf8");
+    expect(source).toContain("to={podcastNavItem.to}");
+    expect(source).toContain('lang="pt-BR"');
+  }
 });

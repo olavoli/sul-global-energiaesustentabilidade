@@ -4037,7 +4037,7 @@ export const articleRecords = [
     aiImageTools: ["Reve (app.reve.com)", "Ferramenta de imagens do Codex (OpenAI)"],
     seoTitle: "Ar-condicionado sem compressor: como funciona a absorção",
     seoDescription:
-      "Como a refrigeração por absorção usa calor, quais são seus consumos auxiliares, aplicações industriais e limites técnicos.",
+      "Entenda como o ar-condicionado sem compressor usa calor para refrigerar, onde a absorção é aplicada e por que bombas e ventiladores consomem eletricidade.",
     canonicalUrl: "/artigo/o-ar-condicionado-que-funciona-sem-compressor",
   },
   {

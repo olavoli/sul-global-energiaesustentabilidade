@@ -27,3 +27,5 @@ export const primaryNav: NavItem[] = [
     params: { slug: "desenvolvimento" },
   },
 ];
+
+export const podcastNavItem = { label: "Podcasts", to: "/podcasts" } as const;

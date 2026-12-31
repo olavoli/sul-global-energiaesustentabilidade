@@ -35,7 +35,9 @@ describe("interação do menu móvel", () => {
     expect(header).toContain('type="button"');
     expect(header).toContain("aria-expanded={menuOpen}");
     expect(header).toContain('aria-controls="mobile-navigation-dialog"');
-    expect(header).toContain("lg:hidden");
+    expect(header).toContain("xl:hidden");
+    expect(header).toContain("hidden xl:flex");
+    expect(menu).toContain("xl:hidden");
     expect(header).not.toContain("md:hidden");
     expect(menu).toContain('e.key === "Escape"');
     expect(menu).toContain('document.body.style.overflow = "hidden"');
