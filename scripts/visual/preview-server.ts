@@ -12,9 +12,15 @@ const root = fileURLToPath(new URL("../../", import.meta.url));
 const topicPreview = process.env.TOPIC_PREVIEW_FIXTURE;
 if (topicPreview && topicPreview !== "compact")
   throw new Error("Only the isolated compact UI fixture is supported by this preview.");
-const previewEntry = topicPreview
-  ? "scripts/visual/topic-preview-entry.tsx"
-  : "scripts/visual/review-entry.tsx";
+const editorialPreview = process.env.EDITORIAL_PREVIEW;
+if (editorialPreview && editorialPreview !== "seo-phase2")
+  throw new Error("Unsupported editorial preview");
+if (editorialPreview && topicPreview) throw new Error("Select one isolated preview");
+const previewEntry = editorialPreview
+  ? "scripts/visual/seo-phase2-entry.tsx"
+  : topicPreview
+    ? "scripts/visual/topic-preview-entry.tsx"
+    : "scripts/visual/review-entry.tsx";
 const port = Number(process.env.I18N_PREVIEW_PORT ?? 8093);
 if (!Number.isInteger(port) || port < 1024 || port > 65535) throw new Error("Invalid preview port");
 console.log(`[preview] Node ${process.version}; initializing isolated Vite server`);

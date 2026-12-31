@@ -1,0 +1,15 @@
+{
+  "description": "Proposta não aplicada: WWW para domínio oficial, preservando URI e query",
+  "expression": "(http.host eq \"www.sulglobalenergia.com.br\")",
+  "action": "redirect",
+  "action_parameters": {
+    "from_value": {
+      "status_code": 301,
+      "target_url": {
+        "expression": "concat(\"https://sulglobalenergia.com.br\", http.request.uri.path)"
+      },
+      "preserve_query_string": true
+    }
+  },
+  "enabled": false
+}
