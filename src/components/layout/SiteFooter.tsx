@@ -6,9 +6,39 @@ import { Button } from "@/components/ui/button";
 import { Container } from "./Container";
 import { getArticlesByCategory } from "@/content/repository";
 import { categories } from "@/data/categories";
+import { useEffect, useState } from "react";
+
+const copyrightYearId = "sulglobal-copyright-year";
+const institutionalYear = new Intl.DateTimeFormat("pt-BR", {
+  year: "numeric",
+  timeZone: "America/Sao_Paulo",
+});
+
+function currentYear() {
+  return institutionalYear.format(new Date());
+}
+
+function initialYear() {
+  // Hydrate the actual SSR snapshot, even if midnight passed while HTML was in transit.
+  const snapshot =
+    typeof document === "undefined"
+      ? undefined
+      : document.getElementById(copyrightYearId)?.getAttribute("data-year");
+  return snapshot && /^\d{4}$/.test(snapshot) ? snapshot : currentYear();
+}
 
 export function SiteFooter() {
-  const year = new Date().getFullYear();
+  const [year, setYear] = useState(initialYear);
+  useEffect(() => {
+    const updateYear = () => setYear(currentYear());
+    updateYear();
+    const timer = window.setInterval(updateYear, 60_000);
+    document.addEventListener("visibilitychange", updateYear);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", updateYear);
+    };
+  }, []);
   const locale = useEditorialLocale();
   const ui = articleUi[locale];
   const hasDevelopmentArticles = getArticlesByCategory("desenvolvimento").length > 0;
@@ -141,7 +171,13 @@ export function SiteFooter() {
       </Container>
       <div className="border-t border-border">
         <Container className="flex flex-col items-start justify-between gap-2 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
-          <p>© {year} Sul Global Energia e Sustentabilidade. Todos os direitos reservados.</p>
+          <p>
+            ©{" "}
+            <span id={copyrightYearId} data-year={year}>
+              {year}
+            </span>{" "}
+            Sul Global Energia e Sustentabilidade. Todos os direitos reservados.
+          </p>
           <p lang={locale}>{ui.editionLanguage}</p>
         </Container>
       </div>
