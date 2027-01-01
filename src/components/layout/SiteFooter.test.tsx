@@ -1,4 +1,4 @@
-import { expect, test } from "bun:test";
+import { expect, test, setSystemTime } from "bun:test";
 import { renderToStaticMarkup } from "react-dom/server";
 import {
   createMemoryHistory,
@@ -9,6 +9,31 @@ import {
 import { SiteFooter } from "./SiteFooter";
 import { EditorialLocaleContext } from "@/content/locale-context";
 import { languageForPath } from "@/content/i18n";
+
+for (const serverTimezone of ["UTC", "Asia/Tokyo", "America/Los_Angeles"]) {
+  for (const nextYear of [2027, 2028]) {
+    for (const [instant, expected] of [
+      [`${nextYear}-01-01T02:59:59.900Z`, nextYear - 1],
+      [`${nextYear}-01-01T03:00:00.100Z`, nextYear],
+    ] as const) {
+      test(`SSR year uses Sao Paulo at ${instant}, server TZ=${serverTimezone}`, () => {
+        const previousTimezone = process.env.TZ;
+        try {
+          process.env.TZ = serverTimezone;
+          setSystemTime(new Date(instant));
+          const html = footer("/podcasts");
+          expect(html).toContain(
+            `<span id="sulglobal-copyright-year" data-year="${expected}">${expected}</span>`,
+          );
+        } finally {
+          setSystemTime();
+          if (previousTimezone === undefined) delete process.env.TZ;
+          else process.env.TZ = previousTimezone;
+        }
+      });
+    }
+  }
+}
 
 function footer(path: string) {
   const router = createRouter({
