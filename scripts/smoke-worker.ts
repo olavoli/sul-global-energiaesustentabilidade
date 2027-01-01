@@ -62,6 +62,8 @@ const cases = [
   ["/politica-editorial", 200],
   ["/metodologia", 200],
   ["/rota-inexistente", 404],
+  ["/podcast/inexistente", 404],
+  ["/podcast-inexistente", 404],
 ] as const;
 
 const results = new Map<string, { response: Response; body: string }>();
@@ -80,6 +82,24 @@ function resultFor(path: string): { response: Response; body: string } {
 }
 
 const home = resultFor("/");
+
+for (const path of ["/podcast", "/podcast/"]) {
+  for (const search of ["", "?utm_source=test&q=a%20b&q=c+d&empty=&flag"]) {
+    for (const method of ["GET", "HEAD"]) {
+      const { response } = await request(path + search, { method, redirect: "manual" });
+      assert(response.status === 301, `${method} ${path}: HTTP 301`);
+      assert(response.headers.get("location") === `/podcasts${search}`, "consulta preservada");
+      assert(
+        response.headers.get("x-content-type-options") === "nosniff",
+        "headers de segurança no redirect",
+      );
+      const target = new URL(response.headers.get("location")!, "http://127.0.0.1:4173");
+      const final = await request(target.pathname + target.search, { method, redirect: "manual" });
+      assert(final.response.status === 200, "destino termina em 200 após um salto, sem ciclo");
+      assert(!final.response.headers.has("location"), "destino não redireciona novamente");
+    }
+  }
+}
 assert(home.body.includes("<title>"), "home deve conter metadata SSR");
 assert(home.response.headers.get("x-robots-tag") === "noindex, nofollow", "preview noindex");
 

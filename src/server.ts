@@ -10,6 +10,7 @@ import { createAdsterraFrameResponse } from "./lib/advertising/adsterra";
 import { handleAdminRequest } from "./lib/admin/handler";
 import { handleCommentsRequest } from "./lib/comments/handler";
 import { handleNewsletterRequest } from "./lib/newsletter/handler";
+import { createPodcastRedirectResponse } from "./lib/podcast-redirect";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -74,6 +75,8 @@ function isH3SwallowedErrorBody(body: string): boolean {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const podcastRedirect = createPodcastRedirectResponse(request);
+      if (podcastRedirect) return applySecurityHeaders(podcastRedirect, request);
       const adFrameResponse = createAdsterraFrameResponse(request);
       if (adFrameResponse) return applySecurityHeaders(adFrameResponse, request);
       // Nitro's Cloudflare module augments requests before delegating to the SSR
